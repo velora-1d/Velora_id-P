@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
-import { AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { 
     ArrowRight, MessageSquare, Sparkles, 
     ShieldCheck, CheckCircle2, Zap, Database, 
