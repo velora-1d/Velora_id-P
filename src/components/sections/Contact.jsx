@@ -97,7 +97,7 @@ const Contact = () => {
                 {/* Header */}
                 <ScrollReveal width="100%">
                     <div className="text-center mb-14 sm:mb-16">
-                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-950/70 border border-blue-500/30 text-xs font-mono text-blue-300 uppercase tracking-widest mb-4">
+                        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-950/80 border border-blue-500/40 text-xs font-mono text-blue-300 uppercase tracking-widest mb-4 shadow-sm">
                             <MessageCircle className="w-3.5 h-3.5 text-blue-400" />
                             [HUBUNGI_VELORA]
                         </div>
@@ -105,7 +105,7 @@ const Contact = () => {
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight mb-4 whitespace-pre-line">
                             {contactData.ctaTitle}
                         </h2>
-                        <p className="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed whitespace-pre-line">
+                        <p className="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed whitespace-pre-line font-normal">
                             {contactData.ctaSubtitle}
                         </p>
                     </div>
@@ -116,44 +116,44 @@ const Contact = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-stretch">
                         {/* Form Card (Span 7) */}
                         <ScrollReveal delay={0.1} width="100%" className="lg:col-span-7">
-                            <div className="rounded-2xl bg-slate-900/80 border border-slate-800 p-6 sm:p-8 lg:p-10 shadow-2xl h-full flex flex-col justify-between">
+                            <div className="rounded-2xl bg-slate-900 border border-slate-700/90 p-6 sm:p-8 lg:p-10 shadow-2xl h-full flex flex-col justify-between">
                                 <div>
-                                    <div className="flex items-center gap-3 mb-6 pb-4 border-b border-slate-800/80">
-                                        <div className="w-10 h-10 rounded-xl bg-blue-950 border border-blue-800 flex items-center justify-center text-blue-400">
+                                    <div className="flex items-center gap-3 mb-6 pb-4 border-b border-slate-700/80">
+                                        <div className="w-10 h-10 rounded-xl bg-blue-600/20 border border-blue-500/50 flex items-center justify-center text-blue-400">
                                             <Send className="w-5 h-5" />
                                         </div>
                                         <div>
                                             <h3 className="text-lg font-bold text-white tracking-tight">Kirim Pesan & Konsultasi</h3>
-                                            <p className="text-xs text-slate-400">Tanggapan instan via WhatsApp resmi Velora</p>
+                                            <p className="text-xs text-slate-300 font-medium">Tanggapan instan via WhatsApp resmi Velora</p>
                                         </div>
                                     </div>
 
                                     <form onSubmit={handleSubmit} className="space-y-4">
                                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                             <div>
-                                                <label htmlFor="name" className="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Nama Lengkap *</label>
+                                                <label htmlFor="name" className="block text-xs font-mono uppercase tracking-wider text-slate-300 font-semibold mb-2">Nama Lengkap *</label>
                                                 <div className="relative">
-                                                    <User className={`absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 transition-colors ${focusedField === 'name' ? 'text-blue-400' : 'text-slate-500'}`} />
+                                                    <User className={`absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 transition-colors ${focusedField === 'name' ? 'text-blue-400' : 'text-slate-400'}`} />
                                                     <input
                                                         type="text" id="name" name="name"
                                                         value={formData.name} onChange={handleChange}
                                                         onFocus={() => setFocusedField('name')} onBlur={() => setFocusedField(null)}
                                                         required
-                                                        className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-800 bg-slate-950/80 text-white placeholder:text-slate-600 focus:border-blue-500 focus:bg-slate-950 outline-none transition-all text-sm"
+                                                        className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-700/90 bg-slate-950 text-white placeholder:text-slate-400 focus:border-blue-500 focus:bg-slate-950 focus:ring-1 focus:ring-blue-500/30 outline-none transition-all text-sm shadow-inner"
                                                         placeholder="Mahin Utsman"
                                                     />
                                                 </div>
                                             </div>
                                             <div>
-                                                <label htmlFor="email" className="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Email *</label>
+                                                <label htmlFor="email" className="block text-xs font-mono uppercase tracking-wider text-slate-300 font-semibold mb-2">Email *</label>
                                                 <div className="relative">
-                                                    <Mail className={`absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 transition-colors ${focusedField === 'email' ? 'text-blue-400' : 'text-slate-500'}`} />
+                                                    <Mail className={`absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 transition-colors ${focusedField === 'email' ? 'text-blue-400' : 'text-slate-400'}`} />
                                                     <input
                                                         type="email" id="email" name="email"
                                                         value={formData.email} onChange={handleChange}
                                                         onFocus={() => setFocusedField('email')} onBlur={() => setFocusedField(null)}
                                                         required
-                                                        className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-800 bg-slate-950/80 text-white placeholder:text-slate-600 focus:border-blue-500 focus:bg-slate-950 outline-none transition-all text-sm"
+                                                        className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-700/90 bg-slate-950 text-white placeholder:text-slate-400 focus:border-blue-500 focus:bg-slate-950 focus:ring-1 focus:ring-blue-500/30 outline-none transition-all text-sm shadow-inner"
                                                         placeholder="nama@lembaga.sch.id"
                                                     />
                                                 </div>
@@ -161,27 +161,27 @@ const Contact = () => {
                                         </div>
 
                                         <div>
-                                            <label htmlFor="company" className="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Perusahaan / Nama Lembaga</label>
+                                            <label htmlFor="company" className="block text-xs font-mono uppercase tracking-wider text-slate-300 font-semibold mb-2">Perusahaan / Nama Lembaga</label>
                                             <div className="relative">
-                                                <Building2 className={`absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 transition-colors ${focusedField === 'company' ? 'text-blue-400' : 'text-slate-500'}`} />
+                                                <Building2 className={`absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 transition-colors ${focusedField === 'company' ? 'text-blue-400' : 'text-slate-400'}`} />
                                                 <input
                                                     type="text" id="company" name="company"
                                                     value={formData.company} onChange={handleChange}
                                                     onFocus={() => setFocusedField('company')} onBlur={() => setFocusedField(null)}
-                                                    className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-800 bg-slate-950/80 text-white placeholder:text-slate-600 focus:border-blue-500 focus:bg-slate-950 outline-none transition-all text-sm"
+                                                    className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-700/90 bg-slate-950 text-white placeholder:text-slate-400 focus:border-blue-500 focus:bg-slate-950 focus:ring-1 focus:ring-blue-500/30 outline-none transition-all text-sm shadow-inner"
                                                     placeholder="Pesantren / Yayasan / UMKM"
                                                 />
                                             </div>
                                         </div>
 
                                         <div>
-                                            <label htmlFor="message" className="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Deskripsi Kebutuhan Sistem *</label>
+                                            <label htmlFor="message" className="block text-xs font-mono uppercase tracking-wider text-slate-300 font-semibold mb-2">Deskripsi Kebutuhan Sistem *</label>
                                             <textarea
                                                 id="message" name="message"
                                                 value={formData.message} onChange={handleChange}
                                                 onFocus={() => setFocusedField('message')} onBlur={() => setFocusedField(null)}
                                                 required rows="4"
-                                                className="w-full px-4 py-3 rounded-xl border border-slate-800 bg-slate-950/80 text-white placeholder:text-slate-600 focus:border-blue-500 focus:bg-slate-950 outline-none transition-all text-sm resize-none"
+                                                className="w-full px-4 py-3 rounded-xl border border-slate-700/90 bg-slate-950 text-white placeholder:text-slate-400 focus:border-blue-500 focus:bg-slate-950 focus:ring-1 focus:ring-blue-500/30 outline-none transition-all text-sm resize-none shadow-inner"
                                                 placeholder="Saya butuh sistem informasi untuk mengelola SPP santri terintegrasi WA..."
                                             ></textarea>
                                         </div>
@@ -189,12 +189,12 @@ const Contact = () => {
                                         <button
                                             type="submit"
                                             disabled={status === 'sending'}
-                                            className="w-full bg-blue-600 hover:bg-blue-500 active:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition-all shadow-lg shadow-blue-900/30 flex items-center justify-center gap-2.5 disabled:opacity-70 group"
+                                            className="w-full bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-orange-500 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg shadow-blue-900/40 hover:shadow-orange-950/30 flex items-center justify-center gap-2.5 disabled:opacity-70 active:scale-[0.99] group"
                                         >
                                             {status === 'sending' ? (
                                                 <><Loader2 className="w-4 h-4 animate-spin" /> Mengirim...</>
                                             ) : (
-                                                <><Send className="w-4 h-4 text-blue-200 group-hover:translate-x-0.5 transition-transform" /> <span>Kirim Pesan Langsung via WhatsApp</span></>
+                                                <><Send className="w-4 h-4 text-blue-100 group-hover:translate-x-0.5 transition-transform" /> <span>Kirim Pesan Langsung via WhatsApp</span></>
                                             )}
                                         </button>
 
@@ -217,10 +217,10 @@ const Contact = () => {
                                     href={`https://wa.me/${contactData.whatsapp}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="group block rounded-2xl bg-gradient-to-br from-emerald-950/80 to-slate-900 border border-emerald-800/60 p-6 text-white hover:border-emerald-500 transition-all shadow-xl"
+                                    className="group block rounded-2xl bg-gradient-to-br from-emerald-950/90 via-slate-900 to-slate-900 border border-emerald-700/80 p-6 text-white hover:border-emerald-400 transition-all shadow-xl"
                                 >
                                     <div className="flex items-center justify-between mb-4">
-                                        <div className="w-12 h-12 rounded-xl bg-emerald-600/30 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
+                                        <div className="w-12 h-12 rounded-xl bg-emerald-600/30 border border-emerald-400/50 flex items-center justify-center text-emerald-400">
                                             <WhatsAppIcon className="w-6 h-6" />
                                         </div>
                                         <ArrowUpRight className="w-5 h-5 text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -229,41 +229,41 @@ const Contact = () => {
                                     <p className="text-emerald-400 font-mono text-sm">
                                         {contactData.whatsapp.startsWith('62') ? '0' + contactData.whatsapp.slice(2) : contactData.whatsapp}
                                     </p>
-                                    <p className="text-slate-400 text-xs mt-2">Respon instan dalam hitungan menit untuk konsultasi teknis.</p>
+                                    <p className="text-slate-300 text-xs mt-2">Respon instan dalam hitungan menit untuk konsultasi teknis.</p>
                                 </a>
                             </ScrollReveal>
 
                             {/* Email & Location 2-col mini bento */}
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div className="rounded-xl bg-slate-900/80 border border-slate-800 p-5">
-                                    <div className="w-10 h-10 rounded-lg bg-blue-950 border border-blue-800 flex items-center justify-center text-blue-400 mb-3">
+                                <div className="rounded-xl bg-slate-900 border border-slate-700/80 hover:border-slate-600 p-5 shadow-sm transition-colors">
+                                    <div className="w-10 h-10 rounded-lg bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400 mb-3">
                                         <Mail className="w-5 h-5" />
                                     </div>
                                     <h4 className="font-bold text-sm text-white mb-1">Email Resmi</h4>
-                                    <p className="text-slate-400 text-xs font-mono truncate">{contactData.email}</p>
+                                    <p className="text-slate-300 text-xs font-mono truncate">{contactData.email}</p>
                                 </div>
 
-                                <div className="rounded-xl bg-slate-900/80 border border-slate-800 p-5">
-                                    <div className="w-10 h-10 rounded-lg bg-sky-950 border border-sky-800 flex items-center justify-center text-sky-400 mb-3">
+                                <div className="rounded-xl bg-slate-900 border border-slate-700/80 hover:border-slate-600 p-5 shadow-sm transition-colors">
+                                    <div className="w-10 h-10 rounded-lg bg-sky-600/20 border border-sky-500/40 flex items-center justify-center text-sky-400 mb-3">
                                         <MapPin className="w-5 h-5" />
                                     </div>
                                     <h4 className="font-bold text-sm text-white mb-1">Lokasi Kantor</h4>
-                                    <p className="text-slate-400 text-xs">{contactData.address}</p>
+                                    <p className="text-slate-300 text-xs">{contactData.address}</p>
                                 </div>
                             </div>
 
                             {/* Operational Status Card */}
-                            <div className="rounded-xl bg-slate-950 border border-slate-800/90 p-5 flex items-center justify-between">
+                            <div className="rounded-xl bg-slate-900 border border-slate-700/80 p-5 flex items-center justify-between shadow-sm">
                                 <div className="flex items-center gap-3">
-                                    <div className="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-amber-400">
+                                    <div className="w-9 h-9 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-amber-400">
                                         <Clock className="w-4 h-4" />
                                     </div>
                                     <div>
                                         <h5 className="font-bold text-xs text-white uppercase tracking-wider">Jam Operasional</h5>
-                                        <p className="text-slate-400 text-xs">Setiap Hari — Layanan Standby 24/7</p>
+                                        <p className="text-slate-300 text-xs">Setiap Hari — Layanan Standby 24/7</p>
                                     </div>
                                 </div>
-                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-emerald-950/80 border border-emerald-800 text-emerald-400 text-[11px] font-mono rounded-full">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-emerald-950/80 border border-emerald-700/80 text-emerald-300 text-xs font-mono rounded-full">
                                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                                     <span>Online</span>
                                 </span>

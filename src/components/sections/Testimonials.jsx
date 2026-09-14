@@ -58,7 +58,7 @@ const fallbackTestimonials = [
 
 const TestimonialCard = ({ testimonial }) => (
     <div className="flex-shrink-0 w-[85vw] sm:w-[380px] md:w-[410px] mx-2.5 sm:mx-3.5">
-        <div className="rounded-2xl bg-slate-900/90 border border-slate-800/90 p-6 sm:p-7 shadow-xl flex flex-col justify-between h-[225px] sm:h-[235px] group hover:border-blue-500/40 hover:bg-slate-900 transition-all duration-300 backdrop-blur-md">
+        <div className="rounded-2xl bg-slate-900 border border-slate-700/80 p-6 sm:p-7 shadow-xl flex flex-col justify-between h-[230px] sm:h-[240px] group hover:border-blue-500/60 hover:bg-slate-850 transition-all duration-300 backdrop-blur-md">
             <div>
                 {/* Header: Stars & Quote Icon */}
                 <div className="flex items-center justify-between mb-3.5">
@@ -67,19 +67,19 @@ const TestimonialCard = ({ testimonial }) => (
                             <Star key={i} className="w-4 h-4 text-amber-400 fill-amber-400" />
                         ))}
                     </div>
-                    <Quote className="w-5 h-5 text-slate-700 group-hover:text-blue-400/50 transition-colors" />
+                    <Quote className="w-5 h-5 text-slate-500 group-hover:text-blue-400/80 transition-colors" />
                 </div>
 
                 {/* Content */}
-                <p className="text-slate-300 text-sm sm:text-[14.5px] leading-relaxed mb-4 font-normal text-justify line-clamp-3">
+                <p className="text-slate-100 text-sm sm:text-base leading-relaxed mb-4 font-normal line-clamp-3">
                     &quot;{testimonial.content}&quot;
                 </p>
             </div>
 
             {/* Author */}
-            <div className="pt-3.5 border-t border-slate-800/80 flex items-center justify-between mt-auto">
+            <div className="pt-3.5 border-t border-slate-700/80 flex items-center justify-between mt-auto">
                 <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-blue-950/80 border border-blue-800/80 flex items-center justify-center text-blue-400 font-bold text-xs">
+                    <div className="w-9 h-9 rounded-xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400 font-bold text-xs">
                         {testimonial.avatar_url ? (
                             <img src={testimonial.avatar_url} alt={testimonial.name} className="w-full h-full object-cover rounded-xl" />
                         ) : (
@@ -88,13 +88,13 @@ const TestimonialCard = ({ testimonial }) => (
                     </div>
                     <div>
                         <h4 className="font-bold text-white text-xs sm:text-sm tracking-tight">{testimonial.name}</h4>
-                        <p className="text-slate-400 text-[11px] sm:text-xs line-clamp-1">
+                        <p className="text-slate-300 text-xs line-clamp-1">
                             {testimonial.role}{testimonial.company ? ` • ${testimonial.company}` : ''}
                         </p>
                     </div>
                 </div>
 
-                <span className="text-emerald-400 text-[11px] font-mono flex items-center gap-1">
+                <span className="inline-flex items-center gap-1 text-emerald-400 text-xs font-mono font-medium bg-emerald-950/60 border border-emerald-800/80 px-2.5 py-0.5 rounded-full">
                     <CheckCircle2 className="w-3.5 h-3.5" /> Terverifikasi
                 </span>
             </div>
@@ -161,14 +161,14 @@ const Testimonials = () => {
                 {/* Header */}
                 <ScrollReveal width="100%">
                     <div className="flex flex-col items-center mb-10 sm:mb-12 text-center">
-                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-950/70 border border-blue-500/30 text-xs font-mono text-blue-300 uppercase tracking-widest mb-4">
+                        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-950/80 border border-blue-500/40 text-xs font-mono text-blue-300 uppercase tracking-widest mb-4 shadow-sm">
                             <MessageSquare className="w-3.5 h-3.5 text-blue-400" />
                             [REPUTASI_KLIEN]
                         </div>
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight mb-4">
                             Kepercayaan Nyata dari Mitra Kami
                         </h2>
-                        <p className="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                        <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
                             Pengalaman langsung yayasan, pimpinan pesantren, dan pelaku usaha yang telah mempercayakan sistem digitalnya kepada Velora.
                         </p>
                     </div>
@@ -205,7 +205,7 @@ const Testimonials = () => {
             <div className="container mx-auto px-6 mt-8 sm:mt-10">
                 <ScrollReveal width="100%">
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-                        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-slate-800 text-xs sm:text-sm text-slate-400 font-mono">
+                        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-xs sm:text-sm text-slate-200 font-mono shadow-sm">
                             <span>Dipercaya oleh</span>
                             <span className="text-white font-bold">50+ lembaga & institusi</span>
                             <span>di seluruh Indonesia</span>
@@ -214,7 +214,7 @@ const Testimonials = () => {
                         <button 
                             type="button"
                             onClick={() => setIsPaused(!isPaused)}
-                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900/60 border border-slate-800 text-xs font-mono text-slate-400 hover:text-white hover:border-slate-700 transition-colors"
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-700/80 text-xs font-mono text-slate-300 hover:text-white hover:border-slate-600 transition-colors shadow-sm"
                         >
                             <span className={`w-2 h-2 rounded-full ${isPaused ? 'bg-amber-400' : 'bg-emerald-400 animate-pulse'}`} />
                             <span>{isPaused ? 'Lanjutkan Geser' : 'Jeda Otomatis'}</span>
