@@ -144,3 +144,28 @@ Berlaku untuk file `*.php`:
 - **Prinsip senior**
   - Lebih takut data rusak daripada error muncul.
   - Jika sistem belum layak production, sebut dengan tegas dan jelaskan alasannya.
+
+---
+
+## Mandatory Frontend Standard: Impeccable Design System
+
+Berlaku untuk semua AI agent dan developer yang mengedit atau membuat file UI/frontend di project ini:
+
+- **Wajib patuh pada PRODUCT.md dan DESIGN.md**
+  - Selalu baca dan patuhi [PRODUCT.md](file:///c:/Pak-Hakim/Project/Velora_id-P/PRODUCT.md) untuk product truth, target user, dan batasan teknis.
+  - Selalu ikuti token, hierarki, dan aturan di [DESIGN.md](file:///c:/Pak-Hakim/Project/Velora_id-P/DESIGN.md) serta sidecar `.impeccable/design.json`.
+
+- **The Strict No-Purple Doctrine (User Preference & Brand Identity)**
+  - **DILARANG KERAS** menggunakan warna ungu, violet, lavender, magenta berlebih, atau gradien ungu-pink ala template AI instan ("AI-slop").
+  - Seluruh warna primer dan aksen **WAJIB** berada di spektrum biru dan sian: Electric Blue (`#2563EB`), Cobalt (`#1D4ED8`), Sky Cyan (`#0EA5E9`), dan Dark Slate/Void (`#070C18`, `#0F172A`).
+
+- **Craft-Floor Standard & Anti-Slop**
+  - **Flat-by-default**: Hindari bayangan drop-shadow tebal atau glowing berlebih saat elemen diam. Gunakan border 1px `rgba(255, 255, 255, 0.08)` dan tonal background layering.
+  - **Aksesibilitas**: Kontras teks wajib memenuhi standar WCAG AA (teks terang di atas dark surface). Elemen interaktif wajib memiliki outline `focus-visible` dan touch-target minimal 44x44px di mobile.
+  - **Tipografi Semantik**: Gunakan font Plus Jakarta Sans untuk display/heading/body, dan JetBrains Mono hanya untuk kode, metrik, label versi, atau tech badge.
+  - **Micro-interactions**: Transisi tombol/kartu harus halus (durasi 150ms–250ms cubic-bezier), jangan kaku atau tanpa feedback.
+
+- **Verifikasi Detektor Impeccable**
+  - Hook desain telah diaktifkan via `.impeccable/config.json`.
+  - Setiap perubahan file UI (`.jsx`, `.tsx`, `.css`) wajib dipastikan bersih dari pelanggaran detektor desain (`impeccable detect`).
+

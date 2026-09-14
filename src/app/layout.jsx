@@ -190,7 +190,7 @@ export default async function RootLayout({ children }) {
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
                 />
             </head>
-            <body className="font-sans antialiased text-slate-900 bg-slate-950 selection:bg-blue-600 selection:text-white" suppressHydrationWarning={true}>
+            <body className="font-sans antialiased text-slate-100 bg-slate-950" suppressHydrationWarning={true}>
                 {children}
                 <Analytics />
                 <SpeedInsights />
