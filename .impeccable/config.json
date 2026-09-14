@@ -6,5 +6,20 @@
       "maxChars": 8000
     }
   },
-  "buildPath": "code"
+  "buildPath": "code",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/components/sections/Hero.jsx"
+        ],
+        "createdAt": "2026-09-14T07:23:20.323Z",
+        "reason": "User confirmed brand signature hero headline uses Blue and Orange gradients"
+      }
+    ]
+  }
 }

@@ -229,7 +229,7 @@ const Founder = () => {
 
                                         <div className="flex flex-wrap gap-2 mb-6">
                                             {expertise.map((skill, i) => (
-                                                <span key={i} className="px-2.5 py-1 rounded-md bg-slate-100 border border-slate-200/80 text-xs font-mono text-slate-700 hover:border-blue-500/40 hover:text-blue-700 hover:bg-blue-50 transition-colors">
+                                                <span key={i} className="px-2.5 py-1 rounded-md bg-slate-100 border border-slate-200/80 text-xs font-mono text-slate-700 hover:text-slate-900 hover:bg-slate-200 hover:border-slate-300 transition-colors cursor-default">
                                                     {skill}
                                                 </span>
                                             ))}

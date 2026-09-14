@@ -290,7 +290,7 @@ export default async function BlogPostPage({ params }) {
 
                             if (trimmed.startsWith('>')) {
                                 return (
-                                    <blockquote key={i} className="my-6 p-4 sm:p-6 rounded-2xl bg-blue-950/30 border-l-4 border-blue-500 text-blue-100 shadow-lg shadow-blue-950/20 backdrop-blur-sm">
+                                    <blockquote key={i} className="my-6 p-4 sm:p-6 rounded-2xl bg-blue-950/25 border border-blue-500/20 text-blue-100 shadow-lg shadow-blue-950/20 backdrop-blur-sm">
                                         <p className="text-base sm:text-lg font-medium leading-relaxed">
                                             {renderFormattedText(trimmed.replace(/^>\s*/gm, ''))}
                                         </p>

@@ -220,10 +220,10 @@ const Footer = () => {
                             <a href="#contact" className="text-gray-500 text-xs hover:text-blue-400 transition-colors">Hubungi Kami</a>
                             <button
                                 onClick={scrollToTop}
-                                className="w-8 h-8 rounded-lg bg-gray-800 border border-gray-700 flex items-center justify-center text-gray-400 hover:text-white hover:bg-gray-700 transition-all hover:-translate-y-0.5"
+                                className="w-11 h-11 rounded-xl bg-gray-800 border border-gray-700 flex items-center justify-center text-gray-400 hover:text-white hover:bg-gray-700 transition-all hover:-translate-y-0.5"
                                 aria-label="Scroll to top"
                             >
-                                <ChevronUp className="w-4 h-4" />
+                                <ChevronUp className="w-5 h-5" />
                             </button>
                         </div>
                     </div>

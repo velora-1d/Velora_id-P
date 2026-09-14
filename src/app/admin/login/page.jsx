@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { createClient } from '@/lib/supabase/client';
 import { useRouter } from 'next/navigation';
 import { Mail, Lock, Eye, EyeOff, LogIn, AlertCircle } from 'lucide-react';
 
@@ -13,7 +12,6 @@ export default function AdminLoginPage() {
     const [error, setError] = useState('');
     const [year, setYear] = useState(new Date().getFullYear());
     const router = useRouter();
-    const supabase = createClient();
 
     useEffect(() => {
         setYear(new Date().getFullYear());
@@ -47,28 +45,27 @@ export default function AdminLoginPage() {
     };
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 flex items-center justify-center p-4">
-            {/* Background decoration */}
-            <div className="absolute inset-0 overflow-hidden">
-                <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
-                <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-primary/5 rounded-full blur-3xl"></div>
-            </div>
+        <div className="min-h-screen bg-[#070C18] text-slate-100 flex items-center justify-center p-4 relative overflow-hidden">
+            {/* Background ambient glow */}
+            <div className="absolute inset-0 studio-grid-pattern opacity-10 pointer-events-none" />
+            <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px] pointer-events-none" />
+            <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-orange-500/10 rounded-full blur-[120px] pointer-events-none" />
 
-            <div className="relative w-full max-w-md">
+            <div className="relative w-full max-w-md z-10">
                 {/* Logo */}
                 <div className="text-center mb-8">
                     <div className="inline-flex items-center gap-3 mb-4">
                         <img src="/images/logo.webp" alt="Velora" width={192} height={48} className="h-12 w-auto" />
                         <span className="text-3xl font-extrabold text-white">Velora</span>
                     </div>
-                    <p className="text-gray-400 text-sm">Admin Dashboard</p>
+                    <p className="text-slate-400 text-sm font-mono">Control Center &amp; CMS</p>
                 </div>
 
                 {/* Login Card */}
-                <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8 shadow-2xl">
+                <div className="studio-card rounded-3xl p-8 sm:p-10 shadow-2xl relative border border-white/[0.08] bg-slate-900/60 backdrop-blur-2xl">
                     <div className="mb-6">
                         <h1 className="text-2xl font-bold text-white mb-1">Selamat Datang</h1>
-                        <p className="text-gray-400 text-sm">Masuk ke panel admin Velora</p>
+                        <p className="text-slate-400 text-sm">Masuk ke panel admin Velora ID</p>
                     </div>
 
                     {error && (
