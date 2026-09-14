@@ -163,7 +163,7 @@ const FeaturedProduct = () => {
                 {/* Section Header */}
                 <ScrollReveal width="100%">
                     <div className="text-center mb-12 sm:mb-16">
-                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-950/70 border border-blue-500/30 text-xs font-mono text-blue-300 uppercase tracking-widest mb-4">
+                        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-950/80 border border-blue-500/40 text-xs font-mono text-blue-300 uppercase tracking-widest mb-4 shadow-sm">
                             <Sparkles className="w-3.5 h-3.5 text-blue-400" />
                             [PRODUK_UNGGULAN]
                         </div>
@@ -171,7 +171,7 @@ const FeaturedProduct = () => {
                             Sistem Manajemen Terpadu <br className="hidden sm:block" />
                             <span className="text-blue-400">Pesantren & Sekolah Modern</span>
                         </h2>
-                        <p className="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                        <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
                             Ekosistem digital terpadu untuk menyederhanakan birokrasi, mengotomasi tagihan kas, dan mengamankan rekam akademik lembaga Anda.
                         </p>
                     </div>
@@ -189,25 +189,27 @@ const FeaturedProduct = () => {
                                     onClick={() => handleTabClick(idx)}
                                     className={`relative text-left rounded-xl p-5 transition-all duration-200 overflow-hidden border ${
                                         isActive
-                                            ? 'bg-slate-900 border-blue-500/80 shadow-[0_0_25px_rgba(37,99,235,0.2)]'
-                                            : 'bg-slate-950/80 border-slate-800/80 hover:bg-slate-900/60 hover:border-slate-700'
+                                            ? 'bg-slate-900 border-2 border-blue-500 shadow-[0_0_30px_rgba(37,99,235,0.25)] ring-1 ring-blue-500/30'
+                                            : 'bg-slate-900/90 border-slate-800 hover:bg-slate-850 hover:border-slate-700 shadow-sm'
                                     }`}
                                 >
                                     {/* Progress line for active card */}
                                     {isActive && (
-                                        <div className="absolute top-0 left-0 h-[2px] w-full bg-slate-800">
+                                        <div className="absolute top-0 left-0 h-[3px] w-full bg-slate-800">
                                             <div className="h-full bg-blue-500 rounded-full" style={{ width: `${progress}%` }}></div>
                                         </div>
                                     )}
 
                                     <div className="flex items-center justify-between mb-3">
                                         <div className={`w-10 h-10 rounded-lg flex items-center justify-center transition-colors ${
-                                            isActive ? 'bg-blue-600 text-white' : 'bg-slate-900 text-slate-400 border border-slate-800'
+                                            isActive ? 'bg-blue-600 text-white' : 'bg-slate-800 text-blue-400 border border-slate-700/80'
                                         }`}>
                                             <FIcon className="w-5 h-5" />
                                         </div>
-                                        <span className={`text-[10px] font-mono px-2 py-0.5 rounded ${
-                                            isActive ? 'bg-blue-950 text-blue-300 border border-blue-800/60' : 'text-slate-500'
+                                        <span className={`text-xs font-mono px-2.5 py-0.5 rounded font-semibold ${
+                                            isActive 
+                                                ? 'bg-blue-950 text-blue-300 border border-blue-600/60' 
+                                                : 'bg-slate-800 text-slate-300 border border-slate-700/80'
                                         }`}>
                                             MODUL 0{idx + 1}
                                         </span>
@@ -216,7 +218,7 @@ const FeaturedProduct = () => {
                                     <h4 className="font-bold text-base text-white mb-1 tracking-tight">
                                         {feat.title}
                                     </h4>
-                                    <p className="text-xs text-slate-400 line-clamp-1">
+                                    <p className="text-xs text-slate-300 line-clamp-1">
                                         {feat.subtitle}
                                     </p>
                                 </button>
@@ -226,38 +228,38 @@ const FeaturedProduct = () => {
 
                     {/* Active Tab Main Detail Card (Bespoke Engineering Layout) */}
                     <div className={`transition-all duration-200 ${transitioning ? 'opacity-0 scale-[0.99]' : 'opacity-100 scale-100'}`}>
-                        <div className="rounded-2xl bg-gradient-to-b from-slate-900 via-slate-900/90 to-slate-950 border border-slate-800 p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+                        <div className="rounded-2xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border border-slate-700/90 p-6 sm:p-10 shadow-2xl relative overflow-hidden">
                             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                                 {/* Left (Span 7): Overview & Description */}
                                 <div className="lg:col-span-7">
                                     <div className="flex items-center gap-3 mb-4">
-                                        <div className="w-12 h-12 rounded-xl bg-blue-950/80 border border-blue-700/60 flex items-center justify-center text-blue-400">
+                                        <div className="w-12 h-12 rounded-xl bg-blue-600/20 border border-blue-500/50 flex items-center justify-center text-blue-400">
                                             <Icon className="w-6 h-6" />
                                         </div>
                                         <div>
-                                            <span className="text-[11px] font-mono text-blue-400 uppercase tracking-wider block">
+                                            <span className="text-xs font-mono font-bold text-orange-400 bg-orange-950/60 border border-orange-500/40 px-2.5 py-0.5 rounded uppercase tracking-wider inline-block mb-1">
                                                 {active?.badge || 'ENTERPRISE'}
                                             </span>
-                                            <span className="text-xs text-slate-500 font-mono">Modul {activeTab + 1} dari {features.length}</span>
+                                            <span className="text-xs text-slate-300 font-mono block">Modul {activeTab + 1} dari {features.length}</span>
                                         </div>
                                     </div>
 
                                     <h3 className="text-2xl sm:text-3xl font-bold text-white mb-3 tracking-tight">
                                         {active?.title}
                                     </h3>
-                                    <p className="text-slate-300 text-sm sm:text-base leading-relaxed text-justify mb-6 sm:mb-8">
+                                    <p className="text-slate-200 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8">
                                         {active?.description}
                                     </p>
 
                                     <div className="flex flex-wrap items-center gap-4">
                                         <button
                                             onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                                            className="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-500 active:bg-blue-700 text-white rounded-xl text-sm font-semibold shadow-lg shadow-blue-900/30 transition-all group"
+                                            className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-orange-500 text-white rounded-xl text-sm font-semibold shadow-lg shadow-blue-900/40 transition-all group active:scale-[0.98]"
                                         >
                                             <span>Minta Demo & Konsultasi</span>
-                                            <ArrowRight className="w-4 h-4 text-blue-200 group-hover:translate-x-1 transition-transform" />
+                                            <ArrowRight className="w-4 h-4 text-blue-100 group-hover:translate-x-1 transition-transform" />
                                         </button>
-                                        <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
+                                        <div className="flex items-center gap-2 text-xs font-mono text-slate-200 bg-slate-800/80 px-3 py-2 rounded-lg border border-slate-700/70">
                                             <Activity className="w-4 h-4 text-emerald-400" />
                                             <span>Uji Coba Langsung di Lembaga Anda</span>
                                         </div>
@@ -265,16 +267,16 @@ const FeaturedProduct = () => {
                                 </div>
 
                                 {/* Right (Span 5): Key Capabilities Matrix */}
-                                <div className="lg:col-span-5 space-y-2.5">
-                                    <div className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                                        <CheckCircle2 className="w-3.5 h-3.5 text-blue-400" /> Fitur Unggulan Modul:
+                                <div className="lg:col-span-5 space-y-3">
+                                    <div className="text-xs font-mono text-blue-300 uppercase tracking-wider mb-2 flex items-center gap-2 font-semibold">
+                                        <CheckCircle2 className="w-4 h-4 text-blue-400" /> Fitur Unggulan Modul:
                                     </div>
                                     {(active?.highlights || []).map((h, i) => (
-                                        <div key={i} className="flex items-start gap-3 bg-slate-950/70 rounded-xl p-3.5 border border-slate-800/90 hover:border-slate-700 transition-colors">
-                                            <div className="w-5 h-5 rounded bg-blue-950 border border-blue-800 flex items-center justify-center flex-shrink-0 mt-0.5">
-                                                <CheckCircle2 className="w-3.5 h-3.5 text-blue-400" />
+                                        <div key={i} className="flex items-start gap-3.5 bg-slate-800/80 hover:bg-slate-800 rounded-xl p-3.5 border border-slate-700/90 hover:border-blue-400/60 shadow-sm transition-all group">
+                                            <div className="w-5 h-5 rounded bg-blue-500/20 border border-blue-400/40 flex items-center justify-center flex-shrink-0 mt-0.5 text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                                                <CheckCircle2 className="w-3.5 h-3.5" />
                                             </div>
-                                            <span className="text-slate-200 text-xs sm:text-sm font-medium leading-snug">{h}</span>
+                                            <span className="text-white text-xs sm:text-sm font-medium leading-snug group-hover:text-blue-100 transition-colors">{h}</span>
                                         </div>
                                     ))}
                                 </div>
@@ -282,8 +284,8 @@ const FeaturedProduct = () => {
 
                             {/* Active Product Visual Mockup */}
                             {active?.image_url && (
-                                <div className="mt-8 pt-6 border-t border-slate-800/80">
-                                    <div className="relative rounded-xl overflow-hidden border border-slate-800/90 shadow-2xl bg-slate-950 group">
+                                <div className="mt-8 pt-6 border-t border-slate-700/80">
+                                    <div className="relative rounded-xl overflow-hidden border border-slate-700/90 shadow-2xl bg-slate-950 group">
                                         <img 
                                             src={active.image_url} 
                                             alt={active.title} 
@@ -291,11 +293,11 @@ const FeaturedProduct = () => {
                                             loading="lazy"
                                         />
                                         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none"></div>
-                                        <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono text-slate-300">
-                                            <span className="px-2.5 py-1 rounded bg-slate-900/90 border border-slate-700/80 text-blue-400 font-semibold">
+                                        <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono text-slate-200">
+                                            <span className="px-2.5 py-1 rounded bg-slate-900/95 border border-slate-700 text-blue-400 font-semibold shadow-md">
                                                 Preview Antarmuka Sistem Live
                                             </span>
-                                            <span className="text-slate-400">Arsitektur Velora Santrix Suite</span>
+                                            <span className="text-slate-300">Arsitektur Velora Santrix Suite</span>
                                         </div>
                                     </div>
                                 </div>
@@ -304,35 +306,35 @@ const FeaturedProduct = () => {
                     </div>
 
                     {/* Integrated 3in1 Full Platform Hub */}
-                    <div className="mt-6 rounded-2xl bg-gradient-to-r from-blue-950/40 via-slate-900 to-slate-950 border border-blue-900/40 p-6 sm:p-8">
+                    <div className="mt-6 rounded-2xl bg-gradient-to-r from-slate-900 via-slate-900 to-blue-950/40 border border-slate-700/80 p-6 sm:p-8 shadow-xl">
                         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
                             <div className="flex items-center gap-4">
-                                <div className="w-12 h-12 rounded-xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400 flex-shrink-0">
+                                <div className="w-12 h-12 rounded-xl bg-blue-600/20 border border-blue-500/50 flex items-center justify-center text-blue-400 flex-shrink-0">
                                     <Database className="w-6 h-6" />
                                 </div>
                                 <div>
                                     <div className="flex items-center gap-2">
                                         <h4 className="text-lg sm:text-xl font-bold text-white tracking-tight">Full System Terintegrasi</h4>
-                                        <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-600 text-white font-semibold">ALL-IN-ONE</span>
+                                        <span className="text-xs font-mono px-2 py-0.5 rounded bg-blue-600 text-white font-semibold">ALL-IN-ONE</span>
                                     </div>
-                                    <p className="text-xs sm:text-sm text-slate-400 mt-1 max-w-xl">
+                                    <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-xl">
                                         Hubungkan Bendahara, Sekretariat, dan Rapor Akademik dalam satu portal terpadu dengan Single Sign-On (SSO) dan audit log lengkap.
                                     </p>
                                 </div>
                             </div>
 
-                            <div className="flex items-center gap-6 text-center border-t lg:border-t-0 pt-4 lg:pt-0 border-slate-800 w-full lg:w-auto justify-between sm:justify-start">
+                            <div className="flex items-center gap-6 text-center border-t lg:border-t-0 pt-4 lg:pt-0 border-slate-700/80 w-full lg:w-auto justify-between sm:justify-start">
                                 <div>
                                     <div className="text-xl sm:text-2xl font-bold text-white font-mono">100%</div>
-                                    <div className="text-[11px] text-slate-400 font-mono">Data Terisolasi</div>
+                                    <div className="text-xs text-slate-300 font-mono">Data Terisolasi</div>
                                 </div>
-                                <div className="border-l border-slate-800 pl-6">
+                                <div className="border-l border-slate-700/80 pl-6">
                                     <div className="text-xl sm:text-2xl font-bold text-emerald-400 font-mono">99.9%</div>
-                                    <div className="text-[11px] text-slate-400 font-mono">Uptime Server</div>
+                                    <div className="text-xs text-slate-300 font-mono">Uptime Server</div>
                                 </div>
-                                <div className="border-l border-slate-800 pl-6">
+                                <div className="border-l border-slate-700/80 pl-6">
                                     <div className="text-xl sm:text-2xl font-bold text-blue-400 font-mono">24/7</div>
-                                    <div className="text-[11px] text-slate-400 font-mono">Support WA</div>
+                                    <div className="text-xs text-slate-300 font-mono">Support WA</div>
                                 </div>
                             </div>
                         </div>
@@ -341,7 +343,7 @@ const FeaturedProduct = () => {
                     {/* Value Pillars Grid (Anti-AI Slop: Clean Slate Architecture) */}
                     <div className="mt-14 sm:mt-18">
                         <div className="text-center mb-8">
-                            <span className="text-xs font-mono uppercase tracking-widest text-slate-400 bg-slate-900 border border-slate-800 px-3 py-1 rounded-full">
+                            <span className="text-xs font-mono uppercase tracking-widest text-slate-300 bg-slate-900 border border-slate-700 px-3.5 py-1 rounded-full">
                                 [KEUNGGULAN_REKAYASA_VELORA]
                             </span>
                         </div>
@@ -352,15 +354,15 @@ const FeaturedProduct = () => {
                                 return (
                                     <div
                                         key={i}
-                                        className="group rounded-xl bg-slate-950/80 border border-slate-800/80 hover:border-blue-500/40 p-5 transition-all duration-200"
+                                        className="group rounded-xl bg-slate-900/80 border border-slate-700/80 hover:border-blue-500/60 hover:bg-slate-850 p-5 shadow-sm transition-all duration-200"
                                     >
-                                        <div className="w-10 h-10 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-blue-400 mb-3.5 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                                        <div className="w-10 h-10 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-blue-400 mb-3.5 group-hover:bg-blue-600 group-hover:text-white transition-all">
                                             <BIcon className="w-5 h-5" />
                                         </div>
                                         <h5 className="font-bold text-sm sm:text-base text-white mb-1.5 tracking-tight group-hover:text-blue-300 transition-colors">
                                             {b.title}
                                         </h5>
-                                        <p className="text-xs text-slate-400 leading-relaxed">
+                                        <p className="text-xs text-slate-300 leading-relaxed">
                                             {b.desc}
                                         </p>
                                     </div>
