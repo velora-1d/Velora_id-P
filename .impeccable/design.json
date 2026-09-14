@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-14T07:13:45Z",
+  "generatedAt": "2026-09-14T07:21:35Z",
   "title": "Design System: Velora ID",
   "extensions": {
     "colorMeta": {
@@ -12,15 +12,27 @@
       },
       "secondary": {
         "role": "secondary",
-        "displayName": "Ocean Blue",
-        "canonical": "#0284c7",
-        "tonalRamp": ["#082f49", "#075985", "#0369a1", "#0284c7", "#38bdf8", "#7dd3fc", "#bae6fd", "#f0f9ff"]
+        "displayName": "Vibrant Orange",
+        "canonical": "#f97316",
+        "tonalRamp": ["#431407", "#7c2d12", "#9a3412", "#c2410c", "#ea580c", "#f97316", "#fb923c", "#ffedd5"]
       },
-      "accent": {
+      "neutral-white": {
+        "role": "neutral",
+        "displayName": "Pure White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#0f172a", "#334155", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0", "#f8fafc", "#ffffff"]
+      },
+      "accent-cyan": {
         "role": "accent",
         "displayName": "Sky Cyan",
         "canonical": "#0ea5e9",
         "tonalRamp": ["#082f49", "#0c4a6e", "#0369a1", "#0284c7", "#0ea5e9", "#38bdf8", "#bae6fd", "#f0f9ff"]
+      },
+      "accent-emerald": {
+        "role": "accent",
+        "displayName": "Emerald Green",
+        "canonical": "#10b981",
+        "tonalRamp": ["#064e3b", "#065f46", "#047857", "#059669", "#10b981", "#34d399", "#a7f3d0", "#ecfdf5"]
       },
       "bg-void": {
         "role": "neutral",
@@ -66,7 +78,12 @@
       {
         "name": "blue-glow",
         "value": "0 12px 30px -10px rgba(37, 99, 235, 0.25)",
-        "purpose": "Hover and focus state luminescence."
+        "purpose": "Blue hover and focus luminescence."
+      },
+      {
+        "name": "orange-glow",
+        "value": "0 12px 30px -10px rgba(249, 115, 22, 0.25)",
+        "purpose": "Orange CTA and accent luminescence."
       }
     ],
     "motion": [
@@ -77,7 +94,7 @@
       },
       {
         "name": "ease-spring",
-        "value": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
         "purpose": "Micro-interaction pop and button release."
       }
     ],
@@ -90,64 +107,51 @@
   },
   "components": [
     {
-      "name": "Primary Button",
+      "name": "Primary Blue Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Main call-to-action button for conversions and inquiries.",
+      "description": "Main primary action button.",
       "html": "<button class=\"ds-btn-primary\">KONSULTASI SEKARANG</button>",
       "css": ".ds-btn-primary { background: #2563eb; color: #ffffff; padding: 12px 28px; font-weight: 600; font-size: 15px; border-radius: 10px; border: none; cursor: pointer; transition: background 0.2s, transform 0.2s, box-shadow 0.2s; } .ds-btn-primary:hover { background: #1d4ed8; transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.35); } .ds-btn-primary:active { transform: translateY(0); }"
     },
     {
-      "name": "Studio Card",
-      "kind": "card",
-      "refersTo": "card-studio",
-      "description": "Container for service items, portfolios, and dashboard panels.",
-      "html": "<div class=\"ds-card-studio\"><span class=\"ds-badge\">WEB ENGINEERING</span><h3>Next.js Enterprise Portal</h3><p>Arsitektur performa tinggi dengan rendering instan.</p></div>",
-      "css": ".ds-card-studio { background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 24px; color: #f8fafc; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; } .ds-card-studio:hover { border-color: rgba(59, 130, 246, 0.4); transform: translateY(-2px); box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.15); } .ds-card-studio h3 { margin: 12px 0 8px; font-size: 18px; font-weight: 600; } .ds-card-studio p { color: #94a3b8; font-size: 14px; margin: 0; line-height: 1.5; } .ds-badge { font-family: monospace; font-size: 11px; padding: 3px 8px; border-radius: 4px; background: rgba(37, 99, 235, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.2); }"
+      "name": "Signature Blue-to-Orange CTA",
+      "kind": "button",
+      "refersTo": "button-accent-orange",
+      "description": "High-conversion CTA button bridging Blue and Orange brand tones.",
+      "html": "<button class=\"ds-btn-cta\">HUBUNGI KAMI</button>",
+      "css": ".ds-btn-cta { background: linear-gradient(135deg, #2563eb 0%, #f97316 100%); color: #ffffff; padding: 12px 28px; font-weight: 700; font-size: 14px; border-radius: 12px; border: none; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; } .ds-btn-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(249, 115, 22, 0.35); }"
     }
   ],
   "narrative": {
     "northStar": "The Precision Digital Forge",
-    "overview": "Velora ID memancarkan aura studio rekayasa perangkat lunak kelas enterprise yang tenang, kokoh, dan presisi tinggi. Menghindari estetika AI-slop yang sarat dengan gradien ungu murahan dan kartu kaca berlebihan.",
+    "overview": "Trio identitas utama Velora ID adalah Biru Elektrik, Oranye Hangat/Energetik, dan Putih Bersih. Warna pendukung seperti sian, hijau zamrud, dan slate bebas dipakai. Hanya warna ungu yang dilarang keras.",
     "keyCharacteristics": [
-      "Obsidian & Deep Void Foundation (#070C18 hingga #0F172A)",
-      "Electric Blue Focus (#2563EB)",
-      "Strict Anti-Purple Policy",
-      "Micro-Interaction Tactility"
+      "The Core Triad (Biru, Oranye, Putih)",
+      "Bebas warna pendukung (Cyan, Emerald, Amber, Slate)",
+      "Strict Anti-Purple Policy (Hanya ungu yang dilarang)",
+      "Obsidian Void Foundation (#070C18) & Studio Paper Canvas (#FAF9F7)"
     ],
     "rules": [
       {
         "name": "The Strict No-Purple Doctrine",
-        "body": "Warna ungu dilarang keras digunakan pada seluruh komponen UI. Semua aksen wajib berada di spektrum biru dan sian.",
+        "body": "HANYA warna ungu yang dilarang di proyek ini. Spektrum biru, orange, putih, dan warna pendukung lainnya bebas digunakan secara harmonis.",
         "section": "colors"
       },
       {
-        "name": "The Intentional Accent Rule",
-        "body": "Warna primary dan accent digunakan tidak lebih dari 15% dari total luas viewport.",
+        "name": "The Core Triad Rule",
+        "body": "Identitas visual utama dibangun atas harmoni Biru, Oranye, dan Putih.",
         "section": "colors"
-      },
-      {
-        "name": "The Semantic Font Rule",
-        "body": "JetBrains Mono hanya boleh digunakan untuk data angka, kode teknis, kategori slug, atau status badge.",
-        "section": "typography"
-      },
-      {
-        "name": "The Flat-By-Default Rule",
-        "body": "Surfaces are flat at rest. Iluminasi atau elevasi hanya muncul sebagai respons terhadap interaksi pengguna.",
-        "section": "elevation"
       }
     ],
     "dos": [
-      "Do gunakan varian biru (#2563EB, #1D4ED8, #0EA5E9) sebagai warna identitas tunggal untuk semua aksen.",
-      "Do berikan border 1px rgba(255, 255, 255, 0.08) pada kartu bertema gelap.",
-      "Do terapkan focus-visible ring pada setiap tombol dan link.",
-      "Do manfaatkan JetBrains Mono pada elemen metrik atau chip teknologi."
+      "Do gunakan kombinasi Biru, Oranye, dan Putih sebagai pilar visual utama.",
+      "Do gunakan warna fungsional seperti hijau emerald untuk status/WhatsApp dan sian untuk data.",
+      "Do jaga target klik minimal 44x44px di mobile."
     ],
     "donts": [
       "Don't gunakan warna ungu, violet, lavender, atau fuchsia di mana pun.",
-      "Don't gunakan bayangan blur ungu/pink murahan ala template instan.",
-      "Don't gunakan border tebal (>1px) kecuali untuk status fokus aktif.",
-      "Don't menaruh teks abu-abu gelap di atas background hitam yang melanggar WCAG AA."
+      "Don't menghapus warna oranye dan putih dari identitas brand Velora."
     ]
   }
 }

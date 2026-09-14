@@ -40,7 +40,7 @@ Bukan template agency biasa atau website instan generik. Velora ID memposisikan 
   - Structured Data SEO/AEO/GEO (Schema.org Organization & WebSite).
 - **Batasan & Aturan**:
   - Web only, arsitektur single-tenant.
-  - Zero toleransi terhadap warna ungu (preferensi mutlak: palet biru elektrik, navy, slate, cyan).
+  - Zero toleransi terhadap warna ungu (kombinasi pilar resmi: biru elektrik, oranye, dan putih bersih, serta bebas warna pendukung lain selain ungu).
   - Tidak ada layout patah di layar smartphone (Mobile-First Touch-Respectful).
 
 ## Brand Commitments
@@ -49,7 +49,7 @@ Bukan template agency biasa atau website instan generik. Velora ID memposisikan 
 - **Tone of Voice**: Profesional, percaya diri, berbobot teknis (engineering-first), lugas, dan melayani dengan integritas.
 - **Founder & Principal**: Mahin Utsman Nawawi, S.H.
 - **Basis Operasi**: Bandung, Jawa Barat, Indonesia.
-- **Komitmen Visual**: Dark Slate Precision (`#070C18`, `#0B132B`), Electric Blue (`#2563EB`), Sky Cyan (`#0EA5E9`), tipografi jernih (Plus Jakarta Sans + JetBrains Mono), dan mikro-interaksi responsif.
+- **Komitmen Visual**: Trio Inti Biru Elektrik (`#2563EB`), Oranye Energetik (`#F97316`), dan Putih Bersih (`#FFFFFF`), dengan fondasi Dark Slate Precision (`#070C18`, `#0B132B`), tipografi jernih (Plus Jakarta Sans + JetBrains Mono), dan mikro-interaksi responsif. Opsi warna pendukung (cyan, emerald, amber) diizinkan penuh, hanya warna ungu yang dilarang keras.
 
 ## Evidence on Hand
 

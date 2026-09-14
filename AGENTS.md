@@ -155,9 +155,10 @@ Berlaku untuk semua AI agent dan developer yang mengedit atau membuat file UI/fr
   - Selalu baca dan patuhi [PRODUCT.md](file:///c:/Pak-Hakim/Project/Velora_id-P/PRODUCT.md) untuk product truth, target user, dan batasan teknis.
   - Selalu ikuti token, hierarki, dan aturan di [DESIGN.md](file:///c:/Pak-Hakim/Project/Velora_id-P/DESIGN.md) serta sidecar `.impeccable/design.json`.
 
-- **The Strict No-Purple Doctrine (User Preference & Brand Identity)**
-  - **DILARANG KERAS** menggunakan warna ungu, violet, lavender, magenta berlebih, atau gradien ungu-pink ala template AI instan ("AI-slop").
-  - Seluruh warna primer dan aksen **WAJIB** berada di spektrum biru dan sian: Electric Blue (`#2563EB`), Cobalt (`#1D4ED8`), Sky Cyan (`#0EA5E9`), dan Dark Slate/Void (`#070C18`, `#0F172A`).
+- **The Core Triad & Strict No-Purple Doctrine (User Preference & Brand Identity)**
+  - **Trio Identitas Utama**: **Biru** (`#2563EB`, `#1D4ED8`), **Orange** (`#F97316`, `#EA580C`, `#FB923C`), dan **Putih** (`#FFFFFF`, `#F8FAFC`). Kombinasi ini adalah pilar visual resmi Velora ID (misal: tombol CTA gabungan Blue-to-Orange, teks aksen orange "Presisi" di Hero, dan badge).
+  - **Warna Pendukung**: Boleh menggunakan warna apa pun yang harmonis (Cyan `#0EA5E9`, Emerald `#10B981` untuk WhatsApp/status online, Slate `#070C18`, Amber `#F59E0B`).
+  - **SATU-SATUNYA LARANGAN**: **DILARANG KERAS** hanya warna ungu, violet, lavender, fuchsia, atau gradien ungu-pink ala template AI instan ("AI-slop"). Warna ungu tidak boleh ada di elemen mana pun.
 
 - **Craft-Floor Standard & Anti-Slop**
   - **Flat-by-default**: Hindari bayangan drop-shadow tebal atau glowing berlebih saat elemen diam. Gunakan border 1px `rgba(255, 255, 255, 0.08)` dan tonal background layering.
