@@ -1,0 +1,1253 @@
+{
+  "url": "https://kaffagency.com/en/digital-campaign-agency",
+  "final_url": "https://kaffagency.com/en/digital-campaign-agency",
+  "status": 200,
+  "bytes": 94593,
+  "sha256": "6d3d69b888f5ca3769b1de282c0f418be9a2d920db1b2d243188a65f02aa56f7",
+  "capture_file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/en__digital-campaign-agency.html",
+  "title": "Digital Campaign Agency: Meta & Google Ads | Kaff Agency",
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "text": "Digital Campaign Agency: Meta Ads & Google Ads"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "In short"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Why Digital Campaign Management?"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Who is it for?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "This Service is Perfect For"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "How we work"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Goals & KPIs"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Audience & competitor research"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Tracking setup"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Ad creative"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Launch & optimisation"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Reporting"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "What is included"
+    },
+    {
+      "tag": "h2",
+      "id": "included-title",
+      "text": "What's Included in Our Service"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Campaign Strategy"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Creative Development"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Multi-Platform Management"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Landing Page Development"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Tracking & Analytics"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Optimization & Reporting"
+    },
+    {
+      "tag": "h2",
+      "id": "metrics-title",
+      "text": "Success Metrics We Track"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "ROAS (Return on Ad Spend)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Cost per Acquisition (CPA)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Conversion Rate"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Click-Through Rate (CTR)"
+    },
+    {
+      "tag": "h2",
+      "id": "page-faq-title",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "h2",
+      "id": "related-title",
+      "text": "Other services"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Ready to Achieve Goals with Digital Campaigns?"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Services"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "ordinal": 1,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden -mt-32 pb-10 pt-40 md:pb-14 md:pt-48",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h1",
+          "id": null,
+          "text": "Digital Campaign Agency: Meta Ads & Google Ads"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Free Consultation",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-lg w-full sm:w-auto"
+          }
+        },
+        {
+          "text": "View Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "btn btn-glass btn-lg w-full sm:w-auto",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 2,
+      "list_item_count": 3,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 2,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "pt-4 md:pt-6",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "In short"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Why Digital Campaign Management?"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 3,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 3,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "py-10 md:py-14",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Who is it for?"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "This Service is Perfect For"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "How we work"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Goals & KPIs"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Audience & competitor research"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Tracking setup"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Ad creative"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Launch & optimisation"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Reporting"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "What is included"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 6,
+      "list_item_count": 21,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 4,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "included-title",
+      "class": "py-10 md:py-16",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "included-title",
+          "text": "What's Included in Our Service"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Campaign Strategy"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Creative Development"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Multi-Platform Management"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Landing Page Development"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Tracking & Analytics"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Optimization & Reporting"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Visit Kaff Digital for Web & App Development",
+          "href": "https://kaffdigital.id",
+          "attributes": {
+            "href": "https://kaffdigital.id",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "inline-flex items-center gap-2 font-semibold text-primary-dark hover:underline"
+          }
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Campaign Strategy",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "true",
+            "aria-controls": "tab-panel-0",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-transparent bg-gradient-to-br from-[#12B8DC] to-primary-dark text-white shadow-[0_10px_24px_-12px_rgba(0,168,204,0.8)]"
+          }
+        },
+        {
+          "text": "Creative Development",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-1",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "Platform Management",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-2",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "Landing Pages",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-3",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "Tracking & Analytics",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-4",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "Optimization",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-5",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        }
+      ],
+      "details": [],
+      "paragraph_count": 2,
+      "list_item_count": 27,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 5,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "metrics-title",
+      "class": "py-10 md:py-16",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "metrics-title",
+          "text": "Success Metrics We Track"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "ROAS (Return on Ad Spend)"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Cost per Acquisition (CPA)"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Conversion Rate"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Click-Through Rate (CTR)"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 5,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 6,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "page-faq-title",
+      "class": "py-12 md:py-20",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "page-faq-title",
+          "text": "Frequently asked questions"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [
+        "Which platforms are recommended for my campaign? Platform recommendation depends on goals, target audience, and product. Meta Ads are suitable for broad reach and e-commerce. Google Ads for high search intent. TikTok Ads for Gen Z/Millennial. LinkedIn for B2B. We help determine the optimal mix for your business.",
+        "What is the minimum budget for digital campaigns? Minimum budget varies per platform. Generally, we recommend minimum 5-10 million per month for meaningful results. Smaller budgets may not be sufficient for effective testing and optimization. We help allocate budget optimally.",
+        "Are landing pages included in the service? Yes, we create campaign landing pages optimized for conversion. However, for full website and mobile app development, we partner with Kaff Digital (sister company) specializing in custom web & app development.",
+        "How is tracking and reporting done? We setup Google Analytics 4, Meta Pixel, TikTok Pixel, and conversion tracking. You will receive weekly performance snapshots and monthly comprehensive reports with insights and recommendations. Real-time dashboard access is also available depending on package.",
+        "How long to see results? Initial results are usually visible within days to 2 weeks. However, optimization and scaling require 1-3 months to reach optimal performance. We focus on sustainable growth with positive ROI, not quick wins that are not sustainable.",
+        "Is ad spend included in the fee? No. The management fee and ad spend are separate; ad spend is paid directly to the platform (Meta/Google), so it stays transparent.",
+        "How soon will I see results? Early data usually appears in the first week. More stable optimisation typically takes a few weeks of testing, depending on budget and goals."
+      ],
+      "paragraph_count": 7,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 7,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "related-title",
+      "class": "pb-6 pt-4 md:pb-10",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "related-title",
+          "text": "Other services"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Social Media Management Instagram, TikTok and LinkedIn accounts that stay active and consistent, without building your own team.",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "glass-lite spot group flex items-center gap-4 rounded-3xl p-5",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "LIVE TikTok Shop & Live Shopping From shop setup and affiliate creator recruitment to a steady live schedule.",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "glass-lite spot group flex items-center gap-4 rounded-3xl p-5",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training Hands-on workshops for marketing teams, run by practitioners who handle clients every day.",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "glass-lite spot group flex items-center gap-4 rounded-3xl p-5",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 0,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 8,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden mx-2 mt-6 rounded-[28px] py-14 text-white sm:mx-4 md:rounded-[40px] md:py-20",
+      "style": "background:linear-gradient(125deg, #0F4C5C 0%, #0A86AB 40%, #22C7EA 75%, #7B6CFF 120%)",
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Ready to Achieve Goals with Digital Campaigns?"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Start Free Consultation",
+          "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20would%20like%20a%20consultation%20about%20digital%20campaigns",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20would%20like%20a%20consultation%20about%20digital%20campaigns",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-white btn-lg mt-7"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    }
+  ],
+  "section_count": 8,
+  "navs": [
+    {
+      "label": "Main navigation",
+      "links": [
+        {
+          "text": "",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "flex shrink-0 items-center",
+            "aria-label": "Kaff Agency",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Social Media Management Instagram, TikTok, LinkedIn",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management Feed, Reels, Story",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns Meta Ads & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "LIVE TikTok Shop & Live Shopping Shop, affiliates, live",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency Influencers and UGC",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta Brand, content, video, design",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training Workshops for in-house teams",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "EN",
+          "href": "https://kaffagency.com/digital-campaign-agency",
+          "attributes": {
+            "hreflang": "id",
+            "class": "inline-flex items-center justify-center gap-2 px-2 py-1 rounded-md border border-gray-200 hover:border-primary-cyan transition-colors text-sm font-medium bg-white shadow-sm w-14",
+            "aria-label": "Ganti ke Bahasa Indonesia",
+            "title": "Ganti ke Bahasa Indonesia",
+            "href": "/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-sm !px-3 sm:!px-[18px]",
+            "aria-label": "WhatsApp"
+          }
+        },
+        {
+          "text": "Login",
+          "href": "https://os.kaffagency.com",
+          "attributes": {
+            "href": "https://os.kaffagency.com",
+            "class": "btn btn-glass btn-sm hidden lg:inline-flex"
+          }
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Services",
+          "attributes": {
+            "type": "button",
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1",
+            "aria-haspopup": "true"
+          }
+        },
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden",
+            "aria-expanded": "false",
+            "aria-controls": "mobile-menu",
+            "aria-label": "Buka menu"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Breadcrumb",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Services",
+      "links": [
+        {
+          "text": "Social Media Management",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns: Meta & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "TikTok Shop & Live Shopping",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Company",
+      "links": [
+        {
+          "text": "About Us",
+          "href": "https://kaffagency.com/en/about-us",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/about-us",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Campaign Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Contact",
+          "href": "https://kaffagency.com/en/contact",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/contact",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "footer_links": [
+    {
+      "text": "",
+      "href": "https://instagram.com/kaffagency",
+      "attributes": {
+        "href": "https://instagram.com/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "Instagram Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/company/kaffagency",
+      "attributes": {
+        "href": "https://linkedin.com/company/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "LinkedIn Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@kaff.agency",
+      "attributes": {
+        "href": "https://www.tiktok.com/@kaff.agency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "TikTok Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "Social Media Management",
+      "href": "https://kaffagency.com/en/social-media-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/social-media-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Instagram Management",
+      "href": "https://kaffagency.com/en/instagram-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/instagram-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Digital Campaigns: Meta & Google Ads",
+      "href": "https://kaffagency.com/en/digital-campaign-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/digital-campaign-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "href": "https://kaffagency.com/en/tiktok-shop-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/tiktok-shop-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Content Creator & KOL Agency",
+      "href": "https://kaffagency.com/en/content-creator-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/content-creator-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Corporate Digital Marketing Training",
+      "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/corporate-digital-marketing-training",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "About Us",
+      "href": "https://kaffagency.com/en/about-us",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/about-us",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Portfolio",
+      "href": "https://kaffagency.com/en/portfolio",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/portfolio",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Blog",
+      "href": "https://kaffagency.com/en/blog",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/blog",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "href": "https://kaffagency.com/en/creative-agency-jakarta",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/creative-agency-jakarta",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "AI Campaign Builder",
+      "href": "https://kaffagency.com/en/ai-campaign-builder",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/ai-campaign-builder",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "KOL Join",
+      "href": "https://kaffagency.com/en/kol-join",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/kol-join",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Contact",
+      "href": "https://kaffagency.com/en/contact",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/contact",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+      "attributes": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "href": "tel:+6287738920368",
+      "attributes": {
+        "href": "tel:+6287738920368",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "[email protected]",
+      "href": "https://kaffagency.com/cdn-cgi/l/email-protection#472532342e29223434072c26212126202229243e6924282a",
+      "attributes": {
+        "href": "/cdn-cgi/l/email-protection#472532342e29223434072c26212126202229243e6924282a",
+        "class": "transition-colors hover:text-white break-all"
+      }
+    },
+    {
+      "text": "Visit Kaff Labs →",
+      "href": "https://kafflabs.com",
+      "attributes": {
+        "href": "https://kafflabs.com",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "font-semibold text-[#22C7EA] hover:text-white"
+      }
+    }
+  ],
+  "internal_links": [
+    "https://kaffagency.com/cdn-cgi/l/email-protection#472532342e29223434072c26212126202229243e6924282a",
+    "https://kaffagency.com/digital-campaign-agency",
+    "https://kaffagency.com/en",
+    "https://kaffagency.com/en/about-us",
+    "https://kaffagency.com/en/ai-campaign-builder",
+    "https://kaffagency.com/en/blog",
+    "https://kaffagency.com/en/contact",
+    "https://kaffagency.com/en/content-creator-agency",
+    "https://kaffagency.com/en/corporate-digital-marketing-training",
+    "https://kaffagency.com/en/creative-agency-jakarta",
+    "https://kaffagency.com/en/digital-campaign-agency",
+    "https://kaffagency.com/en/instagram-management",
+    "https://kaffagency.com/en/kol-join",
+    "https://kaffagency.com/en/portfolio",
+    "https://kaffagency.com/en/social-media-management",
+    "https://kaffagency.com/en/tiktok-shop-agency"
+  ],
+  "forms": [],
+  "scripts": [
+    {
+      "src": "/analytics.js",
+      "defer": ""
+    },
+    {
+      "type": "module",
+      "crossorigin": "",
+      "src": "/assets/index-CBvniE1N.js"
+    },
+    {
+      "data-cfasync": "false",
+      "src": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    }
+  ],
+  "stylesheets": [
+    {
+      "rel": "stylesheet",
+      "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600&display=swap"
+    },
+    {
+      "rel": "stylesheet",
+      "crossorigin": "",
+      "href": "/assets/index-CFRNkJFD.css"
+    }
+  ],
+  "details": [
+    {
+      "summary": "Which platforms are recommended for my campaign?",
+      "text": "Which platforms are recommended for my campaign? Platform recommendation depends on goals, target audience, and product. Meta Ads are suitable for broad reach and e-commerce. Google Ads for high search intent. TikTok Ads for Gen Z/Millennial. LinkedIn for B2B. We help determine the optimal mix for your business."
+    },
+    {
+      "summary": "What is the minimum budget for digital campaigns?",
+      "text": "What is the minimum budget for digital campaigns? Minimum budget varies per platform. Generally, we recommend minimum 5-10 million per month for meaningful results. Smaller budgets may not be sufficient for effective testing and optimization. We help allocate budget optimally."
+    },
+    {
+      "summary": "Are landing pages included in the service?",
+      "text": "Are landing pages included in the service? Yes, we create campaign landing pages optimized for conversion. However, for full website and mobile app development, we partner with Kaff Digital (sister company) specializing in custom web & app development."
+    },
+    {
+      "summary": "How is tracking and reporting done?",
+      "text": "How is tracking and reporting done? We setup Google Analytics 4, Meta Pixel, TikTok Pixel, and conversion tracking. You will receive weekly performance snapshots and monthly comprehensive reports with insights and recommendations. Real-time dashboard access is also available depending on package."
+    },
+    {
+      "summary": "How long to see results?",
+      "text": "How long to see results? Initial results are usually visible within days to 2 weeks. However, optimization and scaling require 1-3 months to reach optimal performance. We focus on sustainable growth with positive ROI, not quick wins that are not sustainable."
+    },
+    {
+      "summary": "Is ad spend included in the fee?",
+      "text": "Is ad spend included in the fee? No. The management fee and ad spend are separate; ad spend is paid directly to the platform (Meta/Google), so it stays transparent."
+    },
+    {
+      "summary": "How soon will I see results?",
+      "text": "How soon will I see results? Early data usually appears in the first week. More stable optimisation typically takes a few weeks of testing, depending on budget and goals."
+    }
+  ],
+  "main_text_length": 6580,
+  "all_ids": [
+    "root",
+    "Rjaa-clayD",
+    "Rjaa-clay",
+    "Rjaa-screen",
+    "Rjaa-red",
+    "Rlaa-clayD",
+    "Rlaa-clay",
+    "Rlaa-screen",
+    "Rlaa-red",
+    "Rnaa-clayD",
+    "Rnaa-clay",
+    "Rnaa-violet",
+    "Rpaa-clayD",
+    "Rpaa-clay",
+    "Rpaa-cyan",
+    "Rpaa-red",
+    "Rraa-clay",
+    "Rraa-mint",
+    "Rtaa-clayD",
+    "Rtaa-cyan",
+    "Rvaa-clayD",
+    "Rvaa-clay",
+    "Rvaa-screen",
+    "Rvaa-amber",
+    "R58b-clayD",
+    "R58b-clay",
+    "R58b-violet",
+    "included-title",
+    "tab-panel-0",
+    "tab-panel-1",
+    "tab-panel-2",
+    "tab-panel-3",
+    "tab-panel-4",
+    "tab-panel-5",
+    "metrics-title",
+    "page-faq-title",
+    "related-title",
+    "R2qb-clayD",
+    "R2qb-clay",
+    "R2qb-screen",
+    "R2qb-red",
+    "R3ab-clayD",
+    "R3ab-clay",
+    "R3ab-cyan",
+    "R3ab-red",
+    "R3qb-clayD",
+    "R3qb-clay",
+    "R3qb-screen",
+    "R3qb-amber"
+  ],
+  "alternates": [
+    {
+      "rel": "alternate",
+      "hreflang": "id-ID",
+      "href": "https://kaffagency.com/digital-campaign-agency"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en",
+      "href": "https://kaffagency.com/en/digital-campaign-agency"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://kaffagency.com/digital-campaign-agency"
+    }
+  ]
+}

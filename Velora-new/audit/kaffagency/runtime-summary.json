@@ -1,0 +1,605 @@
+[
+  {
+    "url": "https://kaffagency.com/",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 13,
+    "animations": 12,
+    "headingCount": 43,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 13,
+    "animations": 12,
+    "headingCount": 43,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/jasa-kelola-sosial-media",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 11,
+    "animations": 4,
+    "headingCount": 37,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/social-media-management",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 11,
+    "animations": 4,
+    "headingCount": 37,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/jasa-kelola-instagram",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 6,
+    "animations": 4,
+    "headingCount": 20,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/instagram-management",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 6,
+    "animations": 4,
+    "headingCount": 20,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/digital-campaign-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 8,
+    "animations": 2,
+    "headingCount": 28,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/digital-campaign-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 8,
+    "animations": 2,
+    "headingCount": 28,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/jasa-tiktok-shop",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 8,
+    "animations": 2,
+    "headingCount": 30,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/tiktok-shop-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 8,
+    "animations": 2,
+    "headingCount": 30,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/corporate-training-digital-marketing",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 7,
+    "animations": 2,
+    "headingCount": 33,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/corporate-digital-marketing-training",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 7,
+    "animations": 2,
+    "headingCount": 31,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/agency-konten-kreator",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 6,
+    "animations": 5,
+    "headingCount": 20,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/content-creator-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 6,
+    "animations": 5,
+    "headingCount": 20,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/creative-agency-jakarta",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 7,
+    "animations": 5,
+    "headingCount": 23,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/creative-agency-jakarta",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 7,
+    "animations": 5,
+    "headingCount": 23,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/portfolio",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 4,
+    "animations": 6,
+    "headingCount": 6,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/portfolio",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 4,
+    "animations": 6,
+    "headingCount": 6,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/tentang-kami",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 5,
+    "animations": 4,
+    "headingCount": 12,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/about-us",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 5,
+    "animations": 4,
+    "headingCount": 12,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/kontak",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 5,
+    "animations": 2,
+    "headingCount": 5,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/contact",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 5,
+    "animations": 2,
+    "headingCount": 5,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/kol-join",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 0,
+    "animations": 0,
+    "headingCount": 5,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/kol-join",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 0,
+    "animations": 0,
+    "headingCount": 5,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/ai-campaign-builder",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 0,
+    "animations": 0,
+    "headingCount": 1,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/ai-campaign-builder",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 0,
+    "animations": 0,
+    "headingCount": 1,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 2,
+    "animations": 1,
+    "headingCount": 13,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 2,
+    "animations": 1,
+    "headingCount": 13,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/struktur-live-shopping-tiktok",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 23,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 23,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/apa-itu-creative-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 18,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/what-is-a-creative-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 18,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/influencer-marketing-for-small-businesses",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 25,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/influencer-marketing-untuk-ukm",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 25,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/apa-itu-social-media-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 19,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/what-is-a-social-media-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 19,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/cara-memilih-penyedia-geo",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 25,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/how-to-choose-a-geo-provider",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 25,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/cara-memilih-social-media-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 26,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/how-to-choose-a-social-media-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 26,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/cara-membuat-kalender-konten-media-sosial",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 24,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/social-media-content-calendar-for-business",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 24,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/build-audience-loyalty-on-social-media",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 25,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/membangun-loyalitas-audiens-media-sosial",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 25,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/perbedaan-social-media-strategist-specialist-marketing",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 23,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/social-media-strategist-vs-specialist-vs-marketing",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 23,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/in-house-vs-agency-sosial-media",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 21,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 21,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/biaya-jasa-kelola-sosial-media",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 29,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/social-media-management-cost-indonesia",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 29,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/seo-vs-geo-agar-brand-dikutip-ai",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 27,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/en/blog/seo-vs-geo-get-your-brand-cited-by-ai",
+    "mode": "desktop",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 27,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 13,
+    "animations": 12,
+    "headingCount": 43,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/jasa-kelola-sosial-media",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 11,
+    "animations": 4,
+    "headingCount": 37,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/jasa-kelola-instagram",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 6,
+    "animations": 4,
+    "headingCount": 20,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/digital-campaign-agency",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 8,
+    "animations": 2,
+    "headingCount": 28,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/jasa-tiktok-shop",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 8,
+    "animations": 2,
+    "headingCount": 30,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/corporate-training-digital-marketing",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 7,
+    "animations": 2,
+    "headingCount": 33,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/agency-konten-kreator",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 6,
+    "animations": 5,
+    "headingCount": 20,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/creative-agency-jakarta",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 7,
+    "animations": 5,
+    "headingCount": 23,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/portfolio",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 4,
+    "animations": 6,
+    "headingCount": 6,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/tentang-kami",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 5,
+    "animations": 4,
+    "headingCount": 12,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/kontak",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 5,
+    "animations": 2,
+    "headingCount": 5,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/kol-join",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 0,
+    "animations": 0,
+    "headingCount": 5,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/ai-campaign-builder",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 0,
+    "animations": 0,
+    "headingCount": 1,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 2,
+    "animations": 1,
+    "headingCount": 13,
+    "overflow": false
+  },
+  {
+    "url": "https://kaffagency.com/blog/struktur-live-shopping-tiktok",
+    "mode": "mobile",
+    "status": 200,
+    "sections": 3,
+    "animations": 2,
+    "headingCount": 23,
+    "overflow": false
+  }
+]

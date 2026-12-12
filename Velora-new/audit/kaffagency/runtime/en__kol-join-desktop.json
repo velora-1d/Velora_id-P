@@ -1,0 +1,1129 @@
+{
+  "url": "https://kaffagency.com/en/kol-join",
+  "title": "Join as a KOL or Content Creator | Kaff Agency",
+  "width": 1440,
+  "height": 1000,
+  "scrollHeight": 2766,
+  "scrollWidth": 1425,
+  "reducedMotion": false,
+  "headings": [
+    {
+      "level": "H1",
+      "text": "Join Kaff Agency KOL Network",
+      "id": "",
+      "y": 242
+    },
+    {
+      "level": "H3",
+      "text": "Personal Information",
+      "id": "",
+      "y": 415
+    },
+    {
+      "level": "H3",
+      "text": "Social Media Platforms",
+      "id": "",
+      "y": 776
+    },
+    {
+      "level": "H3",
+      "text": "Content & Collaboration",
+      "id": "",
+      "y": 1041
+    },
+    {
+      "level": "H3",
+      "text": "Others",
+      "id": "",
+      "y": 1744
+    }
+  ],
+  "sections": [],
+  "animations": [],
+  "transitions": [
+    {
+      "selector": "header.sticky.top-3.z-50.mx-auto.w-[calc(100%-24px)]",
+      "text": "HomeServicesSocial Media ManagementInstagram, TikTok, LinkedInInstagra",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "opacity": "1",
+      "transition": "0.5s cubic-bezier(0, 0, 0.2, 1)",
+      "position": "sticky",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "nav.glass.rounded-2xl.px-3.transition-colors.duration-300",
+      "text": "HomeServicesSocial Media ManagementInstagram, TikTok, LinkedInInstagra",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), fill 0.3s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Home",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "button.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Services",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline-flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "svg",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "div.invisible.absolute.left-0.top-full.w-[360px]",
+      "text": "Social Media ManagementInstagram, TikTok, LinkedInInstagram Management",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "matrix(1, 0, 0, 1, 0, 6)",
+      "opacity": "0",
+      "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "absolute",
+      "display": "block",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Social Media ManagementInstagram, TikTok, LinkedIn",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Instagram ManagementFeed, Reels, Story",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Digital CampaignsMeta Ads & Google Ads",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "LIVETikTok Shop & Live ShoppingShop, affiliates, live",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Content Creator & KOL AgencyInfluencers and UGC",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Creative Agency JakartaBrand, content, video, design",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Corporate Digital Marketing TrainingWorkshops for in-house teams",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Portfolio",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "KOL Join",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "AI Builder",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Blog",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.inline-flex.items-center.justify-center.gap-2.px-2",
+      "text": "EN",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline-flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-primary.btn-sm.!px-3.sm:!px-[18px]",
+      "text": "WhatsApp",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-glass.btn-sm.hidden.lg:inline-flex",
+      "text": "Login",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "button.inline-flex.items-center.justify-center.font-medium.transition-all",
+      "text": "Submit Registration",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline-flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.grid.h-10.w-10.place-items-center.rounded-xl",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "grid",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.grid.h-10.w-10.place-items-center.rounded-xl",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "grid",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.grid.h-10.w-10.place-items-center.rounded-xl",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "grid",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Social Media Management",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Instagram Management",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Digital Campaigns: Meta & Google Ads",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "TikTok Shop & Live Shopping",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Content Creator & KOL Agency",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Corporate Digital Marketing Training",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "About Us",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Portfolio",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Blog",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Creative Agency Jakarta",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "AI Campaign Builder",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "KOL Join",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Contact",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "+62 877-3892-0368",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white.break-all",
+      "text": "business@kaffagency.com",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Services",
+      "aria": null,
+      "expanded": null,
+      "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1"
+    },
+    {
+      "text": "",
+      "aria": "Buka menu",
+      "expanded": "false",
+      "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden"
+    },
+    {
+      "text": "Submit Registration",
+      "aria": null,
+      "expanded": null,
+      "class": "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed gradient-button text-white hover:opacity-90 focus:ring-primary-cyan shadow-lg text-lg px-8 py-4 w-full"
+    }
+  ],
+  "forms": [
+    {
+      "action": null,
+      "method": null,
+      "controls": [
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "full_name",
+          "placeholder": "",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "email",
+          "name": "email",
+          "placeholder": "",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "whatsapp",
+          "placeholder": "",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "city",
+          "placeholder": "",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "date",
+          "name": "birth_date",
+          "placeholder": "",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "instagram_username",
+          "placeholder": "@username",
+          "label": null,
+          "required": false
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "instagram_followers",
+          "placeholder": "10K, 50K, 100K+",
+          "label": null,
+          "required": false
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "tiktok_username",
+          "placeholder": "@username",
+          "label": null,
+          "required": false
+        },
+        {
+          "tag": "INPUT",
+          "type": "text",
+          "name": "tiktok_followers",
+          "placeholder": "10K, 50K, 100K+",
+          "label": null,
+          "required": false
+        },
+        {
+          "tag": "SELECT",
+          "type": "select-one",
+          "name": "primary_niche",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "name": "personal_branding",
+          "placeholder": "",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "SELECT",
+          "type": "select-one",
+          "name": "past_collaboration",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "SELECT",
+          "type": "select-one",
+          "name": "monthly_availability",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "name": "motivation",
+          "placeholder": "",
+          "label": null,
+          "required": false
+        },
+        {
+          "tag": "SELECT",
+          "type": "select-one",
+          "name": "referral_source",
+          "label": null,
+          "required": true
+        },
+        {
+          "tag": "INPUT",
+          "type": "checkbox",
+          "name": "terms_accepted",
+          "placeholder": "",
+          "label": null,
+          "required": false
+        },
+        {
+          "tag": "INPUT",
+          "type": "checkbox",
+          "name": "data_consent",
+          "placeholder": "",
+          "label": null,
+          "required": false
+        },
+        {
+          "tag": "BUTTON",
+          "type": "submit",
+          "name": "",
+          "label": null,
+          "text": "Submit Registration"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "links": [
+    {
+      "text": "",
+      "aria": "Kaff Agency",
+      "href": "/en"
+    },
+    {
+      "text": "Home",
+      "aria": null,
+      "href": "/en"
+    },
+    {
+      "text": "Social Media ManagementInstagram, TikTok, LinkedIn",
+      "aria": null,
+      "href": "/en/social-media-management"
+    },
+    {
+      "text": "Instagram ManagementFeed, Reels, Story",
+      "aria": null,
+      "href": "/en/instagram-management"
+    },
+    {
+      "text": "Digital CampaignsMeta Ads & Google Ads",
+      "aria": null,
+      "href": "/en/digital-campaign-agency"
+    },
+    {
+      "text": "LIVETikTok Shop & Live ShoppingShop, affiliates, live",
+      "aria": null,
+      "href": "/en/tiktok-shop-agency"
+    },
+    {
+      "text": "Content Creator & KOL AgencyInfluencers and UGC",
+      "aria": null,
+      "href": "/en/content-creator-agency"
+    },
+    {
+      "text": "Creative Agency JakartaBrand, content, video, design",
+      "aria": null,
+      "href": "/en/creative-agency-jakarta"
+    },
+    {
+      "text": "Corporate Digital Marketing TrainingWorkshops for in-house teams",
+      "aria": null,
+      "href": "/en/corporate-digital-marketing-training"
+    },
+    {
+      "text": "Portfolio",
+      "aria": null,
+      "href": "/en/portfolio"
+    },
+    {
+      "text": "KOL Join",
+      "aria": null,
+      "href": "/en/kol-join"
+    },
+    {
+      "text": "AI Builder",
+      "aria": null,
+      "href": "/en/ai-campaign-builder"
+    },
+    {
+      "text": "Blog",
+      "aria": null,
+      "href": "/en/blog"
+    },
+    {
+      "text": "EN",
+      "aria": "Ganti ke Bahasa Indonesia",
+      "href": "/kol-join"
+    },
+    {
+      "text": "WhatsApp",
+      "aria": "WhatsApp",
+      "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi"
+    },
+    {
+      "text": "Login",
+      "aria": null,
+      "href": "https://os.kaffagency.com"
+    },
+    {
+      "text": "",
+      "aria": "Instagram Kaff Agency",
+      "href": "https://instagram.com/kaffagency"
+    },
+    {
+      "text": "",
+      "aria": "LinkedIn Kaff Agency",
+      "href": "https://linkedin.com/company/kaffagency"
+    },
+    {
+      "text": "",
+      "aria": "TikTok Kaff Agency",
+      "href": "https://www.tiktok.com/@kaff.agency"
+    },
+    {
+      "text": "Social Media Management",
+      "aria": null,
+      "href": "/en/social-media-management"
+    },
+    {
+      "text": "Instagram Management",
+      "aria": null,
+      "href": "/en/instagram-management"
+    },
+    {
+      "text": "Digital Campaigns: Meta & Google Ads",
+      "aria": null,
+      "href": "/en/digital-campaign-agency"
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "aria": null,
+      "href": "/en/tiktok-shop-agency"
+    },
+    {
+      "text": "Content Creator & KOL Agency",
+      "aria": null,
+      "href": "/en/content-creator-agency"
+    },
+    {
+      "text": "Corporate Digital Marketing Training",
+      "aria": null,
+      "href": "/en/corporate-digital-marketing-training"
+    },
+    {
+      "text": "About Us",
+      "aria": null,
+      "href": "/en/about-us"
+    },
+    {
+      "text": "Portfolio",
+      "aria": null,
+      "href": "/en/portfolio"
+    },
+    {
+      "text": "Blog",
+      "aria": null,
+      "href": "/en/blog"
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "aria": null,
+      "href": "/en/creative-agency-jakarta"
+    },
+    {
+      "text": "AI Campaign Builder",
+      "aria": null,
+      "href": "/en/ai-campaign-builder"
+    },
+    {
+      "text": "KOL Join",
+      "aria": null,
+      "href": "/en/kol-join"
+    },
+    {
+      "text": "Contact",
+      "aria": null,
+      "href": "/en/contact"
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "aria": null,
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540"
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "aria": null,
+      "href": "tel:+6287738920368"
+    },
+    {
+      "text": "business@kaffagency.com",
+      "aria": null,
+      "href": "mailto:business@kaffagency.com"
+    },
+    {
+      "text": "Visit Kaff Labs →",
+      "aria": null,
+      "href": "https://kafflabs.com"
+    }
+  ],
+  "fixed": [
+    {
+      "selector": "div.aurora",
+      "text": "",
+      "position": "fixed"
+    },
+    {
+      "selector": "header.sticky.top-3.z-50.mx-auto.w-[calc(100%-24px)]",
+      "text": "HomeServicesSocial Media ManagementInstagram, TikTok, LinkedInInstagram Manageme",
+      "position": "sticky"
+    }
+  ],
+  "status": 200,
+  "mode": "desktop"
+}

@@ -1,0 +1,2212 @@
+{
+  "url": "https://kaffagency.com/",
+  "final_url": "https://kaffagency.com/",
+  "status": 200,
+  "bytes": 164309,
+  "sha256": "f01e1d8ac71380de87073c7e7ed807f21275722e4b86aa39fac463ddf7ce8b7c",
+  "capture_file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/home.html",
+  "title": "Kaff Agency | Social Media & Creative Agency Jakarta",
+  "headings": [
+    {
+      "tag": "h1",
+      "id": "hero-title",
+      "text": "Creative Partner yang Scale-Up Bisnis Kamu Lewat Social Media Campaign & Konten Berkualitas"
+    },
+    {
+      "tag": "h2",
+      "id": "problem-title",
+      "text": "Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Posting naik turun"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Konten tenggelam di feed"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Tim internal mahal, freelancer tidak konsisten"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Iklan jalan, hasilnya tidak jelas"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Mau scale, belum ada arah"
+    },
+    {
+      "tag": "h2",
+      "id": "clients-title",
+      "text": "Dipercaya brand di berbagai industri"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Hasil yang bisa dihitung"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "RS Priscilla Medical Center"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Parfumlaundry"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Wings Group"
+    },
+    {
+      "tag": "h2",
+      "id": "portfolio-title",
+      "text": "Karya & dampak nyata"
+    },
+    {
+      "tag": "h2",
+      "id": "services-title",
+      "text": "Layanan kami"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Jasa Kelola Sosial Media"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Digital Campaign: Meta & Google Ads"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "TikTok Shop & Live Shopping"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Corporate Training Digital Marketing"
+    },
+    {
+      "tag": "h2",
+      "id": "ai-title",
+      "text": "Belum yakin butuh layanan yang mana?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Ceritakan bisnis kamu"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "AI membaca pasar"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Dapat draft strategi"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Lanjut bareng tim Kaff"
+    },
+    {
+      "tag": "h2",
+      "id": "stats-title",
+      "text": "Kaff Agency dalam angka"
+    },
+    {
+      "tag": "h2",
+      "id": "testimonials-title",
+      "text": "Kata mereka yang sudah scale bareng kami"
+    },
+    {
+      "tag": "h2",
+      "id": "why-title",
+      "text": "Kenapa 300+ brand memilih Kaff Agency"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Satu tim, semua peran"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Diukur dari hasil"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Gampang dihubungi"
+    },
+    {
+      "tag": "h2",
+      "id": "process-title",
+      "text": "Dari chat pertama sampai laporan bulanan"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Discovery call"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Proposal"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Eksekusi"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Review & perbaikan"
+    },
+    {
+      "tag": "h2",
+      "id": "blog-title",
+      "text": "Terbaru dari Blog Kaff Agency"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Struktur Live Shopping TikTok: Susunan Sesi yang Menjual"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Influencer Marketing untuk UKM: Mulai dengan Budget Kecil"
+    },
+    {
+      "tag": "h2",
+      "id": "faq-title",
+      "text": "Pertanyaan yang sering ditanyakan"
+    },
+    {
+      "tag": "h2",
+      "id": "final-cta-title",
+      "text": "Ceritakan target bisnis kamu, kami bantu susun rencananya"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Chat langsung via WhatsApp"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Coba AI Campaign Builder dulu"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Bonus untuk paket social media 6 bulan"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Layanan"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Perusahaan"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Kontak"
+    }
+  ],
+  "sections": [
+    {
+      "ordinal": 1,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "hero-title",
+      "class": "relative -mt-[82px] bg-[#F5F7FF] h-[360vh]",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h1",
+          "id": "hero-title",
+          "text": "Creative Partner yang Scale-Up Bisnis Kamu Lewat Social Media Campaign & Konten Berkualitas"
+        }
+      ],
+      "images": [
+        {
+          "src": "/hero/kaff-hero-mobile-poster.jpg",
+          "alt": "",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 2,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "problem-title",
+      "class": "py-16 md:py-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "problem-title",
+          "text": "Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Posting naik turun"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Konten tenggelam di feed"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Tim internal mahal, freelancer tidak konsisten"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Iklan jalan, hasilnya tidak jelas"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Mau scale, belum ada arah"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/problem1-CexIj7yl.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "96",
+          "height": "96"
+        },
+        {
+          "src": "/assets/problem2-DRetHPNL.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "96",
+          "height": "96"
+        },
+        {
+          "src": "/assets/problem3-BoZW35FR.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "96",
+          "height": "96"
+        },
+        {
+          "src": "/assets/problem4-CeYnC4it.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "96",
+          "height": "96"
+        },
+        {
+          "src": "/assets/problem5-CkHi7c7P.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "96",
+          "height": "96"
+        }
+      ],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 5,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 3,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "clients-title",
+      "class": "py-12 md:py-16",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "clients-title",
+          "text": "Dipercaya brand di berbagai industri"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Hasil yang bisa dihitung"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "RS Priscilla Medical Center"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Parfumlaundry"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Wings Group"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/1(1)-DWy1B5Wf.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/1(2)-ec4DsMs6.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/1-B3-bqNjA.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/2(1)-Ch8C6mge.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/2(2)-yRxU2Sfg.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/2-CxGQqr_A.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/3(1)-7KQDlqWv.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/3.png-DH9nPlLj.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/3-CX_6mjEZ.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/4(1)-DCy19QGC.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/4-CFy69kMF.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/5(1)-C5i8HGaU.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/5-WsN5vCd4.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-32-dm8L2jHE.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-33-e8ppOBz2.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-34-BQPfxjcL.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-35-CqpiTeG9.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-36-DxHAX3tA.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-37-va_SL7V1.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-38-21I78dt6.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-39-tysbyO8L.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-40-DROj3qH1.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-41-zyBQPZ_P.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-42-ZnT6PXgR.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-43-D-x0cjij.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-44-BROO2td9.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-45-CNTmPRBB.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-46-Co9lL19G.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-47-UcGDkr7w.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-48-150x150-CR1EXGih.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-50-150x150-BiBdaSXh.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-51-By1FJeD4.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-52-DhEahhX3.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-53-Dx0VzDt5.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-54-BtJLIBLg.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-55-b9lbjHns.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-56-CLpPA_6h.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Asset-57-Dezm9rxn.webp",
+          "alt": "Logo klien Kaff Agency",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/case1-DaqLIVaD.webp",
+          "alt": "Konten video edukasi kesehatan untuk RS Priscilla Medical Center",
+          "loading": "lazy",
+          "width": "1041",
+          "height": "720"
+        },
+        {
+          "src": "/assets/case2-DvmoGtD8.webp",
+          "alt": "Grafik traffic dan konversi website Parfumlaundry setelah optimasi iklan",
+          "loading": "lazy",
+          "width": "1041",
+          "height": "720"
+        },
+        {
+          "src": "/assets/case3-CaDLrMH2.webp",
+          "alt": "Dashboard GMV TikTok Shop Wings Group",
+          "loading": "lazy",
+          "width": "1041",
+          "height": "720"
+        }
+      ],
+      "links": [
+        {
+          "text": "Lihat layanan terkait",
+          "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+          "attributes": {
+            "class": "mt-auto inline-flex items-center gap-1.5 pt-1.5 font-semibold text-primary-dark hover:gap-2.5",
+            "href": "/jasa-kelola-sosial-media",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Lihat layanan terkait",
+          "href": "https://kaffagency.com/digital-campaign-agency",
+          "attributes": {
+            "class": "mt-auto inline-flex items-center gap-1.5 pt-1.5 font-semibold text-primary-dark hover:gap-2.5",
+            "href": "/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Lihat layanan terkait",
+          "href": "https://kaffagency.com/jasa-tiktok-shop",
+          "attributes": {
+            "class": "mt-auto inline-flex items-center gap-1.5 pt-1.5 font-semibold text-primary-dark hover:gap-2.5",
+            "href": "/jasa-tiktok-shop",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 8,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 4,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "portfolio-title",
+      "class": "py-16 md:py-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "portfolio-title",
+          "text": "Karya & dampak nyata"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/10-5QJHZ525.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/11-B5iWTwnm.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/12-Bw66XgcV.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/13-CBuGK1aN.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/14-Dn5AljL1.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/15-DsoXawrf.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/16-Bv-5jCrR.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/17-CTRQKJWG.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/18-DX00InJ0.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/3-oGblpCVA.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/4-CVncTa7N.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/7-C4xmLc0Z.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/8-DD9agK2Q.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/9-TsQ21k3v.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Artboard1_2-1-DvCIFpG-.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Artboard1_2.jpg-Cd8BtgeW.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Artboard1_3.jpg-BBo0E_y6.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Artboard3-768x768.jpg-CBONPlxT.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Artboard3.png-B0eGfRdr.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M10_-_1_Senin_1-1024x1024-DR9t6x9L.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M11_-_1_Senin_1-C9YwIm6a.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M12_-_2_Rabu_1-CwRg4ggQ.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M14-_1_Senin_1-BcqRgUyf.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M18_-_1_Senin_1-CUGpFIqK.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M5_-_1_Senin_3-DyKi_e60.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M6_-_1_Senin_1-1-1024x1024-CFCrdvGF.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M8_-_1_Senin_1-1024x1024-D2Vp0nGV.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/KAFF_M9_-_1_Senin_1-1024x1024-BWVze7pI.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Mesa-de-trabajo-1-1.jpg-BD0mqkWy.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Mesa-de-trabajo-1-1-s9OKeXM1.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Mesa-de-trabajo-1-150x150.jpg-MHAqjIKj.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Mesa-de-trabajo-1-2.jpg-DqoJdaZX.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Mesa-de-trabajo-1-3.jpg-Eh3D7_di.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Mesa-de-trabajo-1-4.jpg-DvfLVdYX.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/Mesa-de-trabajo-1.jpg-vS9-szUR.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/okeee.jpg-DKWzQEzy.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        },
+        {
+          "src": "/assets/spa-skincare-CxMhU8t7.webp",
+          "alt": "Contoh desain konten media sosial buatan Kaff Agency",
+          "loading": "lazy",
+          "width": "500",
+          "height": "500"
+        }
+      ],
+      "links": [
+        {
+          "text": "Lihat portfolio lengkap",
+          "href": "https://kaffagency.com/portfolio",
+          "attributes": {
+            "class": "btn btn-primary",
+            "href": "/portfolio",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 18
+    },
+    {
+      "ordinal": 5,
+      "tag": "section",
+      "id": "layanan",
+      "aria_labelledby": "services-title",
+      "class": "py-16 md:py-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "services-title",
+          "text": "Layanan kami"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Jasa Kelola Sosial Media"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Digital Campaign: Meta & Google Ads"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "TikTok Shop & Live Shopping"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Corporate Training Digital Marketing"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Lihat detail layanan",
+          "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+          "attributes": {
+            "class": "relative z-10 inline-flex items-center gap-1.5 font-semibold text-primary-dark hover:gap-2.5",
+            "href": "/jasa-kelola-sosial-media",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Lihat detail layanan",
+          "href": "https://kaffagency.com/digital-campaign-agency",
+          "attributes": {
+            "class": "relative z-10 inline-flex items-center gap-1.5 font-semibold text-primary-dark hover:gap-2.5",
+            "href": "/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Lihat detail layanan",
+          "href": "https://kaffagency.com/jasa-tiktok-shop",
+          "attributes": {
+            "class": "relative z-10 inline-flex items-center gap-1.5 font-semibold text-primary-dark hover:gap-2.5",
+            "href": "/jasa-tiktok-shop",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Lihat program training",
+          "href": "https://kaffagency.com/corporate-training-digital-marketing",
+          "attributes": {
+            "class": "relative z-10 inline-flex items-center gap-1.5 font-semibold text-primary-dark hover:gap-2.5",
+            "href": "/corporate-training-digital-marketing",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 9,
+      "list_item_count": 16,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 6,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "ai-title",
+      "class": "mx-2 rounded-[28px] py-16 text-white sm:mx-4 md:rounded-[40px] md:py-[88px]",
+      "style": "background:radial-gradient(60% 80% at 10% 10%, rgba(255,255,255,.35), transparent 60%), linear-gradient(120deg, #7B6CFF 0%, #4E8BFF 45%, #1EC2E6 100%)",
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "ai-title",
+          "text": "Belum yakin butuh layanan yang mana?"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Ceritakan bisnis kamu"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "AI membaca pasar"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Dapat draft strategi"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Lanjut bareng tim Kaff"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/step1-ByJpL5IY.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "110",
+          "height": "110"
+        },
+        {
+          "src": "/assets/step2-DblfsAtI.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "110",
+          "height": "110"
+        },
+        {
+          "src": "/assets/step3-DIHQQfZy.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "110",
+          "height": "110"
+        },
+        {
+          "src": "/assets/step4-o9hiNsDq.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "110",
+          "height": "110"
+        }
+      ],
+      "links": [
+        {
+          "text": "Coba AI Campaign Builder",
+          "href": "https://kaffagency.com/ai-campaign-builder",
+          "attributes": {
+            "class": "btn btn-white",
+            "href": "/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 6,
+      "list_item_count": 4,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 7,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "stats-title",
+      "class": "py-16 md:py-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "stats-title",
+          "text": "Kaff Agency dalam angka"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/google-partner-RGB-search-1-e1586437375508-2OIFOLs6.jpg",
+          "alt": "Google Partner",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/Meta-Badge-1-DrhuVkXA.webp",
+          "alt": "Meta Business Partner",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/assets/LOGO-BNSP-1067x800-1-e1691513523852-300x143-CBt8-rP4.png",
+          "alt": "Sertifikasi BNSP",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 0,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 8,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "testimonials-title",
+      "class": "py-16 md:py-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "testimonials-title",
+          "text": "Kata mereka yang sudah scale bareng kami"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "aria-label": "Nyalakan suara",
+            "class": "absolute bottom-3 right-3 grid h-10 w-10 place-items-center rounded-full border border-white/75 bg-white/85 text-[color:var(--ink)] transition-transform hover:scale-105"
+          }
+        },
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "aria-label": "Nyalakan suara",
+            "class": "absolute bottom-3 right-3 grid h-10 w-10 place-items-center rounded-full border border-white/75 bg-white/85 text-[color:var(--ink)] transition-transform hover:scale-105"
+          }
+        }
+      ],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 2
+    },
+    {
+      "ordinal": 9,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "why-title",
+      "class": "pb-10 pt-16 md:pt-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "why-title",
+          "text": "Kenapa 300+ brand memilih Kaff Agency"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Satu tim, semua peran"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Diukur dari hasil"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Gampang dihubungi"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "creative agency Jakarta",
+          "href": "https://kaffagency.com/creative-agency-jakarta",
+          "attributes": {
+            "class": "font-semibold text-primary-dark underline underline-offset-2",
+            "href": "/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 4,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 10,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "process-title",
+      "class": "pb-16 pt-10 md:pb-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "process-title",
+          "text": "Dari chat pertama sampai laporan bulanan"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Discovery call"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Proposal"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Eksekusi"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Review & perbaikan"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 4,
+      "list_item_count": 4,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 11,
+      "tag": "section",
+      "id": "blog",
+      "aria_labelledby": "blog-title",
+      "class": "py-16 md:py-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "blog-title",
+          "text": "Terbaru dari Blog Kaff Agency"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Struktur Live Shopping TikTok: Susunan Sesi yang Menjual"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Influencer Marketing untuk UKM: Mulai dengan Budget Kecil"
+        }
+      ],
+      "images": [
+        {
+          "src": "/blog/images/id-struktur-live-shopping-tiktok.webp",
+          "alt": "Sampul artikel: Struktur Live Shopping TikTok: Susunan Sesi yang Menjual",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        },
+        {
+          "src": "/blog/images/id-apa-itu-creative-agency.webp",
+          "alt": "Sampul artikel: Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        },
+        {
+          "src": "/blog/images/id-influencer-marketing-untuk-ukm.webp",
+          "alt": "Sampul artikel: Influencer Marketing untuk UKM: Mulai dengan Budget Kecil",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        }
+      ],
+      "links": [
+        {
+          "text": "Struktur Live Shopping TikTok: Susunan Sesi yang Menjual",
+          "href": "https://kaffagency.com/blog/struktur-live-shopping-tiktok",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/blog/struktur-live-shopping-tiktok",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh",
+          "href": "https://kaffagency.com/blog/apa-itu-creative-agency",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/blog/apa-itu-creative-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Influencer Marketing untuk UKM: Mulai dengan Budget Kecil",
+          "href": "https://kaffagency.com/blog/influencer-marketing-untuk-ukm",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/blog/influencer-marketing-untuk-ukm",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Lihat semua artikel",
+          "href": "https://kaffagency.com/blog",
+          "attributes": {
+            "class": "btn btn-glass",
+            "href": "/blog",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 4,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 12,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "faq-title",
+      "class": "py-16 md:py-24",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "faq-title",
+          "text": "Pertanyaan yang sering ditanyakan"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [
+        "Apa bedanya Kaff Agency dengan agency digital marketing lain? Tim kami adalah praktisi yang menangani klien setiap hari, jadi strategi yang kami pakai sudah teruji di lapangan. Kami juga mengerjakan semuanya dalam satu tim: konten, iklan, TikTok Shop, kampanye UGC, sampai training untuk tim internal.",
+        "Apakah Kaff Agency menerima bisnis kecil, atau hanya brand besar? Keduanya. Klien kami mulai dari UMKM sampai perusahaan besar, dan paketnya bisa disesuaikan dengan budget serta tahap bisnis kamu.",
+        "Berapa lama sampai hasilnya terlihat? Untuk social media management, engagement biasanya naik dalam 1–2 bulan dan pertumbuhan mulai stabil di bulan ke-3 sampai ke-6. Iklan digital bisa menunjukkan hasil dalam hitungan hari. TikTok Shop umumnya mulai bergerak dalam 1–3 bulan.",
+        "Apakah paket layanannya bisa disesuaikan? Bisa. Paket standar kami jadi titik awal, lalu kami sesuaikan dengan kebutuhan, target, dan budget kamu saat konsultasi gratis.",
+        "Apakah ada laporan bulanan? Ada. Semua paket mendapat laporan performa bulanan beserta rekomendasi. Untuk Digital Campaign, tersedia juga dashboard real-time dan ringkasan mingguan, tergantung paketnya.",
+        "Bagaimana kalau kami butuh website atau aplikasi? Landing page untuk campaign sudah termasuk di layanan Digital Campaign. Untuk website atau aplikasi lengkap, kami bekerja sama dengan sister company kami, Kaff Labs, dan tetap mengoordinasikan proyeknya dari sisi marketing.",
+        "Apa saja isi program Corporate Training? Mulai dari workshop setengah hari (4 jam) sampai bootcamp 2–3 hari. Semua program berisi praktik langsung, materi digital, sertifikat, dan pendampingan 30–60 hari setelah kelas. Topiknya bisa disesuaikan, misalnya social media, TikTok, iklan digital, atau produksi konten.",
+        "Industri apa saja yang pernah ditangani? Pengalaman terbanyak kami ada di beauty dan skincare, kesehatan (rumah sakit dan klinik), F&B, fashion, dan e-commerce. Di luar itu kami juga menangani BUMN, perbankan, dan lembaga pemerintah."
+      ],
+      "paragraph_count": 8,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 13,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "final-cta-title",
+      "class": "relative isolate overflow-hidden mx-2 rounded-[28px] py-16 text-white sm:mx-4 md:rounded-[40px] md:py-24",
+      "style": "background:linear-gradient(125deg, #0F4C5C 0%, #0A86AB 40%, #22C7EA 75%, #7B6CFF 120%)",
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "final-cta-title",
+          "text": "Ceritakan target bisnis kamu, kami bantu susun rencananya"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Chat langsung via WhatsApp"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Coba AI Campaign Builder dulu"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Bonus untuk paket social media 6 bulan"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/step2-DblfsAtI.webp",
+          "alt": "",
+          "loading": "lazy",
+          "width": "72",
+          "height": "72"
+        }
+      ],
+      "links": [
+        {
+          "text": "Chat WhatsApp sekarang",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary mt-2 w-full"
+          }
+        },
+        {
+          "text": "Coba AI Builder",
+          "href": "https://kaffagency.com/ai-campaign-builder",
+          "attributes": {
+            "class": "btn btn-violet mt-2 w-full",
+            "href": "/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Ambil promo via WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%2C%20saya%20mau%20ambil%20promo%20akhir%20tahun",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%2C%20saya%20mau%20ambil%20promo%20akhir%20tahun",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-hot w-full"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 4,
+      "list_item_count": 3,
+      "table_count": 0,
+      "video_count": 0
+    }
+  ],
+  "section_count": 13,
+  "navs": [
+    {
+      "label": "Navigasi utama",
+      "links": [
+        {
+          "text": "",
+          "href": "https://kaffagency.com/",
+          "attributes": {
+            "class": "flex shrink-0 items-center",
+            "aria-label": "Kaff Agency",
+            "href": "/",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Jasa Kelola Sosial Media Instagram, TikTok, LinkedIn",
+          "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/jasa-kelola-sosial-media",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Jasa Kelola Instagram Feed, Reels, Story",
+          "href": "https://kaffagency.com/jasa-kelola-instagram",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/jasa-kelola-instagram",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaign Meta Ads & Google Ads",
+          "href": "https://kaffagency.com/digital-campaign-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "LIVE TikTok Shop & Live Shopping Toko, affiliate, live",
+          "href": "https://kaffagency.com/jasa-tiktok-shop",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/jasa-tiktok-shop",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Agency Konten Kreator & KOL Influencer dan UGC",
+          "href": "https://kaffagency.com/agency-konten-kreator",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/agency-konten-kreator",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta Brand, konten, video, desain",
+          "href": "https://kaffagency.com/creative-agency-jakarta",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Training Digital Marketing Workshop untuk tim internal",
+          "href": "https://kaffagency.com/corporate-training-digital-marketing",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/corporate-training-digital-marketing",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/portfolio",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/kol-join",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Builder",
+          "href": "https://kaffagency.com/ai-campaign-builder",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/blog",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "ID",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "hreflang": "en",
+            "class": "inline-flex items-center justify-center gap-2 px-2 py-1 rounded-md border border-gray-200 hover:border-primary-cyan transition-colors text-sm font-medium bg-white shadow-sm w-14",
+            "aria-label": "Switch to English",
+            "title": "Switch to English",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-sm !px-3 sm:!px-[18px]",
+            "aria-label": "WhatsApp"
+          }
+        },
+        {
+          "text": "Masuk",
+          "href": "https://os.kaffagency.com",
+          "attributes": {
+            "href": "https://os.kaffagency.com",
+            "class": "btn btn-glass btn-sm hidden lg:inline-flex"
+          }
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Services",
+          "attributes": {
+            "type": "button",
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1",
+            "aria-haspopup": "true"
+          }
+        },
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden",
+            "aria-expanded": "false",
+            "aria-controls": "mobile-menu",
+            "aria-label": "Buka menu"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Layanan",
+      "links": [
+        {
+          "text": "Jasa Kelola Sosial Media",
+          "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/jasa-kelola-sosial-media",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Jasa Kelola Instagram",
+          "href": "https://kaffagency.com/jasa-kelola-instagram",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/jasa-kelola-instagram",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaign: Meta & Google Ads",
+          "href": "https://kaffagency.com/digital-campaign-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "TikTok Shop & Live Shopping",
+          "href": "https://kaffagency.com/jasa-tiktok-shop",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/jasa-tiktok-shop",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Agency Konten Kreator & KOL",
+          "href": "https://kaffagency.com/agency-konten-kreator",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/agency-konten-kreator",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Training Digital Marketing",
+          "href": "https://kaffagency.com/corporate-training-digital-marketing",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/corporate-training-digital-marketing",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Perusahaan",
+      "links": [
+        {
+          "text": "Tentang Kami",
+          "href": "https://kaffagency.com/tentang-kami",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/tentang-kami",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/portfolio",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/blog",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta",
+          "href": "https://kaffagency.com/creative-agency-jakarta",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Campaign Builder",
+          "href": "https://kaffagency.com/ai-campaign-builder",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/kol-join",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Kontak",
+          "href": "https://kaffagency.com/kontak",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/kontak",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "footer_links": [
+    {
+      "text": "",
+      "href": "https://instagram.com/kaffagency",
+      "attributes": {
+        "href": "https://instagram.com/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "Instagram Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/company/kaffagency",
+      "attributes": {
+        "href": "https://linkedin.com/company/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "LinkedIn Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@kaff.agency",
+      "attributes": {
+        "href": "https://www.tiktok.com/@kaff.agency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "TikTok Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "Jasa Kelola Sosial Media",
+      "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/jasa-kelola-sosial-media",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jasa Kelola Instagram",
+      "href": "https://kaffagency.com/jasa-kelola-instagram",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/jasa-kelola-instagram",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Digital Campaign: Meta & Google Ads",
+      "href": "https://kaffagency.com/digital-campaign-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/digital-campaign-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "href": "https://kaffagency.com/jasa-tiktok-shop",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/jasa-tiktok-shop",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Agency Konten Kreator & KOL",
+      "href": "https://kaffagency.com/agency-konten-kreator",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/agency-konten-kreator",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Corporate Training Digital Marketing",
+      "href": "https://kaffagency.com/corporate-training-digital-marketing",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/corporate-training-digital-marketing",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Tentang Kami",
+      "href": "https://kaffagency.com/tentang-kami",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/tentang-kami",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Portfolio",
+      "href": "https://kaffagency.com/portfolio",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/portfolio",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Blog",
+      "href": "https://kaffagency.com/blog",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/blog",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "href": "https://kaffagency.com/creative-agency-jakarta",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/creative-agency-jakarta",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "AI Campaign Builder",
+      "href": "https://kaffagency.com/ai-campaign-builder",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/ai-campaign-builder",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "KOL Join",
+      "href": "https://kaffagency.com/kol-join",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/kol-join",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Kontak",
+      "href": "https://kaffagency.com/kontak",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/kontak",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+      "attributes": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "href": "tel:+6287738920368",
+      "attributes": {
+        "href": "tel:+6287738920368",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "[email protected]",
+      "href": "https://kaffagency.com/cdn-cgi/l/email-protection#076572746e69627474476c66616166606269647e2964686a",
+      "attributes": {
+        "href": "/cdn-cgi/l/email-protection#076572746e69627474476c66616166606269647e2964686a",
+        "class": "transition-colors hover:text-white break-all"
+      }
+    },
+    {
+      "text": "Kunjungi Kaff Labs →",
+      "href": "https://kafflabs.com",
+      "attributes": {
+        "href": "https://kafflabs.com",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "font-semibold text-[#22C7EA] hover:text-white"
+      }
+    }
+  ],
+  "internal_links": [
+    "https://kaffagency.com/",
+    "https://kaffagency.com/agency-konten-kreator",
+    "https://kaffagency.com/ai-campaign-builder",
+    "https://kaffagency.com/blog",
+    "https://kaffagency.com/blog/apa-itu-creative-agency",
+    "https://kaffagency.com/blog/influencer-marketing-untuk-ukm",
+    "https://kaffagency.com/blog/struktur-live-shopping-tiktok",
+    "https://kaffagency.com/cdn-cgi/l/email-protection#076572746e69627474476c66616166606269647e2964686a",
+    "https://kaffagency.com/corporate-training-digital-marketing",
+    "https://kaffagency.com/creative-agency-jakarta",
+    "https://kaffagency.com/digital-campaign-agency",
+    "https://kaffagency.com/en",
+    "https://kaffagency.com/jasa-kelola-instagram",
+    "https://kaffagency.com/jasa-kelola-sosial-media",
+    "https://kaffagency.com/jasa-tiktok-shop",
+    "https://kaffagency.com/kol-join",
+    "https://kaffagency.com/kontak",
+    "https://kaffagency.com/portfolio",
+    "https://kaffagency.com/tentang-kami"
+  ],
+  "forms": [],
+  "scripts": [
+    {
+      "src": "/analytics.js",
+      "defer": ""
+    },
+    {
+      "type": "module",
+      "crossorigin": "",
+      "src": "/assets/index-CBvniE1N.js"
+    },
+    {
+      "data-cfasync": "false",
+      "src": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    }
+  ],
+  "stylesheets": [
+    {
+      "rel": "stylesheet",
+      "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600&display=swap"
+    },
+    {
+      "rel": "stylesheet",
+      "crossorigin": "",
+      "href": "/assets/index-CFRNkJFD.css"
+    }
+  ],
+  "details": [
+    {
+      "summary": "Apa bedanya Kaff Agency dengan agency digital marketing lain?",
+      "text": "Apa bedanya Kaff Agency dengan agency digital marketing lain? Tim kami adalah praktisi yang menangani klien setiap hari, jadi strategi yang kami pakai sudah teruji di lapangan. Kami juga mengerjakan semuanya dalam satu tim: konten, iklan, TikTok Shop, kampanye UGC, sampai training untuk tim internal."
+    },
+    {
+      "summary": "Apakah Kaff Agency menerima bisnis kecil, atau hanya brand besar?",
+      "text": "Apakah Kaff Agency menerima bisnis kecil, atau hanya brand besar? Keduanya. Klien kami mulai dari UMKM sampai perusahaan besar, dan paketnya bisa disesuaikan dengan budget serta tahap bisnis kamu."
+    },
+    {
+      "summary": "Berapa lama sampai hasilnya terlihat?",
+      "text": "Berapa lama sampai hasilnya terlihat? Untuk social media management, engagement biasanya naik dalam 1–2 bulan dan pertumbuhan mulai stabil di bulan ke-3 sampai ke-6. Iklan digital bisa menunjukkan hasil dalam hitungan hari. TikTok Shop umumnya mulai bergerak dalam 1–3 bulan."
+    },
+    {
+      "summary": "Apakah paket layanannya bisa disesuaikan?",
+      "text": "Apakah paket layanannya bisa disesuaikan? Bisa. Paket standar kami jadi titik awal, lalu kami sesuaikan dengan kebutuhan, target, dan budget kamu saat konsultasi gratis."
+    },
+    {
+      "summary": "Apakah ada laporan bulanan?",
+      "text": "Apakah ada laporan bulanan? Ada. Semua paket mendapat laporan performa bulanan beserta rekomendasi. Untuk Digital Campaign, tersedia juga dashboard real-time dan ringkasan mingguan, tergantung paketnya."
+    },
+    {
+      "summary": "Bagaimana kalau kami butuh website atau aplikasi?",
+      "text": "Bagaimana kalau kami butuh website atau aplikasi? Landing page untuk campaign sudah termasuk di layanan Digital Campaign. Untuk website atau aplikasi lengkap, kami bekerja sama dengan sister company kami, Kaff Labs, dan tetap mengoordinasikan proyeknya dari sisi marketing."
+    },
+    {
+      "summary": "Apa saja isi program Corporate Training?",
+      "text": "Apa saja isi program Corporate Training? Mulai dari workshop setengah hari (4 jam) sampai bootcamp 2–3 hari. Semua program berisi praktik langsung, materi digital, sertifikat, dan pendampingan 30–60 hari setelah kelas. Topiknya bisa disesuaikan, misalnya social media, TikTok, iklan digital, atau produksi konten."
+    },
+    {
+      "summary": "Industri apa saja yang pernah ditangani?",
+      "text": "Industri apa saja yang pernah ditangani? Pengalaman terbanyak kami ada di beauty dan skincare, kesehatan (rumah sakit dan klinik), F&B, fashion, dan e-commerce. Di luar itu kami juga menangani BUMN, perbankan, dan lembaga pemerintah."
+    }
+  ],
+  "main_text_length": 11191,
+  "all_ids": [
+    "root",
+    "Rjaa-clayD",
+    "Rjaa-clay",
+    "Rjaa-screen",
+    "Rjaa-red",
+    "Rlaa-clayD",
+    "Rlaa-clay",
+    "Rlaa-screen",
+    "Rlaa-red",
+    "Rnaa-clayD",
+    "Rnaa-clay",
+    "Rnaa-violet",
+    "Rpaa-clayD",
+    "Rpaa-clay",
+    "Rpaa-cyan",
+    "Rpaa-red",
+    "Rraa-clay",
+    "Rraa-mint",
+    "Rtaa-clayD",
+    "Rtaa-cyan",
+    "Rvaa-clayD",
+    "Rvaa-clay",
+    "Rvaa-screen",
+    "Rvaa-amber",
+    "hero-title",
+    "problem-title",
+    "clients-title",
+    "portfolio-title",
+    "layanan",
+    "services-title",
+    "R14pb-clayD",
+    "R14pb-clay",
+    "R14pb-screen",
+    "R14pb-red",
+    "R159b-clayD",
+    "R159b-clay",
+    "R159b-violet",
+    "R15pb-clayD",
+    "R15pb-clay",
+    "R15pb-cyan",
+    "R15pb-red",
+    "R169b-clayD",
+    "R169b-clay",
+    "R169b-screen",
+    "R169b-amber",
+    "ai-title",
+    "stats-title",
+    "testimonials-title",
+    "why-title",
+    "R2qb-clayD",
+    "R2qb-cyan",
+    "R3ab-clayD",
+    "R3ab-clay",
+    "R3ab-violet",
+    "R3qb-clayD",
+    "R3qb-clay",
+    "R3qb-amber",
+    "process-title",
+    "blog",
+    "blog-title",
+    "faq-title",
+    "final-cta-title",
+    "Rbbb-mint"
+  ],
+  "alternates": [
+    {
+      "rel": "alternate",
+      "hreflang": "id-ID",
+      "href": "https://kaffagency.com/"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en",
+      "href": "https://kaffagency.com/en"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://kaffagency.com/"
+    }
+  ]
+}

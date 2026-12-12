@@ -1,0 +1,994 @@
+{
+  "url": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency",
+  "final_url": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency",
+  "status": 200,
+  "bytes": 60786,
+  "sha256": "e8ada757b274ac42d91f57e35955751d9a70120e18fe6319d7d9c62a4dc380a3",
+  "capture_file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/en__blog__in-house-vs-social-media-agency.html",
+  "title": "In-House Team vs Social Media Agency: Which Fits?",
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "text": "In-House Team vs Social Media Agency: Which Fits?"
+    },
+    {
+      "tag": "h2",
+      "id": "what-is-the-difference-between-an-in-house-team-and-a-social-media-agency",
+      "text": "What is the difference between an in-house team and a social media agency?"
+    },
+    {
+      "tag": "h2",
+      "id": "what-does-one-social-media-employee-really-cost",
+      "text": "What does one social media employee really cost?"
+    },
+    {
+      "tag": "h2",
+      "id": "how-long-until-content-is-up-and-running",
+      "text": "How long until content is up and running?"
+    },
+    {
+      "tag": "h3",
+      "id": "1-brief-and-account-audit",
+      "text": "1. Brief and account audit"
+    },
+    {
+      "tag": "h3",
+      "id": "2-strategy-and-content-pillars",
+      "text": "2. Strategy and content pillars"
+    },
+    {
+      "tag": "h3",
+      "id": "3-review-and-approval",
+      "text": "3. Review and approval"
+    },
+    {
+      "tag": "h3",
+      "id": "4-production-posting-and-reporting",
+      "text": "4. Production, posting and reporting"
+    },
+    {
+      "tag": "h2",
+      "id": "in-house-vs-agency-at-a-glance",
+      "text": "In-house vs agency at a glance"
+    },
+    {
+      "tag": "h2",
+      "id": "when-should-you-choose-in-house-an-agency-or-both",
+      "text": "When should you choose in-house, an agency or both?"
+    },
+    {
+      "tag": "h2",
+      "id": "frequently-asked-questions",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "h3",
+      "id": "is-an-agency-always-cheaper-than-an-in-house-team",
+      "text": "Is an agency always cheaper than an in-house team?"
+    },
+    {
+      "tag": "h3",
+      "id": "what-does-an-in-house-team-cost-besides-salary",
+      "text": "What does an in-house team cost besides salary?"
+    },
+    {
+      "tag": "h3",
+      "id": "can-you-use-an-agency-and-keep-an-internal-team",
+      "text": "Can you use an agency and keep an internal team?"
+    },
+    {
+      "tag": "h3",
+      "id": "who-owns-the-accounts-and-assets-when-you-work-with-an-agency",
+      "text": "Who owns the accounts and assets when you work with an agency?"
+    },
+    {
+      "tag": "h2",
+      "id": "conclusion",
+      "text": "Conclusion"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Want this applied to your brand?"
+    },
+    {
+      "tag": "h2",
+      "id": "related-title",
+      "text": "Keep reading"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "What Is a Social Media Agency, and When Do You Need One?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "How to Choose a Social Media Agency: Checklist & Questions"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "How to Build a Social Media Content Calendar (+ Template)"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Services"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "ordinal": 1,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden -mt-32 pb-8 pt-40 md:pb-10 md:pt-48",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h1",
+          "id": null,
+          "text": "In-House Team vs Social Media Agency: Which Fits?"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 5,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 2,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden mx-2 mt-6 rounded-[28px] py-14 text-white sm:mx-4 md:rounded-[40px] md:py-20",
+      "style": "background:linear-gradient(125deg, #0F4C5C 0%, #0A86AB 40%, #22C7EA 75%, #7B6CFF 120%)",
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Want this applied to your brand?"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Free consultation on WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20read%20%22In-House%20Team%20vs%20Social%20Media%20Agency%3A%20Which%20Fits%3F%22%20and%20would%20like%20a%20consultation",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20read%20%22In-House%20Team%20vs%20Social%20Media%20Agency%3A%20Which%20Fits%3F%22%20and%20would%20like%20a%20consultation",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-white btn-lg mt-7"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 3,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "related-title",
+      "class": "py-16 md:py-20",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "related-title",
+          "text": "Keep reading"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "What Is a Social Media Agency, and When Do You Need One?"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "How to Choose a Social Media Agency: Checklist & Questions"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "How to Build a Social Media Content Calendar (+ Template)"
+        }
+      ],
+      "images": [
+        {
+          "src": "/blog/images/en-what-is-a-social-media-agency.webp",
+          "alt": "Cover: What Is a Social Media Agency, and When Do You Need One?",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        },
+        {
+          "src": "/blog/images/en-how-to-choose-a-social-media-agency.webp",
+          "alt": "Cover: How to Choose a Social Media Agency: Checklist & Questions",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        },
+        {
+          "src": "/blog/images/en-social-media-content-calendar-for-business.webp",
+          "alt": "Cover: How to Build a Social Media Content Calendar (+ Template)",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        }
+      ],
+      "links": [
+        {
+          "text": "What Is a Social Media Agency, and When Do You Need One?",
+          "href": "https://kaffagency.com/en/blog/what-is-a-social-media-agency",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/en/blog/what-is-a-social-media-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "How to Choose a Social Media Agency: Checklist & Questions",
+          "href": "https://kaffagency.com/en/blog/how-to-choose-a-social-media-agency",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/en/blog/how-to-choose-a-social-media-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "How to Build a Social Media Content Calendar (+ Template)",
+          "href": "https://kaffagency.com/en/blog/social-media-content-calendar-for-business",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/en/blog/social-media-content-calendar-for-business",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 3,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    }
+  ],
+  "section_count": 3,
+  "navs": [
+    {
+      "label": "Main navigation",
+      "links": [
+        {
+          "text": "",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "flex shrink-0 items-center",
+            "aria-label": "Kaff Agency",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Social Media Management Instagram, TikTok, LinkedIn",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management Feed, Reels, Story",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns Meta Ads & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "LIVE TikTok Shop & Live Shopping Shop, affiliates, live",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency Influencers and UGC",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta Brand, content, video, design",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training Workshops for in-house teams",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "EN",
+          "href": "https://kaffagency.com/blog/in-house-vs-agency-sosial-media",
+          "attributes": {
+            "hreflang": "id",
+            "class": "inline-flex items-center justify-center gap-2 px-2 py-1 rounded-md border border-gray-200 hover:border-primary-cyan transition-colors text-sm font-medium bg-white shadow-sm w-14",
+            "aria-label": "Ganti ke Bahasa Indonesia",
+            "title": "Ganti ke Bahasa Indonesia",
+            "href": "/blog/in-house-vs-agency-sosial-media",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-sm !px-3 sm:!px-[18px]",
+            "aria-label": "WhatsApp"
+          }
+        },
+        {
+          "text": "Login",
+          "href": "https://os.kaffagency.com",
+          "attributes": {
+            "href": "https://os.kaffagency.com",
+            "class": "btn btn-glass btn-sm hidden lg:inline-flex"
+          }
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Services",
+          "attributes": {
+            "type": "button",
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1",
+            "aria-haspopup": "true"
+          }
+        },
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden",
+            "aria-expanded": "false",
+            "aria-controls": "mobile-menu",
+            "aria-label": "Buka menu"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Breadcrumb",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Contents",
+      "links": [
+        {
+          "text": "What is the difference between an in-house team and a social media agency?",
+          "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#what-is-the-difference-between-an-in-house-team-and-a-social-media-agency",
+          "attributes": {
+            "href": "#what-is-the-difference-between-an-in-house-team-and-a-social-media-agency",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "What does one social media employee really cost?",
+          "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#what-does-one-social-media-employee-really-cost",
+          "attributes": {
+            "href": "#what-does-one-social-media-employee-really-cost",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "How long until content is up and running?",
+          "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#how-long-until-content-is-up-and-running",
+          "attributes": {
+            "href": "#how-long-until-content-is-up-and-running",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "In-house vs agency at a glance",
+          "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#in-house-vs-agency-at-a-glance",
+          "attributes": {
+            "href": "#in-house-vs-agency-at-a-glance",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "When should you choose in-house, an agency or both?",
+          "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#when-should-you-choose-in-house-an-agency-or-both",
+          "attributes": {
+            "href": "#when-should-you-choose-in-house-an-agency-or-both",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "Frequently asked questions",
+          "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#frequently-asked-questions",
+          "attributes": {
+            "href": "#frequently-asked-questions",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "Conclusion",
+          "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#conclusion",
+          "attributes": {
+            "href": "#conclusion",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Services",
+      "links": [
+        {
+          "text": "Social Media Management",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns: Meta & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "TikTok Shop & Live Shopping",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Company",
+      "links": [
+        {
+          "text": "About Us",
+          "href": "https://kaffagency.com/en/about-us",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/about-us",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Campaign Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Contact",
+          "href": "https://kaffagency.com/en/contact",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/contact",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "footer_links": [
+    {
+      "text": "",
+      "href": "https://instagram.com/kaffagency",
+      "attributes": {
+        "href": "https://instagram.com/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "Instagram Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/company/kaffagency",
+      "attributes": {
+        "href": "https://linkedin.com/company/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "LinkedIn Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@kaff.agency",
+      "attributes": {
+        "href": "https://www.tiktok.com/@kaff.agency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "TikTok Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "Social Media Management",
+      "href": "https://kaffagency.com/en/social-media-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/social-media-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Instagram Management",
+      "href": "https://kaffagency.com/en/instagram-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/instagram-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Digital Campaigns: Meta & Google Ads",
+      "href": "https://kaffagency.com/en/digital-campaign-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/digital-campaign-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "href": "https://kaffagency.com/en/tiktok-shop-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/tiktok-shop-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Content Creator & KOL Agency",
+      "href": "https://kaffagency.com/en/content-creator-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/content-creator-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Corporate Digital Marketing Training",
+      "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/corporate-digital-marketing-training",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "About Us",
+      "href": "https://kaffagency.com/en/about-us",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/about-us",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Portfolio",
+      "href": "https://kaffagency.com/en/portfolio",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/portfolio",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Blog",
+      "href": "https://kaffagency.com/en/blog",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/blog",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "href": "https://kaffagency.com/en/creative-agency-jakarta",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/creative-agency-jakarta",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "AI Campaign Builder",
+      "href": "https://kaffagency.com/en/ai-campaign-builder",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/ai-campaign-builder",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "KOL Join",
+      "href": "https://kaffagency.com/en/kol-join",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/kol-join",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Contact",
+      "href": "https://kaffagency.com/en/contact",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/contact",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+      "attributes": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "href": "tel:+6287738920368",
+      "attributes": {
+        "href": "tel:+6287738920368",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "[email protected]",
+      "href": "https://kaffagency.com/cdn-cgi/l/email-protection#5a382f2933343f29291a313b3c3c3b3d3f34392374393537",
+      "attributes": {
+        "href": "/cdn-cgi/l/email-protection#5a382f2933343f29291a313b3c3c3b3d3f34392374393537",
+        "class": "transition-colors hover:text-white break-all"
+      }
+    },
+    {
+      "text": "Visit Kaff Labs →",
+      "href": "https://kafflabs.com",
+      "attributes": {
+        "href": "https://kafflabs.com",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "font-semibold text-[#22C7EA] hover:text-white"
+      }
+    }
+  ],
+  "internal_links": [
+    "https://kaffagency.com/blog/in-house-vs-agency-sosial-media",
+    "https://kaffagency.com/cdn-cgi/l/email-protection#5a382f2933343f29291a313b3c3c3b3d3f34392374393537",
+    "https://kaffagency.com/en",
+    "https://kaffagency.com/en/about-us",
+    "https://kaffagency.com/en/ai-campaign-builder",
+    "https://kaffagency.com/en/blog",
+    "https://kaffagency.com/en/blog/how-to-choose-a-social-media-agency",
+    "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#conclusion",
+    "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#frequently-asked-questions",
+    "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#how-long-until-content-is-up-and-running",
+    "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#in-house-vs-agency-at-a-glance",
+    "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#what-does-one-social-media-employee-really-cost",
+    "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#what-is-the-difference-between-an-in-house-team-and-a-social-media-agency",
+    "https://kaffagency.com/en/blog/in-house-vs-social-media-agency#when-should-you-choose-in-house-an-agency-or-both",
+    "https://kaffagency.com/en/blog/social-media-content-calendar-for-business",
+    "https://kaffagency.com/en/blog/social-media-management-cost-indonesia",
+    "https://kaffagency.com/en/blog/what-is-a-social-media-agency",
+    "https://kaffagency.com/en/contact",
+    "https://kaffagency.com/en/content-creator-agency",
+    "https://kaffagency.com/en/corporate-digital-marketing-training",
+    "https://kaffagency.com/en/creative-agency-jakarta",
+    "https://kaffagency.com/en/digital-campaign-agency",
+    "https://kaffagency.com/en/instagram-management",
+    "https://kaffagency.com/en/kol-join",
+    "https://kaffagency.com/en/portfolio",
+    "https://kaffagency.com/en/social-media-management",
+    "https://kaffagency.com/en/tiktok-shop-agency"
+  ],
+  "forms": [],
+  "scripts": [
+    {
+      "src": "/analytics.js",
+      "defer": ""
+    },
+    {
+      "type": "module",
+      "crossorigin": "",
+      "src": "/assets/index-CBvniE1N.js"
+    },
+    {
+      "data-cfasync": "false",
+      "src": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    }
+  ],
+  "stylesheets": [
+    {
+      "rel": "stylesheet",
+      "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600&display=swap"
+    },
+    {
+      "rel": "stylesheet",
+      "crossorigin": "",
+      "href": "/assets/index-CFRNkJFD.css"
+    }
+  ],
+  "details": [],
+  "main_text_length": 10398,
+  "all_ids": [
+    "root",
+    "Rjaa-clayD",
+    "Rjaa-clay",
+    "Rjaa-screen",
+    "Rjaa-red",
+    "Rlaa-clayD",
+    "Rlaa-clay",
+    "Rlaa-screen",
+    "Rlaa-red",
+    "Rnaa-clayD",
+    "Rnaa-clay",
+    "Rnaa-violet",
+    "Rpaa-clayD",
+    "Rpaa-clay",
+    "Rpaa-cyan",
+    "Rpaa-red",
+    "Rraa-clay",
+    "Rraa-mint",
+    "Rtaa-clayD",
+    "Rtaa-cyan",
+    "Rvaa-clayD",
+    "Rvaa-clay",
+    "Rvaa-screen",
+    "Rvaa-amber",
+    "what-is-the-difference-between-an-in-house-team-and-a-social-media-agency",
+    "what-does-one-social-media-employee-really-cost",
+    "how-long-until-content-is-up-and-running",
+    "1-brief-and-account-audit",
+    "2-strategy-and-content-pillars",
+    "3-review-and-approval",
+    "4-production-posting-and-reporting",
+    "in-house-vs-agency-at-a-glance",
+    "when-should-you-choose-in-house-an-agency-or-both",
+    "frequently-asked-questions",
+    "is-an-agency-always-cheaper-than-an-in-house-team",
+    "what-does-an-in-house-team-cost-besides-salary",
+    "can-you-use-an-agency-and-keep-an-internal-team",
+    "who-owns-the-accounts-and-assets-when-you-work-with-an-agency",
+    "conclusion",
+    "related-title"
+  ],
+  "alternates": [
+    {
+      "rel": "alternate",
+      "hreflang": "id-ID",
+      "href": "https://kaffagency.com/blog/in-house-vs-agency-sosial-media"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en",
+      "href": "https://kaffagency.com/en/blog/in-house-vs-social-media-agency"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://kaffagency.com/blog/in-house-vs-agency-sosial-media"
+    }
+  ]
+}

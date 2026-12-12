@@ -1,0 +1,1 @@
+const r=()=>typeof window<"u"&&window.matchMedia("(prefers-reduced-motion: reduce)").matches,s=()=>typeof window<"u"&&window.matchMedia("(hover: hover) and (pointer: fine)").matches;function d(n,o,i){const e=new IntersectionObserver(([t])=>o(t.isIntersecting),i);return e.observe(n),()=>e.disconnect()}export{s as h,d as o,r as p};

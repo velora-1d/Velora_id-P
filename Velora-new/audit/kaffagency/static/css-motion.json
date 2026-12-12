@@ -1,0 +1,186 @@
+{
+  "keyframes": [
+    {
+      "name": "pulse",
+      "css": "@keyframes pulse{50%{opacity:.5}}"
+    },
+    {
+      "name": "spin",
+      "css": "@keyframes spin{to{transform:rotate(360deg)}}"
+    },
+    {
+      "name": "floatUp",
+      "css": "@keyframes floatUp{0%,to{transform:translateY(0)}50%{transform:translateY(-6px)}}"
+    },
+    {
+      "name": "floatDown",
+      "css": "@keyframes floatDown{0%,to{transform:translateY(0)}50%{transform:translateY(6px)}}"
+    },
+    {
+      "name": "aurora-a",
+      "css": "@keyframes aurora-a{to{transform:translate3d(4%,3%,0) scale(1.06)}}"
+    },
+    {
+      "name": "aurora-b",
+      "css": "@keyframes aurora-b{to{transform:translate3d(-5%,-4%,0) scale(1.1)}}"
+    },
+    {
+      "name": "marquee-left",
+      "css": "@keyframes marquee-left{to{transform:translate3d(-50%,0,0)}}"
+    },
+    {
+      "name": "marquee-right",
+      "css": "@keyframes marquee-right{0%{transform:translate3d(-50%,0,0)}to{transform:translateZ(0)}}"
+    },
+    {
+      "name": "marquee-up",
+      "css": "@keyframes marquee-up{to{transform:translate3d(0,-50%,0)}}"
+    },
+    {
+      "name": "pop-in",
+      "css": "@keyframes pop-in{0%{transform:scale(.88) translateY(20px);opacity:0}}"
+    },
+    {
+      "name": "promo-border",
+      "css": "@keyframes promo-border{to{background-position:300% 0}}"
+    },
+    {
+      "name": "soft-pulse",
+      "css": "@keyframes soft-pulse{50%{opacity:.3;transform:scale(.7)}}"
+    },
+    {
+      "name": "glow-drift",
+      "css": "@keyframes glow-drift{to{transform:translate3d(35%,10%,0) scale(1.15)}}"
+    },
+    {
+      "name": "hero-fade-in",
+      "css": "@keyframes hero-fade-in{0%{opacity:0}}"
+    },
+    {
+      "name": "hero-poster-out",
+      "css": "@keyframes hero-poster-out{to{scale:.9;opacity:.3;filter:blur(8px)}}"
+    }
+  ],
+  "rules": [
+    {
+      "selector": ".btn",
+      "declaration": "position:relative;display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:.625rem;overflow:hidden;border-radius:9999px;padding-left:1.5rem;padding-right:1.5rem;font-size:15px;font-weight:600;line-height:1;transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.2s"
+    },
+    {
+      "selector": ".btn-primary:after,.btn-hot:after",
+      "declaration": "content:\"\";position:absolute;top:0;right:0;bottom:0;left:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translate(-120%);transition:transform .7s ease"
+    },
+    {
+      "selector": ".spot:before,.spot:after",
+      "declaration": "content:\"\";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s ease"
+    },
+    {
+      "selector": ".marquee-track",
+      "declaration": "display:flex;width:-moz-max-content;width:max-content;animation:marquee-left var(--marquee-duration, 60s) linear infinite"
+    },
+    {
+      "selector": ".marquee-track.reverse",
+      "declaration": "animation-name:marquee-right"
+    },
+    {
+      "selector": ".marquee-track.vertical",
+      "declaration": "flex-direction:column;width:100%;animation-name:marquee-up"
+    },
+    {
+      "selector": ".marquee:hover .marquee-track",
+      "declaration": "animation-play-state:paused"
+    },
+    {
+      "selector": ".animate-pulse",
+      "declaration": "animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite"
+    },
+    {
+      "selector": ".animate-spin",
+      "declaration": "animation:spin 1s linear infinite"
+    },
+    {
+      "selector": ".transition",
+      "declaration": "transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s"
+    },
+    {
+      "selector": ".transition-\\[top\\,background-color\\]",
+      "declaration": "transition-property:top,background-color;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s"
+    },
+    {
+      "selector": ".transition-all",
+      "declaration": "transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s"
+    },
+    {
+      "selector": ".transition-colors",
+      "declaration": "transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s"
+    },
+    {
+      "selector": ".transition-opacity",
+      "declaration": "transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s"
+    },
+    {
+      "selector": ".transition-transform",
+      "declaration": "transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s"
+    },
+    {
+      "selector": ".duration-200",
+      "declaration": "transition-duration:.2s"
+    },
+    {
+      "selector": ".duration-300",
+      "declaration": "transition-duration:.3s"
+    },
+    {
+      "selector": ".duration-500",
+      "declaration": "transition-duration:.5s"
+    },
+    {
+      "selector": ".duration-700",
+      "declaration": "transition-duration:.7s"
+    },
+    {
+      "selector": ".ease-in-out",
+      "declaration": "transition-timing-function:cubic-bezier(.4,0,.2,1)"
+    },
+    {
+      "selector": ".ease-out",
+      "declaration": "transition-timing-function:cubic-bezier(0,0,.2,1)"
+    },
+    {
+      "selector": ".aurora:before",
+      "declaration": "background:radial-gradient(38% 34% at 18% 22%,rgba(0,168,204,.42),transparent 70%),radial-gradient(34% 30% at 82% 18%,rgba(107,94,255,.34),transparent 70%),radial-gradient(30% 28% at 70% 78%,rgba(255,107,107,.22),transparent 70%),radial-gradient(36% 32% at 24% 82%,rgba(45,212,191,.3),transparent 70%);animation:aurora-a 38s ease-in-out infinite alternate"
+    },
+    {
+      "selector": ".aurora:after",
+      "declaration": "background:radial-gradient(28% 26% at 55% 45%,rgba(34,199,234,.2),transparent 70%),radial-gradient(24% 22% at 90% 60%,rgba(107,94,255,.18),transparent 70%);animation:aurora-b 46s ease-in-out infinite alternate"
+    },
+    {
+      "selector": ".cursor-glow",
+      "declaration": "position:absolute;left:0;top:0;z-index:-1;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .6s ease"
+    },
+    {
+      "selector": ".cursor-glow",
+      "declaration": "opacity:.7;left:30%;top:40%;animation:glow-drift 16s ease-in-out infinite alternate"
+    },
+    {
+      "selector": ".aurora:before,.aurora:after,.marquee-track,.cursor-glow",
+      "declaration": "animation:none!important"
+    },
+    {
+      "selector": ".hero-poster",
+      "declaration": "animation:hero-poster-out linear both;animation-timeline:scroll(root);animation-range:0 70vh"
+    },
+    {
+      "selector": ".hero-fade-in",
+      "declaration": "animation:hero-fade-in .6s ease-out both"
+    },
+    {
+      "selector": ".hero-live-in",
+      "declaration": "animation:hero-fade-in .7s ease-out both"
+    },
+    {
+      "selector": ".hover\\:animate-none:hover",
+      "declaration": "animation:none"
+    }
+  ]
+}

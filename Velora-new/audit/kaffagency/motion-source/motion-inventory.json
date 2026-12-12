@@ -1,0 +1,464 @@
+{
+  "evidence_kind": "declarative shipped-source, not runtime observation",
+  "offset_unit": "zero-based Unicode character offsets in UTF-8-decoded file; some quoted component ranges approximate",
+  "keyframes": [
+    {
+      "name": "pulse",
+      "character_offset": 19650,
+      "definition": "@keyframes pulse{50%{opacity:.5}}"
+    },
+    {
+      "name": "spin",
+      "character_offset": 19750,
+      "definition": "@keyframes spin{to{transform:rotate(360deg)}}"
+    },
+    {
+      "name": "floatUp",
+      "character_offset": 63790,
+      "definition": "@keyframes floatUp{0%,to{transform:translateY(0)}50%{transform:translateY(-6px)}}"
+    },
+    {
+      "name": "floatDown",
+      "character_offset": 63871,
+      "definition": "@keyframes floatDown{0%,to{transform:translateY(0)}50%{transform:translateY(6px)}}"
+    },
+    {
+      "name": "aurora-a",
+      "character_offset": 64859,
+      "definition": "@keyframes aurora-a{to{transform:translate3d(4%,3%,0) scale(1.06)}}"
+    },
+    {
+      "name": "aurora-b",
+      "character_offset": 64926,
+      "definition": "@keyframes aurora-b{to{transform:translate3d(-5%,-4%,0) scale(1.1)}}"
+    },
+    {
+      "name": "marquee-left",
+      "character_offset": 64994,
+      "definition": "@keyframes marquee-left{to{transform:translate3d(-50%,0,0)}}"
+    },
+    {
+      "name": "marquee-right",
+      "character_offset": 65054,
+      "definition": "@keyframes marquee-right{0%{transform:translate3d(-50%,0,0)}to{transform:translateZ(0)}}"
+    },
+    {
+      "name": "marquee-up",
+      "character_offset": 65142,
+      "definition": "@keyframes marquee-up{to{transform:translate3d(0,-50%,0)}}"
+    },
+    {
+      "name": "pop-in",
+      "character_offset": 65200,
+      "definition": "@keyframes pop-in{0%{transform:scale(.88) translateY(20px);opacity:0}}"
+    },
+    {
+      "name": "promo-border",
+      "character_offset": 65270,
+      "definition": "@keyframes promo-border{to{background-position:300% 0}}"
+    },
+    {
+      "name": "soft-pulse",
+      "character_offset": 65325,
+      "definition": "@keyframes soft-pulse{50%{opacity:.3;transform:scale(.7)}}"
+    },
+    {
+      "name": "glow-drift",
+      "character_offset": 65733,
+      "definition": "@keyframes glow-drift{to{transform:translate3d(35%,10%,0) scale(1.15)}}"
+    },
+    {
+      "name": "hero-fade-in",
+      "character_offset": 66237,
+      "definition": "@keyframes hero-fade-in{0%{opacity:0}}"
+    },
+    {
+      "name": "hero-poster-out",
+      "character_offset": 66275,
+      "definition": "@keyframes hero-poster-out{to{scale:.9;opacity:.3;filter:blur(8px)}}"
+    }
+  ],
+  "css_motion_rules": [
+    {
+      "character_offset": 6538,
+      "rule": ".btn{position:relative;display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:.625rem;overflow:hidden;border-radius:9999px;padding-left:1.5rem;padding-right:1.5rem;font-size:15px;font-weight:600;line-height:1;transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.2s}"
+    },
+    {
+      "character_offset": 8461,
+      "rule": ".btn-primary:after,.btn-hot:after{content:\"\";position:absolute;top:0;right:0;bottom:0;left:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translate(-120%);transition:transform .7s ease}"
+    },
+    {
+      "character_offset": 8800,
+      "rule": ".spot:before,.spot:after{content:\"\";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s ease}"
+    },
+    {
+      "character_offset": 9752,
+      "rule": ".marquee-track{display:flex;width:-moz-max-content;width:max-content;animation:marquee-left var(--marquee-duration, 60s) linear infinite}"
+    },
+    {
+      "character_offset": 9889,
+      "rule": ".marquee-track.reverse{animation-name:marquee-right}"
+    },
+    {
+      "character_offset": 9941,
+      "rule": ".marquee-track.vertical{flex-direction:column;width:100%;animation-name:marquee-up}"
+    },
+    {
+      "character_offset": 10024,
+      "rule": ".marquee:hover .marquee-track{animation-play-state:paused}"
+    },
+    {
+      "character_offset": 19683,
+      "rule": ".animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}"
+    },
+    {
+      "character_offset": 19795,
+      "rule": ".animate-spin{animation:spin 1s linear infinite}"
+    },
+    {
+      "character_offset": 61788,
+      "rule": ".transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}"
+    },
+    {
+      "character_offset": 62334,
+      "rule": ".transition-\\[top\\,background-color\\]{transition-property:top,background-color;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}"
+    },
+    {
+      "character_offset": 62489,
+      "rule": ".transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}"
+    },
+    {
+      "character_offset": 62605,
+      "rule": ".transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}"
+    },
+    {
+      "character_offset": 62790,
+      "rule": ".transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}"
+    },
+    {
+      "character_offset": 62914,
+      "rule": ".transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}"
+    },
+    {
+      "character_offset": 63042,
+      "rule": ".duration-200{transition-duration:.2s}"
+    },
+    {
+      "character_offset": 63080,
+      "rule": ".duration-300{transition-duration:.3s}"
+    },
+    {
+      "character_offset": 63118,
+      "rule": ".duration-500{transition-duration:.5s}"
+    },
+    {
+      "character_offset": 63156,
+      "rule": ".duration-700{transition-duration:.7s}"
+    },
+    {
+      "character_offset": 63194,
+      "rule": ".ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}"
+    },
+    {
+      "character_offset": 63258,
+      "rule": ".ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}"
+    },
+    {
+      "character_offset": 64264,
+      "rule": ".aurora:before{background:radial-gradient(38% 34% at 18% 22%,rgba(0,168,204,.42),transparent 70%),radial-gradient(34% 30% at 82% 18%,rgba(107,94,255,.34),transparent 70%),radial-gradient(30% 28% at 70% 78%,rgba(255,107,107,.22),transparent 70%),radial-gradient(36% 32% at 24% 82%,rgba(45,212,191,.3),transparent 70%);animation:aurora-a 38s ease-in-out infinite alternate}"
+    },
+    {
+      "character_offset": 64635,
+      "rule": ".aurora:after{background:radial-gradient(28% 26% at 55% 45%,rgba(34,199,234,.2),transparent 70%),radial-gradient(24% 22% at 90% 60%,rgba(107,94,255,.18),transparent 70%);animation:aurora-b 46s ease-in-out infinite alternate}"
+    },
+    {
+      "character_offset": 65383,
+      "rule": ".cursor-glow{position:absolute;left:0;top:0;z-index:-1;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .6s ease}"
+    },
+    {
+      "character_offset": 65635,
+      "rule": ".cursor-glow{opacity:.7;left:30%;top:40%;animation:glow-drift 16s ease-in-out infinite alternate}"
+    },
+    {
+      "character_offset": 65844,
+      "rule": ".aurora:before,.aurora:after,.marquee-track,.cursor-glow{animation:none!important}"
+    },
+    {
+      "character_offset": 66020,
+      "rule": ".hero-poster{animation:hero-poster-out linear both;animation-timeline:scroll(root);animation-range:0 70vh}"
+    },
+    {
+      "character_offset": 66127,
+      "rule": ".hero-fade-in{animation:hero-fade-in .6s ease-out both}"
+    },
+    {
+      "character_offset": 66182,
+      "rule": ".hero-live-in{animation:hero-fade-in .7s ease-out both}"
+    },
+    {
+      "character_offset": 67894,
+      "rule": ".hover\\:animate-none:hover{animation:none}"
+    }
+  ],
+  "hero": {
+    "fps": 30,
+    "frames": 450,
+    "scroll_height": "360vh",
+    "sticky_height": "100svh",
+    "frame_target": 449,
+    "smoothing_time_constant_ms": 110,
+    "scene_ease": "cubic-bezier(.16,1,.3,1)",
+    "scene_ease_in_out": "cubic-bezier(.65,0,.35,1)",
+    "scenes": [
+      {
+        "name": "brand introduction",
+        "component_symbol": "ft",
+        "start_frame": 0,
+        "duration_frames": 70,
+        "source_char_range": [
+          16600,
+          19950
+        ],
+        "effects": [
+          "icon sinusoidal y float +/-10*u, phase frame/14 + index",
+          "outgoing explosion scale spatial offsets 1 to2.4 during local28..66",
+          "icons opacity1..0 local30..56",
+          "central brand scale1..0.45 and upward380*u wide/700*u portrait",
+          "central opacity1..0, blur0..12px local46..67",
+          "scroll indicator opacity1..0 local2..14"
+        ]
+      },
+      {
+        "name": "typographic service promise",
+        "component_symbol": "Ct",
+        "start_frame": 60,
+        "duration_frames": 85,
+        "source_char_range": [
+          35200,
+          37300
+        ],
+        "effects": [
+          "word reveal opacity0..1 over10frames, y0.45em..0 over14frames, blur12..0 over12frames",
+          "word start offsets line1:3,8,15,23; line2:42,50",
+          "line1 yup90*u wide/170*u portrait, scale1..0.78, opacity1..0.45 local40..56",
+          "pill opacity0..1 local58..68, scale0.85..1 local58..70",
+          "scene outgoing opacity1..0, scale1..1.08, blur0..10px local72..83"
+        ]
+      },
+      {
+        "name": "3D content tunnel",
+        "component_symbol": "bt",
+        "start_frame": 135,
+        "duration_frames": 95,
+        "source_char_range": [
+          20900,
+          23000
+        ],
+        "effects": [
+          "20cards,10video10image, preserve3d perspective1100*u",
+          "depth z=-300-index*165+progress2600 local0..95",
+          "x=cos(index*2.4+0.6)*(wide0.36 or other0.34)*viewportWidth",
+          "y=sin(index*2.4+0.6)*(wide0.34 or other0.30)*viewportHeight",
+          "rotateY=-x/width*40,rotateX=y/height*30,rotateZ=sin(index)*6+frame0.04alternateSign",
+          "fade on z-3600..-2600; fade out z500..900; only1 nearest eligible video plays",
+          "scene opacity inlocal2..12,out80..92; blurout12px",
+          "heading plate scale0.9..1 local6..24,opacity0..1 local6..18;subtitle22..34"
+        ]
+      },
+      {
+        "name": "Kaff OS dashboard simulation",
+        "component_symbol": "jt",
+        "start_frame": 220,
+        "duration_frames": 100,
+        "source_char_range": [
+          26900,
+          35200
+        ],
+        "effects": [
+          "rotateX24deg..0,rotateY-14deg..0,y140*u..0,scale0.9..1 local0..30",
+          "scene opacity0..1 local3..13; out86..97 opacity+12pxblur",
+          "4tiles stagger opacity from10+4i to22+4i,y24*u..0 from10+4i to26+4i",
+          "metric counters local18..56; progress local18..60 16..83percent and1..5 of6",
+          "graph clip reveal width0..600 local24..64",
+          "planner rows fade local26+5i..38+5i",
+          "simulated cursor enters36..44,travels40..64, clicks66 compress1..0.82..1",
+          "status row0 review->approved at66, pill scale1..1.15..1 over10frames; click ripple grows0.4..1.4 and fades over14frames",
+          "headline opacity4..18,y30*u..0 from4..22"
+        ]
+      },
+      {
+        "name": "client proof metrics",
+        "component_symbol": "$t",
+        "start_frame": 310,
+        "duration_frames": 80,
+        "source_char_range": [
+          37300,
+          39300
+        ],
+        "effects": [
+          "scene fade3..12,out66..77 blur12px scale1..0.95",
+          "title y30*u..0 local0..16",
+          "3 metric cards offset6+7i opacity10frames,y40*u..0 over16frames,countup34frames",
+          "logo strip x=-frame*3.2*u-200*u;mobile reverse second row+frame3.2*u-1600*u",
+          "logo strip opacity18..32"
+        ]
+      },
+      {
+        "name": "completion and final CTAs",
+        "component_symbol": "vt",
+        "start_frame": 380,
+        "duration_frames": 70,
+        "source_char_range": [
+          23000,
+          26900
+        ],
+        "effects": [
+          "progress0..100 local8..26, progress card opacity1..0 scale1..0.6 from24..32",
+          "check circle opacity26..38 scale0.3..1; check strokeDashoffset24..0 local30..40",
+          "46seeded confetti particles startlocal28;position ballistic androtate14deg perframe, opacity0,1,1,0 atparticle0,4,26,34",
+          "check exit42..52 y-160*u scale1..0.5 opacityfade",
+          "brand logo reveal44..58 scale0.85..1;headline48..62 y30*u..0;CTA53..67 y30*u..0",
+          "CTA pointer/tab activation when eased progress53..67 exceeds0.5; exact threshold eased, not midpoint assumed"
+        ]
+      }
+    ]
+  },
+  "features": [
+    {
+      "id": "global-aurora",
+      "source": "index-CFRNkJFD.css",
+      "offset": 64264,
+      "trigger": "continuous",
+      "timing": "38s /46s ease-in-out infinite alternate",
+      "scope": "public layout"
+    },
+    {
+      "id": "global-btn",
+      "source": "index-CFRNkJFD.css",
+      "offset": 6538,
+      "trigger": "hover",
+      "timing": "200ms cubic-bezier(.4,0,.2,1)",
+      "effect": "translateY(-2px)"
+    },
+    {
+      "id": "button-sheen",
+      "source": "index-CFRNkJFD.css",
+      "offset": 8461,
+      "trigger": "hover primary/hot button",
+      "timing": "700ms ease",
+      "effect": "translateX(-120% to120%)"
+    },
+    {
+      "id": "header",
+      "source": "index-CBvniE1N.js",
+      "offset": 579889,
+      "trigger": "hero active state /scrollY24",
+      "timing": "500ms ease-out; nav background150ms",
+      "effect": "header hides upwards and opacity0 while hero pins; reappears otherwise"
+    },
+    {
+      "id": "services-dropdown",
+      "source": "index-CBvniE1N.js",
+      "offset": 582655,
+      "trigger": "group-hover or focus-within",
+      "timing": "200ms dropdown,150ms chevron",
+      "effect": "translateY6px->0,opacity0->1,visibilityhidden->visible;rotate180"
+    },
+    {
+      "id": "client-marquees",
+      "source": "ClientsSection-kCu9Lo4v.js",
+      "offset": 5844,
+      "trigger": "continuous; hover pauses",
+      "timing": "70s linear infinite",
+      "effect": "two rows left/right"
+    },
+    {
+      "id": "homepage-work-marquees",
+      "source": "PortfolioSection-CC--AMT1.js",
+      "offset": 1050,
+      "trigger": "continuous;hover pauses",
+      "timing": "90s two image rows;110s video row",
+      "effect": "right,left,right"
+    },
+    {
+      "id": "stats",
+      "source": "StatsSection-D9cno3d4.js",
+      "offset": 150,
+      "trigger": "once on intersect >=.6",
+      "timing": "1400ms cubic-out",
+      "effect": "count-up;no reduced motion animation"
+    },
+    {
+      "id": "testimonial-marquee",
+      "source": "TestimonialsSection-B7xQguk9.js",
+      "offset": 3349,
+      "trigger": "continuous;hover pauses",
+      "timing": "55s linear infinite",
+      "effect": "vertical up"
+    },
+    {
+      "id": "faq",
+      "source": "FaqAccordion-BpJka11g.js",
+      "offset": 0,
+      "trigger": "native details toggle",
+      "timing": "chevron200ms;answer immediate",
+      "effect": "chevron180deg"
+    },
+    {
+      "id": "glow",
+      "source": "CursorGlow-DclbvcQh.js",
+      "offset": 0,
+      "trigger": "fine pointer in visible section",
+      "timing": "lerp12percent per frame untilManhattan distance<=.5;opacity600ms",
+      "effect": "640px radial glow tracks pointer"
+    },
+    {
+      "id": "spotlight",
+      "source": "SpotlightGroup-D6DQizKe.js",
+      "offset": 0,
+      "trigger": "fine pointer move,not reduced motion",
+      "timing": "one RAF per eventbatch,opacity350ms",
+      "effect": "radial border/surface follows pointer"
+    },
+    {
+      "id": "promo",
+      "source": "FinalCTASection-DEAOQFEU.js",
+      "offset": 1900,
+      "trigger": "card intersect>=.3,once",
+      "timing": "pop-in700ms cubic-bezier(.2,1.4,.4,1);border8slinear infinite;dot1.4sease-in-out infinite",
+      "effect": "scale.88/y20/opacity0->normal;animatedgradientborder;deadlinecounter1s"
+    },
+    {
+      "id": "portfolio",
+      "source": "PortfolioPage-7chlsY_t.js",
+      "offset": 1900,
+      "trigger": "filter/loadmore/imageclick",
+      "timing": "color150ms;imagehover500ms;filter/grid/lightbox state immediate",
+      "effect": "6filters;12initial,+12;image1.04zoom;Escape/backdrop/Xclose"
+    },
+    {
+      "id": "blog-card",
+      "source": "PostCard-D9p499T0.js",
+      "offset": 1250,
+      "trigger": "hover",
+      "timing": "card300ms,image500ms,CTA gap150ms",
+      "effect": "y-4px,image1.03scale,gap6px->10px"
+    },
+    {
+      "id": "ai-loading",
+      "source": "AICampaignBuilder-DIFtDH2Y.js",
+      "offset": 41082,
+      "trigger": "formsubmissionbusy",
+      "timing": "5labels advanceeach9000ms,spinner1slinear infinite",
+      "effect": "currentstep spinner,previouscheck,nextmuted;no step-panel transition declared"
+    },
+    {
+      "id": "kol-loading",
+      "source": "KolJoin-jMncybJs.js",
+      "offset": 8747,
+      "trigger": "submitbusy",
+      "timing": "spinner1slinear infinite",
+      "effect": "disabledsubmit,spinningicon,busylabel"
+    }
+  ]
+}

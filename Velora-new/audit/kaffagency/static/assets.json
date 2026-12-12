@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://kaffagency.com/analytics.js",
+    "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/analytics.js",
+    "status": 200,
+    "bytes": 1793,
+    "sha256": "3c3edd4e598ea6c76d7ee67ec1f1e57e35b4dc8d769d79549da3dcd7ac11fa37"
+  },
+  {
+    "url": "https://kaffagency.com/assets/index-CBvniE1N.js",
+    "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/assets__index-CBvniE1N.js",
+    "status": 200,
+    "bytes": 652933,
+    "sha256": "7c38be6514779fc359bcef2d1027607631fd0e2920b44e6590669fadb71908ea"
+  },
+  {
+    "url": "https://kaffagency.com/assets/index-CFRNkJFD.css",
+    "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/assets__index-CFRNkJFD.css",
+    "status": 200,
+    "bytes": 84950,
+    "sha256": "043fc855b51a87366a42a2ebf9a90a44767745d24de1249416b2b6b44c33bd6b"
+  },
+  {
+    "url": "https://kaffagency.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/cdn-cgi__scripts__5c5dd728__cloudflare-static__email-decode.min.js",
+    "status": 200,
+    "bytes": 1239,
+    "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8"
+  }
+]

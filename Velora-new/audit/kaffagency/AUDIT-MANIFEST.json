@@ -1,0 +1,1791 @@
+{
+  "captured_date": "2026-12-12",
+  "target": "https://kaffagency.com/",
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "bytes": 16568,
+      "sha256": "322b1b2e50e1ccdbd6c6cfbc6328ba960ce686772e811608958bea397e24af22"
+    },
+    {
+      "path": "MOTION-SOURCE.md",
+      "bytes": 20190,
+      "sha256": "0cd3827d9a89750e4713c3613f5f3fee0d05abe024c64530e95dfd215131a68f"
+    },
+    {
+      "path": "SECTION-MOTION-MATRIX.md",
+      "bytes": 82258,
+      "sha256": "b6b54dfa91637cd0d34b473440839ac43076bd6fcfb6b3118bb00ac95fee1a9f"
+    },
+    {
+      "path": "STATIC-INVENTORY.md",
+      "bytes": 35512,
+      "sha256": "51643a7e3760e3a6abbe414510831737a8f80e9f3892e7d8ceae60963750d72d"
+    },
+    {
+      "path": "home.html",
+      "bytes": 164309,
+      "sha256": "1a7d8b5a79a4e2a82eff54441c292afd3e6aacb9445fbedbb1ea438aa8f3841f"
+    },
+    {
+      "path": "hover-verification.json",
+      "bytes": 108,
+      "sha256": "5ffc3b6959cde0b1d0e5ea89fa72eb9b57ada32cad064128797d4e1444360b03"
+    },
+    {
+      "path": "interaction-audit.cjs",
+      "bytes": 6959,
+      "sha256": "ad382f2dbb51057bba51551bb0c043bcb0b01a0e9e94287cece100a65bb87863"
+    },
+    {
+      "path": "interaction-results.json",
+      "bytes": 19626,
+      "sha256": "3c4a96d08e3500854ba89d1d2df76b8d231258ffb0c347e819f63c84abf033a8"
+    },
+    {
+      "path": "interaction-verification.json",
+      "bytes": 1377,
+      "sha256": "4c329d435bd03f658213921bd857e3f1a700951f3be66e9fc37506cd6215e54b"
+    },
+    {
+      "path": "motion-source/AIBuilder-BUCw8s-w.js",
+      "bytes": 15511,
+      "sha256": "89cc4ab2291a2bffa084009b23485b6710f81853653d6f4fc4b1744b08d04ab2"
+    },
+    {
+      "path": "motion-source/AICTASection-DRMFePU0.js",
+      "bytes": 2283,
+      "sha256": "7b2986fc5c5646200b40b104d099efe4ece871c275e22ffe3bdefa76feaa9df5"
+    },
+    {
+      "path": "motion-source/AICampaignBuilder-DIFtDH2Y.js",
+      "bytes": 51000,
+      "sha256": "62d6cc58f93b0004394c55c69a3cd608d2cfb9d983fd450ca86352c8e59a99a5"
+    },
+    {
+      "path": "motion-source/BlogIndex-ClYtp05E.js",
+      "bytes": 2498,
+      "sha256": "b22a230f43ea940696bed210bfe240ddfa472f16ea9a2c8bafe1284ceef69be7"
+    },
+    {
+      "path": "motion-source/BlogPost-BFluv_rx.js",
+      "bytes": 5902,
+      "sha256": "5dd959f85b4898318277324482e38a47cbed78e65dc4d1c7f003c3900d7707a8"
+    },
+    {
+      "path": "motion-source/BlogSection-CPKm5uCg.js",
+      "bytes": 1263,
+      "sha256": "b25ba372fee7c189eecdbd605adf01a9e2e2c79fc6eaf90ba1c0ace89c49e2c5"
+    },
+    {
+      "path": "motion-source/CRMLeads-DaC35kRa.js",
+      "bytes": 6591,
+      "sha256": "c0e305c7a1f7e2a86ee28b79669bcce863ec579fb7bfa7aa8f76d54b3f49490d"
+    },
+    {
+      "path": "motion-source/ClientsSection-kCu9Lo4v.js",
+      "bytes": 7586,
+      "sha256": "c016bffc1a3a4cddf253f996784daec26ec7e8ce5293af5648d9fee9f714a255"
+    },
+    {
+      "path": "motion-source/ContentPage-BbuzKC5i.js",
+      "bytes": 7994,
+      "sha256": "76c3695e850e29541da519da2fbaeec897f3151b0283a4478f356b1d856b53b5"
+    },
+    {
+      "path": "motion-source/ContentSections-Br0cVsgo.js",
+      "bytes": 4365,
+      "sha256": "afa9fccedfbaf8d4907877a70f9121342e5c37f6eeb9a6fcdabb289e3ba6f8ec"
+    },
+    {
+      "path": "motion-source/CorporateTraining-DYHQ1Bi-.js",
+      "bytes": 5060,
+      "sha256": "08150acd64ccd20e4f8c5209acd3b467bad62dc223f7a8ad11b3e986fa8adb40"
+    },
+    {
+      "path": "motion-source/CursorGlow-DclbvcQh.js",
+      "bytes": 1438,
+      "sha256": "8c144514734d91f457051e4dae6ff9b926f40133e6f10939b45d0e20135ab3ed"
+    },
+    {
+      "path": "motion-source/DigitalCampaign-C3xZ9aMz.js",
+      "bytes": 2894,
+      "sha256": "b3740f8c9d57188ff18070075412b63c200003ee557593563a0ba23ce997aa7a"
+    },
+    {
+      "path": "motion-source/FAQSection-BZNaTCJk.js",
+      "bytes": 552,
+      "sha256": "6afb983d0ed23a8201db4dfb5de02aa53918c558e1db2e469a2d56a592f0e58b"
+    },
+    {
+      "path": "motion-source/FaqAccordion-BpJka11g.js",
+      "bytes": 824,
+      "sha256": "26a15662de7de628a5207bc248b535971b740be3e6ad4318ffc15a86d2de84b1"
+    },
+    {
+      "path": "motion-source/FinalCTASection-DEAOQFEU.js",
+      "bytes": 6329,
+      "sha256": "822607091d193e3a4c9fc89858097ee33285cfdf739c46410b482b189aedf9a3"
+    },
+    {
+      "path": "motion-source/KOLJoinSuccess-CHkXg5-N.js",
+      "bytes": 6434,
+      "sha256": "4eec95bba259d488e71f4fe3a30889ff6691eaac0ea7c4c3d4d07be1f302acb8"
+    },
+    {
+      "path": "motion-source/KolJoin-jMncybJs.js",
+      "bytes": 8981,
+      "sha256": "690499c877ef8d4188cfc53b8c72814219007e4a780b47044e9dcaa6a654b49b"
+    },
+    {
+      "path": "motion-source/LandingPage-CvbXpU3D.js",
+      "bytes": 49935,
+      "sha256": "23ade3c13f4903e50366d21e51b8a0e544c53fd71f7362578c1bbf4959514ddb"
+    },
+    {
+      "path": "motion-source/LazyVideo-BhFVR9Sg.js",
+      "bytes": 572,
+      "sha256": "6f07d3a51abf5098bcb3b3b4e15983cf4f92bec3ee6eac5b57b9f55afcef9d4a"
+    },
+    {
+      "path": "motion-source/Login-ZkCxcXhj.js",
+      "bytes": 6506,
+      "sha256": "a110b09689938c8c5224c142effcade116af3bbc50785c0debab374629c54410"
+    },
+    {
+      "path": "motion-source/NotFound-ZGrzr9wg.js",
+      "bytes": 1961,
+      "sha256": "55ba1300ef4b4590cb85dcc8332fbdebf9812e72209aa228bddc06e0d35fe691"
+    },
+    {
+      "path": "motion-source/PageHero-D25C8Sgf.js",
+      "bytes": 2406,
+      "sha256": "c3d62b6b8076a834b64f8d8fbbae439198a1ba6b017fe4019dce4a049dbcc471"
+    },
+    {
+      "path": "motion-source/PortfolioPage-7chlsY_t.js",
+      "bytes": 5348,
+      "sha256": "99a7357357439c754c92f338101e431d93852218a77a264ae65a71114c58a578"
+    },
+    {
+      "path": "motion-source/PortfolioSection-CC--AMT1.js",
+      "bytes": 1689,
+      "sha256": "85e31a0cab25e98a9b1f29e52b3908a4e6edc458f757c5bca611bc8065cf4d15"
+    },
+    {
+      "path": "motion-source/PostCard-D9p499T0.js",
+      "bytes": 2638,
+      "sha256": "559b8071ed7a7598579599d7dababbb46831548249d3f5a515dd1e0d8deca03d"
+    },
+    {
+      "path": "motion-source/ProcessSection-3UXDLQnI.js",
+      "bytes": 1646,
+      "sha256": "7dd8bbd0df1d95179be702f0dd1d2b96361f32c6194e2e45eeac63d04ec0e847"
+    },
+    {
+      "path": "motion-source/SectionHeading-6w7UZXlV.js",
+      "bytes": 864,
+      "sha256": "a86c270b19c93878e181c8adccf0e390a22adfec36b62baf83aef9e92955e1d9"
+    },
+    {
+      "path": "motion-source/ServicePage-CbfyFUXV.js",
+      "bytes": 6640,
+      "sha256": "7b07892242d521800ff8ebe647c735907f0e746735c2d9122d3dcbca25d9693b"
+    },
+    {
+      "path": "motion-source/ServicesSection-Ba5yjbX8.js",
+      "bytes": 1957,
+      "sha256": "82dd99d3363ff9bc42e60d7e357c6432335cfeaf26a8ceb1b4aac0bf9b51fdf5"
+    },
+    {
+      "path": "motion-source/Signup-C8SdrLIA.js",
+      "bytes": 559,
+      "sha256": "62fa3261490f84d8f06282c128cb7acb59291be77530cf90d6019a278c0b4a20"
+    },
+    {
+      "path": "motion-source/SocialMedia-agCQue_j.js",
+      "bytes": 11984,
+      "sha256": "9ea136c42be26a5dfb3eb010c13c09efef8e94d97123754cda0a30500f4970ab"
+    },
+    {
+      "path": "motion-source/SpotlightGroup-D6DQizKe.js",
+      "bytes": 792,
+      "sha256": "a8a511062928b1f87e8aea1205048a85e9421b87bff4305e10e313c7817930db"
+    },
+    {
+      "path": "motion-source/StatsSection-D9cno3d4.js",
+      "bytes": 2132,
+      "sha256": "b3483c1ec86546baae5efc4f366f023c5ae99e86c93b66d0d8813f9b035172e5"
+    },
+    {
+      "path": "motion-source/TestimonialsSection-B7xQguk9.js",
+      "bytes": 4361,
+      "sha256": "2db3a97d83076235753a27c2ce233a2f70c0c7c6eddaa92025cb80997e411539"
+    },
+    {
+      "path": "motion-source/TikTokCommerce-BUP_akJ9.js",
+      "bytes": 5128,
+      "sha256": "bb3a5dbee32e89fca22519c07ffdbf30437818a0ccdfab8e1e9294ee7524d52b"
+    },
+    {
+      "path": "motion-source/WhyKaffSection-MTSz-Pi9.js",
+      "bytes": 1157,
+      "sha256": "5b69eb29f40b40b49355e7fe4329c16430f2acfabc5370d6ac47c9c2499481d0"
+    },
+    {
+      "path": "motion-source/_kaff-packages-BhPqwKAg.js",
+      "bytes": 5832,
+      "sha256": "00a0b7d7bff16be234a684842efe8977c62f35b5abad025e1712e8ed67391e5b"
+    },
+    {
+      "path": "motion-source/apa-itu-creative-agency-BSIFl84v.js",
+      "bytes": 15836,
+      "sha256": "c20be40b4a3959a55c6b7b9a0d512681fa4bdc47a65003b35719ac8ede6757b6"
+    },
+    {
+      "path": "motion-source/apa-itu-social-media-agency-Bq95-qcd.js",
+      "bytes": 14528,
+      "sha256": "103981a103b78d93e14932cf036ee84f737bc75669010e3f605727ade631cfcc"
+    },
+    {
+      "path": "motion-source/arrow-left-B79zsTjf.js",
+      "bytes": 333,
+      "sha256": "e02b4b81aa96f58101814594b1748a1a79c795e16502489d31e777cf88879647"
+    },
+    {
+      "path": "motion-source/bar-chart-3-CBsuwbsf.js",
+      "bytes": 403,
+      "sha256": "1a372c538c2354c1cd32151336f66f00b65beca52633ae67a0dd02369fe0c8b7"
+    },
+    {
+      "path": "motion-source/biaya-jasa-kelola-sosial-media-CHIMsK6b.js",
+      "bytes": 13485,
+      "sha256": "e58c2fc6f91ead68cfca698925793921be0855388a69d4b072633dc54f0589ed"
+    },
+    {
+      "path": "motion-source/book-open-Hb0V0gTI.js",
+      "bytes": 392,
+      "sha256": "4477b441ee318184819c25fb8ef3f2e39cfc27a9ea54b8685bbd38b9a9a7f6c4"
+    },
+    {
+      "path": "motion-source/build-audience-loyalty-on-social-media-1sEvYbZo.js",
+      "bytes": 14670,
+      "sha256": "779886f79d7d87e23294f5cd3ecd4af8518de18c887f16dc743446e6e742e389"
+    },
+    {
+      "path": "motion-source/campaignPdf-CqjNKY6p.js",
+      "bytes": 1303,
+      "sha256": "9247e3df0eb4cb56e5fd4542c86b1bd3e91735272cac6fc3a87e6d859aaa374c"
+    },
+    {
+      "path": "motion-source/cara-membuat-kalender-konten-media-sosial-C8v6qOvQ.js",
+      "bytes": 14110,
+      "sha256": "5f5cfa6ec4e16d7ea59d041b01b54f79f06b1162767a0875719f0c0a74c484a8"
+    },
+    {
+      "path": "motion-source/cara-memilih-penyedia-geo-BU0yxIG1.js",
+      "bytes": 15140,
+      "sha256": "8be32fb7e9486535fb400e205b890e328f8d65070400344952d31d4bc684ec80"
+    },
+    {
+      "path": "motion-source/cara-memilih-social-media-agency-nDK60Yx_.js",
+      "bytes": 14314,
+      "sha256": "65c3df1f24945dc368d458747a211c02dd609513716b8ecf7b299204e8537bf9"
+    },
+    {
+      "path": "motion-source/check-L0rEljEJ.js",
+      "bytes": 288,
+      "sha256": "09e8422c0333bb4aba78b7d10cd14e5fd4908f461501be28ed991c7a0a8b5439"
+    },
+    {
+      "path": "motion-source/chevron-right-B7Xt9U_6.js",
+      "bytes": 298,
+      "sha256": "ab1239222b0e09f395f71f3e9e639d4b85a49d15c9f95c560a5671ff03b18a38"
+    },
+    {
+      "path": "motion-source/eye-BcxZYEE6.js",
+      "bytes": 363,
+      "sha256": "e20aa94a6d7f46023e2d40cf9857173a6fab88388f4b3e382606893ed80fda19"
+    },
+    {
+      "path": "motion-source/how-to-choose-a-geo-provider-BYsASgPU.js",
+      "bytes": 14545,
+      "sha256": "44a61f445d6172d5a6368d6ef0c80609808e6fef6f26fe9c89e43f7cbe2f8f31"
+    },
+    {
+      "path": "motion-source/how-to-choose-a-social-media-agency-BTMXSdwL.js",
+      "bytes": 14120,
+      "sha256": "81a9240742957c6f25d2ca972e4c83b4229d455c93a8419e8020ee82b2c372cc"
+    },
+    {
+      "path": "motion-source/in-house-vs-agency-sosial-media-BxYQiwWN.js",
+      "bytes": 12998,
+      "sha256": "15aa8321f02383f5dcda7757d632cd9e38987e99fb5be0d69254b7ba15eeded1"
+    },
+    {
+      "path": "motion-source/in-house-vs-social-media-agency-DB83NCoa.js",
+      "bytes": 13482,
+      "sha256": "624f897d3698f4e272f5d8a4ed48c5419015bbdd81767fa18bc9f1390b1d4dfc"
+    },
+    {
+      "path": "motion-source/index-CBvniE1N.js",
+      "bytes": 652933,
+      "sha256": "7c38be6514779fc359bcef2d1027607631fd0e2920b44e6590669fadb71908ea"
+    },
+    {
+      "path": "motion-source/index-CFRNkJFD.css",
+      "bytes": 84950,
+      "sha256": "043fc855b51a87366a42a2ebf9a90a44767745d24de1249416b2b6b44c33bd6b"
+    },
+    {
+      "path": "motion-source/influencer-marketing-for-small-businesses-CYIsO8Wd.js",
+      "bytes": 16008,
+      "sha256": "10424a0327f1c54fb11dfa4759bc121fab598df32bfb5e98a5086ec0c6acaf1c"
+    },
+    {
+      "path": "motion-source/influencer-marketing-untuk-ukm-CVDq3OkU.js",
+      "bytes": 16256,
+      "sha256": "ec9e496e439fe6d6a96546e326fc3ec4e7f3eac467c0e7a3646d85636b6b1c71"
+    },
+    {
+      "path": "motion-source/manifest.json",
+      "bytes": 22486,
+      "sha256": "e426320478b5d4bf7ebbaecf212832202cab22ac1bf21c687d59497ad72c2363"
+    },
+    {
+      "path": "motion-source/membangun-loyalitas-audiens-media-sosial-CM7GcJ_w.js",
+      "bytes": 14769,
+      "sha256": "a74c6580c89b208437079c43d741b59566cc0239329163860a535595d2b14c26"
+    },
+    {
+      "path": "motion-source/motion-BsbMllcI.js",
+      "bytes": 332,
+      "sha256": "595acdb88c06240d5c913f35edb1b71a7b0078682ba843aaf38f52ec0ebb86cd"
+    },
+    {
+      "path": "motion-source/motion-inventory.json",
+      "bytes": 17705,
+      "sha256": "e6a25c15317d0a3d788d49f35d9c6aadf3b55f3a235659c698e4e50cf9a8d1d8"
+    },
+    {
+      "path": "motion-source/pageContent-BEHUX7Nv.js",
+      "bytes": 66330,
+      "sha256": "43e34752d1943e7994610dada2552a490d949ee7783434bffa4e74532666d5d0"
+    },
+    {
+      "path": "motion-source/pen-tool-DWsHhtCn.js",
+      "bytes": 894,
+      "sha256": "b474d4799509e8d2f23698447b3992257952e5727f635b5a0bfe66899846fab6"
+    },
+    {
+      "path": "motion-source/perbedaan-social-media-strategist-specialist-marketing-Dorh7ppQ.js",
+      "bytes": 14302,
+      "sha256": "c45122faf9519c64ab755f46b5a5ec98869146d4b59009bd218ba6e4f8420a56"
+    },
+    {
+      "path": "motion-source/percent-Xb45BLxt.js",
+      "bytes": 406,
+      "sha256": "02ac9eec517b2a546851e359707ef268f35fa0dc8bc11169251cefbce56d7c95"
+    },
+    {
+      "path": "motion-source/portfolioAssets-0qJ9oMba.js",
+      "bytes": 20222,
+      "sha256": "5f527f6bbeb12bd074690186b2f209175a2d42fc2bb988c037ce32f39956b9f0"
+    },
+    {
+      "path": "motion-source/refresh-cw-BZX3wS3m.js",
+      "bytes": 489,
+      "sha256": "c645e739101d82bb954ea3796a7c893cb5e697e92a6ecd6a25d013666d8faf13"
+    },
+    {
+      "path": "motion-source/save-cLSKp1kj.js",
+      "bytes": 449,
+      "sha256": "e9cd131f5074cfea1250bf1f9b5339d99d326a1237ae1810d281f0265afb873e"
+    },
+    {
+      "path": "motion-source/seo-vs-geo-agar-brand-dikutip-ai-5aFRdCYq.js",
+      "bytes": 15942,
+      "sha256": "187ecfa8c009d96806e21b5cc6dac139b143d722f855ec4cc0d81c1ffc195e01"
+    },
+    {
+      "path": "motion-source/seo-vs-geo-get-your-brand-cited-by-ai-CWsXzHxz.js",
+      "bytes": 15593,
+      "sha256": "5d18f4dfb07ab96c5c22ee9be7d2daf6b5002100492187e5f5b92bd26bee852c"
+    },
+    {
+      "path": "motion-source/social-media-content-calendar-for-business-2hStmUtN.js",
+      "bytes": 14023,
+      "sha256": "e9396da74d4154c77b284f9672c6909f295671106602b2898ebd43bb5e7e9f6e"
+    },
+    {
+      "path": "motion-source/social-media-management-cost-indonesia-DEgTTb51.js",
+      "bytes": 13337,
+      "sha256": "fc7bdcd9999d4a0bf135b9793cf64c7cef4c8e3ec846c994c66693331cb43ea8"
+    },
+    {
+      "path": "motion-source/social-media-strategist-vs-specialist-vs-marketing-C5qzX_Qb.js",
+      "bytes": 13849,
+      "sha256": "6e6afb1d7ba173aa407f34fcec9aab19b4677ba7470fd44fda50b2378bd645bf"
+    },
+    {
+      "path": "motion-source/step2-CtPBgaMi.js",
+      "bytes": 54,
+      "sha256": "bd46114753f96be8b6ac89283b398e40a53c89ce5ddb4d45b5d9a5639bdbecec"
+    },
+    {
+      "path": "motion-source/struktur-live-shopping-tiktok-DDvz7dfy.js",
+      "bytes": 16976,
+      "sha256": "357871ddcf7e88b6e855a49f4292856f713da4441febe0d3b1a032f6aee04bff"
+    },
+    {
+      "path": "motion-source/tiktok-live-shopping-session-structure-BDNzbWMJ.js",
+      "bytes": 16573,
+      "sha256": "18f97f3c411509734420d0b84c0de21a05fd86b8e3ebc913f1e51589547e38c1"
+    },
+    {
+      "path": "motion-source/user-plus-DhoxXwle.js",
+      "bytes": 478,
+      "sha256": "5cd63f58a4b7c8a6ab061d19b9e0d23704f9b3d54a5d8fc0c924a01d7d93d857"
+    },
+    {
+      "path": "motion-source/volume-x-C1XCsw1G.js",
+      "bytes": 815,
+      "sha256": "94ef7507cf0d2bf0a3758fb9611a3e3053d1912247230aa135390bd9cb5f64be"
+    },
+    {
+      "path": "motion-source/what-is-a-creative-agency-B7YzWhup.js",
+      "bytes": 15806,
+      "sha256": "07333c2b686afb13b18581640c9fa6c1dfbe56ce97bb760233e9fe3b07e27d54"
+    },
+    {
+      "path": "motion-source/what-is-a-social-media-agency-UpXwhdoN.js",
+      "bytes": 14165,
+      "sha256": "6196dd121cc7f4d462c6992b736fa5db88483ac41cd3d2e220ec3bcf6413eb13"
+    },
+    {
+      "path": "motion-source/x-circle-MIQzGmfK.js",
+      "bytes": 370,
+      "sha256": "adfb16a5d5e0f786442a3645826d47ba7d743d974517f22dbcdb4dab49344a3d"
+    },
+    {
+      "path": "motion-source/zap-DTcJdmQ-.js",
+      "bytes": 322,
+      "sha256": "ac56933ff31af8ab38946df90b2181fffe8e3849ac6e65dfa06f16443608665f"
+    },
+    {
+      "path": "public-asset-references.json",
+      "bytes": 205817,
+      "sha256": "f23e447b491ec8a828e33d79fcb8aa70d7ed5effbcf28bf9329a0a429a5262d4"
+    },
+    {
+      "path": "rea-evidence-final.json",
+      "bytes": 5624897,
+      "sha256": "870a18aff4995c7aec4a5c4e257b4ed2d5f8efaee13787b823d01c78e02cc0dd"
+    },
+    {
+      "path": "rea-evidence-initial.json",
+      "bytes": 3047235,
+      "sha256": "1416936b661179910ef0a13a32f68a181ea4f74a14c8d6ddc31b22929a8c60af"
+    },
+    {
+      "path": "rea-evidence-routes.json",
+      "bytes": 5128180,
+      "sha256": "c1edd485c0d77b3316cc020ba1fc0dfc4e6babe4851fbf58c5200f3f05e47e84"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 3221,
+      "sha256": "a9ccec6a6d39b0f58b3feb488485f6cc9c7347a678bd036dba53f0f13d525ef1"
+    },
+    {
+      "path": "runtime/agency-konten-kreator-desktop.json",
+      "bytes": 139824,
+      "sha256": "4f51203e2d2b2abf46be72c5a962196969260fe349f4328f78d360a85e755d5e"
+    },
+    {
+      "path": "runtime/agency-konten-kreator-mobile.json",
+      "bytes": 139814,
+      "sha256": "a23d8475ce40fc7ef132ccef23d699073ca2defd895437ecc50a801db0f672f3"
+    },
+    {
+      "path": "runtime/ai-campaign-builder-desktop.json",
+      "bytes": 49476,
+      "sha256": "092444538e89df04d664637eefb7cf1c8db2a29eb7ab01d4709c8a34ef30e367"
+    },
+    {
+      "path": "runtime/ai-campaign-builder-mobile.json",
+      "bytes": 49451,
+      "sha256": "a16296d11e408b93a7ad92e482af6b0055cc127f02fe0f684cd83b5ed304f242"
+    },
+    {
+      "path": "runtime/blog-desktop.json",
+      "bytes": 56509,
+      "sha256": "a58090f9fe135814861a579d23ebd3e708cd359b3a634bc3546805be194c6db9"
+    },
+    {
+      "path": "runtime/blog-mobile.json",
+      "bytes": 56486,
+      "sha256": "bd9fbbe91138a1035f40a4d6723f9ce600d8a992839dd0d28e4f81cf3053c8a0"
+    },
+    {
+      "path": "runtime/blog__apa-itu-creative-agency-desktop.json",
+      "bytes": 43902,
+      "sha256": "ed9999df724c11f7debc08232bb17273077ed1ee2c36d6df985839e5d7130ae9"
+    },
+    {
+      "path": "runtime/blog__apa-itu-social-media-agency-desktop.json",
+      "bytes": 44029,
+      "sha256": "b86fbefd67524e67bd732a839c6daf99ab68603fb42726ce64520b15854b9247"
+    },
+    {
+      "path": "runtime/blog__biaya-jasa-kelola-sosial-media-desktop.json",
+      "bytes": 45523,
+      "sha256": "25f9276d51935ee04c531e0a29b05412b5bb267b4a79a7be0e86a1719ff2f041"
+    },
+    {
+      "path": "runtime/blog__cara-membuat-kalender-konten-media-sosial-desktop.json",
+      "bytes": 44788,
+      "sha256": "1cacb6c70a90613627cdbfa390c54f2264ccac75b4cb6ba99a38de137aa0c749"
+    },
+    {
+      "path": "runtime/blog__cara-memilih-penyedia-geo-desktop.json",
+      "bytes": 44874,
+      "sha256": "a5123f397b1ebeffe9e9b06b113194d0e52c391c293dc214b66b0cc39f8b6e8d"
+    },
+    {
+      "path": "runtime/blog__cara-memilih-social-media-agency-desktop.json",
+      "bytes": 45069,
+      "sha256": "40cee09f31a8025e5514d457d57a3c9ffd48679af7f1e6d4e1f6238a2fe03ac5"
+    },
+    {
+      "path": "runtime/blog__in-house-vs-agency-sosial-media-desktop.json",
+      "bytes": 44332,
+      "sha256": "3f51710b53cc364fdf84a154cdee566d4d9eb195890d3c1e934bb74d6f2356fa"
+    },
+    {
+      "path": "runtime/blog__influencer-marketing-untuk-ukm-desktop.json",
+      "bytes": 45125,
+      "sha256": "0c656b3237fbbeb2cc3f476ae00c0d7d7c4a27b04bcb134d93743deed02e8b62"
+    },
+    {
+      "path": "runtime/blog__membangun-loyalitas-audiens-media-sosial-desktop.json",
+      "bytes": 45110,
+      "sha256": "b52849ae1a5ffd4a48a9b7a1c33de4cfc2259044a4946806678200c07f540094"
+    },
+    {
+      "path": "runtime/blog__perbedaan-social-media-strategist-specialist-marketing-desktop.json",
+      "bytes": 44680,
+      "sha256": "8d85791ed2ad5f6864b1f8dfa78cfa3e8d3fd7d3729d8d0ee744ad8c1bf20e6c"
+    },
+    {
+      "path": "runtime/blog__seo-vs-geo-agar-brand-dikutip-ai-desktop.json",
+      "bytes": 45200,
+      "sha256": "206653184904ab5701c06b9f87d8d2d82be9f6bda946671643739178c3ec2a11"
+    },
+    {
+      "path": "runtime/blog__struktur-live-shopping-tiktok-desktop.json",
+      "bytes": 46974,
+      "sha256": "3872b38f2883d1ac79fc1ea8df58fd3f5ebfb4dc1f82feafff520093c8c2cb4d"
+    },
+    {
+      "path": "runtime/blog__struktur-live-shopping-tiktok-mobile.json",
+      "bytes": 46754,
+      "sha256": "c34817b7057b9318614e13afbd1363b63d983142198592c14dfdc3209305524a"
+    },
+    {
+      "path": "runtime/corporate-training-digital-marketing-desktop.json",
+      "bytes": 51308,
+      "sha256": "3c4ac919b9a567b996f932df868a913624df8f3bc81ce9a0247d9655839c56e0"
+    },
+    {
+      "path": "runtime/corporate-training-digital-marketing-mobile.json",
+      "bytes": 51295,
+      "sha256": "74cc43160548a34086bf96f93948c534c827897756a7d554988b7c27a9369fa0"
+    },
+    {
+      "path": "runtime/creative-agency-jakarta-desktop.json",
+      "bytes": 141978,
+      "sha256": "08ecf824badcff78eef9ee78be16b5983bb83eb1445bd0e1f4e9e93d7cf023b4"
+    },
+    {
+      "path": "runtime/creative-agency-jakarta-mobile.json",
+      "bytes": 141963,
+      "sha256": "41c73bccd8762f29bbbbfe27ac633683975326061987cf6a253470a3257834dd"
+    },
+    {
+      "path": "runtime/digital-campaign-agency-desktop.json",
+      "bytes": 57726,
+      "sha256": "58786e9a5783ef92fa42f19456171e89c4e9c8bac20ed7d44ccd0724ec7d4ab1"
+    },
+    {
+      "path": "runtime/digital-campaign-agency-mobile.json",
+      "bytes": 57701,
+      "sha256": "263f6ce3cb60893871878c23572ac516010a2b9aa4aa91b41bdf246f98c636c3"
+    },
+    {
+      "path": "runtime/en-desktop.json",
+      "bytes": 158756,
+      "sha256": "3d8d1fb461211ef92495c6e20b0dab698c88058d38f3fbcf732a2d4cb92c1296"
+    },
+    {
+      "path": "runtime/en__about-us-desktop.json",
+      "bytes": 127162,
+      "sha256": "49488f4d9fd76f198cd1042386d12660c8e5d0ceeb2c00af125f33a40ce027dd"
+    },
+    {
+      "path": "runtime/en__ai-campaign-builder-desktop.json",
+      "bytes": 47886,
+      "sha256": "b74c71cd43c2fd92dcf124022b430c6218b74ab149072831c79e3a6d715a5078"
+    },
+    {
+      "path": "runtime/en__blog-desktop.json",
+      "bytes": 55358,
+      "sha256": "05a80af1577aab7811a7dabf8a1c9e30bebeaaca5972ea7c7d596d520cb91796"
+    },
+    {
+      "path": "runtime/en__blog__build-audience-loyalty-on-social-media-desktop.json",
+      "bytes": 45155,
+      "sha256": "e77df29a181d471499881b6b59a529d69df97bf2f24c6f45dff7ac5053f6d541"
+    },
+    {
+      "path": "runtime/en__blog__how-to-choose-a-geo-provider-desktop.json",
+      "bytes": 44844,
+      "sha256": "56c7e4da4f8037be33408d7fefa8ce2757ce167d0442a8cd3f99ec41ab20e05e"
+    },
+    {
+      "path": "runtime/en__blog__how-to-choose-a-social-media-agency-desktop.json",
+      "bytes": 45074,
+      "sha256": "aea63e7d101b939b7ad346fbbbce8d59e9a4c8ad6c3133dde929b1f5418a9dd0"
+    },
+    {
+      "path": "runtime/en__blog__in-house-vs-social-media-agency-desktop.json",
+      "bytes": 44331,
+      "sha256": "647c1cd15105a2770ed433e5857a501fb2d514f08d43e23faa24e8e0b25de7ae"
+    },
+    {
+      "path": "runtime/en__blog__influencer-marketing-for-small-businesses-desktop.json",
+      "bytes": 45272,
+      "sha256": "471ed870abf1f033912b575f4dec7ce3a989d8a450cd70c2957dfa5cb534f0cc"
+    },
+    {
+      "path": "runtime/en__blog__seo-vs-geo-get-your-brand-cited-by-ai-desktop.json",
+      "bytes": 45118,
+      "sha256": "eab9ff922349c35ffaa8ed81347a4abc6f8d5566e432d983714db5f3cfcc4214"
+    },
+    {
+      "path": "runtime/en__blog__social-media-content-calendar-for-business-desktop.json",
+      "bytes": 44695,
+      "sha256": "af6d0a955c6065aa6849643d729b7ad1bda4e7476334b328357e560639db8326"
+    },
+    {
+      "path": "runtime/en__blog__social-media-management-cost-indonesia-desktop.json",
+      "bytes": 45516,
+      "sha256": "063a83957ca379238fd5d3b20a7ac0a6096b1c95d145f740c3285dca5984fefc"
+    },
+    {
+      "path": "runtime/en__blog__social-media-strategist-vs-specialist-vs-marketing-desktop.json",
+      "bytes": 44599,
+      "sha256": "f2a78a1d80757987197ed623945c517e058f5b16048ccd2f6f793d62323e9990"
+    },
+    {
+      "path": "runtime/en__blog__tiktok-live-shopping-session-structure-desktop.json",
+      "bytes": 44425,
+      "sha256": "db1a4be84b58a81ceeaa2e613b7859c644ef0ccad63df254740558ddfd575d69"
+    },
+    {
+      "path": "runtime/en__blog__what-is-a-creative-agency-desktop.json",
+      "bytes": 44006,
+      "sha256": "87789430a12462782aeca15080c8b8f113c5c4b6e54a2c569b9fe9c006c34530"
+    },
+    {
+      "path": "runtime/en__blog__what-is-a-social-media-agency-desktop.json",
+      "bytes": 44054,
+      "sha256": "f978bbfc05a683ca90e8b76e78f201262961099dfea896e4e09bf4a0ff3c7404"
+    },
+    {
+      "path": "runtime/en__contact-desktop.json",
+      "bytes": 43235,
+      "sha256": "81f54eddb13d0ceaafa686cd929ebaab347315a5991b830210ebd9c38cc08e21"
+    },
+    {
+      "path": "runtime/en__content-creator-agency-desktop.json",
+      "bytes": 132005,
+      "sha256": "42b5d99b92753394071c18b9c96934efbc78b817cdb33d167ecf8fdfa1191a32"
+    },
+    {
+      "path": "runtime/en__corporate-digital-marketing-training-desktop.json",
+      "bytes": 45576,
+      "sha256": "70d5176386e29debaaa4aab1dc09a8cc45a80d71e491bb3702c4ea88ffc1d9b0"
+    },
+    {
+      "path": "runtime/en__creative-agency-jakarta-desktop.json",
+      "bytes": 133104,
+      "sha256": "7c6c87c2763231a490f4756cad877741f25b91c6d25d421415bc622a937fa5cb"
+    },
+    {
+      "path": "runtime/en__digital-campaign-agency-desktop.json",
+      "bytes": 51592,
+      "sha256": "88acb88030caffd568ef4bb8bec2a3a0ad6f16bf27df229d4214e612793b0596"
+    },
+    {
+      "path": "runtime/en__instagram-management-desktop.json",
+      "bytes": 128159,
+      "sha256": "88ff3d264e0d58e5ccb3326441871ddff9a17fa8e57f82d13d0f6c98e7d65108"
+    },
+    {
+      "path": "runtime/en__kol-join-desktop.json",
+      "bytes": 38972,
+      "sha256": "d96d261783615ec836f28346c8ee107189690386375e20d78c89b68a3cc9f65f"
+    },
+    {
+      "path": "runtime/en__portfolio-desktop.json",
+      "bytes": 140942,
+      "sha256": "36c7c0b6fd0bab01b58ecb5e845e27c62e25161b38d394404362073011638491"
+    },
+    {
+      "path": "runtime/en__social-media-management-desktop.json",
+      "bytes": 139107,
+      "sha256": "e4ba2c9a25c80ba9d47b5d87ac2363c1ca25b1d66317fda58a1864c3a806af29"
+    },
+    {
+      "path": "runtime/en__tiktok-shop-agency-desktop.json",
+      "bytes": 53113,
+      "sha256": "d912a59a38c61308b682139029312c5e2dd2b84654de09f2f26345ac399d77ce"
+    },
+    {
+      "path": "runtime/home-desktop.json",
+      "bytes": 199067,
+      "sha256": "d2a27a14c40a736eb5e7c99eac16a006041946eab67473265de7ea2fd0bb8bfc"
+    },
+    {
+      "path": "runtime/home-mobile.json",
+      "bytes": 190954,
+      "sha256": "44ea36a6c1994a4d0853370faffc0606853d462af434aad03039574395cd24cc"
+    },
+    {
+      "path": "runtime/jasa-kelola-instagram-desktop.json",
+      "bytes": 134887,
+      "sha256": "7947c39347bb0e0146912748b49b35d89c5323572c2ef3eb792488be9ffc7fab"
+    },
+    {
+      "path": "runtime/jasa-kelola-instagram-mobile.json",
+      "bytes": 134877,
+      "sha256": "4e06e8d73d16a980d4caa46ff7e7b44bfdfb3e5f4ef1b0741cf1d5b7e1f10893"
+    },
+    {
+      "path": "runtime/jasa-kelola-sosial-media-desktop.json",
+      "bytes": 150923,
+      "sha256": "4df4f75e3a2f3cff36af2822526c988dcd96361b0ac5b523ad877c2309d276ca"
+    },
+    {
+      "path": "runtime/jasa-kelola-sosial-media-mobile.json",
+      "bytes": 150922,
+      "sha256": "d6fbd030d2b018a9a3e4598c44d199b449c7520e149df03f578fb6514c2d21fe"
+    },
+    {
+      "path": "runtime/jasa-tiktok-shop-desktop.json",
+      "bytes": 59276,
+      "sha256": "43dfff50afd08d31d3d362be244b2d3a851833af76eb078ed2300c79db355ab3"
+    },
+    {
+      "path": "runtime/jasa-tiktok-shop-mobile.json",
+      "bytes": 59252,
+      "sha256": "8b4154b1fe494b8f7efd5bfb5341555de284cf8319b98f55e0c7670b952d4dce"
+    },
+    {
+      "path": "runtime/kol-join-desktop.json",
+      "bytes": 40514,
+      "sha256": "7442dade3cfd8c2cc138a5e3ba08fb4ad6d8b63c3ceefed6ebce36463ccde123"
+    },
+    {
+      "path": "runtime/kol-join-mobile.json",
+      "bytes": 40493,
+      "sha256": "54fe523641e81e8cb42763ca0c1bb7b9933c1378e8074684eeb733fb6e3fb63b"
+    },
+    {
+      "path": "runtime/kontak-desktop.json",
+      "bytes": 47255,
+      "sha256": "b22bc7e9a5da5e573091f4766af5432de68fd73e54f8c9b8b01a8e3deb26f399"
+    },
+    {
+      "path": "runtime/kontak-mobile.json",
+      "bytes": 47230,
+      "sha256": "6d199f0e9f5f31b15ca5cac0c580dbd4c0ac6e5c743d12c825ce30f5ebfadee9"
+    },
+    {
+      "path": "runtime/portfolio-desktop.json",
+      "bytes": 147576,
+      "sha256": "ac4c76f1eb6a0557132c6ba3725edf79a4fc80efea6215805b39ff2f232558f9"
+    },
+    {
+      "path": "runtime/portfolio-mobile.json",
+      "bytes": 147312,
+      "sha256": "3db25d14d84dec17ef613e30a999369db7af841a2f27eabd6eab367b9d6f2466"
+    },
+    {
+      "path": "runtime/tentang-kami-desktop.json",
+      "bytes": 132875,
+      "sha256": "c6dc8dec673809361f8fbaaf763b82a239a15fcccb050b5039236585eb5ed88a"
+    },
+    {
+      "path": "runtime/tentang-kami-mobile.json",
+      "bytes": 132853,
+      "sha256": "7ce49837e56874df57c8d601699156f3db85c8fcb41883170d58825ee9f620c8"
+    },
+    {
+      "path": "runtime-audit.cjs",
+      "bytes": 6534,
+      "sha256": "674a7614512a34cdf830b420007fe8d96975ef1cb647386f46b27790d73891ea"
+    },
+    {
+      "path": "runtime-summary.json",
+      "bytes": 13430,
+      "sha256": "8207d6a92625591e61b0328e4444da9b631fab2139aab5d46bf36b62218485e9"
+    },
+    {
+      "path": "screenshots/agency-konten-kreator-desktop-top.png",
+      "bytes": 617983,
+      "sha256": "d62b6a14c5c342af4c50a5b119f30be46ae4108f3e04e4571fda6b0907dfc88f"
+    },
+    {
+      "path": "screenshots/agency-konten-kreator-desktop.png",
+      "bytes": 2811518,
+      "sha256": "ab10eec7b290de5620b8e1ed8915e360c9e688b4eb66c98b5610c47f48a75597"
+    },
+    {
+      "path": "screenshots/agency-konten-kreator-mobile-top.png",
+      "bytes": 250287,
+      "sha256": "3ca75baf7ca1a7d3cb449cd5fd4263304a36f0eb7fb2c2aec42bdbeb8dd7bee3"
+    },
+    {
+      "path": "screenshots/agency-konten-kreator-mobile.png",
+      "bytes": 1755361,
+      "sha256": "f34b37aaec5f765605e7b3ea58558c4331e569bcd8ae5d01e7d2f6c076a592b0"
+    },
+    {
+      "path": "screenshots/ai-campaign-builder-desktop-top.png",
+      "bytes": 392075,
+      "sha256": "d30f96aae83bcb8efdb8b08d34b54d8c1a7bc235ba865a9d97a953698d9be5ab"
+    },
+    {
+      "path": "screenshots/ai-campaign-builder-desktop.png",
+      "bytes": 783956,
+      "sha256": "23425d864e7c391c071046559e8ebaa311154e91afe61a3414b291e3938b5127"
+    },
+    {
+      "path": "screenshots/ai-campaign-builder-mobile-top.png",
+      "bytes": 141154,
+      "sha256": "4376ae1a10c11abefbe0e1b675266ce28d93ad3c4916e9497d77de90b89c061e"
+    },
+    {
+      "path": "screenshots/ai-campaign-builder-mobile.png",
+      "bytes": 475021,
+      "sha256": "4cb451645054876172243beac6a7fab571375f5dc47e9eccaf172ec74a973da4"
+    },
+    {
+      "path": "screenshots/blog-desktop-top.png",
+      "bytes": 769432,
+      "sha256": "e777de778b3e69d300b967870223ef8e0adcf520da4be5daf50ba80d967341b1"
+    },
+    {
+      "path": "screenshots/blog-desktop.png",
+      "bytes": 1946255,
+      "sha256": "0b68dbd6713c15b71a296f4fb010d455fcfad3c5639cfcfdba7a4148415a3189"
+    },
+    {
+      "path": "screenshots/blog-mobile-top.png",
+      "bytes": 246000,
+      "sha256": "50ee613a343354ddd490511fa31a8121dc3bdc55e5c1f13850a2994bcf90dba7"
+    },
+    {
+      "path": "screenshots/blog-mobile.png",
+      "bytes": 1633030,
+      "sha256": "9710b9a68a2f5adf4890018b38c31a3f40fd19661fc830e8f3ea32cbbdc499a4"
+    },
+    {
+      "path": "screenshots/blog__struktur-live-shopping-tiktok-desktop-top.png",
+      "bytes": 652529,
+      "sha256": "0793ae3fe00b96405e230b43bd361102698574470e6df22dda13266a306f8cd6"
+    },
+    {
+      "path": "screenshots/blog__struktur-live-shopping-tiktok-desktop.png",
+      "bytes": 2754656,
+      "sha256": "a454102f5a50f2e5d4170e725143cf6a7830f9e8f62fd61e41e50c092f1824c5"
+    },
+    {
+      "path": "screenshots/blog__struktur-live-shopping-tiktok-mobile-top.png",
+      "bytes": 268690,
+      "sha256": "1aeec4ef567e6b31f25c200724a43ef225d3d0613d79ecdc68bae5da701a7c6b"
+    },
+    {
+      "path": "screenshots/blog__struktur-live-shopping-tiktok-mobile.png",
+      "bytes": 1838778,
+      "sha256": "87fd9cd5fbebf48f0a7ea2cb5db6d68b1bee916fb7f4da73256a2192d476ac89"
+    },
+    {
+      "path": "screenshots/corporate-training-digital-marketing-desktop-top.png",
+      "bytes": 603198,
+      "sha256": "4eb6659caf2a8afed2654c41d885a63eef466bdae85ee929d07e2fc9d0d15820"
+    },
+    {
+      "path": "screenshots/corporate-training-digital-marketing-desktop.png",
+      "bytes": 2688169,
+      "sha256": "314448497f380236d62c2575a033934fe56631a6f357774ecba30f77c40936f2"
+    },
+    {
+      "path": "screenshots/corporate-training-digital-marketing-mobile-top.png",
+      "bytes": 232175,
+      "sha256": "f06808069b68bf1d8d0c4779acb65b227e1978c040f99fbbb19487a0686b82b1"
+    },
+    {
+      "path": "screenshots/corporate-training-digital-marketing-mobile.png",
+      "bytes": 1838719,
+      "sha256": "e439f0555834d7ad4595956e1a9906bdd076b3509223a2ac7083d4f5823e6680"
+    },
+    {
+      "path": "screenshots/creative-agency-jakarta-desktop-top.png",
+      "bytes": 594688,
+      "sha256": "82f3015a6b4cec1e2eab9418b6e16fe5df4abe369d881ef7bd953782bc8e343d"
+    },
+    {
+      "path": "screenshots/creative-agency-jakarta-desktop.png",
+      "bytes": 2935557,
+      "sha256": "db639d15245d28660f346fc6f65a2d4e0b2be52e35da18372174bedd70e2b42b"
+    },
+    {
+      "path": "screenshots/creative-agency-jakarta-mobile-top.png",
+      "bytes": 250081,
+      "sha256": "d71664f14f8e680ac3f172150ef89ca78ecb3ca2990f24aa65b6f1286bfca35a"
+    },
+    {
+      "path": "screenshots/creative-agency-jakarta-mobile.png",
+      "bytes": 1948749,
+      "sha256": "c68368449bbccca2be634f31f64a13748ff1eea1afc9edd830b7796d5c23c0a4"
+    },
+    {
+      "path": "screenshots/digital-campaign-agency-desktop-top.png",
+      "bytes": 619389,
+      "sha256": "539d1ef3dd94902e662304b8ffa3ae5843890a160f648d415546065f8582e743"
+    },
+    {
+      "path": "screenshots/digital-campaign-agency-desktop.png",
+      "bytes": 2063410,
+      "sha256": "fe67c9f2a4b484fe7beaf892d5061370d14abb5ccb75b6bc170036ab58605412"
+    },
+    {
+      "path": "screenshots/digital-campaign-agency-mobile-top.png",
+      "bytes": 232551,
+      "sha256": "f3e9e9a9a414aac01395dcde09dc7aa257b5797ea1a1824ef5c7c3cd32a150c9"
+    },
+    {
+      "path": "screenshots/digital-campaign-agency-mobile.png",
+      "bytes": 1385745,
+      "sha256": "aaad53c6894fc1f512b4c86bc397a33a823fcc339533efba7d22d0837d61b820"
+    },
+    {
+      "path": "screenshots/hero-frame-0.png",
+      "bytes": 317838,
+      "sha256": "306e2f254dd27789c17a0bb22d3bfd0ae4a5120626fe24dfd718c8f529064586"
+    },
+    {
+      "path": "screenshots/hero-frame-100.png",
+      "bytes": 181765,
+      "sha256": "9d4acb2f5afd78b0fffa26a1edee4cd6d87993c5563db351cef2ac72cf1de0e3"
+    },
+    {
+      "path": "screenshots/hero-frame-180.png",
+      "bytes": 947387,
+      "sha256": "c021193528da27fa2df3f4f76de43c274bde9d33cf755744d8fac53651a46cde"
+    },
+    {
+      "path": "screenshots/hero-frame-270.png",
+      "bytes": 307003,
+      "sha256": "adbbbaacf32e9f8864e2b9b16ff49e4e7611fc32412ad0cfa5ec6751564275b7"
+    },
+    {
+      "path": "screenshots/hero-frame-350.png",
+      "bytes": 270845,
+      "sha256": "4b252017e7a779a4b9a770496f5acae885eb305b1ed880fd58cdeca06a10b1bf"
+    },
+    {
+      "path": "screenshots/hero-frame-430.png",
+      "bytes": 242910,
+      "sha256": "34516e18e31e63c3b612d341672e39820bc8ea7ee6230a0dceea05da6e2f4477"
+    },
+    {
+      "path": "screenshots/hero-frame-449.png",
+      "bytes": 251205,
+      "sha256": "2349ef34e8803186387f470e7be3e39e65c5a14f95012eb092e56fb4ab2dcf32"
+    },
+    {
+      "path": "screenshots/home-desktop-top.png",
+      "bytes": 268643,
+      "sha256": "ff4fd5b06b20d29cf43b9d24535b96f43338974c899b52ad766d62c5424d1476"
+    },
+    {
+      "path": "screenshots/home-desktop.png",
+      "bytes": 5759306,
+      "sha256": "fbe880ab835b7b8fbf83516574c39e6f925d921177cd5a5c2923e102c3aaeafa"
+    },
+    {
+      "path": "screenshots/home-mobile-top.png",
+      "bytes": 101192,
+      "sha256": "3995d849020d3c91e24f00bda42ce596695bb75821ea4bac4e7dcff4db2dec51"
+    },
+    {
+      "path": "screenshots/home-mobile.png",
+      "bytes": 3410256,
+      "sha256": "a64cff7d135dfc69d56cbac4aff7c879149a0ac967ce8d3320bd8d570fe9aa1d"
+    },
+    {
+      "path": "screenshots/home-reduced-motion.png",
+      "bytes": 88210,
+      "sha256": "2a8f5571419b439c8b0897a449bcab6012a8ece95f39ef425e64f7dff629de70"
+    },
+    {
+      "path": "screenshots/jasa-kelola-instagram-desktop-top.png",
+      "bytes": 604075,
+      "sha256": "16e6387356c8fa96f37067e6785d486459e960de4d74d1d137566320716a2a12"
+    },
+    {
+      "path": "screenshots/jasa-kelola-instagram-desktop.png",
+      "bytes": 2302315,
+      "sha256": "8459a93c85b0360bc1d9a716ddb1622a3b8188d5712dcc6d23a78f733ab60a74"
+    },
+    {
+      "path": "screenshots/jasa-kelola-instagram-mobile-top.png",
+      "bytes": 252678,
+      "sha256": "2f92bc3700ed9bc8f4b7df4292322820ff44baa82c9a305503147b931ed0fc83"
+    },
+    {
+      "path": "screenshots/jasa-kelola-instagram-mobile.png",
+      "bytes": 1375935,
+      "sha256": "17906c63cb1887d8fd910c9aca104a0664c54de58722065effb2552436ec7b6f"
+    },
+    {
+      "path": "screenshots/jasa-kelola-sosial-media-desktop-top.png",
+      "bytes": 626800,
+      "sha256": "6a4ec15ba99a91014a24a35bbc805ba167954eef0217f205f2b7f308f0797e92"
+    },
+    {
+      "path": "screenshots/jasa-kelola-sosial-media-desktop.png",
+      "bytes": 3108000,
+      "sha256": "63f71bf42b905cb42c86a558f5ccf136d8f0dd59272dfed797eb9e203beb6c1d"
+    },
+    {
+      "path": "screenshots/jasa-kelola-sosial-media-mobile-top.png",
+      "bytes": 238157,
+      "sha256": "aea831135911cdf426eb6700ac1e4640958785ccff76acc1c38388adbb5f88a3"
+    },
+    {
+      "path": "screenshots/jasa-kelola-sosial-media-mobile.png",
+      "bytes": 2001970,
+      "sha256": "91618ce2ded4854ee40a7204ecd50ae51e863f95c5033d9b4f89141e617abaab"
+    },
+    {
+      "path": "screenshots/jasa-tiktok-shop-desktop-top.png",
+      "bytes": 619109,
+      "sha256": "d5040ac9e202331905800897b9154b927de575f923ef77b882626b28af1d2b10"
+    },
+    {
+      "path": "screenshots/jasa-tiktok-shop-desktop.png",
+      "bytes": 2426780,
+      "sha256": "7645b065ab109700dccc99fba5c58094368fde642b9195715b8cc2f657f94338"
+    },
+    {
+      "path": "screenshots/jasa-tiktok-shop-mobile-top.png",
+      "bytes": 227922,
+      "sha256": "852ccc13b832639a842a2f3cb1ea4ef898a39c11c695fe4985a278fff86f41d3"
+    },
+    {
+      "path": "screenshots/jasa-tiktok-shop-mobile.png",
+      "bytes": 1694767,
+      "sha256": "e40d86150400b38d004931920f0e9edf92def089dc7d94b7f1acf8c8805777ee"
+    },
+    {
+      "path": "screenshots/kol-join-desktop-top.png",
+      "bytes": 386951,
+      "sha256": "bc90b53cd56d8d267b6ed1f608138a51e144e8688ac8b79c7858125d1f64ad28"
+    },
+    {
+      "path": "screenshots/kol-join-desktop.png",
+      "bytes": 727650,
+      "sha256": "edba5ad91cd6dc2b2483f8a46b96ed0bb2f48b930c364dc1d9143c1e583fa9b2"
+    },
+    {
+      "path": "screenshots/kol-join-mobile-top.png",
+      "bytes": 128642,
+      "sha256": "40ef83ef55d1dd26fff33b9b5bc6bd499a7fff051767e1b2a3b5f4854c354a67"
+    },
+    {
+      "path": "screenshots/kol-join-mobile.png",
+      "bytes": 394806,
+      "sha256": "df8d0b1615aa6f275a7834a93149856e1abdac11abf00548a505f4a0b7bf9c7d"
+    },
+    {
+      "path": "screenshots/kontak-desktop-top.png",
+      "bytes": 640903,
+      "sha256": "92c3a206639cac7dd468cc7bcf5a172b840717d0088ece01ea938aad81ff9b65"
+    },
+    {
+      "path": "screenshots/kontak-desktop.png",
+      "bytes": 1608358,
+      "sha256": "635778524c23caf154c6d6bababdeec6c18b9e6489bb744e30ab4b4287de2d14"
+    },
+    {
+      "path": "screenshots/kontak-mobile-top.png",
+      "bytes": 239749,
+      "sha256": "da88db9865906cfe08759fd2077f10cf3db3dc655769c7b71ffc1db6b76fc9b7"
+    },
+    {
+      "path": "screenshots/kontak-mobile.png",
+      "bytes": 600695,
+      "sha256": "1ac5c282aba8fbca45f4861d0dd30b087d2a46adc409c9ef9c9ecd7cdc720a08"
+    },
+    {
+      "path": "screenshots/nav-desktop-open.png",
+      "bytes": 390794,
+      "sha256": "c6c6b88905faa9b7313eaa21c04e08b68faa1906d55664b6f49a8f7efb555c3c"
+    },
+    {
+      "path": "screenshots/nav-mobile-open.png",
+      "bytes": 127893,
+      "sha256": "5a333c9f56eb9d88325ca306b9996fcb52f8a671c2c92237a95067ad19798fe5"
+    },
+    {
+      "path": "screenshots/portfolio-desktop-top.png",
+      "bytes": 844410,
+      "sha256": "6092b3292d82c349430bbb1635f9e0370bafc2c6ac2cfc35c3c5d7ccf6ff8420"
+    },
+    {
+      "path": "screenshots/portfolio-desktop.png",
+      "bytes": 2245190,
+      "sha256": "fd7296243b2d06932627dffdbfabe4eaf093f24971770b1feb777e58cc98a4b8"
+    },
+    {
+      "path": "screenshots/portfolio-lightbox.png",
+      "bytes": 427666,
+      "sha256": "bc6b3d790b79e2da793c45fad2892915251084cbcc3c2267c248813326550dd6"
+    },
+    {
+      "path": "screenshots/portfolio-mobile-top.png",
+      "bytes": 255051,
+      "sha256": "f70542969897dceccf2395c1dc216dad8f788516738b6fe3fba451af754f7e26"
+    },
+    {
+      "path": "screenshots/portfolio-mobile.png",
+      "bytes": 1084866,
+      "sha256": "33b4fdb3ee1085b8d6191702447a77030d3a5112bc4b24e0885ccde725675b5f"
+    },
+    {
+      "path": "screenshots/tentang-kami-desktop-top.png",
+      "bytes": 579429,
+      "sha256": "34f6b6ebb7db13e8a4705d69f3a4c626d8e8784bfa6496c3e78b37f11f5c97c7"
+    },
+    {
+      "path": "screenshots/tentang-kami-desktop.png",
+      "bytes": 1820516,
+      "sha256": "2f14abd5d9a9c3b381cc0f16f734d1872e69bef52a4201657939796df74d272f"
+    },
+    {
+      "path": "screenshots/tentang-kami-mobile-top.png",
+      "bytes": 246218,
+      "sha256": "d9c25f821d13c1fd2c9a3ed35758d0cd549b0ae3c33b9284aaca4f7233682564"
+    },
+    {
+      "path": "screenshots/tentang-kami-mobile.png",
+      "bytes": 1110246,
+      "sha256": "d68a83e3490431c7c1a25fb0fe931012d4f855c460846838f7783014762bcbe7"
+    },
+    {
+      "path": "sitemap-urls.json",
+      "bytes": 2975,
+      "sha256": "de0e92036ec6098edb1abb3ea59e22f736c9c79cb03c28f8dfb46861ea5e9072"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 22092,
+      "sha256": "b3d3f1b950408863d3e46a85c1e44d2c2610c9e77f88683cf31c6832f2b12e53"
+    },
+    {
+      "path": "static/agency-konten-kreator.html",
+      "bytes": 94709,
+      "sha256": "e6c1a402b0b6b8b0eb7dafbea56bc5103bf90c1dee35900b0d886e392473fb19"
+    },
+    {
+      "path": "static/agency-konten-kreator.json",
+      "bytes": 41644,
+      "sha256": "54b4d1f12596a8dffb4032097cc7b42c907742cb3d9f647322126bc6ca826623"
+    },
+    {
+      "path": "static/ai-campaign-builder.html",
+      "bytes": 44090,
+      "sha256": "c50928657707e94fe9b6067973c38622ba2e9beb0d360cc79042664297ce9192"
+    },
+    {
+      "path": "static/ai-campaign-builder.json",
+      "bytes": 28692,
+      "sha256": "6cd36204fe9221a32a8a571a681a9e3010e9b6d4f7664dbf89d0de058e4eaac3"
+    },
+    {
+      "path": "static/analytics.js",
+      "bytes": 1793,
+      "sha256": "3c3edd4e598ea6c76d7ee67ec1f1e57e35b4dc8d769d79549da3dcd7ac11fa37"
+    },
+    {
+      "path": "static/assets.json",
+      "bytes": 1309,
+      "sha256": "56be992f28c79440c4e7808b76a8eeea90dde04fd65bf8f604355a9501b41e39"
+    },
+    {
+      "path": "static/assets__index-CBvniE1N.js",
+      "bytes": 652933,
+      "sha256": "7c38be6514779fc359bcef2d1027607631fd0e2920b44e6590669fadb71908ea"
+    },
+    {
+      "path": "static/assets__index-CFRNkJFD.css",
+      "bytes": 84950,
+      "sha256": "043fc855b51a87366a42a2ebf9a90a44767745d24de1249416b2b6b44c33bd6b"
+    },
+    {
+      "path": "static/blog.html",
+      "bytes": 61287,
+      "sha256": "5eac1bac81ae834eb4eaeb4db52a8eea9e4c3d71d6181085331ce172e7400c9a"
+    },
+    {
+      "path": "static/blog.json",
+      "bytes": 35039,
+      "sha256": "8aa1ea68bfcdca72f0d8bb95c1235ec69963d2c9a480ee528e9d20d9fd66aae7"
+    },
+    {
+      "path": "static/blog__apa-itu-creative-agency.html",
+      "bytes": 63281,
+      "sha256": "81415f023722039d7399e216307a271b16d8cc8ecf9f2f940ef24d584ac06526"
+    },
+    {
+      "path": "static/blog__apa-itu-creative-agency.json",
+      "bytes": 33294,
+      "sha256": "35a48db6b9bb68c510103796952f085fcc724d1b211f6ac2834f9b09ee75bf69"
+    },
+    {
+      "path": "static/blog__apa-itu-social-media-agency.html",
+      "bytes": 61929,
+      "sha256": "8a66d9d595e2ada2d59431fe251fba2c529f4065b6fed4e92bbd9860d25b48f2"
+    },
+    {
+      "path": "static/blog__apa-itu-social-media-agency.json",
+      "bytes": 34007,
+      "sha256": "981bda48f2ac60a2e73ba0bf835bb1c240e281f2c6dd3851aaf112bf8061595a"
+    },
+    {
+      "path": "static/blog__biaya-jasa-kelola-sosial-media.html",
+      "bytes": 60688,
+      "sha256": "8322b36b80c474948feca50c78be64cb4bee6a6ebab476082822c958bc195d59"
+    },
+    {
+      "path": "static/blog__biaya-jasa-kelola-sosial-media.json",
+      "bytes": 34851,
+      "sha256": "a03272de2f4984142012209623e787a531dd23e63b38ca1e2a3fa55aeb589e0d"
+    },
+    {
+      "path": "static/blog__cara-membuat-kalender-konten-media-sosial.html",
+      "bytes": 61707,
+      "sha256": "ca1bde53b57b2279c14df05dbb748aa010cdd070c0f4bb4f754a78ddc6107999"
+    },
+    {
+      "path": "static/blog__cara-membuat-kalender-konten-media-sosial.json",
+      "bytes": 34262,
+      "sha256": "3c33d1836c8ad064879ce712873e72f6102941f8d699de9335073f3aae777495"
+    },
+    {
+      "path": "static/blog__cara-memilih-penyedia-geo.html",
+      "bytes": 62435,
+      "sha256": "e24853053cf5e26d1ca6b7c8249f4d762d0f90ac60bf193386ffbca9e2615905"
+    },
+    {
+      "path": "static/blog__cara-memilih-penyedia-geo.json",
+      "bytes": 34243,
+      "sha256": "7e96d28e7f93207ef07829ba7f871e7828a27d78a567181a91c7475ac8517c72"
+    },
+    {
+      "path": "static/blog__cara-memilih-social-media-agency.html",
+      "bytes": 61689,
+      "sha256": "885f1c04875c0e7931de0cf56dfa56d8f6fee993665b679a69a3872805c5dac7"
+    },
+    {
+      "path": "static/blog__cara-memilih-social-media-agency.json",
+      "bytes": 35155,
+      "sha256": "45d388efc8e87242c5cbaa3f765b8439f74e710ad66a3b1dd9297f8568efc190"
+    },
+    {
+      "path": "static/blog__in-house-vs-agency-sosial-media.html",
+      "bytes": 60313,
+      "sha256": "25870b6a025d0a264d691f0ba32a06f3e244a0df124ebafd8117b1e724881453"
+    },
+    {
+      "path": "static/blog__in-house-vs-agency-sosial-media.json",
+      "bytes": 33549,
+      "sha256": "c9c0fe11376d60441caab596fc75ec7bded0e631dbcd8592dee0f3c411b2df09"
+    },
+    {
+      "path": "static/blog__influencer-marketing-untuk-ukm.html",
+      "bytes": 63725,
+      "sha256": "fa6a020efabca3ee08b43a4356b29672db18c3457fc335af15caf00de003080e"
+    },
+    {
+      "path": "static/blog__influencer-marketing-untuk-ukm.json",
+      "bytes": 34968,
+      "sha256": "c85c7ed3da7d5c57e201db666f6d43c79e1e04ea1cc36f7809f30972f9765ca1"
+    },
+    {
+      "path": "static/blog__membangun-loyalitas-audiens-media-sosial.html",
+      "bytes": 62349,
+      "sha256": "906b189a3ab0666247ea61ac3350e3fab0fd94bb914a8b2f9139184268cecce8"
+    },
+    {
+      "path": "static/blog__membangun-loyalitas-audiens-media-sosial.json",
+      "bytes": 35114,
+      "sha256": "89ced8f52938016108e3ff4fe4e8f457ac4b78296ab972e9ae903addd2bf3208"
+    },
+    {
+      "path": "static/blog__perbedaan-social-media-strategist-specialist-marketing.html",
+      "bytes": 62345,
+      "sha256": "f554a59f00523eb68f68b36279062f008011a227f25847e3d40da644175f23a3"
+    },
+    {
+      "path": "static/blog__perbedaan-social-media-strategist-specialist-marketing.json",
+      "bytes": 35398,
+      "sha256": "e12c448dee54ec8c12aa0444734a59631ea67872a4f186bc5c7bb9d91a9fb377"
+    },
+    {
+      "path": "static/blog__seo-vs-geo-agar-brand-dikutip-ai.html",
+      "bytes": 64078,
+      "sha256": "31524af54d7232f3571de1d74bd29a6382935d429b9a13d016053dc064b809f1"
+    },
+    {
+      "path": "static/blog__seo-vs-geo-agar-brand-dikutip-ai.json",
+      "bytes": 35184,
+      "sha256": "f6edda9173fe199cbee38d03868bae973c3ca56b9b676556703ade45881a6a31"
+    },
+    {
+      "path": "static/blog__struktur-live-shopping-tiktok.html",
+      "bytes": 64278,
+      "sha256": "b20263ec89e94c3efb5dae0fc70a4830d26327f74c3567ec069b662b126260bf"
+    },
+    {
+      "path": "static/blog__struktur-live-shopping-tiktok.json",
+      "bytes": 33333,
+      "sha256": "2aa95a54d6714babfe83b11e1da51e9ea607fc7c6a028bb08c8ee3a848abd35a"
+    },
+    {
+      "path": "static/build_report.py",
+      "bytes": 20668,
+      "sha256": "50cf7a441482fa3043300065d6739d4419df1bf8e0e765b9740a007c02bd9286"
+    },
+    {
+      "path": "static/cdn-cgi__scripts__5c5dd728__cloudflare-static__email-decode.min.js",
+      "bytes": 1239,
+      "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8"
+    },
+    {
+      "path": "static/corporate-training-digital-marketing.html",
+      "bytes": 88920,
+      "sha256": "84b9d2a72dc77a04ab560045514afbc3c934dc5dc35362476a15d5a39fbf113c"
+    },
+    {
+      "path": "static/corporate-training-digital-marketing.json",
+      "bytes": 36759,
+      "sha256": "0a146d6654a0f9c72c2e926adc5c99b39266eba98414ba95d9a073c43f4f094e"
+    },
+    {
+      "path": "static/crawl.py",
+      "bytes": 4428,
+      "sha256": "6522d2a538f224d4864505687b2178ec8db93927b509653fc83979ea00bf5048"
+    },
+    {
+      "path": "static/creative-agency-jakarta.html",
+      "bytes": 112090,
+      "sha256": "b909a1decf2681cd090de5d9e39090f35d3e18a765eca0d1c30441302cd993d8"
+    },
+    {
+      "path": "static/creative-agency-jakarta.json",
+      "bytes": 44557,
+      "sha256": "7cedff5044812bbb131b0aac2a511a602f2efbf23567db73a3b23c3ed54fca36"
+    },
+    {
+      "path": "static/css-motion.json",
+      "bytes": 7483,
+      "sha256": "702e518bca80b4624ab3248369068796f81b67d88877530d52942a72ea484111"
+    },
+    {
+      "path": "static/digital-campaign-agency.html",
+      "bytes": 95246,
+      "sha256": "bc1bfa5de604a8b8d9012a9f1e85141b366ff82e280f5e7ff418efae9d846968"
+    },
+    {
+      "path": "static/digital-campaign-agency.json",
+      "bytes": 40527,
+      "sha256": "a1f8a56d8045237541b49c6653d160d50da923d792d5eed263e91018d9725c26"
+    },
+    {
+      "path": "static/en.html",
+      "bytes": 163686,
+      "sha256": "d72f362a1d75eb3e51de1b142f29c58e23cd6aea85701bafb61b8b7e78c715df"
+    },
+    {
+      "path": "static/en.json",
+      "bytes": 67483,
+      "sha256": "289ab1b697038d1f14a0ec8b409dde8dd1bc5f76a87888fbe2dd309beeb92c68"
+    },
+    {
+      "path": "static/en__about-us.html",
+      "bytes": 66481,
+      "sha256": "8ab0889fce032626efa84068121a4b6b345292867085b78961ff9d09826ab1aa"
+    },
+    {
+      "path": "static/en__about-us.json",
+      "bytes": 36846,
+      "sha256": "ca982b49f37cc7f88e3a8494ea4a85a4cec059b67d013010469af380819b435c"
+    },
+    {
+      "path": "static/en__ai-campaign-builder.html",
+      "bytes": 44164,
+      "sha256": "af176554a5ca25396d5b0470b88eef0d7bdcfcf76c1a22ee6ac57caa680144d7"
+    },
+    {
+      "path": "static/en__ai-campaign-builder.json",
+      "bytes": 28920,
+      "sha256": "2177f24787fe2243d9b215bf19d1677fc5a278e40cdb40261352f0683a9dfaf5"
+    },
+    {
+      "path": "static/en__blog.html",
+      "bytes": 61340,
+      "sha256": "0a23126cbb33b3a76cd72689d4c50a5b72d4e62864026c37c080855627461e1d"
+    },
+    {
+      "path": "static/en__blog.json",
+      "bytes": 35477,
+      "sha256": "012bc30191af393d44911f6393f2b4e85b5491060980a183eb2c829f7dbcf11a"
+    },
+    {
+      "path": "static/en__blog__build-audience-loyalty-on-social-media.html",
+      "bytes": 62340,
+      "sha256": "e984b699b56f1588e5f82dd0f7de9f3a2ec8816e1feb70f83931d514b38c160a"
+    },
+    {
+      "path": "static/en__blog__build-audience-loyalty-on-social-media.json",
+      "bytes": 35442,
+      "sha256": "9350a4675165e6889fc54293bf810f00b40bceaf916c6d463715f4647d66635f"
+    },
+    {
+      "path": "static/en__blog__how-to-choose-a-geo-provider.html",
+      "bytes": 62017,
+      "sha256": "3fa008c5ff3325dcd3eef89d06b81e50ee1ca7065f2856ddf47a7bc670ccc509"
+    },
+    {
+      "path": "static/en__blog__how-to-choose-a-geo-provider.json",
+      "bytes": 34571,
+      "sha256": "57ea1cd91a76550ca67722903961114de9081aad89b52b50ad94f966d53682a5"
+    },
+    {
+      "path": "static/en__blog__how-to-choose-a-social-media-agency.html",
+      "bytes": 61652,
+      "sha256": "4c44ce6abd8a8b9a2a80e2811bedbe03b71fdda6ce93b341f6b45f3d3013f2eb"
+    },
+    {
+      "path": "static/en__blog__how-to-choose-a-social-media-agency.json",
+      "bytes": 35386,
+      "sha256": "0f1f3917f22d358995c55098ab168665cc3cb84a053b3ef825b605634da6f79c"
+    },
+    {
+      "path": "static/en__blog__in-house-vs-social-media-agency.html",
+      "bytes": 60786,
+      "sha256": "e8ada757b274ac42d91f57e35955751d9a70120e18fe6319d7d9c62a4dc380a3"
+    },
+    {
+      "path": "static/en__blog__in-house-vs-social-media-agency.json",
+      "bytes": 33969,
+      "sha256": "beda7e99c7947cc684a681012ba7933c7fdf2cd7263fdc18e88e708f90663673"
+    },
+    {
+      "path": "static/en__blog__influencer-marketing-for-small-businesses.html",
+      "bytes": 63670,
+      "sha256": "3a4d0f855608d79a767482ef7a37e1c299a18dc136d3b69f48e973f71acaa82e"
+    },
+    {
+      "path": "static/en__blog__influencer-marketing-for-small-businesses.json",
+      "bytes": 35749,
+      "sha256": "4d1b29985d679ef52395f3c0acc69469eaee504cf34365414b1356dab5a5cc48"
+    },
+    {
+      "path": "static/en__blog__seo-vs-geo-get-your-brand-cited-by-ai.html",
+      "bytes": 63855,
+      "sha256": "8e9af5f9e5b3613f53edfdda988ff55d862f0ba69112e2ee82d7622ff88e4afc"
+    },
+    {
+      "path": "static/en__blog__seo-vs-geo-get-your-brand-cited-by-ai.json",
+      "bytes": 35390,
+      "sha256": "6bbff9fa1ea5d94755dee57750bfc0c2927a6bd26036f5a1f8db73f462de37d4"
+    },
+    {
+      "path": "static/en__blog__social-media-content-calendar-for-business.html",
+      "bytes": 61715,
+      "sha256": "66bc3ace7088aea74f46de42182508f111f8716a4ceb390cb6fa41bd674f75be"
+    },
+    {
+      "path": "static/en__blog__social-media-content-calendar-for-business.json",
+      "bytes": 34470,
+      "sha256": "148338d40c4b8250ec9cd06866245bfec9b1b15979acb064cbaa87c6643683c3"
+    },
+    {
+      "path": "static/en__blog__social-media-management-cost-indonesia.html",
+      "bytes": 60715,
+      "sha256": "853ccc7d9b553f31d1707140d50bc76d92ebfe3b712890e08730de44811d77e1"
+    },
+    {
+      "path": "static/en__blog__social-media-management-cost-indonesia.json",
+      "bytes": 35271,
+      "sha256": "92538b9df388600987a88fcd721d9e86872a9d4a983773170865459933454c78"
+    },
+    {
+      "path": "static/en__blog__social-media-strategist-vs-specialist-vs-marketing.html",
+      "bytes": 61901,
+      "sha256": "3e857cde2784a70797858c66b4aec319376a1ff04bb246d650e14578bf27caa0"
+    },
+    {
+      "path": "static/en__blog__social-media-strategist-vs-specialist-vs-marketing.json",
+      "bytes": 35535,
+      "sha256": "588b2695a85ea8c97f3c37f748e0315c23651a5f79cdb80a9181c2ac978e5fdb"
+    },
+    {
+      "path": "static/en__blog__tiktok-live-shopping-session-structure.html",
+      "bytes": 64096,
+      "sha256": "9358f594661dae00edb474a3303051944a7a475e7715ae763532ed1fee823c6c"
+    },
+    {
+      "path": "static/en__blog__tiktok-live-shopping-session-structure.json",
+      "bytes": 33810,
+      "sha256": "c48060c561bc3aebee0c4d291b0a7d10fcf0abbaaf176193d98a3d4b69e32962"
+    },
+    {
+      "path": "static/en__blog__what-is-a-creative-agency.html",
+      "bytes": 63343,
+      "sha256": "41a38f0c49533eedb13b89f204750627bc90e5f110178804e97cae1425494784"
+    },
+    {
+      "path": "static/en__blog__what-is-a-creative-agency.json",
+      "bytes": 33798,
+      "sha256": "031e054f510e787aab9982b9daedc03d4dd26da7ebdd5fbf0262bdf42e06a30e"
+    },
+    {
+      "path": "static/en__blog__what-is-a-social-media-agency.html",
+      "bytes": 61670,
+      "sha256": "6342ff2b7846890e46e0f0fe7a6b60b1e3f619c80aa396bd6825e9f60156e46f"
+    },
+    {
+      "path": "static/en__blog__what-is-a-social-media-agency.json",
+      "bytes": 34251,
+      "sha256": "0151c632e845b2f462355b051f6dd39f271d68bc297e0fbde1eee68f786e7920"
+    },
+    {
+      "path": "static/en__contact.html",
+      "bytes": 46198,
+      "sha256": "8cfdbb213480a4958a8353e604b6e78f3916bf4b33f9b7eadc7e72eec7e3b96c"
+    },
+    {
+      "path": "static/en__contact.json",
+      "bytes": 29015,
+      "sha256": "44eae4a3ec77c3101e04afd06fcf586be359396b7ecd06846b08f77bd4d40239"
+    },
+    {
+      "path": "static/en__content-creator-agency.html",
+      "bytes": 93822,
+      "sha256": "31af93e7c498375e6026b37e4366695e6807b6319aa7b5b49c7ae96bdec8f2cc"
+    },
+    {
+      "path": "static/en__content-creator-agency.json",
+      "bytes": 41386,
+      "sha256": "788d1dd6ecbfa205258a61bf04d918d842e3d7b20bf08bd7412f00425253dd3f"
+    },
+    {
+      "path": "static/en__corporate-digital-marketing-training.html",
+      "bytes": 86674,
+      "sha256": "75b35f81aeb9ca31da255289c906331d5c7574945d0849ac35b4399f62191044"
+    },
+    {
+      "path": "static/en__corporate-digital-marketing-training.json",
+      "bytes": 36165,
+      "sha256": "eedf37dcd56911ef13423e4894ff2c519bc39145e878a20ccb98e9ad23fffca1"
+    },
+    {
+      "path": "static/en__creative-agency-jakarta.html",
+      "bytes": 111640,
+      "sha256": "a56c8ec2c2f8b78e33f85d1e88bd7da09329b6b08f38c3b99035a1c7cd2591d4"
+    },
+    {
+      "path": "static/en__creative-agency-jakarta.json",
+      "bytes": 44604,
+      "sha256": "732f2c6ac258f3dd77553c4a2c160e2b103461be5add93d11b1eca7a42957c28"
+    },
+    {
+      "path": "static/en__digital-campaign-agency.html",
+      "bytes": 94593,
+      "sha256": "6d3d69b888f5ca3769b1de282c0f418be9a2d920db1b2d243188a65f02aa56f7"
+    },
+    {
+      "path": "static/en__digital-campaign-agency.json",
+      "bytes": 40311,
+      "sha256": "c82fd4d4eb6e1ecaa2f243ae19e0aae26110f801e7bc3b55a0c3f9d3de4218a7"
+    },
+    {
+      "path": "static/en__instagram-management.html",
+      "bytes": 75798,
+      "sha256": "ceaa28c22239b13a21c345a7c6322c8b35088114529fbf62593f21550a640f46"
+    },
+    {
+      "path": "static/en__instagram-management.json",
+      "bytes": 42269,
+      "sha256": "cfd7384d169bbfefdbd10b022d297e50132399e7dd302b3f6e2b19ae3cecd7ed"
+    },
+    {
+      "path": "static/en__kol-join.html",
+      "bytes": 41615,
+      "sha256": "0d9afb0437f0cd00f33ff2049893b52a5ef90bae56689acc2c77edd800c2a9b2"
+    },
+    {
+      "path": "static/en__kol-join.json",
+      "bytes": 26235,
+      "sha256": "f5d3f972a13033cd8e4b69eea61cabff6d08776bc5a42e3196b174a68c991a48"
+    },
+    {
+      "path": "static/en__portfolio.html",
+      "bytes": 64798,
+      "sha256": "efaa60ba1f8e40383a8657703a4038e11dbec4a87e62e82b333f33d99c3855e8"
+    },
+    {
+      "path": "static/en__portfolio.json",
+      "bytes": 40605,
+      "sha256": "6617f28a87cefdc2e6593657a4b9c4d6315acdd3745874c80213f36b73e29250"
+    },
+    {
+      "path": "static/en__social-media-management.html",
+      "bytes": 125337,
+      "sha256": "ad91242779eeaa7f3fa15330adcd0052d55a920b0d392cb967617ac3bd96161f"
+    },
+    {
+      "path": "static/en__social-media-management.json",
+      "bytes": 54659,
+      "sha256": "b246a265c20ed77aaa74d875d171c2669e35d05c692655267b2f29ec9427fc05"
+    },
+    {
+      "path": "static/en__tiktok-shop-agency.html",
+      "bytes": 106055,
+      "sha256": "39efc4991b5b89b190e07b44f762faac64f1abd97a6e0d46e5bf1a6ecc634f0c"
+    },
+    {
+      "path": "static/en__tiktok-shop-agency.json",
+      "bytes": 43132,
+      "sha256": "9392d2b4edbf2cad09daaf44531beddd33ed62319d3f77d3be7d946498a580f9"
+    },
+    {
+      "path": "static/extra-links.json",
+      "bytes": 57,
+      "sha256": "8383cdee068bca941094b26cdca6e7301d6e050aa30098ed5e6f47a5e60d793d"
+    },
+    {
+      "path": "static/home.html",
+      "bytes": 164309,
+      "sha256": "f01e1d8ac71380de87073c7e7ed807f21275722e4b86aa39fac463ddf7ce8b7c"
+    },
+    {
+      "path": "static/home.json",
+      "bytes": 67480,
+      "sha256": "596473c8aee38d20b48099b28645c29a2e598b6a29ce70362b539e0d3a80a8b0"
+    },
+    {
+      "path": "static/inventory.json",
+      "bytes": 2084663,
+      "sha256": "73673bf9e4619d0d42cd81baada1ebbb0521d81d0a4f03082f6deea40b900579"
+    },
+    {
+      "path": "static/jasa-kelola-instagram.html",
+      "bytes": 75884,
+      "sha256": "68d18657a4db73dec8f380fe5ffccc01bc555a76fad0ee40718942148442f598"
+    },
+    {
+      "path": "static/jasa-kelola-instagram.json",
+      "bytes": 42080,
+      "sha256": "b44623480695a3ab6a1ceef7bffa88d7284073867fbf62643853db1ef7f536ad"
+    },
+    {
+      "path": "static/jasa-kelola-sosial-media.html",
+      "bytes": 125885,
+      "sha256": "f48006fbf227610dd21cb3dc6afcd18314e3f8056b7eaad15704ea9399d5e870"
+    },
+    {
+      "path": "static/jasa-kelola-sosial-media.json",
+      "bytes": 54708,
+      "sha256": "07ad622e5055c63eca12a6ca752f1b37eb82c6984167a5a18c0cac58359a07d5"
+    },
+    {
+      "path": "static/jasa-tiktok-shop.html",
+      "bytes": 106463,
+      "sha256": "96859a2055ef7ccc8256c53fe90878170c475b95d3208f70cf0a7a3b3776fdb3"
+    },
+    {
+      "path": "static/jasa-tiktok-shop.json",
+      "bytes": 43034,
+      "sha256": "321c7e6b4de53c12a821160b9a2bc70a8b978c562edf6f43f7165f9f5c36601d"
+    },
+    {
+      "path": "static/kol-join.html",
+      "bytes": 41635,
+      "sha256": "7ad2f18c9e2c41043a93da6754e16344907bfcb2aded7308204b9bfe7fe7026a"
+    },
+    {
+      "path": "static/kol-join.json",
+      "bytes": 25953,
+      "sha256": "15d09af5f274f5055a5278e1bd643bbe0f46b01bee228a9335c344dc4fd53d77"
+    },
+    {
+      "path": "static/kontak.html",
+      "bytes": 46195,
+      "sha256": "e9e7f63f28f38ad26caf4f169708aefd6a73b7867b1a31f7d05dbb85044219ba"
+    },
+    {
+      "path": "static/kontak.json",
+      "bytes": 28787,
+      "sha256": "d653ae4eea66eecd4a4ef75b6baa0c2b28aa07111881cefdf7d65808e923f4d1"
+    },
+    {
+      "path": "static/motion-class-bindings.json",
+      "bytes": 65131,
+      "sha256": "3db0abe3e6cb969dc46a9b79644d94adcc9388b20af3f5f7af2eaf73d767944d"
+    },
+    {
+      "path": "static/portfolio.html",
+      "bytes": 64760,
+      "sha256": "a6752d8efd287cd7a71cf8a1d08043a9af340a39c8fa3044632181a41dcbce3b"
+    },
+    {
+      "path": "static/portfolio.json",
+      "bytes": 40305,
+      "sha256": "a0ea48499950c2e71a3d463263b240feddd04e799728bf5d5659e33f454e2d07"
+    },
+    {
+      "path": "static/section-motion-bindings.json",
+      "bytes": 42273,
+      "sha256": "1ba5955de98eb214688c2f824d1b6f5e4cb9b7e11c458aa52bc647b7c93354a7"
+    },
+    {
+      "path": "static/tentang-kami.html",
+      "bytes": 66529,
+      "sha256": "73c85efbb6b84617eb5106615e470d1ea5bce3179605ee5486e8761434a73fb4"
+    },
+    {
+      "path": "static/tentang-kami.json",
+      "bytes": 36585,
+      "sha256": "98ba0810731985d79889cf4cbeec05d20eb6857903dd9b4fc61d88c508f0c0ae"
+    }
+  ]
+}

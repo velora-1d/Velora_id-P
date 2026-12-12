@@ -1,0 +1,70 @@
+{
+  "pointer": {
+    "fine": true,
+    "hover": true,
+    "coarse": false
+  },
+  "faqBefore": true,
+  "faqAfter": {
+    "open": false,
+    "chevron": "none"
+  },
+  "imageHover": {
+    "hovered": false,
+    "transform": "none",
+    "transition": "transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+    "box": {
+      "x": 119,
+      "y": 502.5,
+      "width": 278,
+      "height": 278,
+      "top": 502.5,
+      "right": 397,
+      "bottom": 780.5,
+      "left": 119
+    }
+  },
+  "reelsInitial": {
+    "figures": 12,
+    "videos": 12,
+    "more": "Lihat lebih banyak (6)"
+  },
+  "reelsAllVideos": 18,
+  "aiOptionalFields": [
+    {
+      "name": "industry",
+      "visible": true
+    },
+    {
+      "name": "target_audience",
+      "visible": true
+    },
+    {
+      "name": "budget",
+      "visible": true
+    }
+  ],
+  "mobileAfterNavigation": {
+    "url": "https://kaffagency.com/jasa-kelola-instagram",
+    "closeButton": 0,
+    "openButton": 1
+  },
+  "extraRoutes": [
+    {
+      "url": "https://kaffagency.com/kol-join/success",
+      "final": "https://kaffagency.com/kol-join/success",
+      "status": 200,
+      "h1": [
+        "Pendaftaran Berhasil! 🎉"
+      ]
+    },
+    {
+      "url": "https://kaffagency.com/en/kol-join/success",
+      "final": "https://kaffagency.com/en/kol-join/success",
+      "status": 404,
+      "h1": [
+        "Page not found"
+      ]
+    }
+  ]
+}

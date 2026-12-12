@@ -1,0 +1,1416 @@
+{
+  "url": "https://kaffagency.com/kontak",
+  "title": "Kontak Kaff Agency: WhatsApp, Email & Alamat | Kaff Agency",
+  "width": 1440,
+  "height": 1000,
+  "scrollHeight": 3097,
+  "scrollWidth": 1425,
+  "reducedMotion": false,
+  "headings": [
+    {
+      "level": "H1",
+      "text": "Kontak Kaff Agency",
+      "id": "",
+      "y": 186
+    },
+    {
+      "level": "H2",
+      "text": "Informasi kontak",
+      "id": "contact-title",
+      "y": 575
+    },
+    {
+      "level": "H2",
+      "text": "Agar konsultasi lebih efektif, siapkan:",
+      "id": "",
+      "y": 1455
+    },
+    {
+      "level": "H2",
+      "text": "Pertanyaan yang sering diajukan",
+      "id": "page-faq-title",
+      "y": 1826
+    },
+    {
+      "level": "H2",
+      "text": "Mulai konsultasi sekarang",
+      "id": "",
+      "y": 2239
+    }
+  ],
+  "sections": [
+    {
+      "id": "",
+      "heading": "Kontak Kaff Agency",
+      "class": "relative isolate overflow-hidden -mt-32 pb-10 pt-40 md:pb-14 md:pt-48",
+      "y": -46,
+      "height": 574,
+      "animatedChildren": [
+        {
+          "selector": "div.cursor-glow",
+          "animation": "glow-drift",
+          "duration": "16s",
+          "delay": "0s",
+          "easing": "ease-in-out",
+          "iterations": "infinite",
+          "direction": "alternate",
+          "playState": "running",
+          "transform": "matrix(1.00076, 0, 0, 1.00076, 1.12782, 0.322235)",
+          "opacity": "0.7",
+          "transition": "opacity 0.6s",
+          "position": "absolute",
+          "display": "block",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "heading": "Informasi kontak",
+      "class": "py-8 md:py-12",
+      "y": 528,
+      "height": 834,
+      "animatedChildren": []
+    },
+    {
+      "id": "",
+      "heading": "Agar konsultasi lebih efektif, siapkan:",
+      "class": "py-10 md:py-14",
+      "y": 1362,
+      "height": 334,
+      "animatedChildren": []
+    },
+    {
+      "id": "",
+      "heading": "Pertanyaan yang sering diajukan",
+      "class": "py-12 md:py-20",
+      "y": 1696,
+      "height": 439,
+      "animatedChildren": []
+    },
+    {
+      "id": "",
+      "heading": "Mulai konsultasi sekarang",
+      "class": "relative isolate overflow-hidden mx-2 mt-6 rounded-[28px] py-14 text-white sm:mx-4 md:rounded-[40px] md:py-20",
+      "y": 2159,
+      "height": 332,
+      "animatedChildren": [
+        {
+          "selector": "div.cursor-glow",
+          "animation": "glow-drift",
+          "duration": "16s",
+          "delay": "0s",
+          "easing": "ease-in-out",
+          "iterations": "infinite",
+          "direction": "alternate",
+          "playState": "running",
+          "transform": "matrix(1.00076, 0, 0, 1.00076, 1.12782, 0.322235)",
+          "opacity": "0.7",
+          "transition": "opacity 0.6s",
+          "position": "absolute",
+          "display": "block",
+          "visibility": "visible"
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "selector": "div.cursor-glow",
+      "section": "Kontak Kaff Agency",
+      "text": "",
+      "animation": "glow-drift",
+      "duration": "16s",
+      "delay": "0s",
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "direction": "alternate",
+      "playState": "running",
+      "transform": "matrix(1.00076, 0, 0, 1.00076, 1.12782, 0.322235)",
+      "opacity": "0.7",
+      "transition": "opacity 0.6s",
+      "position": "absolute",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "div.cursor-glow",
+      "section": "Mulai konsultasi sekarang",
+      "text": "",
+      "animation": "glow-drift",
+      "duration": "16s",
+      "delay": "0s",
+      "easing": "ease-in-out",
+      "iterations": "infinite",
+      "direction": "alternate",
+      "playState": "running",
+      "transform": "matrix(1.00076, 0, 0, 1.00076, 1.12782, 0.322235)",
+      "opacity": "0.7",
+      "transition": "opacity 0.6s",
+      "position": "absolute",
+      "display": "block",
+      "visibility": "visible"
+    }
+  ],
+  "transitions": [
+    {
+      "selector": "header.sticky.top-3.z-50.mx-auto.w-[calc(100%-24px)]",
+      "text": "HomeServicesJasa Kelola Sosial MediaInstagram, TikTok, LinkedInJasa Ke",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "opacity": "1",
+      "transition": "0.5s cubic-bezier(0, 0, 0.2, 1)",
+      "position": "sticky",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "nav.glass.rounded-2xl.px-3.transition-colors.duration-300",
+      "text": "HomeServicesJasa Kelola Sosial MediaInstagram, TikTok, LinkedInJasa Ke",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), fill 0.3s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Home",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "button.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Services",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline-flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "svg",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "div.invisible.absolute.left-0.top-full.w-[360px]",
+      "text": "Jasa Kelola Sosial MediaInstagram, TikTok, LinkedInJasa Kelola Instagr",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "matrix(1, 0, 0, 1, 0, 6)",
+      "opacity": "0",
+      "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "absolute",
+      "display": "block",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Jasa Kelola Sosial MediaInstagram, TikTok, LinkedIn",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Jasa Kelola InstagramFeed, Reels, Story",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Digital CampaignMeta Ads & Google Ads",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "LIVETikTok Shop & Live ShoppingToko, affiliate, live",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Agency Konten Kreator & KOLInfluencer dan UGC",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Creative Agency JakartaBrand, konten, video, desain",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.flex.items-center.gap-3.rounded-xl.px-2.5",
+      "text": "Corporate Training Digital MarketingWorkshop untuk tim internal",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "hidden"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Portfolio",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "KOL Join",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "AI Builder",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.rounded-xl.px-3.5.py-2.5.text-[14.5px].font-medium",
+      "text": "Blog",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.inline-flex.items-center.justify-center.gap-2.px-2",
+      "text": "ID",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline-flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-primary.btn-sm.!px-3.sm:!px-[18px]",
+      "text": "WhatsApp",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-glass.btn-sm.hidden.lg:inline-flex",
+      "text": "Masuk",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-primary.btn-lg.w-full.sm:w-auto",
+      "text": "Konsultasi gratis",
+      "section": "Kontak Kaff Agency",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.glass.group.flex.items-start.gap-4",
+      "text": "WhatsApp+62 877-3892-0368",
+      "section": "Informasi kontak",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.glass.group.flex.items-start.gap-4",
+      "text": "Telepon+62 877-3892-0368",
+      "section": "Informasi kontak",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.glass.group.flex.items-start.gap-4",
+      "text": "Emailbusiness@kaffagency.com",
+      "section": "Informasi kontak",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.glass.group.flex.items-start.gap-4",
+      "text": "KantorJl. Kp. Utan No.37-38, Ragunan, Ps. Minggu, Jakarta Selatan 1254",
+      "section": "Informasi kontak",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-glass.btn-sm",
+      "text": "@kaffagency",
+      "section": "Informasi kontak",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-glass.btn-sm",
+      "text": "@kaff.agency (TikTok)",
+      "section": "Informasi kontak",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-glass.btn-sm",
+      "text": "LinkedIn",
+      "section": "Informasi kontak",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.btn.btn-white.btn-lg.mt-7",
+      "text": "Chat WhatsApp",
+      "section": "Mulai konsultasi sekarang",
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "relative",
+      "display": "inline-flex",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.grid.h-10.w-10.place-items-center.rounded-xl",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "grid",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.grid.h-10.w-10.place-items-center.rounded-xl",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "grid",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.grid.h-10.w-10.place-items-center.rounded-xl",
+      "text": "",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "grid",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Jasa Kelola Sosial Media",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Jasa Kelola Instagram",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Digital Campaign: Meta & Google Ads",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "TikTok Shop & Live Shopping",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Agency Konten Kreator & KOL",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Corporate Training Digital Marketing",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Tentang Kami",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Portfolio",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Blog",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Creative Agency Jakarta",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "AI Campaign Builder",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "KOL Join",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Kontak",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "inline",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white",
+      "text": "+62 877-3892-0368",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    },
+    {
+      "selector": "a.transition-colors.hover:text-white.break-all",
+      "text": "business@kaffagency.com",
+      "section": null,
+      "animation": "none",
+      "duration": "0s",
+      "delay": "0s",
+      "easing": "ease",
+      "iterations": "1",
+      "direction": "normal",
+      "playState": "running",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "position": "static",
+      "display": "block",
+      "visibility": "visible"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Services",
+      "aria": null,
+      "expanded": null,
+      "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1"
+    },
+    {
+      "text": "",
+      "aria": "Buka menu",
+      "expanded": "false",
+      "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden"
+    },
+    {
+      "text": "Apakah bisa bertemu langsung?",
+      "aria": null,
+      "expanded": null,
+      "class": "flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-[18px] font-heading text-base font-semibold leading-snug text-[color:var(--ink)] md:px-6 md:py-5 md:text-[16.5px] [&::-webkit-details-marker]:hidden"
+    },
+    {
+      "text": "Apakah konsultasi dikenakan biaya?",
+      "aria": null,
+      "expanded": null,
+      "class": "flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-[18px] font-heading text-base font-semibold leading-snug text-[color:var(--ink)] md:px-6 md:py-5 md:text-[16.5px] [&::-webkit-details-marker]:hidden"
+    }
+  ],
+  "forms": [],
+  "videos": [],
+  "links": [
+    {
+      "text": "",
+      "aria": "Kaff Agency",
+      "href": "/"
+    },
+    {
+      "text": "Home",
+      "aria": null,
+      "href": "/"
+    },
+    {
+      "text": "Jasa Kelola Sosial MediaInstagram, TikTok, LinkedIn",
+      "aria": null,
+      "href": "/jasa-kelola-sosial-media"
+    },
+    {
+      "text": "Jasa Kelola InstagramFeed, Reels, Story",
+      "aria": null,
+      "href": "/jasa-kelola-instagram"
+    },
+    {
+      "text": "Digital CampaignMeta Ads & Google Ads",
+      "aria": null,
+      "href": "/digital-campaign-agency"
+    },
+    {
+      "text": "LIVETikTok Shop & Live ShoppingToko, affiliate, live",
+      "aria": null,
+      "href": "/jasa-tiktok-shop"
+    },
+    {
+      "text": "Agency Konten Kreator & KOLInfluencer dan UGC",
+      "aria": null,
+      "href": "/agency-konten-kreator"
+    },
+    {
+      "text": "Creative Agency JakartaBrand, konten, video, desain",
+      "aria": null,
+      "href": "/creative-agency-jakarta"
+    },
+    {
+      "text": "Corporate Training Digital MarketingWorkshop untuk tim internal",
+      "aria": null,
+      "href": "/corporate-training-digital-marketing"
+    },
+    {
+      "text": "Portfolio",
+      "aria": null,
+      "href": "/portfolio"
+    },
+    {
+      "text": "KOL Join",
+      "aria": null,
+      "href": "/kol-join"
+    },
+    {
+      "text": "AI Builder",
+      "aria": null,
+      "href": "/ai-campaign-builder"
+    },
+    {
+      "text": "Blog",
+      "aria": null,
+      "href": "/blog"
+    },
+    {
+      "text": "ID",
+      "aria": "Switch to English",
+      "href": "/en/contact"
+    },
+    {
+      "text": "WhatsApp",
+      "aria": "WhatsApp",
+      "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi"
+    },
+    {
+      "text": "Masuk",
+      "aria": null,
+      "href": "https://os.kaffagency.com"
+    },
+    {
+      "text": "",
+      "aria": "Instagram Kaff Agency",
+      "href": "https://instagram.com/kaffagency"
+    },
+    {
+      "text": "",
+      "aria": "LinkedIn Kaff Agency",
+      "href": "https://linkedin.com/company/kaffagency"
+    },
+    {
+      "text": "",
+      "aria": "TikTok Kaff Agency",
+      "href": "https://www.tiktok.com/@kaff.agency"
+    },
+    {
+      "text": "Jasa Kelola Sosial Media",
+      "aria": null,
+      "href": "/jasa-kelola-sosial-media"
+    },
+    {
+      "text": "Jasa Kelola Instagram",
+      "aria": null,
+      "href": "/jasa-kelola-instagram"
+    },
+    {
+      "text": "Digital Campaign: Meta & Google Ads",
+      "aria": null,
+      "href": "/digital-campaign-agency"
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "aria": null,
+      "href": "/jasa-tiktok-shop"
+    },
+    {
+      "text": "Agency Konten Kreator & KOL",
+      "aria": null,
+      "href": "/agency-konten-kreator"
+    },
+    {
+      "text": "Corporate Training Digital Marketing",
+      "aria": null,
+      "href": "/corporate-training-digital-marketing"
+    },
+    {
+      "text": "Tentang Kami",
+      "aria": null,
+      "href": "/tentang-kami"
+    },
+    {
+      "text": "Portfolio",
+      "aria": null,
+      "href": "/portfolio"
+    },
+    {
+      "text": "Blog",
+      "aria": null,
+      "href": "/blog"
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "aria": null,
+      "href": "/creative-agency-jakarta"
+    },
+    {
+      "text": "AI Campaign Builder",
+      "aria": null,
+      "href": "/ai-campaign-builder"
+    },
+    {
+      "text": "KOL Join",
+      "aria": null,
+      "href": "/kol-join"
+    },
+    {
+      "text": "Kontak",
+      "aria": null,
+      "href": "/kontak"
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "aria": null,
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540"
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "aria": null,
+      "href": "tel:+6287738920368"
+    },
+    {
+      "text": "business@kaffagency.com",
+      "aria": null,
+      "href": "mailto:business@kaffagency.com"
+    },
+    {
+      "text": "Kunjungi Kaff Labs →",
+      "aria": null,
+      "href": "https://kafflabs.com"
+    }
+  ],
+  "fixed": [
+    {
+      "selector": "div.aurora",
+      "text": "",
+      "position": "fixed"
+    },
+    {
+      "selector": "header.sticky.top-3.z-50.mx-auto.w-[calc(100%-24px)]",
+      "text": "HomeServicesJasa Kelola Sosial MediaInstagram, TikTok, LinkedInJasa Kelola Insta",
+      "position": "sticky"
+    }
+  ],
+  "status": 200,
+  "mode": "desktop",
+  "scrollSamples": [
+    {
+      "y": 0,
+      "header": "sticky",
+      "animations": [
+        {
+          "name": "aurora-a",
+          "state": "running",
+          "currentTime": 950,
+          "target": "aurora"
+        },
+        {
+          "name": "aurora-b",
+          "state": "running",
+          "currentTime": 950,
+          "target": "aurora"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 950,
+          "target": "cursor-glow"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 950,
+          "target": "cursor-glow"
+        }
+      ]
+    },
+    {
+      "y": 528,
+      "header": "sticky",
+      "animations": [
+        {
+          "name": null,
+          "state": "running",
+          "currentTime": 50,
+          "target": "glass rounded-2xl px-3 transition-colors duration-300 sm:px-4 md:pl-6 ![background:rgba(255,255,255,0.88)]"
+        },
+        {
+          "name": "aurora-a",
+          "state": "running",
+          "currentTime": 1067,
+          "target": "aurora"
+        },
+        {
+          "name": "aurora-b",
+          "state": "running",
+          "currentTime": 1067,
+          "target": "aurora"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1067,
+          "target": "cursor-glow"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1067,
+          "target": "cursor-glow"
+        }
+      ]
+    },
+    {
+      "y": 1362,
+      "header": "sticky",
+      "animations": [
+        {
+          "name": null,
+          "state": "running",
+          "currentTime": 150,
+          "target": "glass rounded-2xl px-3 transition-colors duration-300 sm:px-4 md:pl-6 ![background:rgba(255,255,255,0.88)]"
+        },
+        {
+          "name": "aurora-a",
+          "state": "running",
+          "currentTime": 1167,
+          "target": "aurora"
+        },
+        {
+          "name": "aurora-b",
+          "state": "running",
+          "currentTime": 1167,
+          "target": "aurora"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1167,
+          "target": "cursor-glow"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1167,
+          "target": "cursor-glow"
+        }
+      ]
+    },
+    {
+      "y": 1696,
+      "header": "sticky",
+      "animations": [
+        {
+          "name": null,
+          "state": "running",
+          "currentTime": 250,
+          "target": "glass rounded-2xl px-3 transition-colors duration-300 sm:px-4 md:pl-6 ![background:rgba(255,255,255,0.88)]"
+        },
+        {
+          "name": "aurora-a",
+          "state": "running",
+          "currentTime": 1267,
+          "target": "aurora"
+        },
+        {
+          "name": "aurora-b",
+          "state": "running",
+          "currentTime": 1267,
+          "target": "aurora"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1267,
+          "target": "cursor-glow"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1267,
+          "target": "cursor-glow"
+        }
+      ]
+    },
+    {
+      "y": 2097,
+      "header": "sticky",
+      "animations": [
+        {
+          "name": "aurora-a",
+          "state": "running",
+          "currentTime": 1367,
+          "target": "aurora"
+        },
+        {
+          "name": "aurora-b",
+          "state": "running",
+          "currentTime": 1367,
+          "target": "aurora"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1367,
+          "target": "cursor-glow"
+        },
+        {
+          "name": "glow-drift",
+          "state": "running",
+          "currentTime": 1367,
+          "target": "cursor-glow"
+        }
+      ]
+    }
+  ],
+  "screenshot": "screenshots/kontak-desktop.png"
+}

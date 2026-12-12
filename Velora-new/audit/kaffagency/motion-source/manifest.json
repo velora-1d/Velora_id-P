@@ -1,0 +1,500 @@
+[
+  {
+    "url": "https://kaffagency.com/assets/index-CBvniE1N.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/index-CBvniE1N.js",
+    "bytes": 652933,
+    "sha256": "7c38be6514779fc359bcef2d1027607631fd0e2920b44e6590669fadb71908ea"
+  },
+  {
+    "url": "https://kaffagency.com/assets/index-CFRNkJFD.css",
+    "path": "Velora-new/audit/kaffagency/motion-source/index-CFRNkJFD.css",
+    "bytes": 84950,
+    "sha256": "043fc855b51a87366a42a2ebf9a90a44767745d24de1249416b2b6b44c33bd6b"
+  },
+  {
+    "url": "https://kaffagency.com/assets/AICampaignBuilder-DIFtDH2Y.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/AICampaignBuilder-DIFtDH2Y.js",
+    "bytes": 51000,
+    "sha256": "62d6cc58f93b0004394c55c69a3cd608d2cfb9d983fd450ca86352c8e59a99a5"
+  },
+  {
+    "url": "https://kaffagency.com/assets/BlogIndex-ClYtp05E.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/BlogIndex-ClYtp05E.js",
+    "bytes": 2498,
+    "sha256": "b22a230f43ea940696bed210bfe240ddfa472f16ea9a2c8bafe1284ceef69be7"
+  },
+  {
+    "url": "https://kaffagency.com/assets/BlogPost-BFluv_rx.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/BlogPost-BFluv_rx.js",
+    "bytes": 5902,
+    "sha256": "5dd959f85b4898318277324482e38a47cbed78e65dc4d1c7f003c3900d7707a8"
+  },
+  {
+    "url": "https://kaffagency.com/assets/ContentSections-Br0cVsgo.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/ContentSections-Br0cVsgo.js",
+    "bytes": 4365,
+    "sha256": "afa9fccedfbaf8d4907877a70f9121342e5c37f6eeb9a6fcdabb289e3ba6f8ec"
+  },
+  {
+    "url": "https://kaffagency.com/assets/CorporateTraining-DYHQ1Bi-.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/CorporateTraining-DYHQ1Bi-.js",
+    "bytes": 5060,
+    "sha256": "08150acd64ccd20e4f8c5209acd3b467bad62dc223f7a8ad11b3e986fa8adb40"
+  },
+  {
+    "url": "https://kaffagency.com/assets/CursorGlow-DclbvcQh.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/CursorGlow-DclbvcQh.js",
+    "bytes": 1438,
+    "sha256": "8c144514734d91f457051e4dae6ff9b926f40133e6f10939b45d0e20135ab3ed"
+  },
+  {
+    "url": "https://kaffagency.com/assets/FaqAccordion-BpJka11g.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/FaqAccordion-BpJka11g.js",
+    "bytes": 824,
+    "sha256": "26a15662de7de628a5207bc248b535971b740be3e6ad4318ffc15a86d2de84b1"
+  },
+  {
+    "url": "https://kaffagency.com/assets/KOLJoinSuccess-CHkXg5-N.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/KOLJoinSuccess-CHkXg5-N.js",
+    "bytes": 6434,
+    "sha256": "4eec95bba259d488e71f4fe3a30889ff6691eaac0ea7c4c3d4d07be1f302acb8"
+  },
+  {
+    "url": "https://kaffagency.com/assets/KolJoin-jMncybJs.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/KolJoin-jMncybJs.js",
+    "bytes": 8981,
+    "sha256": "690499c877ef8d4188cfc53b8c72814219007e4a780b47044e9dcaa6a654b49b"
+  },
+  {
+    "url": "https://kaffagency.com/assets/LazyVideo-BhFVR9Sg.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/LazyVideo-BhFVR9Sg.js",
+    "bytes": 572,
+    "sha256": "6f07d3a51abf5098bcb3b3b4e15983cf4f92bec3ee6eac5b57b9f55afcef9d4a"
+  },
+  {
+    "url": "https://kaffagency.com/assets/PageHero-D25C8Sgf.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/PageHero-D25C8Sgf.js",
+    "bytes": 2406,
+    "sha256": "c3d62b6b8076a834b64f8d8fbbae439198a1ba6b017fe4019dce4a049dbcc471"
+  },
+  {
+    "url": "https://kaffagency.com/assets/PortfolioPage-7chlsY_t.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/PortfolioPage-7chlsY_t.js",
+    "bytes": 5348,
+    "sha256": "99a7357357439c754c92f338101e431d93852218a77a264ae65a71114c58a578"
+  },
+  {
+    "url": "https://kaffagency.com/assets/ServicePage-CbfyFUXV.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/ServicePage-CbfyFUXV.js",
+    "bytes": 6640,
+    "sha256": "7b07892242d521800ff8ebe647c735907f0e746735c2d9122d3dcbca25d9693b"
+  },
+  {
+    "url": "https://kaffagency.com/assets/SpotlightGroup-D6DQizKe.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/SpotlightGroup-D6DQizKe.js",
+    "bytes": 792,
+    "sha256": "a8a511062928b1f87e8aea1205048a85e9421b87bff4305e10e313c7817930db"
+  },
+  {
+    "url": "https://kaffagency.com/assets/TestimonialsSection-B7xQguk9.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/TestimonialsSection-B7xQguk9.js",
+    "bytes": 4361,
+    "sha256": "2db3a97d83076235753a27c2ce233a2f70c0c7c6eddaa92025cb80997e411539"
+  },
+  {
+    "url": "https://kaffagency.com/assets/portfolioAssets-0qJ9oMba.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/portfolioAssets-0qJ9oMba.js",
+    "bytes": 20222,
+    "sha256": "5f527f6bbeb12bd074690186b2f209175a2d42fc2bb988c037ce32f39956b9f0"
+  },
+  {
+    "url": "https://kaffagency.com/assets/step2-CtPBgaMi.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/step2-CtPBgaMi.js",
+    "bytes": 54,
+    "sha256": "bd46114753f96be8b6ac89283b398e40a53c89ce5ddb4d45b5d9a5639bdbecec"
+  },
+  {
+    "url": "https://kaffagency.com/assets/AIBuilder-BUCw8s-w.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/AIBuilder-BUCw8s-w.js",
+    "bytes": 15511,
+    "sha256": "89cc4ab2291a2bffa084009b23485b6710f81853653d6f4fc4b1744b08d04ab2"
+  },
+  {
+    "url": "https://kaffagency.com/assets/ClientsSection-kCu9Lo4v.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/ClientsSection-kCu9Lo4v.js",
+    "bytes": 7586,
+    "sha256": "c016bffc1a3a4cddf253f996784daec26ec7e8ce5293af5648d9fee9f714a255"
+  },
+  {
+    "url": "https://kaffagency.com/assets/ContentPage-BbuzKC5i.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/ContentPage-BbuzKC5i.js",
+    "bytes": 7994,
+    "sha256": "76c3695e850e29541da519da2fbaeec897f3151b0283a4478f356b1d856b53b5"
+  },
+  {
+    "url": "https://kaffagency.com/assets/DigitalCampaign-C3xZ9aMz.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/DigitalCampaign-C3xZ9aMz.js",
+    "bytes": 2894,
+    "sha256": "b3740f8c9d57188ff18070075412b63c200003ee557593563a0ba23ce997aa7a"
+  },
+  {
+    "url": "https://kaffagency.com/assets/FinalCTASection-DEAOQFEU.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/FinalCTASection-DEAOQFEU.js",
+    "bytes": 6329,
+    "sha256": "822607091d193e3a4c9fc89858097ee33285cfdf739c46410b482b189aedf9a3"
+  },
+  {
+    "url": "https://kaffagency.com/assets/LandingPage-CvbXpU3D.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/LandingPage-CvbXpU3D.js",
+    "bytes": 49935,
+    "sha256": "23ade3c13f4903e50366d21e51b8a0e544c53fd71f7362578c1bbf4959514ddb"
+  },
+  {
+    "url": "https://kaffagency.com/assets/NotFound-ZGrzr9wg.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/NotFound-ZGrzr9wg.js",
+    "bytes": 1961,
+    "sha256": "55ba1300ef4b4590cb85dcc8332fbdebf9812e72209aa228bddc06e0d35fe691"
+  },
+  {
+    "url": "https://kaffagency.com/assets/PostCard-D9p499T0.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/PostCard-D9p499T0.js",
+    "bytes": 2638,
+    "sha256": "559b8071ed7a7598579599d7dababbb46831548249d3f5a515dd1e0d8deca03d"
+  },
+  {
+    "url": "https://kaffagency.com/assets/SectionHeading-6w7UZXlV.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/SectionHeading-6w7UZXlV.js",
+    "bytes": 864,
+    "sha256": "a86c270b19c93878e181c8adccf0e390a22adfec36b62baf83aef9e92955e1d9"
+  },
+  {
+    "url": "https://kaffagency.com/assets/ServicesSection-Ba5yjbX8.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/ServicesSection-Ba5yjbX8.js",
+    "bytes": 1957,
+    "sha256": "82dd99d3363ff9bc42e60d7e357c6432335cfeaf26a8ceb1b4aac0bf9b51fdf5"
+  },
+  {
+    "url": "https://kaffagency.com/assets/SocialMedia-agCQue_j.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/SocialMedia-agCQue_j.js",
+    "bytes": 11984,
+    "sha256": "9ea136c42be26a5dfb3eb010c13c09efef8e94d97123754cda0a30500f4970ab"
+  },
+  {
+    "url": "https://kaffagency.com/assets/TikTokCommerce-BUP_akJ9.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/TikTokCommerce-BUP_akJ9.js",
+    "bytes": 5128,
+    "sha256": "bb3a5dbee32e89fca22519c07ffdbf30437818a0ccdfab8e1e9294ee7524d52b"
+  },
+  {
+    "url": "https://kaffagency.com/assets/_kaff-packages-BhPqwKAg.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/_kaff-packages-BhPqwKAg.js",
+    "bytes": 5832,
+    "sha256": "00a0b7d7bff16be234a684842efe8977c62f35b5abad025e1712e8ed67391e5b"
+  },
+  {
+    "url": "https://kaffagency.com/assets/arrow-left-B79zsTjf.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/arrow-left-B79zsTjf.js",
+    "bytes": 333,
+    "sha256": "e02b4b81aa96f58101814594b1748a1a79c795e16502489d31e777cf88879647"
+  },
+  {
+    "url": "https://kaffagency.com/assets/bar-chart-3-CBsuwbsf.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/bar-chart-3-CBsuwbsf.js",
+    "bytes": 403,
+    "sha256": "1a372c538c2354c1cd32151336f66f00b65beca52633ae67a0dd02369fe0c8b7"
+  },
+  {
+    "url": "https://kaffagency.com/assets/book-open-Hb0V0gTI.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/book-open-Hb0V0gTI.js",
+    "bytes": 392,
+    "sha256": "4477b441ee318184819c25fb8ef3f2e39cfc27a9ea54b8685bbd38b9a9a7f6c4"
+  },
+  {
+    "url": "https://kaffagency.com/assets/check-L0rEljEJ.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/check-L0rEljEJ.js",
+    "bytes": 288,
+    "sha256": "09e8422c0333bb4aba78b7d10cd14e5fd4908f461501be28ed991c7a0a8b5439"
+  },
+  {
+    "url": "https://kaffagency.com/assets/chevron-right-B7Xt9U_6.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/chevron-right-B7Xt9U_6.js",
+    "bytes": 298,
+    "sha256": "ab1239222b0e09f395f71f3e9e639d4b85a49d15c9f95c560a5671ff03b18a38"
+  },
+  {
+    "url": "https://kaffagency.com/assets/eye-BcxZYEE6.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/eye-BcxZYEE6.js",
+    "bytes": 363,
+    "sha256": "e20aa94a6d7f46023e2d40cf9857173a6fab88388f4b3e382606893ed80fda19"
+  },
+  {
+    "url": "https://kaffagency.com/assets/motion-BsbMllcI.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/motion-BsbMllcI.js",
+    "bytes": 332,
+    "sha256": "595acdb88c06240d5c913f35edb1b71a7b0078682ba843aaf38f52ec0ebb86cd"
+  },
+  {
+    "url": "https://kaffagency.com/assets/pageContent-BEHUX7Nv.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/pageContent-BEHUX7Nv.js",
+    "bytes": 66330,
+    "sha256": "43e34752d1943e7994610dada2552a490d949ee7783434bffa4e74532666d5d0"
+  },
+  {
+    "url": "https://kaffagency.com/assets/pen-tool-DWsHhtCn.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/pen-tool-DWsHhtCn.js",
+    "bytes": 894,
+    "sha256": "b474d4799509e8d2f23698447b3992257952e5727f635b5a0bfe66899846fab6"
+  },
+  {
+    "url": "https://kaffagency.com/assets/percent-Xb45BLxt.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/percent-Xb45BLxt.js",
+    "bytes": 406,
+    "sha256": "02ac9eec517b2a546851e359707ef268f35fa0dc8bc11169251cefbce56d7c95"
+  },
+  {
+    "url": "https://kaffagency.com/assets/refresh-cw-BZX3wS3m.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/refresh-cw-BZX3wS3m.js",
+    "bytes": 489,
+    "sha256": "c645e739101d82bb954ea3796a7c893cb5e697e92a6ecd6a25d013666d8faf13"
+  },
+  {
+    "url": "https://kaffagency.com/assets/save-cLSKp1kj.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/save-cLSKp1kj.js",
+    "bytes": 449,
+    "sha256": "e9cd131f5074cfea1250bf1f9b5339d99d326a1237ae1810d281f0265afb873e"
+  },
+  {
+    "url": "https://kaffagency.com/assets/user-plus-DhoxXwle.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/user-plus-DhoxXwle.js",
+    "bytes": 478,
+    "sha256": "5cd63f58a4b7c8a6ab061d19b9e0d23704f9b3d54a5d8fc0c924a01d7d93d857"
+  },
+  {
+    "url": "https://kaffagency.com/assets/volume-x-C1XCsw1G.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/volume-x-C1XCsw1G.js",
+    "bytes": 815,
+    "sha256": "94ef7507cf0d2bf0a3758fb9611a3e3053d1912247230aa135390bd9cb5f64be"
+  },
+  {
+    "url": "https://kaffagency.com/assets/x-circle-MIQzGmfK.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/x-circle-MIQzGmfK.js",
+    "bytes": 370,
+    "sha256": "adfb16a5d5e0f786442a3645826d47ba7d743d974517f22dbcdb4dab49344a3d"
+  },
+  {
+    "url": "https://kaffagency.com/assets/zap-DTcJdmQ-.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/zap-DTcJdmQ-.js",
+    "bytes": 322,
+    "sha256": "ac56933ff31af8ab38946df90b2181fffe8e3849ac6e65dfa06f16443608665f"
+  },
+  {
+    "url": "https://kaffagency.com/assets/AICTASection-DRMFePU0.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/AICTASection-DRMFePU0.js",
+    "bytes": 2283,
+    "sha256": "7b2986fc5c5646200b40b104d099efe4ece871c275e22ffe3bdefa76feaa9df5"
+  },
+  {
+    "url": "https://kaffagency.com/assets/BlogSection-CPKm5uCg.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/BlogSection-CPKm5uCg.js",
+    "bytes": 1263,
+    "sha256": "b25ba372fee7c189eecdbd605adf01a9e2e2c79fc6eaf90ba1c0ace89c49e2c5"
+  },
+  {
+    "url": "https://kaffagency.com/assets/CRMLeads-DaC35kRa.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/CRMLeads-DaC35kRa.js",
+    "bytes": 6591,
+    "sha256": "c0e305c7a1f7e2a86ee28b79669bcce863ec579fb7bfa7aa8f76d54b3f49490d"
+  },
+  {
+    "url": "https://kaffagency.com/assets/FAQSection-BZNaTCJk.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/FAQSection-BZNaTCJk.js",
+    "bytes": 552,
+    "sha256": "6afb983d0ed23a8201db4dfb5de02aa53918c558e1db2e469a2d56a592f0e58b"
+  },
+  {
+    "url": "https://kaffagency.com/assets/Login-ZkCxcXhj.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/Login-ZkCxcXhj.js",
+    "bytes": 6506,
+    "sha256": "a110b09689938c8c5224c142effcade116af3bbc50785c0debab374629c54410"
+  },
+  {
+    "url": "https://kaffagency.com/assets/PortfolioSection-CC--AMT1.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/PortfolioSection-CC--AMT1.js",
+    "bytes": 1689,
+    "sha256": "85e31a0cab25e98a9b1f29e52b3908a4e6edc458f757c5bca611bc8065cf4d15"
+  },
+  {
+    "url": "https://kaffagency.com/assets/ProcessSection-3UXDLQnI.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/ProcessSection-3UXDLQnI.js",
+    "bytes": 1646,
+    "sha256": "7dd8bbd0df1d95179be702f0dd1d2b96361f32c6194e2e45eeac63d04ec0e847"
+  },
+  {
+    "url": "https://kaffagency.com/assets/Signup-C8SdrLIA.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/Signup-C8SdrLIA.js",
+    "bytes": 559,
+    "sha256": "62fa3261490f84d8f06282c128cb7acb59291be77530cf90d6019a278c0b4a20"
+  },
+  {
+    "url": "https://kaffagency.com/assets/StatsSection-D9cno3d4.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/StatsSection-D9cno3d4.js",
+    "bytes": 2132,
+    "sha256": "b3483c1ec86546baae5efc4f366f023c5ae99e86c93b66d0d8813f9b035172e5"
+  },
+  {
+    "url": "https://kaffagency.com/assets/WhyKaffSection-MTSz-Pi9.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/WhyKaffSection-MTSz-Pi9.js",
+    "bytes": 1157,
+    "sha256": "5b69eb29f40b40b49355e7fe4329c16430f2acfabc5370d6ac47c9c2499481d0"
+  },
+  {
+    "url": "https://kaffagency.com/assets/apa-itu-creative-agency-BSIFl84v.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/apa-itu-creative-agency-BSIFl84v.js",
+    "bytes": 15836,
+    "sha256": "c20be40b4a3959a55c6b7b9a0d512681fa4bdc47a65003b35719ac8ede6757b6"
+  },
+  {
+    "url": "https://kaffagency.com/assets/apa-itu-social-media-agency-Bq95-qcd.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/apa-itu-social-media-agency-Bq95-qcd.js",
+    "bytes": 14528,
+    "sha256": "103981a103b78d93e14932cf036ee84f737bc75669010e3f605727ade631cfcc"
+  },
+  {
+    "url": "https://kaffagency.com/assets/biaya-jasa-kelola-sosial-media-CHIMsK6b.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/biaya-jasa-kelola-sosial-media-CHIMsK6b.js",
+    "bytes": 13485,
+    "sha256": "e58c2fc6f91ead68cfca698925793921be0855388a69d4b072633dc54f0589ed"
+  },
+  {
+    "url": "https://kaffagency.com/assets/build-audience-loyalty-on-social-media-1sEvYbZo.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/build-audience-loyalty-on-social-media-1sEvYbZo.js",
+    "bytes": 14670,
+    "sha256": "779886f79d7d87e23294f5cd3ecd4af8518de18c887f16dc743446e6e742e389"
+  },
+  {
+    "url": "https://kaffagency.com/assets/campaignPdf-CqjNKY6p.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/campaignPdf-CqjNKY6p.js",
+    "bytes": 1303,
+    "sha256": "9247e3df0eb4cb56e5fd4542c86b1bd3e91735272cac6fc3a87e6d859aaa374c"
+  },
+  {
+    "url": "https://kaffagency.com/assets/cara-membuat-kalender-konten-media-sosial-C8v6qOvQ.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/cara-membuat-kalender-konten-media-sosial-C8v6qOvQ.js",
+    "bytes": 14110,
+    "sha256": "5f5cfa6ec4e16d7ea59d041b01b54f79f06b1162767a0875719f0c0a74c484a8"
+  },
+  {
+    "url": "https://kaffagency.com/assets/cara-memilih-penyedia-geo-BU0yxIG1.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/cara-memilih-penyedia-geo-BU0yxIG1.js",
+    "bytes": 15140,
+    "sha256": "8be32fb7e9486535fb400e205b890e328f8d65070400344952d31d4bc684ec80"
+  },
+  {
+    "url": "https://kaffagency.com/assets/cara-memilih-social-media-agency-nDK60Yx_.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/cara-memilih-social-media-agency-nDK60Yx_.js",
+    "bytes": 14314,
+    "sha256": "65c3df1f24945dc368d458747a211c02dd609513716b8ecf7b299204e8537bf9"
+  },
+  {
+    "url": "https://kaffagency.com/assets/how-to-choose-a-geo-provider-BYsASgPU.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/how-to-choose-a-geo-provider-BYsASgPU.js",
+    "bytes": 14545,
+    "sha256": "44a61f445d6172d5a6368d6ef0c80609808e6fef6f26fe9c89e43f7cbe2f8f31"
+  },
+  {
+    "url": "https://kaffagency.com/assets/how-to-choose-a-social-media-agency-BTMXSdwL.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/how-to-choose-a-social-media-agency-BTMXSdwL.js",
+    "bytes": 14120,
+    "sha256": "81a9240742957c6f25d2ca972e4c83b4229d455c93a8419e8020ee82b2c372cc"
+  },
+  {
+    "url": "https://kaffagency.com/assets/in-house-vs-agency-sosial-media-BxYQiwWN.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/in-house-vs-agency-sosial-media-BxYQiwWN.js",
+    "bytes": 12998,
+    "sha256": "15aa8321f02383f5dcda7757d632cd9e38987e99fb5be0d69254b7ba15eeded1"
+  },
+  {
+    "url": "https://kaffagency.com/assets/in-house-vs-social-media-agency-DB83NCoa.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/in-house-vs-social-media-agency-DB83NCoa.js",
+    "bytes": 13482,
+    "sha256": "624f897d3698f4e272f5d8a4ed48c5419015bbdd81767fa18bc9f1390b1d4dfc"
+  },
+  {
+    "url": "https://kaffagency.com/assets/influencer-marketing-for-small-businesses-CYIsO8Wd.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/influencer-marketing-for-small-businesses-CYIsO8Wd.js",
+    "bytes": 16008,
+    "sha256": "10424a0327f1c54fb11dfa4759bc121fab598df32bfb5e98a5086ec0c6acaf1c"
+  },
+  {
+    "url": "https://kaffagency.com/assets/influencer-marketing-untuk-ukm-CVDq3OkU.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/influencer-marketing-untuk-ukm-CVDq3OkU.js",
+    "bytes": 16256,
+    "sha256": "ec9e496e439fe6d6a96546e326fc3ec4e7f3eac467c0e7a3646d85636b6b1c71"
+  },
+  {
+    "url": "https://kaffagency.com/assets/membangun-loyalitas-audiens-media-sosial-CM7GcJ_w.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/membangun-loyalitas-audiens-media-sosial-CM7GcJ_w.js",
+    "bytes": 14769,
+    "sha256": "a74c6580c89b208437079c43d741b59566cc0239329163860a535595d2b14c26"
+  },
+  {
+    "url": "https://kaffagency.com/assets/perbedaan-social-media-strategist-specialist-marketing-Dorh7ppQ.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/perbedaan-social-media-strategist-specialist-marketing-Dorh7ppQ.js",
+    "bytes": 14302,
+    "sha256": "c45122faf9519c64ab755f46b5a5ec98869146d4b59009bd218ba6e4f8420a56"
+  },
+  {
+    "url": "https://kaffagency.com/assets/seo-vs-geo-agar-brand-dikutip-ai-5aFRdCYq.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/seo-vs-geo-agar-brand-dikutip-ai-5aFRdCYq.js",
+    "bytes": 15942,
+    "sha256": "187ecfa8c009d96806e21b5cc6dac139b143d722f855ec4cc0d81c1ffc195e01"
+  },
+  {
+    "url": "https://kaffagency.com/assets/seo-vs-geo-get-your-brand-cited-by-ai-CWsXzHxz.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/seo-vs-geo-get-your-brand-cited-by-ai-CWsXzHxz.js",
+    "bytes": 15593,
+    "sha256": "5d18f4dfb07ab96c5c22ee9be7d2daf6b5002100492187e5f5b92bd26bee852c"
+  },
+  {
+    "url": "https://kaffagency.com/assets/social-media-content-calendar-for-business-2hStmUtN.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/social-media-content-calendar-for-business-2hStmUtN.js",
+    "bytes": 14023,
+    "sha256": "e9396da74d4154c77b284f9672c6909f295671106602b2898ebd43bb5e7e9f6e"
+  },
+  {
+    "url": "https://kaffagency.com/assets/social-media-management-cost-indonesia-DEgTTb51.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/social-media-management-cost-indonesia-DEgTTb51.js",
+    "bytes": 13337,
+    "sha256": "fc7bdcd9999d4a0bf135b9793cf64c7cef4c8e3ec846c994c66693331cb43ea8"
+  },
+  {
+    "url": "https://kaffagency.com/assets/social-media-strategist-vs-specialist-vs-marketing-C5qzX_Qb.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/social-media-strategist-vs-specialist-vs-marketing-C5qzX_Qb.js",
+    "bytes": 13849,
+    "sha256": "6e6afb1d7ba173aa407f34fcec9aab19b4677ba7470fd44fda50b2378bd645bf"
+  },
+  {
+    "url": "https://kaffagency.com/assets/struktur-live-shopping-tiktok-DDvz7dfy.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/struktur-live-shopping-tiktok-DDvz7dfy.js",
+    "bytes": 16976,
+    "sha256": "357871ddcf7e88b6e855a49f4292856f713da4441febe0d3b1a032f6aee04bff"
+  },
+  {
+    "url": "https://kaffagency.com/assets/tiktok-live-shopping-session-structure-BDNzbWMJ.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/tiktok-live-shopping-session-structure-BDNzbWMJ.js",
+    "bytes": 16573,
+    "sha256": "18f97f3c411509734420d0b84c0de21a05fd86b8e3ebc913f1e51589547e38c1"
+  },
+  {
+    "url": "https://kaffagency.com/assets/what-is-a-creative-agency-B7YzWhup.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/what-is-a-creative-agency-B7YzWhup.js",
+    "bytes": 15806,
+    "sha256": "07333c2b686afb13b18581640c9fa6c1dfbe56ce97bb760233e9fe3b07e27d54"
+  },
+  {
+    "url": "https://kaffagency.com/assets/what-is-a-social-media-agency-UpXwhdoN.js",
+    "path": "Velora-new/audit/kaffagency/motion-source/what-is-a-social-media-agency-UpXwhdoN.js",
+    "bytes": 14165,
+    "sha256": "6196dd121cc7f4d462c6992b736fa5db88483ac41cd3d2e220ec3bcf6413eb13"
+  }
+]

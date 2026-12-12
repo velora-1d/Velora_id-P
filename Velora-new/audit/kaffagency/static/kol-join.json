@@ -1,0 +1,757 @@
+{
+  "url": "https://kaffagency.com/kol-join",
+  "final_url": "https://kaffagency.com/kol-join",
+  "status": 200,
+  "bytes": 41635,
+  "sha256": "7ad2f18c9e2c41043a93da6754e16344907bfcb2aded7308204b9bfe7fe7026a",
+  "capture_file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/kol-join.html",
+  "title": "Gabung Jadi KOL & Konten Kreator | Kaff Agency",
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "text": "Join Kaff Agency KOL Network"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Informasi Personal"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Platform Social Media"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Konten & Kolaborasi"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Lainnya"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Layanan"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Perusahaan"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Kontak"
+    }
+  ],
+  "sections": [],
+  "section_count": 0,
+  "navs": [
+    {
+      "label": "Navigasi utama",
+      "links": [
+        {
+          "text": "",
+          "href": "https://kaffagency.com/",
+          "attributes": {
+            "class": "flex shrink-0 items-center",
+            "aria-label": "Kaff Agency",
+            "href": "/",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Jasa Kelola Sosial Media Instagram, TikTok, LinkedIn",
+          "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/jasa-kelola-sosial-media",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Jasa Kelola Instagram Feed, Reels, Story",
+          "href": "https://kaffagency.com/jasa-kelola-instagram",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/jasa-kelola-instagram",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaign Meta Ads & Google Ads",
+          "href": "https://kaffagency.com/digital-campaign-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "LIVE TikTok Shop & Live Shopping Toko, affiliate, live",
+          "href": "https://kaffagency.com/jasa-tiktok-shop",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/jasa-tiktok-shop",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Agency Konten Kreator & KOL Influencer dan UGC",
+          "href": "https://kaffagency.com/agency-konten-kreator",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/agency-konten-kreator",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta Brand, konten, video, desain",
+          "href": "https://kaffagency.com/creative-agency-jakarta",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Training Digital Marketing Workshop untuk tim internal",
+          "href": "https://kaffagency.com/corporate-training-digital-marketing",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/corporate-training-digital-marketing",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/portfolio",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/kol-join",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Builder",
+          "href": "https://kaffagency.com/ai-campaign-builder",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/blog",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "ID",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "hreflang": "en",
+            "class": "inline-flex items-center justify-center gap-2 px-2 py-1 rounded-md border border-gray-200 hover:border-primary-cyan transition-colors text-sm font-medium bg-white shadow-sm w-14",
+            "aria-label": "Switch to English",
+            "title": "Switch to English",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-sm !px-3 sm:!px-[18px]",
+            "aria-label": "WhatsApp"
+          }
+        },
+        {
+          "text": "Masuk",
+          "href": "https://os.kaffagency.com",
+          "attributes": {
+            "href": "https://os.kaffagency.com",
+            "class": "btn btn-glass btn-sm hidden lg:inline-flex"
+          }
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Services",
+          "attributes": {
+            "type": "button",
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1",
+            "aria-haspopup": "true"
+          }
+        },
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden",
+            "aria-expanded": "false",
+            "aria-controls": "mobile-menu",
+            "aria-label": "Buka menu"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Layanan",
+      "links": [
+        {
+          "text": "Jasa Kelola Sosial Media",
+          "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/jasa-kelola-sosial-media",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Jasa Kelola Instagram",
+          "href": "https://kaffagency.com/jasa-kelola-instagram",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/jasa-kelola-instagram",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaign: Meta & Google Ads",
+          "href": "https://kaffagency.com/digital-campaign-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "TikTok Shop & Live Shopping",
+          "href": "https://kaffagency.com/jasa-tiktok-shop",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/jasa-tiktok-shop",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Agency Konten Kreator & KOL",
+          "href": "https://kaffagency.com/agency-konten-kreator",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/agency-konten-kreator",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Training Digital Marketing",
+          "href": "https://kaffagency.com/corporate-training-digital-marketing",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/corporate-training-digital-marketing",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Perusahaan",
+      "links": [
+        {
+          "text": "Tentang Kami",
+          "href": "https://kaffagency.com/tentang-kami",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/tentang-kami",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/portfolio",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/blog",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta",
+          "href": "https://kaffagency.com/creative-agency-jakarta",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Campaign Builder",
+          "href": "https://kaffagency.com/ai-campaign-builder",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/kol-join",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Kontak",
+          "href": "https://kaffagency.com/kontak",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/kontak",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "footer_links": [
+    {
+      "text": "",
+      "href": "https://instagram.com/kaffagency",
+      "attributes": {
+        "href": "https://instagram.com/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "Instagram Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/company/kaffagency",
+      "attributes": {
+        "href": "https://linkedin.com/company/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "LinkedIn Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@kaff.agency",
+      "attributes": {
+        "href": "https://www.tiktok.com/@kaff.agency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "TikTok Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "Jasa Kelola Sosial Media",
+      "href": "https://kaffagency.com/jasa-kelola-sosial-media",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/jasa-kelola-sosial-media",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jasa Kelola Instagram",
+      "href": "https://kaffagency.com/jasa-kelola-instagram",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/jasa-kelola-instagram",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Digital Campaign: Meta & Google Ads",
+      "href": "https://kaffagency.com/digital-campaign-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/digital-campaign-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "href": "https://kaffagency.com/jasa-tiktok-shop",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/jasa-tiktok-shop",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Agency Konten Kreator & KOL",
+      "href": "https://kaffagency.com/agency-konten-kreator",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/agency-konten-kreator",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Corporate Training Digital Marketing",
+      "href": "https://kaffagency.com/corporate-training-digital-marketing",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/corporate-training-digital-marketing",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Tentang Kami",
+      "href": "https://kaffagency.com/tentang-kami",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/tentang-kami",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Portfolio",
+      "href": "https://kaffagency.com/portfolio",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/portfolio",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Blog",
+      "href": "https://kaffagency.com/blog",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/blog",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "href": "https://kaffagency.com/creative-agency-jakarta",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/creative-agency-jakarta",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "AI Campaign Builder",
+      "href": "https://kaffagency.com/ai-campaign-builder",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/ai-campaign-builder",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "KOL Join",
+      "href": "https://kaffagency.com/kol-join",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/kol-join",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Kontak",
+      "href": "https://kaffagency.com/kontak",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/kontak",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+      "attributes": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "href": "tel:+6287738920368",
+      "attributes": {
+        "href": "tel:+6287738920368",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "[email protected]",
+      "href": "https://kaffagency.com/cdn-cgi/l/email-protection#781a0d0b11161d0b0b3813191e1e191f1d161b01561b1715",
+      "attributes": {
+        "href": "/cdn-cgi/l/email-protection#781a0d0b11161d0b0b3813191e1e191f1d161b01561b1715",
+        "class": "transition-colors hover:text-white break-all"
+      }
+    },
+    {
+      "text": "Kunjungi Kaff Labs →",
+      "href": "https://kafflabs.com",
+      "attributes": {
+        "href": "https://kafflabs.com",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "font-semibold text-[#22C7EA] hover:text-white"
+      }
+    }
+  ],
+  "internal_links": [
+    "https://kaffagency.com/",
+    "https://kaffagency.com/agency-konten-kreator",
+    "https://kaffagency.com/ai-campaign-builder",
+    "https://kaffagency.com/blog",
+    "https://kaffagency.com/cdn-cgi/l/email-protection#781a0d0b11161d0b0b3813191e1e191f1d161b01561b1715",
+    "https://kaffagency.com/corporate-training-digital-marketing",
+    "https://kaffagency.com/creative-agency-jakarta",
+    "https://kaffagency.com/digital-campaign-agency",
+    "https://kaffagency.com/en/kol-join",
+    "https://kaffagency.com/jasa-kelola-instagram",
+    "https://kaffagency.com/jasa-kelola-sosial-media",
+    "https://kaffagency.com/jasa-tiktok-shop",
+    "https://kaffagency.com/kol-join",
+    "https://kaffagency.com/kol-join#",
+    "https://kaffagency.com/kontak",
+    "https://kaffagency.com/portfolio",
+    "https://kaffagency.com/tentang-kami"
+  ],
+  "forms": [
+    {
+      "attributes": {
+        "class": "space-y-6"
+      },
+      "controls": [
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "required": "",
+          "name": "full_name"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "type": "email",
+          "required": "",
+          "name": "email"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "required": "",
+          "name": "whatsapp"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "required": "",
+          "name": "city"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "type": "date",
+          "required": "",
+          "name": "birth_date"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "placeholder": "@username",
+          "name": "instagram_username"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "placeholder": "10K, 50K, 100K+",
+          "name": "instagram_followers"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "placeholder": "@username",
+          "name": "tiktok_username"
+        },
+        {
+          "tag": "input",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all",
+          "placeholder": "10K, 50K, 100K+",
+          "name": "tiktok_followers"
+        },
+        {
+          "tag": "select",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all appearance-none bg-white",
+          "required": "",
+          "name": "primary_niche"
+        },
+        {
+          "tag": "textarea",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all resize-none",
+          "rows": "4",
+          "required": "",
+          "name": "personal_branding"
+        },
+        {
+          "tag": "select",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all appearance-none bg-white",
+          "required": "",
+          "name": "past_collaboration"
+        },
+        {
+          "tag": "select",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all appearance-none bg-white",
+          "required": "",
+          "name": "monthly_availability"
+        },
+        {
+          "tag": "textarea",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all resize-none",
+          "rows": "4",
+          "name": "motivation"
+        },
+        {
+          "tag": "select",
+          "class": "w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-cyan focus:border-transparent transition-all appearance-none bg-white",
+          "required": "",
+          "name": "referral_source"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "class": "h-5 w-5 rounded border-gray-300 text-primary-cyan focus:ring-primary-cyan focus:ring-2 cursor-pointer mt-0.5",
+          "name": "terms_accepted"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "class": "h-5 w-5 rounded border-gray-300 text-primary-cyan focus:ring-primary-cyan focus:ring-2 cursor-pointer mt-0.5",
+          "name": "data_consent"
+        },
+        {
+          "tag": "button",
+          "class": "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed gradient-button text-white hover:opacity-90 focus:ring-primary-cyan shadow-lg text-lg px-8 py-4 w-full",
+          "type": "submit"
+        }
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "src": "/analytics.js",
+      "defer": ""
+    },
+    {
+      "type": "module",
+      "crossorigin": "",
+      "src": "/assets/index-CBvniE1N.js"
+    },
+    {
+      "data-cfasync": "false",
+      "src": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    }
+  ],
+  "stylesheets": [
+    {
+      "rel": "stylesheet",
+      "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600&display=swap"
+    },
+    {
+      "rel": "stylesheet",
+      "crossorigin": "",
+      "href": "/assets/index-CFRNkJFD.css"
+    }
+  ],
+  "details": [],
+  "main_text_length": 944,
+  "all_ids": [
+    "root",
+    "Rjaa-clayD",
+    "Rjaa-clay",
+    "Rjaa-screen",
+    "Rjaa-red",
+    "Rlaa-clayD",
+    "Rlaa-clay",
+    "Rlaa-screen",
+    "Rlaa-red",
+    "Rnaa-clayD",
+    "Rnaa-clay",
+    "Rnaa-violet",
+    "Rpaa-clayD",
+    "Rpaa-clay",
+    "Rpaa-cyan",
+    "Rpaa-red",
+    "Rraa-clay",
+    "Rraa-mint",
+    "Rtaa-clayD",
+    "Rtaa-cyan",
+    "Rvaa-clayD",
+    "Rvaa-clay",
+    "Rvaa-screen",
+    "Rvaa-amber",
+    "R1b-clay",
+    "R1b-mint"
+  ],
+  "alternates": [
+    {
+      "rel": "alternate",
+      "hreflang": "id-ID",
+      "href": "https://kaffagency.com/kol-join"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en",
+      "href": "https://kaffagency.com/en/kol-join"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://kaffagency.com/kol-join"
+    }
+  ]
+}

@@ -1,0 +1,1301 @@
+{
+  "url": "https://kaffagency.com/en/tiktok-shop-agency",
+  "final_url": "https://kaffagency.com/en/tiktok-shop-agency",
+  "status": 200,
+  "bytes": 106055,
+  "sha256": "39efc4991b5b89b190e07b44f762faac64f1abd97a6e0d46e5bf1a6ecc634f0c",
+  "capture_file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/en__tiktok-shop-agency.html",
+  "title": "TikTok Shop & Live Shopping Agency | Kaff Agency",
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "text": "TikTok Shop & Live Shopping Services"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "In short"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Why TikTok Commerce?"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Who is it for?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "This Service is Perfect For"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "How we work"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Store setup & audit"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Shoppable content strategy"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Affiliate recruitment & management"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Live shopping"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Sales reporting"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "What is included"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "TikTok live selling with Kaff hosts"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Common TikTok Shop mistakes"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "How we measure success"
+    },
+    {
+      "tag": "h2",
+      "id": "included-title",
+      "text": "What's Included in Our Service"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "TikTok Shop Setup & Management"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Product Content Strategy"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "UGC Campaigns"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Live Shopping Support"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Creator Network Management"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Analytics & Optimization"
+    },
+    {
+      "tag": "h2",
+      "id": "metrics-title",
+      "text": "Success Metrics We Track"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "GMV (Gross Merchandise Value)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Number of Orders & AOV"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Conversion Rate"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "UGC Video Performance"
+    },
+    {
+      "tag": "h2",
+      "id": "page-faq-title",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "h2",
+      "id": "related-title",
+      "text": "Other services"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Ready to Leverage TikTok for Direct Selling?"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Services"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "ordinal": 1,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden -mt-32 pb-10 pt-40 md:pb-14 md:pt-48",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h1",
+          "id": null,
+          "text": "TikTok Shop & Live Shopping Services"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Free Consultation",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-lg w-full sm:w-auto"
+          }
+        },
+        {
+          "text": "View Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "btn btn-glass btn-lg w-full sm:w-auto",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 3,
+      "list_item_count": 3,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 2,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "pt-4 md:pt-6",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "In short"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Why TikTok Commerce?"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 3,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 3,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "py-10 md:py-14",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Who is it for?"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "This Service is Perfect For"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "How we work"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Store setup & audit"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Shoppable content strategy"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Affiliate recruitment & management"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Live shopping"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Sales reporting"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "What is included"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "TikTok live selling with Kaff hosts"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Common TikTok Shop mistakes"
+        },
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "How we measure success"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "content creator agency",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "font-semibold text-primary-dark underline underline-offset-2",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "digital campaign service",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "font-semibold text-primary-dark underline underline-offset-2",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 10,
+      "list_item_count": 30,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 4,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "included-title",
+      "class": "py-10 md:py-16",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "included-title",
+          "text": "What's Included in Our Service"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "TikTok Shop Setup & Management"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Product Content Strategy"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "UGC Campaigns"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Live Shopping Support"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Creator Network Management"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Analytics & Optimization"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [
+        {
+          "text": "Shop Management",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "true",
+            "aria-controls": "tab-panel-0",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-transparent bg-gradient-to-br from-[#12B8DC] to-primary-dark text-white shadow-[0_10px_24px_-12px_rgba(0,168,204,0.8)]"
+          }
+        },
+        {
+          "text": "Content Strategy",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-1",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "UGC Development",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-2",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "Live Commerce",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-3",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "Creator Network",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-4",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        },
+        {
+          "text": "Analytics",
+          "attributes": {
+            "type": "button",
+            "role": "tab",
+            "aria-selected": "false",
+            "aria-controls": "tab-panel-5",
+            "class": "inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors border-white/75 bg-white/60 text-[color:var(--ink)] hover:bg-white/90"
+          }
+        }
+      ],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 28,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 5,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "metrics-title",
+      "class": "py-10 md:py-16",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "metrics-title",
+          "text": "Success Metrics We Track"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "GMV (Gross Merchandise Value)"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Number of Orders & AOV"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Conversion Rate"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "UGC Video Performance"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 5,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 6,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "page-faq-title",
+      "class": "py-12 md:py-20",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "page-faq-title",
+          "text": "Frequently asked questions"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "buttons": [],
+      "details": [
+        "What are the requirements for TikTok Shop setup? TikTok Shop requires business registration (PT/CV/UD), NPWP, and other legal documents. We help with the setup and verification process from start to active shop.",
+        "How much does creator/UGC campaigns cost? Creator costs vary based on reach, engagement rate, and content type. We help negotiate and manage creator budget to ensure optimal ROI. Budget typically starts from 500k-5M per creator depending on tier.",
+        "What GMV can be expected? GMV varies significantly depending on product, pricing, and strategy. With proper execution, brands usually see traction within 1-3 months. We focus on sustainable growth and positive ROI, not just high GMV without profit.",
+        "How long do UGC campaigns typically run? UGC campaigns typically run 1-3 months per batch, with creator content released gradually. We also manage long-term creator partnerships for ongoing content.",
+        "What products are suitable for TikTok Shop? Visual products with clear unique selling points and relevant to Gen Z/Millennial tend to perform better. Skincare, fashion, F&B, electronics, and lifestyle products are generally suitable. We help assess your product's suitability for TikTok Shop.",
+        "Do I need an existing TikTok Shop? No. We can help set up your store from scratch, including catalogue and basic settings.",
+        "Do you provide live shopping hosts? Yes. Our live package includes a live host from Kaff. The host is briefed on your products and promotions before going on air, and every session runs on a script we prepare.",
+        "How many live sessions do you run per month? As a reference, our live streaming package covers 60 live hours/month (Mon–Fri). The number and length of Monday–Friday sessions are planned within those hours around your products and the times your buyers are most active, then adjusted after each session review.",
+        "Who prepares the products and promotions for live sessions? We do it together. We prepare the script, product order and proposed live-only offers. You prepare the products to be shown and approve the prices, stock and vouchers set in your store.",
+        "What is the difference between going live from Kaff Studio and from your own warehouse? Our live package broadcasts from Kaff Studio, so the space, host and schedule are handled by our team and you only prepare the products being shown. Going live from your own warehouse or store shows real stock, but you need a space and people on site.",
+        "Can this be combined with TikTok ads? Yes. Well-performing videos and live sessions can be boosted with TikTok ads to reach more shoppers."
+      ],
+      "paragraph_count": 11,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 7,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "related-title",
+      "class": "pb-6 pt-4 md:pb-10",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "related-title",
+          "text": "Other services"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Social Media Management Instagram, TikTok and LinkedIn accounts that stay active and consistent, without building your own team.",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "glass-lite spot group flex items-center gap-4 rounded-3xl p-5",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns: Meta & Google Ads Ads monitored every day and reported all the way to leads or sales.",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "glass-lite spot group flex items-center gap-4 rounded-3xl p-5",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training Hands-on workshops for marketing teams, run by practitioners who handle clients every day.",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "glass-lite spot group flex items-center gap-4 rounded-3xl p-5",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 0,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 8,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden mx-2 mt-6 rounded-[28px] py-14 text-white sm:mx-4 md:rounded-[40px] md:py-20",
+      "style": "background:linear-gradient(125deg, #0F4C5C 0%, #0A86AB 40%, #22C7EA 75%, #7B6CFF 120%)",
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Ready to Leverage TikTok for Direct Selling?"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Start Free Consultation",
+          "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20would%20like%20a%20consultation%20about%20TikTok%20Shop",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20would%20like%20a%20consultation%20about%20TikTok%20Shop",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-white btn-lg mt-7"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    }
+  ],
+  "section_count": 8,
+  "navs": [
+    {
+      "label": "Main navigation",
+      "links": [
+        {
+          "text": "",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "flex shrink-0 items-center",
+            "aria-label": "Kaff Agency",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Social Media Management Instagram, TikTok, LinkedIn",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management Feed, Reels, Story",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns Meta Ads & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "LIVE TikTok Shop & Live Shopping Shop, affiliates, live",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency Influencers and UGC",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta Brand, content, video, design",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training Workshops for in-house teams",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "EN",
+          "href": "https://kaffagency.com/jasa-tiktok-shop",
+          "attributes": {
+            "hreflang": "id",
+            "class": "inline-flex items-center justify-center gap-2 px-2 py-1 rounded-md border border-gray-200 hover:border-primary-cyan transition-colors text-sm font-medium bg-white shadow-sm w-14",
+            "aria-label": "Ganti ke Bahasa Indonesia",
+            "title": "Ganti ke Bahasa Indonesia",
+            "href": "/jasa-tiktok-shop",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-sm !px-3 sm:!px-[18px]",
+            "aria-label": "WhatsApp"
+          }
+        },
+        {
+          "text": "Login",
+          "href": "https://os.kaffagency.com",
+          "attributes": {
+            "href": "https://os.kaffagency.com",
+            "class": "btn btn-glass btn-sm hidden lg:inline-flex"
+          }
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Services",
+          "attributes": {
+            "type": "button",
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1",
+            "aria-haspopup": "true"
+          }
+        },
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden",
+            "aria-expanded": "false",
+            "aria-controls": "mobile-menu",
+            "aria-label": "Buka menu"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Breadcrumb",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Services",
+      "links": [
+        {
+          "text": "Social Media Management",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns: Meta & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "TikTok Shop & Live Shopping",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Company",
+      "links": [
+        {
+          "text": "About Us",
+          "href": "https://kaffagency.com/en/about-us",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/about-us",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Campaign Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Contact",
+          "href": "https://kaffagency.com/en/contact",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/contact",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "footer_links": [
+    {
+      "text": "",
+      "href": "https://instagram.com/kaffagency",
+      "attributes": {
+        "href": "https://instagram.com/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "Instagram Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/company/kaffagency",
+      "attributes": {
+        "href": "https://linkedin.com/company/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "LinkedIn Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@kaff.agency",
+      "attributes": {
+        "href": "https://www.tiktok.com/@kaff.agency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "TikTok Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "Social Media Management",
+      "href": "https://kaffagency.com/en/social-media-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/social-media-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Instagram Management",
+      "href": "https://kaffagency.com/en/instagram-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/instagram-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Digital Campaigns: Meta & Google Ads",
+      "href": "https://kaffagency.com/en/digital-campaign-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/digital-campaign-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "href": "https://kaffagency.com/en/tiktok-shop-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/tiktok-shop-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Content Creator & KOL Agency",
+      "href": "https://kaffagency.com/en/content-creator-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/content-creator-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Corporate Digital Marketing Training",
+      "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/corporate-digital-marketing-training",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "About Us",
+      "href": "https://kaffagency.com/en/about-us",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/about-us",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Portfolio",
+      "href": "https://kaffagency.com/en/portfolio",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/portfolio",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Blog",
+      "href": "https://kaffagency.com/en/blog",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/blog",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "href": "https://kaffagency.com/en/creative-agency-jakarta",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/creative-agency-jakarta",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "AI Campaign Builder",
+      "href": "https://kaffagency.com/en/ai-campaign-builder",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/ai-campaign-builder",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "KOL Join",
+      "href": "https://kaffagency.com/en/kol-join",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/kol-join",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Contact",
+      "href": "https://kaffagency.com/en/contact",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/contact",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+      "attributes": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "href": "tel:+6287738920368",
+      "attributes": {
+        "href": "tel:+6287738920368",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "[email protected]",
+      "href": "https://kaffagency.com/cdn-cgi/l/email-protection#a0c2d5d3c9cec5d3d3e0cbc1c6c6c1c7c5cec3d98ec3cfcd",
+      "attributes": {
+        "href": "/cdn-cgi/l/email-protection#a0c2d5d3c9cec5d3d3e0cbc1c6c6c1c7c5cec3d98ec3cfcd",
+        "class": "transition-colors hover:text-white break-all"
+      }
+    },
+    {
+      "text": "Visit Kaff Labs →",
+      "href": "https://kafflabs.com",
+      "attributes": {
+        "href": "https://kafflabs.com",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "font-semibold text-[#22C7EA] hover:text-white"
+      }
+    }
+  ],
+  "internal_links": [
+    "https://kaffagency.com/cdn-cgi/l/email-protection#a0c2d5d3c9cec5d3d3e0cbc1c6c6c1c7c5cec3d98ec3cfcd",
+    "https://kaffagency.com/en",
+    "https://kaffagency.com/en/about-us",
+    "https://kaffagency.com/en/ai-campaign-builder",
+    "https://kaffagency.com/en/blog",
+    "https://kaffagency.com/en/contact",
+    "https://kaffagency.com/en/content-creator-agency",
+    "https://kaffagency.com/en/corporate-digital-marketing-training",
+    "https://kaffagency.com/en/creative-agency-jakarta",
+    "https://kaffagency.com/en/digital-campaign-agency",
+    "https://kaffagency.com/en/instagram-management",
+    "https://kaffagency.com/en/kol-join",
+    "https://kaffagency.com/en/portfolio",
+    "https://kaffagency.com/en/social-media-management",
+    "https://kaffagency.com/en/tiktok-shop-agency",
+    "https://kaffagency.com/jasa-tiktok-shop"
+  ],
+  "forms": [],
+  "scripts": [
+    {
+      "src": "/analytics.js",
+      "defer": ""
+    },
+    {
+      "type": "module",
+      "crossorigin": "",
+      "src": "/assets/index-CBvniE1N.js"
+    },
+    {
+      "data-cfasync": "false",
+      "src": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    }
+  ],
+  "stylesheets": [
+    {
+      "rel": "stylesheet",
+      "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600&display=swap"
+    },
+    {
+      "rel": "stylesheet",
+      "crossorigin": "",
+      "href": "/assets/index-CFRNkJFD.css"
+    }
+  ],
+  "details": [
+    {
+      "summary": "What are the requirements for TikTok Shop setup?",
+      "text": "What are the requirements for TikTok Shop setup? TikTok Shop requires business registration (PT/CV/UD), NPWP, and other legal documents. We help with the setup and verification process from start to active shop."
+    },
+    {
+      "summary": "How much does creator/UGC campaigns cost?",
+      "text": "How much does creator/UGC campaigns cost? Creator costs vary based on reach, engagement rate, and content type. We help negotiate and manage creator budget to ensure optimal ROI. Budget typically starts from 500k-5M per creator depending on tier."
+    },
+    {
+      "summary": "What GMV can be expected?",
+      "text": "What GMV can be expected? GMV varies significantly depending on product, pricing, and strategy. With proper execution, brands usually see traction within 1-3 months. We focus on sustainable growth and positive ROI, not just high GMV without profit."
+    },
+    {
+      "summary": "How long do UGC campaigns typically run?",
+      "text": "How long do UGC campaigns typically run? UGC campaigns typically run 1-3 months per batch, with creator content released gradually. We also manage long-term creator partnerships for ongoing content."
+    },
+    {
+      "summary": "What products are suitable for TikTok Shop?",
+      "text": "What products are suitable for TikTok Shop? Visual products with clear unique selling points and relevant to Gen Z/Millennial tend to perform better. Skincare, fashion, F&B, electronics, and lifestyle products are generally suitable. We help assess your product's suitability for TikTok Shop."
+    },
+    {
+      "summary": "Do I need an existing TikTok Shop?",
+      "text": "Do I need an existing TikTok Shop? No. We can help set up your store from scratch, including catalogue and basic settings."
+    },
+    {
+      "summary": "Do you provide live shopping hosts?",
+      "text": "Do you provide live shopping hosts? Yes. Our live package includes a live host from Kaff. The host is briefed on your products and promotions before going on air, and every session runs on a script we prepare."
+    },
+    {
+      "summary": "How many live sessions do you run per month?",
+      "text": "How many live sessions do you run per month? As a reference, our live streaming package covers 60 live hours/month (Mon–Fri). The number and length of Monday–Friday sessions are planned within those hours around your products and the times your buyers are most active, then adjusted after each session review."
+    },
+    {
+      "summary": "Who prepares the products and promotions for live sessions?",
+      "text": "Who prepares the products and promotions for live sessions? We do it together. We prepare the script, product order and proposed live-only offers. You prepare the products to be shown and approve the prices, stock and vouchers set in your store."
+    },
+    {
+      "summary": "What is the difference between going live from Kaff Studio and from your own warehouse?",
+      "text": "What is the difference between going live from Kaff Studio and from your own warehouse? Our live package broadcasts from Kaff Studio, so the space, host and schedule are handled by our team and you only prepare the products being shown. Going live from your own warehouse or store shows real stock, but you need a space and people on site."
+    },
+    {
+      "summary": "Can this be combined with TikTok ads?",
+      "text": "Can this be combined with TikTok ads? Yes. Well-performing videos and live sessions can be boosted with TikTok ads to reach more shoppers."
+    }
+  ],
+  "main_text_length": 8951,
+  "all_ids": [
+    "root",
+    "Rjaa-clayD",
+    "Rjaa-clay",
+    "Rjaa-screen",
+    "Rjaa-red",
+    "Rlaa-clayD",
+    "Rlaa-clay",
+    "Rlaa-screen",
+    "Rlaa-red",
+    "Rnaa-clayD",
+    "Rnaa-clay",
+    "Rnaa-violet",
+    "Rpaa-clayD",
+    "Rpaa-clay",
+    "Rpaa-cyan",
+    "Rpaa-red",
+    "Rraa-clay",
+    "Rraa-mint",
+    "Rtaa-clayD",
+    "Rtaa-cyan",
+    "Rvaa-clayD",
+    "Rvaa-clay",
+    "Rvaa-screen",
+    "Rvaa-amber",
+    "R58b-clayD",
+    "R58b-clay",
+    "R58b-cyan",
+    "R58b-red",
+    "included-title",
+    "tab-panel-0",
+    "tab-panel-1",
+    "tab-panel-2",
+    "tab-panel-3",
+    "tab-panel-4",
+    "tab-panel-5",
+    "metrics-title",
+    "page-faq-title",
+    "related-title",
+    "R2qb-clayD",
+    "R2qb-clay",
+    "R2qb-screen",
+    "R2qb-red",
+    "R3ab-clayD",
+    "R3ab-clay",
+    "R3ab-violet",
+    "R3qb-clayD",
+    "R3qb-clay",
+    "R3qb-screen",
+    "R3qb-amber"
+  ],
+  "alternates": [
+    {
+      "rel": "alternate",
+      "hreflang": "id-ID",
+      "href": "https://kaffagency.com/jasa-tiktok-shop"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en",
+      "href": "https://kaffagency.com/en/tiktok-shop-agency"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://kaffagency.com/jasa-tiktok-shop"
+    }
+  ]
+}

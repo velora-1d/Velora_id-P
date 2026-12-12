@@ -1,0 +1,1005 @@
+{
+  "url": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure",
+  "final_url": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure",
+  "status": 200,
+  "bytes": 64096,
+  "sha256": "9358f594661dae00edb474a3303051944a7a475e7715ae763532ed1fee823c6c",
+  "capture_file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/audit/kaffagency/static/en__blog__tiktok-live-shopping-session-structure.html",
+  "title": "TikTok Live Shopping: How to Structure a Session That Sells",
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "text": "TikTok Live Shopping: How to Structure a Session That Sells"
+    },
+    {
+      "tag": "h2",
+      "id": "what-is-tiktok-live-shopping-and-why-does-structure-matter",
+      "text": "What is TikTok live shopping, and why does structure matter?"
+    },
+    {
+      "tag": "h2",
+      "id": "the-structure-of-a-live-shopping-session-that-sells",
+      "text": "The structure of a live shopping session that sells"
+    },
+    {
+      "tag": "h3",
+      "id": "1-prep-before-going-live",
+      "text": "1. Prep before going live"
+    },
+    {
+      "tag": "h3",
+      "id": "2-opening",
+      "text": "2. Opening"
+    },
+    {
+      "tag": "h3",
+      "id": "3-product-demo",
+      "text": "3. Product demo"
+    },
+    {
+      "tag": "h3",
+      "id": "4-live-only-promo",
+      "text": "4. Live-only promo"
+    },
+    {
+      "tag": "h3",
+      "id": "5-close",
+      "text": "5. Close"
+    },
+    {
+      "tag": "h3",
+      "id": "6-review-every-session",
+      "text": "6. Review every session"
+    },
+    {
+      "tag": "h2",
+      "id": "who-do-you-need-for-a-live-session",
+      "text": "Who do you need for a live session?"
+    },
+    {
+      "tag": "h2",
+      "id": "metrics-for-reviewing-a-live-session",
+      "text": "Metrics for reviewing a live session"
+    },
+    {
+      "tag": "h2",
+      "id": "from-our-work-at-kaff",
+      "text": "From our work at Kaff"
+    },
+    {
+      "tag": "h2",
+      "id": "frequently-asked-questions",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "h3",
+      "id": "how-long-should-a-live-shopping-session-be",
+      "text": "How long should a live shopping session be?"
+    },
+    {
+      "tag": "h3",
+      "id": "how-many-live-sessions-a-month-do-you-need",
+      "text": "How many live sessions a month do you need?"
+    },
+    {
+      "tag": "h3",
+      "id": "what-s-the-difference-between-going-live-from-kaff-studio-and-from-the-brand-s-o",
+      "text": "What's the difference between going live from Kaff Studio and from the brand's own store or warehouse?"
+    },
+    {
+      "tag": "h3",
+      "id": "does-live-shopping-need-ads",
+      "text": "Does live shopping need ads?"
+    },
+    {
+      "tag": "h2",
+      "id": "conclusion",
+      "text": "Conclusion"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Want this applied to your brand?"
+    },
+    {
+      "tag": "h2",
+      "id": "related-title",
+      "text": "Keep reading"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "What Is a Creative Agency and When Does a Company Need One?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "Influencer Marketing for Small Businesses on a Budget"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "text": "What Is a Social Media Agency, and When Do You Need One?"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Services"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "ordinal": 1,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden -mt-32 pb-8 pt-40 md:pb-10 md:pt-48",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h1",
+          "id": null,
+          "text": "TikTok Live Shopping: How to Structure a Session That Sells"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 5,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 2,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": null,
+      "class": "relative isolate overflow-hidden mx-2 mt-6 rounded-[28px] py-14 text-white sm:mx-4 md:rounded-[40px] md:py-20",
+      "style": "background:linear-gradient(125deg, #0F4C5C 0%, #0A86AB 40%, #22C7EA 75%, #7B6CFF 120%)",
+      "headings": [
+        {
+          "tag": "h2",
+          "id": null,
+          "text": "Want this applied to your brand?"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "text": "Free consultation on WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20read%20%22TikTok%20Live%20Shopping%3A%20How%20to%20Structure%20a%20Session%20That%20Sells%22%20and%20would%20like%20a%20consultation",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Hi%20Kaff%20Agency%2C%20I%20read%20%22TikTok%20Live%20Shopping%3A%20How%20to%20Structure%20a%20Session%20That%20Sells%22%20and%20would%20like%20a%20consultation",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-white btn-lg mt-7"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 1,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    },
+    {
+      "ordinal": 3,
+      "tag": "section",
+      "id": null,
+      "aria_labelledby": "related-title",
+      "class": "py-16 md:py-20",
+      "style": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "id": "related-title",
+          "text": "Keep reading"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "What Is a Creative Agency and When Does a Company Need One?"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "Influencer Marketing for Small Businesses on a Budget"
+        },
+        {
+          "tag": "h3",
+          "id": null,
+          "text": "What Is a Social Media Agency, and When Do You Need One?"
+        }
+      ],
+      "images": [
+        {
+          "src": "/blog/images/en-what-is-a-creative-agency.webp",
+          "alt": "Cover: What Is a Creative Agency and When Does a Company Need One?",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        },
+        {
+          "src": "/blog/images/en-influencer-marketing-for-small-businesses.webp",
+          "alt": "Cover: Influencer Marketing for Small Businesses on a Budget",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        },
+        {
+          "src": "/blog/images/en-what-is-a-social-media-agency.webp",
+          "alt": "Cover: What Is a Social Media Agency, and When Do You Need One?",
+          "loading": "lazy",
+          "width": "1200",
+          "height": "630"
+        }
+      ],
+      "links": [
+        {
+          "text": "What Is a Creative Agency and When Does a Company Need One?",
+          "href": "https://kaffagency.com/en/blog/what-is-a-creative-agency",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/en/blog/what-is-a-creative-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Influencer Marketing for Small Businesses on a Budget",
+          "href": "https://kaffagency.com/en/blog/influencer-marketing-for-small-businesses",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/en/blog/influencer-marketing-for-small-businesses",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "What Is a Social Media Agency, and When Do You Need One?",
+          "href": "https://kaffagency.com/en/blog/what-is-a-social-media-agency",
+          "attributes": {
+            "class": "after:absolute after:inset-0 after:content-[''] hover:text-primary-dark",
+            "href": "/en/blog/what-is-a-social-media-agency",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": [],
+      "details": [],
+      "paragraph_count": 3,
+      "list_item_count": 0,
+      "table_count": 0,
+      "video_count": 0
+    }
+  ],
+  "section_count": 3,
+  "navs": [
+    {
+      "label": "Main navigation",
+      "links": [
+        {
+          "text": "",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "flex shrink-0 items-center",
+            "aria-label": "Kaff Agency",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Social Media Management Instagram, TikTok, LinkedIn",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management Feed, Reels, Story",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns Meta Ads & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "LIVE TikTok Shop & Live Shopping Shop, affiliates, live",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency Influencers and UGC",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta Brand, content, video, design",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training Workshops for in-house teams",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "flex items-center gap-3 rounded-xl px-2.5 py-2 transition-colors hover:bg-primary-cyan/[0.08]",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "EN",
+          "href": "https://kaffagency.com/blog/struktur-live-shopping-tiktok",
+          "attributes": {
+            "hreflang": "id",
+            "class": "inline-flex items-center justify-center gap-2 px-2 py-1 rounded-md border border-gray-200 hover:border-primary-cyan transition-colors text-sm font-medium bg-white shadow-sm w-14",
+            "aria-label": "Ganti ke Bahasa Indonesia",
+            "title": "Ganti ke Bahasa Indonesia",
+            "href": "/blog/struktur-live-shopping-tiktok",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+          "attributes": {
+            "href": "https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "class": "btn btn-primary btn-sm !px-3 sm:!px-[18px]",
+            "aria-label": "WhatsApp"
+          }
+        },
+        {
+          "text": "Login",
+          "href": "https://os.kaffagency.com",
+          "attributes": {
+            "href": "https://os.kaffagency.com",
+            "class": "btn btn-glass btn-sm hidden lg:inline-flex"
+          }
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Services",
+          "attributes": {
+            "type": "button",
+            "class": "rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium text-[color:var(--ink)] transition-colors hover:bg-white/70 inline-flex items-center gap-1",
+            "aria-haspopup": "true"
+          }
+        },
+        {
+          "text": "",
+          "attributes": {
+            "type": "button",
+            "class": "grid h-11 w-11 place-items-center rounded-xl border border-white/75 bg-white/60 text-[color:var(--ink)] lg:hidden",
+            "aria-expanded": "false",
+            "aria-controls": "mobile-menu",
+            "aria-label": "Buka menu"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Breadcrumb",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://kaffagency.com/en",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "hover:text-primary-dark",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Contents",
+      "links": [
+        {
+          "text": "What is TikTok live shopping, and why does structure matter?",
+          "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#what-is-tiktok-live-shopping-and-why-does-structure-matter",
+          "attributes": {
+            "href": "#what-is-tiktok-live-shopping-and-why-does-structure-matter",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "The structure of a live shopping session that sells",
+          "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#the-structure-of-a-live-shopping-session-that-sells",
+          "attributes": {
+            "href": "#the-structure-of-a-live-shopping-session-that-sells",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "Who do you need for a live session?",
+          "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#who-do-you-need-for-a-live-session",
+          "attributes": {
+            "href": "#who-do-you-need-for-a-live-session",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "Metrics for reviewing a live session",
+          "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#metrics-for-reviewing-a-live-session",
+          "attributes": {
+            "href": "#metrics-for-reviewing-a-live-session",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "From our work at Kaff",
+          "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#from-our-work-at-kaff",
+          "attributes": {
+            "href": "#from-our-work-at-kaff",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "Frequently asked questions",
+          "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#frequently-asked-questions",
+          "attributes": {
+            "href": "#frequently-asked-questions",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        },
+        {
+          "text": "Conclusion",
+          "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#conclusion",
+          "attributes": {
+            "href": "#conclusion",
+            "class": "text-[color:var(--ink)] hover:text-primary-dark"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Services",
+      "links": [
+        {
+          "text": "Social Media Management",
+          "href": "https://kaffagency.com/en/social-media-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/social-media-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Instagram Management",
+          "href": "https://kaffagency.com/en/instagram-management",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/instagram-management",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Digital Campaigns: Meta & Google Ads",
+          "href": "https://kaffagency.com/en/digital-campaign-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/digital-campaign-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "TikTok Shop & Live Shopping",
+          "href": "https://kaffagency.com/en/tiktok-shop-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/tiktok-shop-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Content Creator & KOL Agency",
+          "href": "https://kaffagency.com/en/content-creator-agency",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/content-creator-agency",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Corporate Digital Marketing Training",
+          "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/corporate-digital-marketing-training",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    },
+    {
+      "label": "Company",
+      "links": [
+        {
+          "text": "About Us",
+          "href": "https://kaffagency.com/en/about-us",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/about-us",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Portfolio",
+          "href": "https://kaffagency.com/en/portfolio",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/portfolio",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Blog",
+          "href": "https://kaffagency.com/en/blog",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/blog",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Creative Agency Jakarta",
+          "href": "https://kaffagency.com/en/creative-agency-jakarta",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/creative-agency-jakarta",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "AI Campaign Builder",
+          "href": "https://kaffagency.com/en/ai-campaign-builder",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/ai-campaign-builder",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "KOL Join",
+          "href": "https://kaffagency.com/en/kol-join",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/kol-join",
+            "data-discover": "true"
+          }
+        },
+        {
+          "text": "Contact",
+          "href": "https://kaffagency.com/en/contact",
+          "attributes": {
+            "class": "transition-colors hover:text-white",
+            "href": "/en/contact",
+            "data-discover": "true"
+          }
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "footer_links": [
+    {
+      "text": "",
+      "href": "https://instagram.com/kaffagency",
+      "attributes": {
+        "href": "https://instagram.com/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "Instagram Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/company/kaffagency",
+      "attributes": {
+        "href": "https://linkedin.com/company/kaffagency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "LinkedIn Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@kaff.agency",
+      "attributes": {
+        "href": "https://www.tiktok.com/@kaff.agency",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "aria-label": "TikTok Kaff Agency",
+        "class": "grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/[0.08] transition-colors hover:bg-primary-cyan"
+      }
+    },
+    {
+      "text": "Social Media Management",
+      "href": "https://kaffagency.com/en/social-media-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/social-media-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Instagram Management",
+      "href": "https://kaffagency.com/en/instagram-management",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/instagram-management",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Digital Campaigns: Meta & Google Ads",
+      "href": "https://kaffagency.com/en/digital-campaign-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/digital-campaign-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "TikTok Shop & Live Shopping",
+      "href": "https://kaffagency.com/en/tiktok-shop-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/tiktok-shop-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Content Creator & KOL Agency",
+      "href": "https://kaffagency.com/en/content-creator-agency",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/content-creator-agency",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Corporate Digital Marketing Training",
+      "href": "https://kaffagency.com/en/corporate-digital-marketing-training",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/corporate-digital-marketing-training",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "About Us",
+      "href": "https://kaffagency.com/en/about-us",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/about-us",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Portfolio",
+      "href": "https://kaffagency.com/en/portfolio",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/portfolio",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Blog",
+      "href": "https://kaffagency.com/en/blog",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/blog",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Creative Agency Jakarta",
+      "href": "https://kaffagency.com/en/creative-agency-jakarta",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/creative-agency-jakarta",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "AI Campaign Builder",
+      "href": "https://kaffagency.com/en/ai-campaign-builder",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/ai-campaign-builder",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "KOL Join",
+      "href": "https://kaffagency.com/en/kol-join",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/kol-join",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Contact",
+      "href": "https://kaffagency.com/en/contact",
+      "attributes": {
+        "class": "transition-colors hover:text-white",
+        "href": "/en/contact",
+        "data-discover": "true"
+      }
+    },
+    {
+      "text": "Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540",
+      "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+      "attributes": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "+62 877-3892-0368",
+      "href": "tel:+6287738920368",
+      "attributes": {
+        "href": "tel:+6287738920368",
+        "class": "transition-colors hover:text-white"
+      }
+    },
+    {
+      "text": "[email protected]",
+      "href": "https://kaffagency.com/cdn-cgi/l/email-protection#85e7f0f6ecebe0f6f6c5eee4e3e3e4e2e0ebe6fcabe6eae8",
+      "attributes": {
+        "href": "/cdn-cgi/l/email-protection#85e7f0f6ecebe0f6f6c5eee4e3e3e4e2e0ebe6fcabe6eae8",
+        "class": "transition-colors hover:text-white break-all"
+      }
+    },
+    {
+      "text": "Visit Kaff Labs →",
+      "href": "https://kafflabs.com",
+      "attributes": {
+        "href": "https://kafflabs.com",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "class": "font-semibold text-[#22C7EA] hover:text-white"
+      }
+    }
+  ],
+  "internal_links": [
+    "https://kaffagency.com/blog/struktur-live-shopping-tiktok",
+    "https://kaffagency.com/cdn-cgi/l/email-protection#85e7f0f6ecebe0f6f6c5eee4e3e3e4e2e0ebe6fcabe6eae8",
+    "https://kaffagency.com/en",
+    "https://kaffagency.com/en/about-us",
+    "https://kaffagency.com/en/ai-campaign-builder",
+    "https://kaffagency.com/en/blog",
+    "https://kaffagency.com/en/blog/influencer-marketing-for-small-businesses",
+    "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#conclusion",
+    "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#frequently-asked-questions",
+    "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#from-our-work-at-kaff",
+    "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#metrics-for-reviewing-a-live-session",
+    "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#the-structure-of-a-live-shopping-session-that-sells",
+    "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#what-is-tiktok-live-shopping-and-why-does-structure-matter",
+    "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure#who-do-you-need-for-a-live-session",
+    "https://kaffagency.com/en/blog/what-is-a-creative-agency",
+    "https://kaffagency.com/en/blog/what-is-a-social-media-agency",
+    "https://kaffagency.com/en/contact",
+    "https://kaffagency.com/en/content-creator-agency",
+    "https://kaffagency.com/en/corporate-digital-marketing-training",
+    "https://kaffagency.com/en/creative-agency-jakarta",
+    "https://kaffagency.com/en/digital-campaign-agency",
+    "https://kaffagency.com/en/instagram-management",
+    "https://kaffagency.com/en/kol-join",
+    "https://kaffagency.com/en/portfolio",
+    "https://kaffagency.com/en/social-media-management",
+    "https://kaffagency.com/en/tiktok-shop-agency"
+  ],
+  "forms": [],
+  "scripts": [
+    {
+      "src": "/analytics.js",
+      "defer": ""
+    },
+    {
+      "type": "module",
+      "crossorigin": "",
+      "src": "/assets/index-CBvniE1N.js"
+    },
+    {
+      "data-cfasync": "false",
+      "src": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    }
+  ],
+  "stylesheets": [
+    {
+      "rel": "stylesheet",
+      "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600&display=swap"
+    },
+    {
+      "rel": "stylesheet",
+      "crossorigin": "",
+      "href": "/assets/index-CFRNkJFD.css"
+    }
+  ],
+  "details": [],
+  "main_text_length": 12355,
+  "all_ids": [
+    "root",
+    "Rjaa-clayD",
+    "Rjaa-clay",
+    "Rjaa-screen",
+    "Rjaa-red",
+    "Rlaa-clayD",
+    "Rlaa-clay",
+    "Rlaa-screen",
+    "Rlaa-red",
+    "Rnaa-clayD",
+    "Rnaa-clay",
+    "Rnaa-violet",
+    "Rpaa-clayD",
+    "Rpaa-clay",
+    "Rpaa-cyan",
+    "Rpaa-red",
+    "Rraa-clay",
+    "Rraa-mint",
+    "Rtaa-clayD",
+    "Rtaa-cyan",
+    "Rvaa-clayD",
+    "Rvaa-clay",
+    "Rvaa-screen",
+    "Rvaa-amber",
+    "what-is-tiktok-live-shopping-and-why-does-structure-matter",
+    "the-structure-of-a-live-shopping-session-that-sells",
+    "1-prep-before-going-live",
+    "2-opening",
+    "3-product-demo",
+    "4-live-only-promo",
+    "5-close",
+    "6-review-every-session",
+    "who-do-you-need-for-a-live-session",
+    "metrics-for-reviewing-a-live-session",
+    "from-our-work-at-kaff",
+    "frequently-asked-questions",
+    "how-long-should-a-live-shopping-session-be",
+    "how-many-live-sessions-a-month-do-you-need",
+    "what-s-the-difference-between-going-live-from-kaff-studio-and-from-the-brand-s-o",
+    "does-live-shopping-need-ads",
+    "conclusion",
+    "related-title"
+  ],
+  "alternates": [
+    {
+      "rel": "alternate",
+      "hreflang": "id-ID",
+      "href": "https://kaffagency.com/blog/struktur-live-shopping-tiktok"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en",
+      "href": "https://kaffagency.com/en/blog/tiktok-live-shopping-session-structure"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://kaffagency.com/blog/struktur-live-shopping-tiktok"
+    }
+  ]
+}
