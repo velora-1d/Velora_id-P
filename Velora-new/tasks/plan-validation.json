@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-12",
+  "scope": "Astro planning documents only; no app scaffold or build performed",
+  "pages": 53,
+  "page_detail_documents": 53,
+  "tasks": 1567,
+  "implementation_tasks_completed": 0,
+  "audited_semantic_sections_mapped": 236,
+  "individual_faq_tasks": 136,
+  "per_page_final_regression_tasks": 53,
+  "sequential_dependencies_verified": true,
+  "task_acceptance_verification_files_evidence_present": true,
+  "local_links_verified": 1734,
+  "result": "PASS",
+  "framework": "astro",
+  "astro_route_mappings_verified": 53,
+  "planned_nextjs_or_jsx_paths_remaining": 0
+}
