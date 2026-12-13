@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-13T04:26:41.628Z",
+  "executablePath": "/usr/bin/chromium",
+  "clockFixture": "2026-12-12T10:00:00+07:00",
+  "freezeCss": true,
+  "maskSelectors": [],
+  "results": [
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/jasa-tiktok-shop",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 7086,
+        "title": "Jasa TikTok Shop & Live Shopping | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P09/P09.reference.desktop.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/jasa-tiktok-shop",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 11259,
+        "title": "Jasa TikTok Shop & Live Shopping | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P09/P09.reference.mobile.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/jasa-tiktok-shop",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 7086,
+        "title": "Jasa TikTok Shop & Live Shopping | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P09/P09.local.desktop.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/jasa-tiktok-shop",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 11259,
+        "title": "Jasa TikTok Shop & Live Shopping | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P09/P09.local.mobile.full.png"
+        }
+      ]
+    }
+  ]
+}
