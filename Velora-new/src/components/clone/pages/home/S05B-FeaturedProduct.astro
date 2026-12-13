@@ -1,0 +1,748 @@
+---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-featured-product.json';
+
+interface Props {
+  lang?: 'id' | 'en';
+}
+
+const { lang = 'id' } = Astro.props;
+const copy = await getSectionText('home', 'S05B-featured-product', 'featuredProduct', lang, sectionData[lang]);
+
+const products = [0, 1, 2].map((index) => ({
+  index,
+  icon: copy[`prodIcon${index}` as keyof typeof copy],
+  moduleLabel: copy[`prodModule${index}` as keyof typeof copy],
+  badge: copy[`prodBadge${index}` as keyof typeof copy],
+  title: copy[`prodTitle${index}` as keyof typeof copy],
+  subtitle: copy[`prodSubtitle${index}` as keyof typeof copy],
+  desc: copy[`prodDesc${index}` as keyof typeof copy],
+  image: copy[`prodImage${index}` as keyof typeof copy],
+  imageAlt: copy[`prodImageAlt${index}` as keyof typeof copy],
+  highlights: [0, 1, 2, 3].map((hIndex) => copy[`prodHighlight${index}_${hIndex}` as keyof typeof copy]),
+}));
+
+const hubStats = [0, 1, 2].map((index) => ({
+  value: copy[`hubStatVal${index}` as keyof typeof copy],
+  label: copy[`hubStatLabel${index}` as keyof typeof copy],
+}));
+
+const benefits = [0, 1, 2, 3, 4, 5].map((index) => ({
+  index,
+  title: copy[`benefitTitle${index}` as keyof typeof copy],
+  desc: copy[`benefitDesc${index}` as keyof typeof copy],
+}));
+---
+
+<section id="featured" class="s05-section s05b-section" aria-labelledby="featured-product-title" data-s05b-root>
+  <div class="container-custom">
+    <div class="s02-header">
+      <span class="eyebrow">{copy.eyebrow}</span>
+      <h2 id="featured-product-title" class="font-heading s02-title">
+        {copy.heading}
+        <span class="s05b-title-accent">{copy.accent}</span>
+      </h2>
+      <p class="s03-cases-sub">{copy.subtitle}</p>
+    </div>
+
+    <div class="s05b-tabs" role="tablist" aria-label={copy.tablistLabel}>
+      {products.map((prod) => {
+        const isFirst = prod.index === 0;
+        return (
+          <button
+            type="button"
+            id={`s05b-tab-${prod.index}`}
+            role="tab"
+            aria-selected={isFirst ? 'true' : 'false'}
+            aria-controls={`s05b-panel-${prod.index}`}
+            tabindex={isFirst ? 0 : -1}
+            class={`glass s05b-tab ${isFirst ? 'is-active' : ''}`}
+            data-s05b-tab={String(prod.index)}
+          >
+            <div class="s05b-tab-top">
+              <span class="s05b-tab-icon" aria-hidden="true">
+                {prod.icon === 'wallet' && (
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+                    <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+                  </svg>
+                )}
+                {prod.icon === 'users' && (
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                )}
+                {prod.icon === 'graduation' && (
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                    <path d="M22 10v6" />
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                  </svg>
+                )}
+              </span>
+              <span class="s05b-tab-module">{prod.moduleLabel}</span>
+            </div>
+            <span class="font-heading s05b-tab-title">{prod.title}</span>
+            <span class="s05b-tab-sub">{prod.subtitle}</span>
+          </button>
+        );
+      })}
+    </div>
+
+    <div class="s05b-panels">
+      {products.map((prod) => {
+        const isFirst = prod.index === 0;
+        return (
+          <div
+            id={`s05b-panel-${prod.index}`}
+            role="tabpanel"
+            aria-labelledby={`s05b-tab-${prod.index}`}
+            hidden={!isFirst}
+            class={`glass s05b-panel ${isFirst ? 'is-active' : ''}`}
+            data-s05b-panel={String(prod.index)}
+          >
+            <div class="s05b-panel-grid">
+              <div class="s05b-panel-main">
+                <div class="s05b-panel-meta">
+                  <span class="s05b-badge-orange">{prod.badge}</span>
+                  <span class="s05b-module-count">{prod.moduleLabel}</span>
+                </div>
+                <h3 class="font-heading s05b-panel-title">{prod.title}</h3>
+                <p class="s05b-panel-desc">{prod.desc}</p>
+
+                <div class="s05b-cta-row">
+                  <a href={copy.ctaHref} class="s05b-cta-btn">
+                    <span>{copy.ctaLabel}</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </a>
+                  <span class="s05b-trial-pill">
+                    <span class="s05b-trial-dot" aria-hidden="true" />
+                    {copy.trialLabel}
+                  </span>
+                </div>
+              </div>
+
+              <div class="s05b-highlights">
+                <p class="s05b-highlights-title">{copy.highlightsHeading}</p>
+                <ul class="s05b-highlights-list">
+                  {prod.highlights.map((item) => (
+                    <li class="s05b-highlight-item">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="s05b-highlight-check" aria-hidden="true">
+                        <path d="M20 6 9 17l-5-5" />
+                      </svg>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div class="s05b-preview">
+              <div class="s05b-preview-frame">
+                <img
+                  src={prod.image}
+                  alt={prod.imageAlt}
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                  decoding="async"
+                  class="s05b-preview-img"
+                />
+                <div class="s05b-preview-bar">
+                  <span class="s05b-preview-badge">{copy.previewBadge}</span>
+                  <span class="s05b-preview-arch">{copy.previewArch}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+
+    <div class="glass s05b-hub">
+      <div class="s05b-hub-info">
+        <div class="s05b-hub-head">
+          <h3 class="font-heading s05b-hub-title">{copy.hubTitle}</h3>
+          <span class="s05b-hub-badge">{copy.hubBadge}</span>
+        </div>
+        <p class="s05b-hub-desc">{copy.hubDesc}</p>
+      </div>
+      <div class="s05b-hub-stats">
+        {hubStats.map((stat) => (
+          <div class="s05b-hub-stat">
+            <span class="font-heading s05b-hub-stat-val">{stat.value}</span>
+            <span class="s05b-hub-stat-lbl">{stat.label}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <div class="s05b-benefits-wrap">
+      <div class="s05b-benefits-head">
+        <span class="eyebrow">{copy.benefitsEyebrow}</span>
+      </div>
+      <div class="s05b-benefits-grid">
+        {benefits.map((b) => (
+          <article class="glass s05b-benefit-card">
+            <div class="s05b-benefit-icon" aria-hidden="true">
+              {b.index === 0 && (
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+                  <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+                  <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+                </svg>
+              )}
+              {b.index === 1 && (
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+                  <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+                </svg>
+              )}
+              {b.index === 2 && (
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="7" height="9" x="3" y="3" rx="1" />
+                  <rect width="7" height="5" x="14" y="3" rx="1" />
+                  <rect width="7" height="9" x="14" y="12" rx="1" />
+                  <rect width="7" height="5" x="3" y="16" rx="1" />
+                </svg>
+              )}
+              {b.index === 3 && (
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                  <path d="M12 18v-6" />
+                  <path d="M8 18v-1" />
+                  <path d="M16 18v-3" />
+                </svg>
+              )}
+              {b.index === 4 && (
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+                </svg>
+              )}
+              {b.index === 5 && (
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              )}
+            </div>
+            <h4 class="font-heading s05b-benefit-title">{b.title}</h4>
+            <p class="s05b-benefit-desc">{b.desc}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .s05b-title-accent {
+    color: #2563eb;
+  }
+
+  .s05b-tabs {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .s05b-tabs {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+  }
+
+  .s05b-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.375rem;
+    padding: 1.125rem 1.25rem;
+    border-radius: 1.125rem;
+    text-align: left;
+    cursor: pointer;
+    border: 1.5px solid rgba(15, 23, 42, 0.08);
+    transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+    min-height: 44px;
+  }
+
+  .s05b-tab:hover {
+    border-color: rgba(37, 99, 235, 0.35);
+    transform: translateY(-1px);
+  }
+
+  .s05b-tab:focus-visible,
+  .s05b-cta-btn:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  .s05b-tab.is-active {
+    border-color: #2563eb;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(255, 255, 255, 0.92));
+  }
+
+  .s05b-tab-top {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.25rem;
+  }
+
+  .s05b-tab-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 0.625rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(37, 99, 235, 0.1);
+    color: #2563eb;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  .s05b-tab.is-active .s05b-tab-icon {
+    background: #2563eb;
+    color: #ffffff;
+  }
+
+  .s05b-tab-module {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 0.2rem 0.55rem;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.06);
+    color: var(--muted);
+  }
+
+  .s05b-tab.is-active .s05b-tab-module {
+    background: rgba(37, 99, 235, 0.14);
+    color: #1d4ed8;
+  }
+
+  .s05b-tab-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+
+  .s05b-tab-sub {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.4;
+  }
+
+  .s05b-panel {
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(37, 99, 235, 0.18);
+  }
+
+  @media (min-width: 768px) {
+    .s05b-panel {
+      padding: 2.25rem;
+    }
+  }
+
+  .s05b-panel-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    align-items: start;
+  }
+
+  @media (min-width: 1024px) {
+    .s05b-panel-grid {
+      grid-template-columns: 7fr 5fr;
+      gap: 2.5rem;
+    }
+  }
+
+  .s05b-panel-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.625rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .s05b-badge-orange {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.65rem;
+    border-radius: 9999px;
+    background: rgba(249, 115, 22, 0.12);
+    color: #ea580c;
+    border: 1px solid rgba(249, 115, 22, 0.28);
+  }
+
+  .s05b-module-count {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .s05b-panel-title {
+    margin: 0 0 0.75rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+
+  @media (min-width: 768px) {
+    .s05b-panel-title {
+      font-size: 1.875rem;
+    }
+  }
+
+  .s05b-panel-desc {
+    margin: 0 0 1.5rem;
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  .s05b-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.875rem;
+  }
+
+  .s05b-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.35rem;
+    border-radius: 0.875rem;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #ffffff;
+    background: linear-gradient(90deg, #2563eb, #f97316);
+    text-decoration: none;
+    transition: transform 180ms ease, filter 180ms ease;
+    min-height: 44px;
+  }
+
+  .s05b-cta-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+  }
+
+  .s05b-trial-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.85rem;
+    border-radius: 0.75rem;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    background: rgba(15, 23, 42, 0.04);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+  }
+
+  .s05b-trial-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: #10b981;
+  }
+
+  .s05b-highlights {
+    border-radius: 1.125rem;
+    padding: 1.125rem;
+    background: rgba(248, 250, 252, 0.85);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+  }
+
+  .s05b-highlights-title {
+    margin: 0 0 0.75rem;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #1d4ed8;
+  }
+
+  .s05b-highlights-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.625rem;
+  }
+
+  .s05b-highlight-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.625rem;
+    padding: 0.625rem 0.75rem;
+    border-radius: 0.75rem;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .s05b-highlight-check {
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+    color: #2563eb;
+  }
+
+  .s05b-preview {
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+  }
+
+  .s05b-preview-frame {
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 1px solid rgba(15, 23, 42, 0.1);
+    background: #0f172a;
+  }
+
+  .s05b-preview-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 440px;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .s05b-preview-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 12.5px;
+  }
+
+  .s05b-preview-badge {
+    font-weight: 700;
+    color: #60a5fa;
+  }
+
+  .s05b-preview-arch {
+    color: #94a3b8;
+  }
+
+  .s05b-hub {
+    margin-top: 1.25rem;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    border: 1px solid rgba(37, 99, 235, 0.18);
+  }
+
+  @media (min-width: 1024px) {
+    .s05b-hub {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.75rem 2rem;
+    }
+  }
+
+  .s05b-hub-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.625rem;
+    margin-bottom: 0.375rem;
+  }
+
+  .s05b-hub-title {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--ink);
+  }
+
+  .s05b-hub-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    background: #2563eb;
+    color: #ffffff;
+  }
+
+  .s05b-hub-desc {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 40rem;
+    line-height: 1.55;
+  }
+
+  .s05b-hub-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+  }
+
+  @media (min-width: 1024px) {
+    .s05b-hub-stats {
+      padding-top: 0;
+      border-top: 0;
+      padding-left: 1.5rem;
+      border-left: 1px solid rgba(15, 23, 42, 0.08);
+      flex-shrink: 0;
+    }
+  }
+
+  .s05b-hub-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .s05b-hub-stat-val {
+    font-size: 1.375rem;
+    font-weight: 800;
+    color: #2563eb;
+  }
+
+  .s05b-hub-stat-lbl {
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .s05b-benefits-wrap {
+    margin-top: 2.5rem;
+  }
+
+  .s05b-benefits-head {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .s05b-benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .s05b-benefits-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .s05b-benefits-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+  }
+
+  .s05b-benefit-card {
+    border-radius: 1.125rem;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .s05b-benefit-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 0.625rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(37, 99, 235, 0.1);
+    color: #2563eb;
+    margin-bottom: 0.25rem;
+  }
+
+  .s05b-benefit-title {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .s05b-benefit-desc {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+</style>
+
+<script>
+  const roots = Array.from(document.querySelectorAll<HTMLElement>('[data-s05b-root]'));
+
+  roots.forEach((root) => {
+    if (root.dataset.bound === 'true') return;
+    root.dataset.bound = 'true';
+
+    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-s05b-tab]'));
+    const panels = Array.from(root.querySelectorAll<HTMLElement>('[data-s05b-panel]'));
+
+    const activate = (targetIndex: number, focusTab = false) => {
+      tabs.forEach((tab, idx) => {
+        const active = idx === targetIndex;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.tabIndex = active ? 0 : -1;
+        if (active && focusTab) tab.focus();
+      });
+
+      panels.forEach((panel, idx) => {
+        const active = idx === targetIndex;
+        panel.classList.toggle('is-active', active);
+        panel.hidden = !active;
+      });
+    };
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activate(idx));
+      tab.addEventListener('keydown', (event) => {
+        let nextIdx: number | null = null;
+        if (event.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') nextIdx = 0;
+        else if (event.key === 'End') nextIdx = tabs.length - 1;
+
+        if (nextIdx !== null) {
+          event.preventDefault();
+          activate(nextIdx, true);
+        }
+      });
+    });
+  });
+</script>

@@ -1,139 +1,31 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-services.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
-const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
 
-const services = isEn
-  ? [
-      {
-        badge: 'Most popular',
-        title: 'Social Media Management',
-        desc: 'Instagram, TikTok and LinkedIn accounts that stay active and consistent, without building your own team.',
-        bullets: [
-          'Monthly content plan and calendar',
-          'Feed designs, carousels and short videos',
-          'Daily replies to comments and DMs',
-          'Monthly performance report',
-        ],
-        fit: 'clinics, skincare, F&B, fashion',
-        href: '/en/social-media-management',
-        highlight: true,
-      },
-      {
-        badge: 'Built to convert',
-        title: 'Digital Campaigns: Meta & Google Ads',
-        desc: 'Ads monitored every day and reported all the way to leads or sales.',
-        bullets: [
-          'Meta, Google, TikTok and LinkedIn Ads',
-          'Dedicated campaign landing pages',
-          'A/B testing of ad creatives',
-          'Dashboard and weekly reports',
-        ],
-        fit: 'e-commerce, B2B, product launches',
-        href: '/en/digital-campaign-agency',
-        highlight: false,
-      },
-      {
-        badge: 'Sell faster',
-        title: 'TikTok Shop & Live Shopping',
-        desc: 'From shop setup and affiliate creator recruitment to a steady live schedule.',
-        bullets: [
-          'TikTok Shop setup and management',
-          'Affiliate and UGC creator network',
-          'Live shopping hosts and production',
-          'GMV and conversion tracking',
-        ],
-        fit: 'D2C and consumer product brands',
-        href: '/en/tiktok-shop-agency',
-        highlight: false,
-      },
-      {
-        badge: 'For in-house teams',
-        title: 'Corporate Digital Marketing Training',
-        desc: 'Hands-on workshops for marketing teams, run by practitioners who handle clients every day.',
-        bullets: [
-          '4 to 16-hour workshops',
-          'Up to 25 participants per class',
-          'Curriculum tailored to your company',
-          '30–60 days of support after class',
-        ],
-        fit: 'corporate & enterprise marketing teams',
-        href: '/en/corporate-digital-marketing-training',
-        highlight: false,
-      },
-    ]
-  : [
-  {
-    badge: 'Paling banyak dipilih',
-    title: 'Jasa Kelola Sosial Media',
-    desc: 'Akun Instagram, TikTok, dan LinkedIn yang aktif dan konsisten, tanpa perlu membangun tim sendiri.',
-    bullets: [
-      'Content plan dan kalender bulanan',
-      'Desain feed, carousel, dan video pendek',
-      'Balas komentar dan DM setiap hari',
-      'Laporan performa tiap bulan',
-    ],
-    fit: 'klinik, skincare, F&B, fashion',
-    href: '/jasa-kelola-sosial-media',
-    highlight: true,
-  },
-  {
-    badge: 'Fokus konversi',
-    title: 'Digital Campaign: Meta & Google Ads',
-    desc: 'Iklan yang dipantau setiap hari dan dilaporkan sampai ke angka leads atau penjualan.',
-    bullets: [
-      'Meta, Google, TikTok, dan LinkedIn Ads',
-      'Landing page khusus campaign',
-      'A/B testing materi iklan',
-      'Dashboard dan laporan mingguan',
-    ],
-    fit: 'e-commerce, B2B, peluncuran produk',
-    href: '/digital-campaign-agency',
-    highlight: false,
-  },
-  {
-    badge: 'Cepat jualan',
-    title: 'TikTok Shop & Live Shopping',
-    desc: 'Dari setup toko dan rekrut affiliate creator, sampai jadwal live yang berjalan rutin.',
-    bullets: [
-      'Setup dan pengelolaan TikTok Shop',
-      'Jaringan affiliate dan kreator UGC',
-      'Host dan produksi live shopping',
-      'Tracking GMV dan konversi',
-    ],
-    fit: 'brand D2C dan produk konsumen',
-    href: '/jasa-tiktok-shop',
-    highlight: false,
-  },
-  {
-    badge: 'Untuk tim internal',
-    title: 'Corporate Training Digital Marketing',
-    desc: 'Workshop praktik untuk tim marketing, dibawakan praktisi yang menangani klien setiap hari.',
-    bullets: [
-      'Workshop 4 sampai 16 jam',
-      'Maksimal 25 peserta per kelas',
-      'Kurikulum disesuaikan perusahaan',
-      'Pendampingan pasca-training 30–60 hari',
-    ],
-    fit: 'tim marketing perusahaan & korporasi',
-    href: '/corporate-training-digital-marketing',
-    highlight: false,
-  },
-];
+const { lang = 'id' } = Astro.props;
+const copy = await getSectionText('home', 'S05-services', 'services', lang, sectionData[lang]);
+
+const services = [0, 1, 2, 3].map((index) => ({
+  badge: copy[`badge${index}` as keyof typeof copy],
+  title: copy[`title${index}` as keyof typeof copy],
+  desc: copy[`desc${index}` as keyof typeof copy],
+  bullets: [0, 1, 2, 3].map((bIndex) => copy[`bullet${index}_${bIndex}` as keyof typeof copy]),
+  fit: copy[`fit${index}` as keyof typeof copy],
+  href: copy[`href${index}` as keyof typeof copy],
+  highlight: index === 2,
+}));
 ---
 
-<section class="s05-section" aria-labelledby="services-title">
+<section id="services" class="s05-section" aria-labelledby="services-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">{isEn ? 'Services' : 'Layanan'}</span>
-      <h2 id="services-title" class="font-heading s02-title">{isEn ? 'Our services' : 'Layanan kami'}</h2>
-      <p class="s03-cases-sub">
-        {isEn
-          ? 'Pick one, or combine them to fit your business goals.'
-          : 'Pilih satu, atau gabungkan sesuai target bisnis kamu.'}
-      </p>
+      <span class="eyebrow">{copy.eyebrow}</span>
+      <h2 id="services-title" class="font-heading s02-title">{copy.heading}</h2>
+      <p class="s03-cases-sub">{copy.subtitle}</p>
     </div>
 
     <div class="s05-grid">
@@ -165,10 +57,10 @@ const services = isEn
             ))}
           </ul>
           <p class="s05-fit">
-            <strong>{isEn ? 'Best for:' : 'Cocok untuk:'}</strong> {s.fit}
+            <strong>{copy.fitLabel}</strong> {s.fit}
           </p>
           <a href={s.href} class="s03-case-link">
-            {isEn ? 'See service details →' : 'Lihat detail layanan →'}
+            {copy.ctaLabel}
           </a>
         </article>
       ))}
