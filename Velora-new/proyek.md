@@ -4,17 +4,23 @@ Terakhir diperbarui: **13 Desember 2026**.
 
 ## Ringkasan
 
-Velora-new adalah ruang kerja untuk membangun ulang situs marketing berdasarkan audit Kaff Agency, kemudian melakukan redesign menjadi situs Velora. Baseline clone dan redesign merupakan dua tahap terpisah.
+Velora-new adalah ruang kerja untuk membangun ulang situs marketing berdasarkan audit Kaff Agency, kemudian melakukan redesign menjadi situs Velora. UI new yang sudah dibuat pengguna menjadi acuan visual migrasi.
 
 Target awal adalah kesamaan struktur halaman, konten, aset, tata letak, responsivitas, animasi dan interaksi dalam cakupan referensi yang terdokumentasi. Klaim kesamaan harus didukung pembandingan pada viewport dan state yang sama.
 
-**Status sekarang: audit dan rencana tersedia; aplikasi clone belum diimplementasikan.** Untuk kelanjutan sesi, baca [contex.md](contex.md).
+**Status sekarang: UI new sudah diimplementasikan manual pada Astro. Fase shell MG001–MG013 selesai; migrasi konten old ke UI new sedang berjalan menurut [plan-migrasi.md](plan-migrasi.md).** Untuk kelanjutan sesi, baca [contex.md](contex.md).
 
 ## Stack yang dipilih
 
 **Fullstack Astro** adalah arsitektur proyek baru dengan database **PostgreSQL lokal** terlebih dahulu. Halaman dan layout memakai `.astro`; styling memakai CSS, logika interaktif memakai TypeScript browser seperlunya, dan endpoint server memakai API routes Astro (`src/pages/api/`).
 
-Struktur route: `src/pages/index.astro` dan `src/pages/<path>/index.astro`; data tampilan awal baseline berada di `src/data/clone/`, sedangkan persistensi form/backend serta **semua gambar dan video wajib dikelola melalui upload** (storage lokal/terkelola + metadata di PostgreSQL lokal). Selain itu, **semua kolom password wajib memiliki tombol ikon mata** (show/hide password). React bukan dependency wajib. Versi Astro, adapter server, driver/migrasi Postgres, dan dependency final dikunci pada F00, sebelum scaffold F01. Lihat [keputusan implementasi](tasks/implementation-decisions.md).
+Struktur route: `src/pages/index.astro` dan `src/pages/<path>/index.astro`; data tampilan awal baseline berada di `src/data/clone/`, sedangkan persistensi form/backend serta **semua gambar dan video wajib dikelola melalui upload** (storage lokal/terkelola + metadata di PostgreSQL lokal). Selain itu, **semua kolom password wajib memiliki tombol ikon mata** (show/hide password). React bukan dependency wajib. Stack terpasang memakai Astro, adapter Node dan pg; versi aktual mengikuti package.json dan lockfile. Lihat [keputusan implementasi](tasks/implementation-decisions.md).
+
+## Sumber data rebranding aktif
+
+Nama publik **Velora ID**, email `velora20.id@gmail.com`, WhatsApp `6285117776596`, domain `https://www.ve-lora.my.id`. Pengguna memilih data old dan menunda label PT. Seluruh 16 layanan, 17 proyek, tiga teaser artikel, produk, founder dan legalitas old harus dipetakan ke UI new. Rincian faktual berada di audit migrasi. Body tiga artikel old belum tersedia; jangan mengarang artikel lalu menyatakannya hasil migrasi.
+
+Bagian cakupan dan fase clone di bawah mencatat referensi historis; pelaksanaan aktif memakai 271 task MG001–MG271 pada plan-migrasi.md, secara serial tanpa agent paralel.
 
 ## Pengguna dan alur
 

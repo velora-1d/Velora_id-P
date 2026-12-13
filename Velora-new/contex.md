@@ -2,7 +2,7 @@
 
 Terakhir diperbarui: **13 Desember 2026**.
 
-Dokumen ini membantu melanjutkan pekerjaan setelah pergantian sesi atau pemadatan konteks. Status tugas aktual tetap mengikuti [tasks/progress.md](tasks/progress.md) dan checklist [tasks/todo.md](tasks/todo.md).
+Dokumen ini membantu melanjutkan pekerjaan setelah pergantian sesi atau pemadatan konteks. Status migrasi aktif mengikuti [plan-migrasi.md](plan-migrasi.md) dan [migration-progress.json](tasks/migration-progress.json). Checklist clone lama dipertahankan sebagai riwayat.
 
 ## Tujuan pengguna
 
@@ -29,29 +29,25 @@ Dokumen ini membantu melanjutkan pekerjaan setelah pergantian sesi atau pemadata
 - Rencana dan usulan file disesuaikan ke Astro atas instruksi pengguna; task dan urutan halaman tetap sama.
 - Validasi konsistensi rencana: seluruh section audit dipetakan dan tautan/dependensi diperiksa.
 
-## Status implementasi
+## Status implementasi — migrasi aktif
 
-**PLANNED — implementasi cloning belum dimulai.**
+Aplikasi Astro server dan PostgreSQL lokal sudah berjalan. Pengguna menyelesaikan UI new secara manual. Tugas sekarang memindahkan konten old ke desain new, satu halaman/section/state secara berurutan; jangan mengulang scaffold atau clone.
 
-- Halaman aktif: tidak ada.
-- Tugas aktif: tidak ada.
-- Tugas implementasi selesai: 0.
-- Langkah berikutnya menurut checkpoint: **T0001 — bekukan baseline audit**.
-- Halaman pertama setelah fondasi: **P01 — Home Indonesia**, dimulai pada T0014.
-- **Stack baru diputuskan: Fullstack Astro + PostgreSQL lokal terlebih dahulu, semua gambar & video wajib melalui upload, dan semua kolom password wajib memiliki ikon mata (show/hide).** Versi/dependency rinci, adapter server, skema media/upload, dan driver/skema Postgres belum dikunci; aplikasi baru belum dibuat. Stack web lama tidak dijadikan default Velora-new.
-- Route memakai `src/pages/**/index.astro`, API routes `src/pages/api/**/*.ts`, layout `src/layouts/BaseLayout.astro`, komponen `.astro`, dan interaksi TypeScript browser seperlunya.
-- Keputusan teknis: [implementation-decisions.md](tasks/implementation-decisions.md). Prosedur check/build: [verification-commands.md](tasks/verification-commands.md).
-- Tidak ada deployment atau pengiriman form referensi dalam pekerjaan persiapan ini; koneksi dan skema PostgreSQL lokal dikunci pada F00/F01 tanpa menyalin `.env` dari `Velora-old`.
-
-Nilai di atas adalah snapshot saat dokumen dibuat. Bila berbeda dari checkpoint/checklist yang lebih baru, gunakan checkpoint/checklist dan perbarui dokumen ini.
+- Brand publik: **Velora ID**. Email `velora20.id@gmail.com`, WA `6285117776596`, domain `https://www.ve-lora.my.id` dipilih eksplisit oleh pengguna.
+- Label PT ditunda sampai terverifikasi. Jangan memublikasikan harga seed atau klaim SLA baru tanpa sumber.
+- Baseline source/UI: `audit/velora-old-migration/verification/MG001/`. Backup database privat di luar repository sudah diuji restore pada database isolasi (20 tabel).
+- MG001–MG027 selesai: shell dan seluruh Hero A–F ID/EN, poster empat rasio per bahasa, CMS dan mode reduced motion. Task berikutnya MG028: S02 Indonesia.
+- Progres aktual dan task berikutnya: `tasks/migration-progress.json`. Jangan menganggap seluruh 271 task selesai dari build atau checklist clone historis.
+- Read model/editor brand sudah ditambahkan. Header, dropdown desktop, mobile dan footer memakai identitas old; tujuh route layanan ID/EN baru menjembatani template new yang isinya masih perlu dimigrasi pada M3.
+- Media tetap dikelola uploader existing. Source old dan audit Kaff tidak diubah. Tidak ada deployment atau pengiriman email/WhatsApp.
 
 ## Dokumen yang harus dibaca saat melanjutkan
 
 1. [Aturan proyek](../AGENTS.md).
 2. [Ringkasan proyek](proyek.md).
-3. [Rencana lengkap](tasks/plan.md).
-4. [Checkpoint aktif](tasks/progress.md).
-5. [Checklist resmi](tasks/todo.md), kemudian dokumen detail untuk tugas aktif.
+3. [Rencana migrasi aktif](plan-migrasi.md).
+4. [Checkpoint migrasi aktif](tasks/migration-progress.json).
+5. [Audit sumber old](audit/velora-old-migration/AUDIT.md), kemudian bukti task aktif. Checklist clone lama bersifat historis.
 6. Bukti audit untuk halaman/section yang sedang dikerjakan.
 
 Tautan praktis:

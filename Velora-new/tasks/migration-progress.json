@@ -1,0 +1,65 @@
+{
+  "status": "in_progress",
+  "completed": [
+    "MG001",
+    "MG002",
+    "MG003",
+    "MG004",
+    "MG005",
+    "MG006",
+    "MG007",
+    "MG008",
+    "MG009",
+    "MG010",
+    "MG011",
+    "MG012",
+    "MG013",
+    "MG014",
+    "MG015",
+    "MG016",
+    "MG017",
+    "MG018",
+    "MG019",
+    "MG020",
+    "MG021",
+    "MG022",
+    "MG023",
+    "MG024",
+    "MG025",
+    "MG026",
+    "MG027",
+    "MG028",
+    "MG029",
+    "MG030",
+    "MG031"
+  ],
+  "active_task": "MG032",
+  "next_task": "MG033",
+  "user_decision": {
+    "date": "2026-12-13",
+    "source": "old",
+    "brand": "Velora ID",
+    "email": "velora20.id@gmail.com",
+    "whatsapp": "6285117776596",
+    "canonical_origin": "https://www.ve-lora.my.id",
+    "legal_name_policy": "PT label deferred until verified"
+  },
+  "baseline": "audit/velora-old-migration/verification/MG001",
+  "fact_correction": "PASS: About and Contact approved identity fields reconciled, proof under MG002/fact-corrections",
+  "hero_status": "All Home sections (S01-S13, S05B-FeaturedProduct, S09B-FounderAndLegal) migrated ID/EN with zero Kaff references",
+  "wave1_completed": [
+    "MG032-MG043 (S03 cases 1-3 & S04-Portfolio ID/EN)",
+    "MG044-MG055 (S05-Services & S05B-FeaturedProduct + Benefits ID/EN)",
+    "MG056-MG069 (S06-AIBuilderIntro, S07-Stats, S08-Testimonials, S09-WhyVelora, S09B-FounderAndLegal ID/EN)",
+    "MG070-MG084 (S10-Process, S11-Blog, S12-FAQ, S13-FinalCTA ID/EN)"
+  ],
+  "wave2_completed": [
+    "M3 (ServiceDetailView + /layanan/[slug] & /en/services/[slug] for all 7 groups / 16 services)",
+    "M4-M5 EN (/en/portfolio, /en/portfolio/[slug], /en/blog, /en/blog/[slug])",
+    "M6-M7 EN (/en/about-us, /en/contact)",
+    "M8 (/ai-campaign-builder, /en/ai-campaign-builder, /kol-join, /en/kol-join, /kol-join/success)"
+  ],
+  "pending_gates": [
+    "Visual/browser V1 verification (desktop 1440x1000 & mobile 390x844) and legacy Kaff route redirects/cleanup (M9-M10)."
+  ]
+}
