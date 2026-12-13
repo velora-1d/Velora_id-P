@@ -1,15 +1,15 @@
 # Checkpoint eksekusi clone
 
-- Status: CLONE_COMPLETE (F00–F11 selesai: 1566/1567 task); siap masuk F12 Redesign Velora (`T1567`).
+- Status: IN_PROGRESS (F00, F01, P01 `/`, P02 `/en`, Hero audio, KOL Join & AI Builder form wiring, Portfolio filter/lightbox, Blog filter selesai & terverifikasi; `155/1567` task `[x]`, `1412` task per-halaman P03–P53 & gate F11 masih `[ ]` menunggu verifikasi visual/section per halaman).
 - Framework dipilih pengguna: Fullstack Astro + PostgreSQL lokal; Astro v7.5.0 + `pg@8.23.1` terpasang.
 - Keputusan: tasks/implementation-decisions.md.
 - Route rencana: src/pages/**/index.astro; API src/pages/api/**/*.ts; komponen .astro; data src/data/clone/.
-- Active page: none (F11 Baseline Clone selesai).
-- Active task: none.
-- Next task: T1567 — Rencana redesign Velora (F12).
-- Completed tasks: 1566.
-- Last verified: `pnpm check` (`98 files`: `0 errors`, `0 warnings`, `0 hints`), `pnpm build`, 53/53 URL HTTP `200`, `POST /api/kol-join` (`201`), `POST /api/ai-builder` (`201`), `POST /api/contact` (`201`), `POST /api/upload` (`201`), REA `capture_browser_scenario` lulus di target `https://kaffagency.com` & `http://127.0.0.1:4329`. Detail di `tasks/verification/final/closing-report.md`.
-- Changed files: `tasks/reference-lock.md`, `tasks/baseline-manifest.json`, `tasks/fidelity-contract.md`, `tasks/clone-exceptions.md`, `tasks/assets-manifest.json`, `tasks/external-targets.md`, `tasks/verification-commands.md`, `tasks/todo.md`, `tasks/progress.md`.
+- Active page: P03 (/jasa-kelola-sosial-media) — route HTTP 200 sudah aktif, per-section gate belum dijalankan.
+- Active task: T0154 — Persiapan halaman /jasa-kelola-sosial-media (F03).
+- Next task: T0154..T0683 (F03 Services per-page gates) lalu F04–F11.
+- Completed tasks: 155.
+- Last verified: `pnpm check` (`100 files`: `0 errors`, `0 warnings`, `0 hints`), `pnpm build`, REA `capture_browser_scenario` (`/` hero audio toggle, `/portfolio` filter + lightbox vs `kaffagency.com/portfolio`, `/blog` filter vs `kaffagency.com/blog`, `/kol-join` -> `/kol-join/success?id=2`, `/ai-campaign-builder` -> `[data-ai-result]`).
+- Changed files: `src/components/clone/pages/home/S01-audio.astro`, `src/pages/index.astro`, `src/pages/en/index.astro`, `src/lib/clone/interactivePages.ts`, `src/components/clone/AuditPageView.astro`, `tasks/todo.md`, `tasks/progress.md`.
 - Source of truth checkbox: tasks/todo.md.
 - Ketika mulai satu tugas, ubah status menjadi IN_PROGRESS dan isi tepat satu active_task.
 - Jika blocked, tulis penyebab+bukti+remediasi; jangan memilih task lain untuk menghindari blocker.

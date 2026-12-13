@@ -167,1521 +167,1521 @@ Aturan: WIP=1; satu halaman aktif; satu section/subblok/state aktif. Urutan stru
 - [x] [T0153](pages/P02-en.md#t0153) `GATE` — Gate halaman /en
 ## F03 — Services: tujuh pasangan halaman satu per satu / P03 /jasa-kelola-sosial-media
 
-- [x] [T0154](pages/P03-jasa-kelola-sosial-media.md#t0154) `prepare` — Persiapan halaman /jasa-kelola-sosial-media
-- [x] [T0155](pages/P03-jasa-kelola-sosial-media.md#t0155) `S01` — Jasa Kelola Sosial Media untuk Perusahaan
-- [x] [T0156](pages/P03-jasa-kelola-sosial-media.md#t0156) `S02` — Ringkasnya
-- [x] [T0157](pages/P03-jasa-kelola-sosial-media.md#t0157) `S02-B01` — Mengapa Social Media Management Penting?
-- [x] [T0158](pages/P03-jasa-kelola-sosial-media.md#t0158) `S03` — Untuk siapa jasa kelola sosial media ini?
-- [x] [T0159](pages/P03-jasa-kelola-sosial-media.md#t0159) `S03-B01` — Layanan Ini Cocok Untuk
-- [x] [T0160](pages/P03-jasa-kelola-sosial-media.md#t0160) `S03-B02` — Proses kerja kami
-- [x] [T0161](pages/P03-jasa-kelola-sosial-media.md#t0161) `S03-B03` — Audit & riset
-- [x] [T0162](pages/P03-jasa-kelola-sosial-media.md#t0162) `S03-B04` — Strategi & content pillar
-- [x] [T0163](pages/P03-jasa-kelola-sosial-media.md#t0163) `S03-B05` — Kalender konten
-- [x] [T0164](pages/P03-jasa-kelola-sosial-media.md#t0164) `S03-B06` — Produksi
-- [x] [T0165](pages/P03-jasa-kelola-sosial-media.md#t0165) `S03-B07` — Publikasi & community management
-- [x] [T0166](pages/P03-jasa-kelola-sosial-media.md#t0166) `S03-B08` — Laporan & optimasi
-- [x] [T0167](pages/P03-jasa-kelola-sosial-media.md#t0167) `S03-B09` — Apa saja yang Anda dapatkan
-- [x] [T0168](pages/P03-jasa-kelola-sosial-media.md#t0168) `S03-B10` — Pengalaman kami
-- [x] [T0169](pages/P03-jasa-kelola-sosial-media.md#t0169) `S04` — Apa yang Termasuk dalam Layanan Kami
-- [x] [T0170](pages/P03-jasa-kelola-sosial-media.md#t0170) `S04-TAB01` — Strategi & Perencanaan
-- [x] [T0171](pages/P03-jasa-kelola-sosial-media.md#t0171) `S04-TAB02` — Produksi Konten
-- [x] [T0172](pages/P03-jasa-kelola-sosial-media.md#t0172) `S04-TAB03` — Manajemen Akun
-- [x] [T0173](pages/P03-jasa-kelola-sosial-media.md#t0173) `S04-TAB04` — Manajemen Komunitas
-- [x] [T0174](pages/P03-jasa-kelola-sosial-media.md#t0174) `S04-TAB05` — Koordinasi UGC & KOL
-- [x] [T0175](pages/P03-jasa-kelola-sosial-media.md#t0175) `S04-TAB06` — Analitik & Laporan
-- [x] [T0176](pages/P03-jasa-kelola-sosial-media.md#t0176) `S05` — Metrik Sukses yang Kami Ukur
-- [x] [T0177](pages/P03-jasa-kelola-sosial-media.md#t0177) `S05-B01` — Pertumbuhan Followers
-- [x] [T0178](pages/P03-jasa-kelola-sosial-media.md#t0178) `S05-B02` — Engagement Rate
-- [x] [T0179](pages/P03-jasa-kelola-sosial-media.md#t0179) `S05-B03` — Jangkauan & Impresi
-- [x] [T0180](pages/P03-jasa-kelola-sosial-media.md#t0180) `S05-B04` — Kunjungan Profil & Klik Website
-- [x] [T0181](pages/P03-jasa-kelola-sosial-media.md#t0181) `S06` — Dipercaya brand di berbagai industri
-- [x] [T0182](pages/P03-jasa-kelola-sosial-media.md#t0182) `S07` — Hasil kelola sosial media yang bisa dihitung
-- [x] [T0183](pages/P03-jasa-kelola-sosial-media.md#t0183) `S07-B01` — RS Priscilla Medical Center
-- [x] [T0184](pages/P03-jasa-kelola-sosial-media.md#t0184) `S08` — Paket social media management
-- [x] [T0185](pages/P03-jasa-kelola-sosial-media.md#t0185) `S08-B01` — Yang termasuk dalam paket
-- [x] [T0186](pages/P03-jasa-kelola-sosial-media.md#t0186) `S08-B02` — Pilihan durasi
-- [x] [T0187](pages/P03-jasa-kelola-sosial-media.md#t0187) `S08-B03` — Add-on untuk kebutuhan lebih kecil
-- [x] [T0188](pages/P03-jasa-kelola-sosial-media.md#t0188) `S08-B04` — Perlu diketahui
-- [x] [T0189](pages/P03-jasa-kelola-sosial-media.md#t0189) `S09` — Pertanyaan yang sering ditanyakan
-- [x] [T0190](pages/P03-jasa-kelola-sosial-media.md#t0190) `S09-FAQ01` — Platform sosial media apa saja yang dikelola?
-- [x] [T0191](pages/P03-jasa-kelola-sosial-media.md#t0191) `S09-FAQ02` — Apa saja yang termasuk dalam paket, dan berapa harganya?
-- [x] [T0192](pages/P03-jasa-kelola-sosial-media.md#t0192) `S09-FAQ03` — Apakah budget iklan sudah termasuk dalam harga paket?
-- [x] [T0193](pages/P03-jasa-kelola-sosial-media.md#t0193) `S09-FAQ04` — Berapa lama durasi kontraknya?
-- [x] [T0194](pages/P03-jasa-kelola-sosial-media.md#t0194) `S09-FAQ05` — Bagaimana dengan akses ke akun sosial media kami?
-- [x] [T0195](pages/P03-jasa-kelola-sosial-media.md#t0195) `S09-FAQ06` — Apakah saya tetap bisa menyetujui konten sebelum diposting?
-- [x] [T0196](pages/P03-jasa-kelola-sosial-media.md#t0196) `S09-FAQ07` — Bagaimana jika konten perlu direvisi?
-- [x] [T0197](pages/P03-jasa-kelola-sosial-media.md#t0197) `S09-FAQ08` — Apa isi laporan bulanan?
-- [x] [T0198](pages/P03-jasa-kelola-sosial-media.md#t0198) `S09-FAQ09` — Kapan hasilnya mulai terlihat?
-- [x] [T0199](pages/P03-jasa-kelola-sosial-media.md#t0199) `S09-FAQ10` — Apakah konten dibuat dari nol atau memakai aset yang sudah ada?
-- [x] [T0200](pages/P03-jasa-kelola-sosial-media.md#t0200) `S10` — Layanan lainnya
-- [x] [T0201](pages/P03-jasa-kelola-sosial-media.md#t0201) `S11` — Siap Membangun Brand Presence di Social Media?
-- [x] [T0202](pages/P03-jasa-kelola-sosial-media.md#t0202) `GATE` — Gate halaman /jasa-kelola-sosial-media
+- [ ] [T0154](pages/P03-jasa-kelola-sosial-media.md#t0154) `prepare` — Persiapan halaman /jasa-kelola-sosial-media
+- [ ] [T0155](pages/P03-jasa-kelola-sosial-media.md#t0155) `S01` — Jasa Kelola Sosial Media untuk Perusahaan
+- [ ] [T0156](pages/P03-jasa-kelola-sosial-media.md#t0156) `S02` — Ringkasnya
+- [ ] [T0157](pages/P03-jasa-kelola-sosial-media.md#t0157) `S02-B01` — Mengapa Social Media Management Penting?
+- [ ] [T0158](pages/P03-jasa-kelola-sosial-media.md#t0158) `S03` — Untuk siapa jasa kelola sosial media ini?
+- [ ] [T0159](pages/P03-jasa-kelola-sosial-media.md#t0159) `S03-B01` — Layanan Ini Cocok Untuk
+- [ ] [T0160](pages/P03-jasa-kelola-sosial-media.md#t0160) `S03-B02` — Proses kerja kami
+- [ ] [T0161](pages/P03-jasa-kelola-sosial-media.md#t0161) `S03-B03` — Audit & riset
+- [ ] [T0162](pages/P03-jasa-kelola-sosial-media.md#t0162) `S03-B04` — Strategi & content pillar
+- [ ] [T0163](pages/P03-jasa-kelola-sosial-media.md#t0163) `S03-B05` — Kalender konten
+- [ ] [T0164](pages/P03-jasa-kelola-sosial-media.md#t0164) `S03-B06` — Produksi
+- [ ] [T0165](pages/P03-jasa-kelola-sosial-media.md#t0165) `S03-B07` — Publikasi & community management
+- [ ] [T0166](pages/P03-jasa-kelola-sosial-media.md#t0166) `S03-B08` — Laporan & optimasi
+- [ ] [T0167](pages/P03-jasa-kelola-sosial-media.md#t0167) `S03-B09` — Apa saja yang Anda dapatkan
+- [ ] [T0168](pages/P03-jasa-kelola-sosial-media.md#t0168) `S03-B10` — Pengalaman kami
+- [ ] [T0169](pages/P03-jasa-kelola-sosial-media.md#t0169) `S04` — Apa yang Termasuk dalam Layanan Kami
+- [ ] [T0170](pages/P03-jasa-kelola-sosial-media.md#t0170) `S04-TAB01` — Strategi & Perencanaan
+- [ ] [T0171](pages/P03-jasa-kelola-sosial-media.md#t0171) `S04-TAB02` — Produksi Konten
+- [ ] [T0172](pages/P03-jasa-kelola-sosial-media.md#t0172) `S04-TAB03` — Manajemen Akun
+- [ ] [T0173](pages/P03-jasa-kelola-sosial-media.md#t0173) `S04-TAB04` — Manajemen Komunitas
+- [ ] [T0174](pages/P03-jasa-kelola-sosial-media.md#t0174) `S04-TAB05` — Koordinasi UGC & KOL
+- [ ] [T0175](pages/P03-jasa-kelola-sosial-media.md#t0175) `S04-TAB06` — Analitik & Laporan
+- [ ] [T0176](pages/P03-jasa-kelola-sosial-media.md#t0176) `S05` — Metrik Sukses yang Kami Ukur
+- [ ] [T0177](pages/P03-jasa-kelola-sosial-media.md#t0177) `S05-B01` — Pertumbuhan Followers
+- [ ] [T0178](pages/P03-jasa-kelola-sosial-media.md#t0178) `S05-B02` — Engagement Rate
+- [ ] [T0179](pages/P03-jasa-kelola-sosial-media.md#t0179) `S05-B03` — Jangkauan & Impresi
+- [ ] [T0180](pages/P03-jasa-kelola-sosial-media.md#t0180) `S05-B04` — Kunjungan Profil & Klik Website
+- [ ] [T0181](pages/P03-jasa-kelola-sosial-media.md#t0181) `S06` — Dipercaya brand di berbagai industri
+- [ ] [T0182](pages/P03-jasa-kelola-sosial-media.md#t0182) `S07` — Hasil kelola sosial media yang bisa dihitung
+- [ ] [T0183](pages/P03-jasa-kelola-sosial-media.md#t0183) `S07-B01` — RS Priscilla Medical Center
+- [ ] [T0184](pages/P03-jasa-kelola-sosial-media.md#t0184) `S08` — Paket social media management
+- [ ] [T0185](pages/P03-jasa-kelola-sosial-media.md#t0185) `S08-B01` — Yang termasuk dalam paket
+- [ ] [T0186](pages/P03-jasa-kelola-sosial-media.md#t0186) `S08-B02` — Pilihan durasi
+- [ ] [T0187](pages/P03-jasa-kelola-sosial-media.md#t0187) `S08-B03` — Add-on untuk kebutuhan lebih kecil
+- [ ] [T0188](pages/P03-jasa-kelola-sosial-media.md#t0188) `S08-B04` — Perlu diketahui
+- [ ] [T0189](pages/P03-jasa-kelola-sosial-media.md#t0189) `S09` — Pertanyaan yang sering ditanyakan
+- [ ] [T0190](pages/P03-jasa-kelola-sosial-media.md#t0190) `S09-FAQ01` — Platform sosial media apa saja yang dikelola?
+- [ ] [T0191](pages/P03-jasa-kelola-sosial-media.md#t0191) `S09-FAQ02` — Apa saja yang termasuk dalam paket, dan berapa harganya?
+- [ ] [T0192](pages/P03-jasa-kelola-sosial-media.md#t0192) `S09-FAQ03` — Apakah budget iklan sudah termasuk dalam harga paket?
+- [ ] [T0193](pages/P03-jasa-kelola-sosial-media.md#t0193) `S09-FAQ04` — Berapa lama durasi kontraknya?
+- [ ] [T0194](pages/P03-jasa-kelola-sosial-media.md#t0194) `S09-FAQ05` — Bagaimana dengan akses ke akun sosial media kami?
+- [ ] [T0195](pages/P03-jasa-kelola-sosial-media.md#t0195) `S09-FAQ06` — Apakah saya tetap bisa menyetujui konten sebelum diposting?
+- [ ] [T0196](pages/P03-jasa-kelola-sosial-media.md#t0196) `S09-FAQ07` — Bagaimana jika konten perlu direvisi?
+- [ ] [T0197](pages/P03-jasa-kelola-sosial-media.md#t0197) `S09-FAQ08` — Apa isi laporan bulanan?
+- [ ] [T0198](pages/P03-jasa-kelola-sosial-media.md#t0198) `S09-FAQ09` — Kapan hasilnya mulai terlihat?
+- [ ] [T0199](pages/P03-jasa-kelola-sosial-media.md#t0199) `S09-FAQ10` — Apakah konten dibuat dari nol atau memakai aset yang sudah ada?
+- [ ] [T0200](pages/P03-jasa-kelola-sosial-media.md#t0200) `S10` — Layanan lainnya
+- [ ] [T0201](pages/P03-jasa-kelola-sosial-media.md#t0201) `S11` — Siap Membangun Brand Presence di Social Media?
+- [ ] [T0202](pages/P03-jasa-kelola-sosial-media.md#t0202) `GATE` — Gate halaman /jasa-kelola-sosial-media
 ## F03 — Services: tujuh pasangan halaman satu per satu / P04 /en/social-media-management
 
-- [x] [T0203](pages/P04-en__social-media-management.md#t0203) `prepare` — Persiapan halaman /en/social-media-management
-- [x] [T0204](pages/P04-en__social-media-management.md#t0204) `S01` — Social Media Management Services for Companies
-- [x] [T0205](pages/P04-en__social-media-management.md#t0205) `S02` — In short
-- [x] [T0206](pages/P04-en__social-media-management.md#t0206) `S02-B01` — Why Social Media Management Matters
-- [x] [T0207](pages/P04-en__social-media-management.md#t0207) `S03` — Who is it for?
-- [x] [T0208](pages/P04-en__social-media-management.md#t0208) `S03-B01` — This Service is Perfect For
-- [x] [T0209](pages/P04-en__social-media-management.md#t0209) `S03-B02` — How we work
-- [x] [T0210](pages/P04-en__social-media-management.md#t0210) `S03-B03` — Audit & research
-- [x] [T0211](pages/P04-en__social-media-management.md#t0211) `S03-B04` — Strategy & content pillars
-- [x] [T0212](pages/P04-en__social-media-management.md#t0212) `S03-B05` — Content calendar
-- [x] [T0213](pages/P04-en__social-media-management.md#t0213) `S03-B06` — Production
-- [x] [T0214](pages/P04-en__social-media-management.md#t0214) `S03-B07` — Publishing & community
-- [x] [T0215](pages/P04-en__social-media-management.md#t0215) `S03-B08` — Reporting & optimisation
-- [x] [T0216](pages/P04-en__social-media-management.md#t0216) `S03-B09` — What you get
-- [x] [T0217](pages/P04-en__social-media-management.md#t0217) `S03-B10` — Our experience
-- [x] [T0218](pages/P04-en__social-media-management.md#t0218) `S04` — What's Included in Our Service
-- [x] [T0219](pages/P04-en__social-media-management.md#t0219) `S04-TAB01` — Strategy & Planning
-- [x] [T0220](pages/P04-en__social-media-management.md#t0220) `S04-TAB02` — Content Creation
-- [x] [T0221](pages/P04-en__social-media-management.md#t0221) `S04-TAB03` — Account Management
-- [x] [T0222](pages/P04-en__social-media-management.md#t0222) `S04-TAB04` — Community Management
-- [x] [T0223](pages/P04-en__social-media-management.md#t0223) `S04-TAB05` — UGC & KOL Coordination
-- [x] [T0224](pages/P04-en__social-media-management.md#t0224) `S04-TAB06` — Analytics & Reporting
-- [x] [T0225](pages/P04-en__social-media-management.md#t0225) `S05` — Success Metrics We Track
-- [x] [T0226](pages/P04-en__social-media-management.md#t0226) `S05-B01` — Follower Growth Rate
-- [x] [T0227](pages/P04-en__social-media-management.md#t0227) `S05-B02` — Engagement Rate
-- [x] [T0228](pages/P04-en__social-media-management.md#t0228) `S05-B03` — Reach & Impressions
-- [x] [T0229](pages/P04-en__social-media-management.md#t0229) `S05-B04` — Profile Visits & Website Clicks
-- [x] [T0230](pages/P04-en__social-media-management.md#t0230) `S06` — Trusted by brands across industries
-- [x] [T0231](pages/P04-en__social-media-management.md#t0231) `S07` — Social media results you can measure
-- [x] [T0232](pages/P04-en__social-media-management.md#t0232) `S07-B01` — RS Priscilla Medical Center
-- [x] [T0233](pages/P04-en__social-media-management.md#t0233) `S08` — Social media management package
-- [x] [T0234](pages/P04-en__social-media-management.md#t0234) `S08-B01` — What the package includes
-- [x] [T0235](pages/P04-en__social-media-management.md#t0235) `S08-B02` — Contract length
-- [x] [T0236](pages/P04-en__social-media-management.md#t0236) `S08-B03` — Add-ons for smaller needs
-- [x] [T0237](pages/P04-en__social-media-management.md#t0237) `S08-B04` — Good to know
-- [x] [T0238](pages/P04-en__social-media-management.md#t0238) `S09` — Frequently asked questions
-- [x] [T0239](pages/P04-en__social-media-management.md#t0239) `S09-FAQ01` — Which platforms do you manage?
-- [x] [T0240](pages/P04-en__social-media-management.md#t0240) `S09-FAQ02` — What does the package include, and what does it cost?
-- [x] [T0241](pages/P04-en__social-media-management.md#t0241) `S09-FAQ03` — Is the ad budget included in the package price?
-- [x] [T0242](pages/P04-en__social-media-management.md#t0242) `S09-FAQ04` — How long is the contract?
-- [x] [T0243](pages/P04-en__social-media-management.md#t0243) `S09-FAQ05` — What about access to our social media accounts?
-- [x] [T0244](pages/P04-en__social-media-management.md#t0244) `S09-FAQ06` — Can I approve content before it goes live?
-- [x] [T0245](pages/P04-en__social-media-management.md#t0245) `S09-FAQ07` — What if content needs revisions?
-- [x] [T0246](pages/P04-en__social-media-management.md#t0246) `S09-FAQ08` — What is in the monthly report?
-- [x] [T0247](pages/P04-en__social-media-management.md#t0247) `S09-FAQ09` — When will we see results?
-- [x] [T0248](pages/P04-en__social-media-management.md#t0248) `S09-FAQ10` — Do you create content from scratch or use our existing assets?
-- [x] [T0249](pages/P04-en__social-media-management.md#t0249) `S10` — Other services
-- [x] [T0250](pages/P04-en__social-media-management.md#t0250) `S11` — Ready to Build Brand Presence on Social Media?
-- [x] [T0251](pages/P04-en__social-media-management.md#t0251) `GATE` — Gate halaman /en/social-media-management
+- [ ] [T0203](pages/P04-en__social-media-management.md#t0203) `prepare` — Persiapan halaman /en/social-media-management
+- [ ] [T0204](pages/P04-en__social-media-management.md#t0204) `S01` — Social Media Management Services for Companies
+- [ ] [T0205](pages/P04-en__social-media-management.md#t0205) `S02` — In short
+- [ ] [T0206](pages/P04-en__social-media-management.md#t0206) `S02-B01` — Why Social Media Management Matters
+- [ ] [T0207](pages/P04-en__social-media-management.md#t0207) `S03` — Who is it for?
+- [ ] [T0208](pages/P04-en__social-media-management.md#t0208) `S03-B01` — This Service is Perfect For
+- [ ] [T0209](pages/P04-en__social-media-management.md#t0209) `S03-B02` — How we work
+- [ ] [T0210](pages/P04-en__social-media-management.md#t0210) `S03-B03` — Audit & research
+- [ ] [T0211](pages/P04-en__social-media-management.md#t0211) `S03-B04` — Strategy & content pillars
+- [ ] [T0212](pages/P04-en__social-media-management.md#t0212) `S03-B05` — Content calendar
+- [ ] [T0213](pages/P04-en__social-media-management.md#t0213) `S03-B06` — Production
+- [ ] [T0214](pages/P04-en__social-media-management.md#t0214) `S03-B07` — Publishing & community
+- [ ] [T0215](pages/P04-en__social-media-management.md#t0215) `S03-B08` — Reporting & optimisation
+- [ ] [T0216](pages/P04-en__social-media-management.md#t0216) `S03-B09` — What you get
+- [ ] [T0217](pages/P04-en__social-media-management.md#t0217) `S03-B10` — Our experience
+- [ ] [T0218](pages/P04-en__social-media-management.md#t0218) `S04` — What's Included in Our Service
+- [ ] [T0219](pages/P04-en__social-media-management.md#t0219) `S04-TAB01` — Strategy & Planning
+- [ ] [T0220](pages/P04-en__social-media-management.md#t0220) `S04-TAB02` — Content Creation
+- [ ] [T0221](pages/P04-en__social-media-management.md#t0221) `S04-TAB03` — Account Management
+- [ ] [T0222](pages/P04-en__social-media-management.md#t0222) `S04-TAB04` — Community Management
+- [ ] [T0223](pages/P04-en__social-media-management.md#t0223) `S04-TAB05` — UGC & KOL Coordination
+- [ ] [T0224](pages/P04-en__social-media-management.md#t0224) `S04-TAB06` — Analytics & Reporting
+- [ ] [T0225](pages/P04-en__social-media-management.md#t0225) `S05` — Success Metrics We Track
+- [ ] [T0226](pages/P04-en__social-media-management.md#t0226) `S05-B01` — Follower Growth Rate
+- [ ] [T0227](pages/P04-en__social-media-management.md#t0227) `S05-B02` — Engagement Rate
+- [ ] [T0228](pages/P04-en__social-media-management.md#t0228) `S05-B03` — Reach & Impressions
+- [ ] [T0229](pages/P04-en__social-media-management.md#t0229) `S05-B04` — Profile Visits & Website Clicks
+- [ ] [T0230](pages/P04-en__social-media-management.md#t0230) `S06` — Trusted by brands across industries
+- [ ] [T0231](pages/P04-en__social-media-management.md#t0231) `S07` — Social media results you can measure
+- [ ] [T0232](pages/P04-en__social-media-management.md#t0232) `S07-B01` — RS Priscilla Medical Center
+- [ ] [T0233](pages/P04-en__social-media-management.md#t0233) `S08` — Social media management package
+- [ ] [T0234](pages/P04-en__social-media-management.md#t0234) `S08-B01` — What the package includes
+- [ ] [T0235](pages/P04-en__social-media-management.md#t0235) `S08-B02` — Contract length
+- [ ] [T0236](pages/P04-en__social-media-management.md#t0236) `S08-B03` — Add-ons for smaller needs
+- [ ] [T0237](pages/P04-en__social-media-management.md#t0237) `S08-B04` — Good to know
+- [ ] [T0238](pages/P04-en__social-media-management.md#t0238) `S09` — Frequently asked questions
+- [ ] [T0239](pages/P04-en__social-media-management.md#t0239) `S09-FAQ01` — Which platforms do you manage?
+- [ ] [T0240](pages/P04-en__social-media-management.md#t0240) `S09-FAQ02` — What does the package include, and what does it cost?
+- [ ] [T0241](pages/P04-en__social-media-management.md#t0241) `S09-FAQ03` — Is the ad budget included in the package price?
+- [ ] [T0242](pages/P04-en__social-media-management.md#t0242) `S09-FAQ04` — How long is the contract?
+- [ ] [T0243](pages/P04-en__social-media-management.md#t0243) `S09-FAQ05` — What about access to our social media accounts?
+- [ ] [T0244](pages/P04-en__social-media-management.md#t0244) `S09-FAQ06` — Can I approve content before it goes live?
+- [ ] [T0245](pages/P04-en__social-media-management.md#t0245) `S09-FAQ07` — What if content needs revisions?
+- [ ] [T0246](pages/P04-en__social-media-management.md#t0246) `S09-FAQ08` — What is in the monthly report?
+- [ ] [T0247](pages/P04-en__social-media-management.md#t0247) `S09-FAQ09` — When will we see results?
+- [ ] [T0248](pages/P04-en__social-media-management.md#t0248) `S09-FAQ10` — Do you create content from scratch or use our existing assets?
+- [ ] [T0249](pages/P04-en__social-media-management.md#t0249) `S10` — Other services
+- [ ] [T0250](pages/P04-en__social-media-management.md#t0250) `S11` — Ready to Build Brand Presence on Social Media?
+- [ ] [T0251](pages/P04-en__social-media-management.md#t0251) `GATE` — Gate halaman /en/social-media-management
 ## F03 — Services: tujuh pasangan halaman satu per satu / P05 /jasa-kelola-instagram
 
-- [x] [T0252](pages/P05-jasa-kelola-instagram.md#t0252) `prepare` — Persiapan halaman /jasa-kelola-instagram
-- [x] [T0253](pages/P05-jasa-kelola-instagram.md#t0253) `S01` — Jasa Kelola Instagram untuk Brand Perusahaan
-- [x] [T0254](pages/P05-jasa-kelola-instagram.md#t0254) `S02` — Yang kami kerjakan di Instagram: Feed, Reels, dan Story
-- [x] [T0255](pages/P05-jasa-kelola-instagram.md#t0255) `S02-B01` — Feed & carousel
-- [x] [T0256](pages/P05-jasa-kelola-instagram.md#t0256) `S02-B02` — Reels
-- [x] [T0257](pages/P05-jasa-kelola-instagram.md#t0257) `S02-B03` — Story & highlight
-- [x] [T0258](pages/P05-jasa-kelola-instagram.md#t0258) `S02-B04` — Profil, caption & hashtag
-- [x] [T0259](pages/P05-jasa-kelola-instagram.md#t0259) `S02-B05` — Komentar & DM
-- [x] [T0260](pages/P05-jasa-kelola-instagram.md#t0260) `S02-B06` — Laporan bulanan
-- [x] [T0261](pages/P05-jasa-kelola-instagram.md#t0261) `S02-B07` — Yang termasuk dan yang tidak termasuk
-- [x] [T0262](pages/P05-jasa-kelola-instagram.md#t0262) `S02-B08` — Proses kerja dan laporan
-- [x] [T0263](pages/P05-jasa-kelola-instagram.md#t0263) `S02-B09` — Audit & riset
-- [x] [T0264](pages/P05-jasa-kelola-instagram.md#t0264) `S02-B10` — Strategi & content pillar
-- [x] [T0265](pages/P05-jasa-kelola-instagram.md#t0265) `S02-B11` — Kalender konten
-- [x] [T0266](pages/P05-jasa-kelola-instagram.md#t0266) `S02-B12` — Produksi & publikasi
-- [x] [T0267](pages/P05-jasa-kelola-instagram.md#t0267) `S02-B13` — Laporan & evaluasi
-- [x] [T0268](pages/P05-jasa-kelola-instagram.md#t0268) `S03` — Hasil kelola sosial media yang bisa dihitung
-- [x] [T0269](pages/P05-jasa-kelola-instagram.md#t0269) `S03-B01` — RS Priscilla Medical Center
-- [x] [T0270](pages/P05-jasa-kelola-instagram.md#t0270) `S04` — Dipercaya brand di berbagai industri
-- [x] [T0271](pages/P05-jasa-kelola-instagram.md#t0271) `S05` — Pertanyaan yang sering diajukan
-- [x] [T0272](pages/P05-jasa-kelola-instagram.md#t0272) `S05-FAQ01` — Apa saja yang dikerjakan dalam jasa kelola Instagram?
-- [x] [T0273](pages/P05-jasa-kelola-instagram.md#t0273) `S05-FAQ02` — Berapa harga jasa kelola Instagram di Kaff Agency?
-- [x] [T0274](pages/P05-jasa-kelola-instagram.md#t0274) `S05-FAQ03` — Bagaimana kalau kebutuhan kami lebih kecil dari paket lengkap?
-- [x] [T0275](pages/P05-jasa-kelola-instagram.md#t0275) `S05-FAQ04` — Apakah kami harus memberikan password akun Instagram?
-- [x] [T0276](pages/P05-jasa-kelola-instagram.md#t0276) `S05-FAQ05` — Apakah konten disetujui dulu sebelum diposting?
-- [x] [T0277](pages/P05-jasa-kelola-instagram.md#t0277) `S05-FAQ06` — Apakah budget Instagram Ads sudah termasuk?
-- [x] [T0278](pages/P05-jasa-kelola-instagram.md#t0278) `S05-FAQ07` — Apakah Kaff Agency menjamin jumlah followers?
-- [x] [T0279](pages/P05-jasa-kelola-instagram.md#t0279) `S05-FAQ08` — Berapa lama durasi kontrak jasa kelola Instagram?
-- [x] [T0280](pages/P05-jasa-kelola-instagram.md#t0280) `S06` — Ingin akun Instagram perusahaan dikelola lebih konsisten?
-- [x] [T0281](pages/P05-jasa-kelola-instagram.md#t0281) `GATE` — Gate halaman /jasa-kelola-instagram
+- [ ] [T0252](pages/P05-jasa-kelola-instagram.md#t0252) `prepare` — Persiapan halaman /jasa-kelola-instagram
+- [ ] [T0253](pages/P05-jasa-kelola-instagram.md#t0253) `S01` — Jasa Kelola Instagram untuk Brand Perusahaan
+- [ ] [T0254](pages/P05-jasa-kelola-instagram.md#t0254) `S02` — Yang kami kerjakan di Instagram: Feed, Reels, dan Story
+- [ ] [T0255](pages/P05-jasa-kelola-instagram.md#t0255) `S02-B01` — Feed & carousel
+- [ ] [T0256](pages/P05-jasa-kelola-instagram.md#t0256) `S02-B02` — Reels
+- [ ] [T0257](pages/P05-jasa-kelola-instagram.md#t0257) `S02-B03` — Story & highlight
+- [ ] [T0258](pages/P05-jasa-kelola-instagram.md#t0258) `S02-B04` — Profil, caption & hashtag
+- [ ] [T0259](pages/P05-jasa-kelola-instagram.md#t0259) `S02-B05` — Komentar & DM
+- [ ] [T0260](pages/P05-jasa-kelola-instagram.md#t0260) `S02-B06` — Laporan bulanan
+- [ ] [T0261](pages/P05-jasa-kelola-instagram.md#t0261) `S02-B07` — Yang termasuk dan yang tidak termasuk
+- [ ] [T0262](pages/P05-jasa-kelola-instagram.md#t0262) `S02-B08` — Proses kerja dan laporan
+- [ ] [T0263](pages/P05-jasa-kelola-instagram.md#t0263) `S02-B09` — Audit & riset
+- [ ] [T0264](pages/P05-jasa-kelola-instagram.md#t0264) `S02-B10` — Strategi & content pillar
+- [ ] [T0265](pages/P05-jasa-kelola-instagram.md#t0265) `S02-B11` — Kalender konten
+- [ ] [T0266](pages/P05-jasa-kelola-instagram.md#t0266) `S02-B12` — Produksi & publikasi
+- [ ] [T0267](pages/P05-jasa-kelola-instagram.md#t0267) `S02-B13` — Laporan & evaluasi
+- [ ] [T0268](pages/P05-jasa-kelola-instagram.md#t0268) `S03` — Hasil kelola sosial media yang bisa dihitung
+- [ ] [T0269](pages/P05-jasa-kelola-instagram.md#t0269) `S03-B01` — RS Priscilla Medical Center
+- [ ] [T0270](pages/P05-jasa-kelola-instagram.md#t0270) `S04` — Dipercaya brand di berbagai industri
+- [ ] [T0271](pages/P05-jasa-kelola-instagram.md#t0271) `S05` — Pertanyaan yang sering diajukan
+- [ ] [T0272](pages/P05-jasa-kelola-instagram.md#t0272) `S05-FAQ01` — Apa saja yang dikerjakan dalam jasa kelola Instagram?
+- [ ] [T0273](pages/P05-jasa-kelola-instagram.md#t0273) `S05-FAQ02` — Berapa harga jasa kelola Instagram di Kaff Agency?
+- [ ] [T0274](pages/P05-jasa-kelola-instagram.md#t0274) `S05-FAQ03` — Bagaimana kalau kebutuhan kami lebih kecil dari paket lengkap?
+- [ ] [T0275](pages/P05-jasa-kelola-instagram.md#t0275) `S05-FAQ04` — Apakah kami harus memberikan password akun Instagram?
+- [ ] [T0276](pages/P05-jasa-kelola-instagram.md#t0276) `S05-FAQ05` — Apakah konten disetujui dulu sebelum diposting?
+- [ ] [T0277](pages/P05-jasa-kelola-instagram.md#t0277) `S05-FAQ06` — Apakah budget Instagram Ads sudah termasuk?
+- [ ] [T0278](pages/P05-jasa-kelola-instagram.md#t0278) `S05-FAQ07` — Apakah Kaff Agency menjamin jumlah followers?
+- [ ] [T0279](pages/P05-jasa-kelola-instagram.md#t0279) `S05-FAQ08` — Berapa lama durasi kontrak jasa kelola Instagram?
+- [ ] [T0280](pages/P05-jasa-kelola-instagram.md#t0280) `S06` — Ingin akun Instagram perusahaan dikelola lebih konsisten?
+- [ ] [T0281](pages/P05-jasa-kelola-instagram.md#t0281) `GATE` — Gate halaman /jasa-kelola-instagram
 ## F03 — Services: tujuh pasangan halaman satu per satu / P06 /en/instagram-management
 
-- [x] [T0282](pages/P06-en__instagram-management.md#t0282) `prepare` — Persiapan halaman /en/instagram-management
-- [x] [T0283](pages/P06-en__instagram-management.md#t0283) `S01` — Instagram Management for Company Brands
-- [x] [T0284](pages/P06-en__instagram-management.md#t0284) `S02` — What we handle on Instagram: Feed, Reels and Stories
-- [x] [T0285](pages/P06-en__instagram-management.md#t0285) `S02-B01` — Feed & carousels
-- [x] [T0286](pages/P06-en__instagram-management.md#t0286) `S02-B02` — Reels
-- [x] [T0287](pages/P06-en__instagram-management.md#t0287) `S02-B03` — Stories & highlights
-- [x] [T0288](pages/P06-en__instagram-management.md#t0288) `S02-B04` — Profile, captions & hashtags
-- [x] [T0289](pages/P06-en__instagram-management.md#t0289) `S02-B05` — Comments & DMs
-- [x] [T0290](pages/P06-en__instagram-management.md#t0290) `S02-B06` — Monthly report
-- [x] [T0291](pages/P06-en__instagram-management.md#t0291) `S02-B07` — What is and is not included
-- [x] [T0292](pages/P06-en__instagram-management.md#t0292) `S02-B08` — How we work and report
-- [x] [T0293](pages/P06-en__instagram-management.md#t0293) `S02-B09` — Audit & research
-- [x] [T0294](pages/P06-en__instagram-management.md#t0294) `S02-B10` — Strategy & content pillars
-- [x] [T0295](pages/P06-en__instagram-management.md#t0295) `S02-B11` — Content calendar
-- [x] [T0296](pages/P06-en__instagram-management.md#t0296) `S02-B12` — Production & publishing
-- [x] [T0297](pages/P06-en__instagram-management.md#t0297) `S02-B13` — Reporting & review
-- [x] [T0298](pages/P06-en__instagram-management.md#t0298) `S03` — Social media results you can measure
-- [x] [T0299](pages/P06-en__instagram-management.md#t0299) `S03-B01` — RS Priscilla Medical Center
-- [x] [T0300](pages/P06-en__instagram-management.md#t0300) `S04` — Trusted by brands across industries
-- [x] [T0301](pages/P06-en__instagram-management.md#t0301) `S05` — Frequently asked questions
-- [x] [T0302](pages/P06-en__instagram-management.md#t0302) `S05-FAQ01` — What does Instagram management include?
-- [x] [T0303](pages/P06-en__instagram-management.md#t0303) `S05-FAQ02` — How much does Instagram management cost at Kaff Agency?
-- [x] [T0304](pages/P06-en__instagram-management.md#t0304) `S05-FAQ03` — What if our needs are smaller than the full package?
-- [x] [T0305](pages/P06-en__instagram-management.md#t0305) `S05-FAQ04` — Do we have to share our Instagram password?
-- [x] [T0306](pages/P06-en__instagram-management.md#t0306) `S05-FAQ05` — Do we approve content before it is posted?
-- [x] [T0307](pages/P06-en__instagram-management.md#t0307) `S05-FAQ06` — Is the Instagram Ads budget included?
-- [x] [T0308](pages/P06-en__instagram-management.md#t0308) `S05-FAQ07` — Does Kaff Agency guarantee follower numbers?
-- [x] [T0309](pages/P06-en__instagram-management.md#t0309) `S05-FAQ08` — How long is an Instagram management contract?
-- [x] [T0310](pages/P06-en__instagram-management.md#t0310) `S06` — Want your company’s Instagram run more consistently?
-- [x] [T0311](pages/P06-en__instagram-management.md#t0311) `GATE` — Gate halaman /en/instagram-management
+- [ ] [T0282](pages/P06-en__instagram-management.md#t0282) `prepare` — Persiapan halaman /en/instagram-management
+- [ ] [T0283](pages/P06-en__instagram-management.md#t0283) `S01` — Instagram Management for Company Brands
+- [ ] [T0284](pages/P06-en__instagram-management.md#t0284) `S02` — What we handle on Instagram: Feed, Reels and Stories
+- [ ] [T0285](pages/P06-en__instagram-management.md#t0285) `S02-B01` — Feed & carousels
+- [ ] [T0286](pages/P06-en__instagram-management.md#t0286) `S02-B02` — Reels
+- [ ] [T0287](pages/P06-en__instagram-management.md#t0287) `S02-B03` — Stories & highlights
+- [ ] [T0288](pages/P06-en__instagram-management.md#t0288) `S02-B04` — Profile, captions & hashtags
+- [ ] [T0289](pages/P06-en__instagram-management.md#t0289) `S02-B05` — Comments & DMs
+- [ ] [T0290](pages/P06-en__instagram-management.md#t0290) `S02-B06` — Monthly report
+- [ ] [T0291](pages/P06-en__instagram-management.md#t0291) `S02-B07` — What is and is not included
+- [ ] [T0292](pages/P06-en__instagram-management.md#t0292) `S02-B08` — How we work and report
+- [ ] [T0293](pages/P06-en__instagram-management.md#t0293) `S02-B09` — Audit & research
+- [ ] [T0294](pages/P06-en__instagram-management.md#t0294) `S02-B10` — Strategy & content pillars
+- [ ] [T0295](pages/P06-en__instagram-management.md#t0295) `S02-B11` — Content calendar
+- [ ] [T0296](pages/P06-en__instagram-management.md#t0296) `S02-B12` — Production & publishing
+- [ ] [T0297](pages/P06-en__instagram-management.md#t0297) `S02-B13` — Reporting & review
+- [ ] [T0298](pages/P06-en__instagram-management.md#t0298) `S03` — Social media results you can measure
+- [ ] [T0299](pages/P06-en__instagram-management.md#t0299) `S03-B01` — RS Priscilla Medical Center
+- [ ] [T0300](pages/P06-en__instagram-management.md#t0300) `S04` — Trusted by brands across industries
+- [ ] [T0301](pages/P06-en__instagram-management.md#t0301) `S05` — Frequently asked questions
+- [ ] [T0302](pages/P06-en__instagram-management.md#t0302) `S05-FAQ01` — What does Instagram management include?
+- [ ] [T0303](pages/P06-en__instagram-management.md#t0303) `S05-FAQ02` — How much does Instagram management cost at Kaff Agency?
+- [ ] [T0304](pages/P06-en__instagram-management.md#t0304) `S05-FAQ03` — What if our needs are smaller than the full package?
+- [ ] [T0305](pages/P06-en__instagram-management.md#t0305) `S05-FAQ04` — Do we have to share our Instagram password?
+- [ ] [T0306](pages/P06-en__instagram-management.md#t0306) `S05-FAQ05` — Do we approve content before it is posted?
+- [ ] [T0307](pages/P06-en__instagram-management.md#t0307) `S05-FAQ06` — Is the Instagram Ads budget included?
+- [ ] [T0308](pages/P06-en__instagram-management.md#t0308) `S05-FAQ07` — Does Kaff Agency guarantee follower numbers?
+- [ ] [T0309](pages/P06-en__instagram-management.md#t0309) `S05-FAQ08` — How long is an Instagram management contract?
+- [ ] [T0310](pages/P06-en__instagram-management.md#t0310) `S06` — Want your company’s Instagram run more consistently?
+- [ ] [T0311](pages/P06-en__instagram-management.md#t0311) `GATE` — Gate halaman /en/instagram-management
 ## F03 — Services: tujuh pasangan halaman satu per satu / P07 /digital-campaign-agency
 
-- [x] [T0312](pages/P07-digital-campaign-agency.md#t0312) `prepare` — Persiapan halaman /digital-campaign-agency
-- [x] [T0313](pages/P07-digital-campaign-agency.md#t0313) `S01` — Digital Campaign Agency: Meta Ads & Google Ads
-- [x] [T0314](pages/P07-digital-campaign-agency.md#t0314) `S02` — Ringkasnya
-- [x] [T0315](pages/P07-digital-campaign-agency.md#t0315) `S02-B01` — Mengapa Digital Campaign Management?
-- [x] [T0316](pages/P07-digital-campaign-agency.md#t0316) `S03` — Untuk siapa layanan ini?
-- [x] [T0317](pages/P07-digital-campaign-agency.md#t0317) `S03-B01` — Layanan Ini Cocok Untuk
-- [x] [T0318](pages/P07-digital-campaign-agency.md#t0318) `S03-B02` — Proses kerja kami
-- [x] [T0319](pages/P07-digital-campaign-agency.md#t0319) `S03-B03` — Tujuan & KPI
-- [x] [T0320](pages/P07-digital-campaign-agency.md#t0320) `S03-B04` — Riset audiens & kompetitor
-- [x] [T0321](pages/P07-digital-campaign-agency.md#t0321) `S03-B05` — Setup tracking
-- [x] [T0322](pages/P07-digital-campaign-agency.md#t0322) `S03-B06` — Kreatif iklan
-- [x] [T0323](pages/P07-digital-campaign-agency.md#t0323) `S03-B07` — Peluncuran & optimasi
-- [x] [T0324](pages/P07-digital-campaign-agency.md#t0324) `S03-B08` — Laporan
-- [x] [T0325](pages/P07-digital-campaign-agency.md#t0325) `S03-B09` — Yang termasuk dalam layanan
-- [x] [T0326](pages/P07-digital-campaign-agency.md#t0326) `S04` — Apa yang Termasuk dalam Layanan Kami
-- [x] [T0327](pages/P07-digital-campaign-agency.md#t0327) `S04-TAB01` — Strategi Kampanye
-- [x] [T0328](pages/P07-digital-campaign-agency.md#t0328) `S04-TAB02` — Pengembangan Kreatif
-- [x] [T0329](pages/P07-digital-campaign-agency.md#t0329) `S04-TAB03` — Kelola Platform
-- [x] [T0330](pages/P07-digital-campaign-agency.md#t0330) `S04-TAB04` — Landing Page
-- [x] [T0331](pages/P07-digital-campaign-agency.md#t0331) `S04-TAB05` — Tracking & Analitik
-- [x] [T0332](pages/P07-digital-campaign-agency.md#t0332) `S04-TAB06` — Optimasi
-- [x] [T0333](pages/P07-digital-campaign-agency.md#t0333) `S05` — Metrik Sukses yang Kami Ukur
-- [x] [T0334](pages/P07-digital-campaign-agency.md#t0334) `S05-B01` — ROAS (Return on Ad Spend)
-- [x] [T0335](pages/P07-digital-campaign-agency.md#t0335) `S05-B02` — Cost per Acquisition (CPA)
-- [x] [T0336](pages/P07-digital-campaign-agency.md#t0336) `S05-B03` — Conversion Rate
-- [x] [T0337](pages/P07-digital-campaign-agency.md#t0337) `S05-B04` — Click-Through Rate (CTR)
-- [x] [T0338](pages/P07-digital-campaign-agency.md#t0338) `S06` — Pertanyaan yang sering ditanyakan
-- [x] [T0339](pages/P07-digital-campaign-agency.md#t0339) `S06-FAQ01` — Platform apa yang direkomendasikan untuk kampanye saya?
-- [x] [T0340](pages/P07-digital-campaign-agency.md#t0340) `S06-FAQ02` — Berapa minimum budget untuk kampanye digital?
-- [x] [T0341](pages/P07-digital-campaign-agency.md#t0341) `S06-FAQ03` — Apakah landing page termasuk dalam layanan?
-- [x] [T0342](pages/P07-digital-campaign-agency.md#t0342) `S06-FAQ04` — Bagaimana tracking dan reporting dilakukan?
-- [x] [T0343](pages/P07-digital-campaign-agency.md#t0343) `S06-FAQ05` — Berapa lama waktu untuk melihat hasil?
-- [x] [T0344](pages/P07-digital-campaign-agency.md#t0344) `S06-FAQ06` — Apakah budget iklan sudah termasuk biaya jasa?
-- [x] [T0345](pages/P07-digital-campaign-agency.md#t0345) `S06-FAQ07` — Berapa lama sampai kampanye menunjukkan hasil?
-- [x] [T0346](pages/P07-digital-campaign-agency.md#t0346) `S07` — Layanan lainnya
-- [x] [T0347](pages/P07-digital-campaign-agency.md#t0347) `S08` — Siap Mencapai Goals dengan Kampanye Digital?
-- [x] [T0348](pages/P07-digital-campaign-agency.md#t0348) `GATE` — Gate halaman /digital-campaign-agency
+- [ ] [T0312](pages/P07-digital-campaign-agency.md#t0312) `prepare` — Persiapan halaman /digital-campaign-agency
+- [ ] [T0313](pages/P07-digital-campaign-agency.md#t0313) `S01` — Digital Campaign Agency: Meta Ads & Google Ads
+- [ ] [T0314](pages/P07-digital-campaign-agency.md#t0314) `S02` — Ringkasnya
+- [ ] [T0315](pages/P07-digital-campaign-agency.md#t0315) `S02-B01` — Mengapa Digital Campaign Management?
+- [ ] [T0316](pages/P07-digital-campaign-agency.md#t0316) `S03` — Untuk siapa layanan ini?
+- [ ] [T0317](pages/P07-digital-campaign-agency.md#t0317) `S03-B01` — Layanan Ini Cocok Untuk
+- [ ] [T0318](pages/P07-digital-campaign-agency.md#t0318) `S03-B02` — Proses kerja kami
+- [ ] [T0319](pages/P07-digital-campaign-agency.md#t0319) `S03-B03` — Tujuan & KPI
+- [ ] [T0320](pages/P07-digital-campaign-agency.md#t0320) `S03-B04` — Riset audiens & kompetitor
+- [ ] [T0321](pages/P07-digital-campaign-agency.md#t0321) `S03-B05` — Setup tracking
+- [ ] [T0322](pages/P07-digital-campaign-agency.md#t0322) `S03-B06` — Kreatif iklan
+- [ ] [T0323](pages/P07-digital-campaign-agency.md#t0323) `S03-B07` — Peluncuran & optimasi
+- [ ] [T0324](pages/P07-digital-campaign-agency.md#t0324) `S03-B08` — Laporan
+- [ ] [T0325](pages/P07-digital-campaign-agency.md#t0325) `S03-B09` — Yang termasuk dalam layanan
+- [ ] [T0326](pages/P07-digital-campaign-agency.md#t0326) `S04` — Apa yang Termasuk dalam Layanan Kami
+- [ ] [T0327](pages/P07-digital-campaign-agency.md#t0327) `S04-TAB01` — Strategi Kampanye
+- [ ] [T0328](pages/P07-digital-campaign-agency.md#t0328) `S04-TAB02` — Pengembangan Kreatif
+- [ ] [T0329](pages/P07-digital-campaign-agency.md#t0329) `S04-TAB03` — Kelola Platform
+- [ ] [T0330](pages/P07-digital-campaign-agency.md#t0330) `S04-TAB04` — Landing Page
+- [ ] [T0331](pages/P07-digital-campaign-agency.md#t0331) `S04-TAB05` — Tracking & Analitik
+- [ ] [T0332](pages/P07-digital-campaign-agency.md#t0332) `S04-TAB06` — Optimasi
+- [ ] [T0333](pages/P07-digital-campaign-agency.md#t0333) `S05` — Metrik Sukses yang Kami Ukur
+- [ ] [T0334](pages/P07-digital-campaign-agency.md#t0334) `S05-B01` — ROAS (Return on Ad Spend)
+- [ ] [T0335](pages/P07-digital-campaign-agency.md#t0335) `S05-B02` — Cost per Acquisition (CPA)
+- [ ] [T0336](pages/P07-digital-campaign-agency.md#t0336) `S05-B03` — Conversion Rate
+- [ ] [T0337](pages/P07-digital-campaign-agency.md#t0337) `S05-B04` — Click-Through Rate (CTR)
+- [ ] [T0338](pages/P07-digital-campaign-agency.md#t0338) `S06` — Pertanyaan yang sering ditanyakan
+- [ ] [T0339](pages/P07-digital-campaign-agency.md#t0339) `S06-FAQ01` — Platform apa yang direkomendasikan untuk kampanye saya?
+- [ ] [T0340](pages/P07-digital-campaign-agency.md#t0340) `S06-FAQ02` — Berapa minimum budget untuk kampanye digital?
+- [ ] [T0341](pages/P07-digital-campaign-agency.md#t0341) `S06-FAQ03` — Apakah landing page termasuk dalam layanan?
+- [ ] [T0342](pages/P07-digital-campaign-agency.md#t0342) `S06-FAQ04` — Bagaimana tracking dan reporting dilakukan?
+- [ ] [T0343](pages/P07-digital-campaign-agency.md#t0343) `S06-FAQ05` — Berapa lama waktu untuk melihat hasil?
+- [ ] [T0344](pages/P07-digital-campaign-agency.md#t0344) `S06-FAQ06` — Apakah budget iklan sudah termasuk biaya jasa?
+- [ ] [T0345](pages/P07-digital-campaign-agency.md#t0345) `S06-FAQ07` — Berapa lama sampai kampanye menunjukkan hasil?
+- [ ] [T0346](pages/P07-digital-campaign-agency.md#t0346) `S07` — Layanan lainnya
+- [ ] [T0347](pages/P07-digital-campaign-agency.md#t0347) `S08` — Siap Mencapai Goals dengan Kampanye Digital?
+- [ ] [T0348](pages/P07-digital-campaign-agency.md#t0348) `GATE` — Gate halaman /digital-campaign-agency
 ## F03 — Services: tujuh pasangan halaman satu per satu / P08 /en/digital-campaign-agency
 
-- [x] [T0349](pages/P08-en__digital-campaign-agency.md#t0349) `prepare` — Persiapan halaman /en/digital-campaign-agency
-- [x] [T0350](pages/P08-en__digital-campaign-agency.md#t0350) `S01` — Digital Campaign Agency: Meta Ads & Google Ads
-- [x] [T0351](pages/P08-en__digital-campaign-agency.md#t0351) `S02` — In short
-- [x] [T0352](pages/P08-en__digital-campaign-agency.md#t0352) `S02-B01` — Why Digital Campaign Management?
-- [x] [T0353](pages/P08-en__digital-campaign-agency.md#t0353) `S03` — Who is it for?
-- [x] [T0354](pages/P08-en__digital-campaign-agency.md#t0354) `S03-B01` — This Service is Perfect For
-- [x] [T0355](pages/P08-en__digital-campaign-agency.md#t0355) `S03-B02` — How we work
-- [x] [T0356](pages/P08-en__digital-campaign-agency.md#t0356) `S03-B03` — Goals & KPIs
-- [x] [T0357](pages/P08-en__digital-campaign-agency.md#t0357) `S03-B04` — Audience & competitor research
-- [x] [T0358](pages/P08-en__digital-campaign-agency.md#t0358) `S03-B05` — Tracking setup
-- [x] [T0359](pages/P08-en__digital-campaign-agency.md#t0359) `S03-B06` — Ad creative
-- [x] [T0360](pages/P08-en__digital-campaign-agency.md#t0360) `S03-B07` — Launch & optimisation
-- [x] [T0361](pages/P08-en__digital-campaign-agency.md#t0361) `S03-B08` — Reporting
-- [x] [T0362](pages/P08-en__digital-campaign-agency.md#t0362) `S03-B09` — What is included
-- [x] [T0363](pages/P08-en__digital-campaign-agency.md#t0363) `S04` — What's Included in Our Service
-- [x] [T0364](pages/P08-en__digital-campaign-agency.md#t0364) `S04-TAB01` — Campaign Strategy
-- [x] [T0365](pages/P08-en__digital-campaign-agency.md#t0365) `S04-TAB02` — Creative Development
-- [x] [T0366](pages/P08-en__digital-campaign-agency.md#t0366) `S04-TAB03` — Platform Management
-- [x] [T0367](pages/P08-en__digital-campaign-agency.md#t0367) `S04-TAB04` — Landing Pages
-- [x] [T0368](pages/P08-en__digital-campaign-agency.md#t0368) `S04-TAB05` — Tracking & Analytics
-- [x] [T0369](pages/P08-en__digital-campaign-agency.md#t0369) `S04-TAB06` — Optimization
-- [x] [T0370](pages/P08-en__digital-campaign-agency.md#t0370) `S05` — Success Metrics We Track
-- [x] [T0371](pages/P08-en__digital-campaign-agency.md#t0371) `S05-B01` — ROAS (Return on Ad Spend)
-- [x] [T0372](pages/P08-en__digital-campaign-agency.md#t0372) `S05-B02` — Cost per Acquisition (CPA)
-- [x] [T0373](pages/P08-en__digital-campaign-agency.md#t0373) `S05-B03` — Conversion Rate
-- [x] [T0374](pages/P08-en__digital-campaign-agency.md#t0374) `S05-B04` — Click-Through Rate (CTR)
-- [x] [T0375](pages/P08-en__digital-campaign-agency.md#t0375) `S06` — Frequently asked questions
-- [x] [T0376](pages/P08-en__digital-campaign-agency.md#t0376) `S06-FAQ01` — Which platforms are recommended for my campaign?
-- [x] [T0377](pages/P08-en__digital-campaign-agency.md#t0377) `S06-FAQ02` — What is the minimum budget for digital campaigns?
-- [x] [T0378](pages/P08-en__digital-campaign-agency.md#t0378) `S06-FAQ03` — Are landing pages included in the service?
-- [x] [T0379](pages/P08-en__digital-campaign-agency.md#t0379) `S06-FAQ04` — How is tracking and reporting done?
-- [x] [T0380](pages/P08-en__digital-campaign-agency.md#t0380) `S06-FAQ05` — How long to see results?
-- [x] [T0381](pages/P08-en__digital-campaign-agency.md#t0381) `S06-FAQ06` — Is ad spend included in the fee?
-- [x] [T0382](pages/P08-en__digital-campaign-agency.md#t0382) `S06-FAQ07` — How soon will I see results?
-- [x] [T0383](pages/P08-en__digital-campaign-agency.md#t0383) `S07` — Other services
-- [x] [T0384](pages/P08-en__digital-campaign-agency.md#t0384) `S08` — Ready to Achieve Goals with Digital Campaigns?
-- [x] [T0385](pages/P08-en__digital-campaign-agency.md#t0385) `GATE` — Gate halaman /en/digital-campaign-agency
+- [ ] [T0349](pages/P08-en__digital-campaign-agency.md#t0349) `prepare` — Persiapan halaman /en/digital-campaign-agency
+- [ ] [T0350](pages/P08-en__digital-campaign-agency.md#t0350) `S01` — Digital Campaign Agency: Meta Ads & Google Ads
+- [ ] [T0351](pages/P08-en__digital-campaign-agency.md#t0351) `S02` — In short
+- [ ] [T0352](pages/P08-en__digital-campaign-agency.md#t0352) `S02-B01` — Why Digital Campaign Management?
+- [ ] [T0353](pages/P08-en__digital-campaign-agency.md#t0353) `S03` — Who is it for?
+- [ ] [T0354](pages/P08-en__digital-campaign-agency.md#t0354) `S03-B01` — This Service is Perfect For
+- [ ] [T0355](pages/P08-en__digital-campaign-agency.md#t0355) `S03-B02` — How we work
+- [ ] [T0356](pages/P08-en__digital-campaign-agency.md#t0356) `S03-B03` — Goals & KPIs
+- [ ] [T0357](pages/P08-en__digital-campaign-agency.md#t0357) `S03-B04` — Audience & competitor research
+- [ ] [T0358](pages/P08-en__digital-campaign-agency.md#t0358) `S03-B05` — Tracking setup
+- [ ] [T0359](pages/P08-en__digital-campaign-agency.md#t0359) `S03-B06` — Ad creative
+- [ ] [T0360](pages/P08-en__digital-campaign-agency.md#t0360) `S03-B07` — Launch & optimisation
+- [ ] [T0361](pages/P08-en__digital-campaign-agency.md#t0361) `S03-B08` — Reporting
+- [ ] [T0362](pages/P08-en__digital-campaign-agency.md#t0362) `S03-B09` — What is included
+- [ ] [T0363](pages/P08-en__digital-campaign-agency.md#t0363) `S04` — What's Included in Our Service
+- [ ] [T0364](pages/P08-en__digital-campaign-agency.md#t0364) `S04-TAB01` — Campaign Strategy
+- [ ] [T0365](pages/P08-en__digital-campaign-agency.md#t0365) `S04-TAB02` — Creative Development
+- [ ] [T0366](pages/P08-en__digital-campaign-agency.md#t0366) `S04-TAB03` — Platform Management
+- [ ] [T0367](pages/P08-en__digital-campaign-agency.md#t0367) `S04-TAB04` — Landing Pages
+- [ ] [T0368](pages/P08-en__digital-campaign-agency.md#t0368) `S04-TAB05` — Tracking & Analytics
+- [ ] [T0369](pages/P08-en__digital-campaign-agency.md#t0369) `S04-TAB06` — Optimization
+- [ ] [T0370](pages/P08-en__digital-campaign-agency.md#t0370) `S05` — Success Metrics We Track
+- [ ] [T0371](pages/P08-en__digital-campaign-agency.md#t0371) `S05-B01` — ROAS (Return on Ad Spend)
+- [ ] [T0372](pages/P08-en__digital-campaign-agency.md#t0372) `S05-B02` — Cost per Acquisition (CPA)
+- [ ] [T0373](pages/P08-en__digital-campaign-agency.md#t0373) `S05-B03` — Conversion Rate
+- [ ] [T0374](pages/P08-en__digital-campaign-agency.md#t0374) `S05-B04` — Click-Through Rate (CTR)
+- [ ] [T0375](pages/P08-en__digital-campaign-agency.md#t0375) `S06` — Frequently asked questions
+- [ ] [T0376](pages/P08-en__digital-campaign-agency.md#t0376) `S06-FAQ01` — Which platforms are recommended for my campaign?
+- [ ] [T0377](pages/P08-en__digital-campaign-agency.md#t0377) `S06-FAQ02` — What is the minimum budget for digital campaigns?
+- [ ] [T0378](pages/P08-en__digital-campaign-agency.md#t0378) `S06-FAQ03` — Are landing pages included in the service?
+- [ ] [T0379](pages/P08-en__digital-campaign-agency.md#t0379) `S06-FAQ04` — How is tracking and reporting done?
+- [ ] [T0380](pages/P08-en__digital-campaign-agency.md#t0380) `S06-FAQ05` — How long to see results?
+- [ ] [T0381](pages/P08-en__digital-campaign-agency.md#t0381) `S06-FAQ06` — Is ad spend included in the fee?
+- [ ] [T0382](pages/P08-en__digital-campaign-agency.md#t0382) `S06-FAQ07` — How soon will I see results?
+- [ ] [T0383](pages/P08-en__digital-campaign-agency.md#t0383) `S07` — Other services
+- [ ] [T0384](pages/P08-en__digital-campaign-agency.md#t0384) `S08` — Ready to Achieve Goals with Digital Campaigns?
+- [ ] [T0385](pages/P08-en__digital-campaign-agency.md#t0385) `GATE` — Gate halaman /en/digital-campaign-agency
 ## F03 — Services: tujuh pasangan halaman satu per satu / P09 /jasa-tiktok-shop
 
-- [x] [T0386](pages/P09-jasa-tiktok-shop.md#t0386) `prepare` — Persiapan halaman /jasa-tiktok-shop
-- [x] [T0387](pages/P09-jasa-tiktok-shop.md#t0387) `S01` — Jasa TikTok Shop & Live Shopping
-- [x] [T0388](pages/P09-jasa-tiktok-shop.md#t0388) `S02` — Ringkasnya
-- [x] [T0389](pages/P09-jasa-tiktok-shop.md#t0389) `S02-B01` — Mengapa TikTok Commerce?
-- [x] [T0390](pages/P09-jasa-tiktok-shop.md#t0390) `S03` — Untuk siapa layanan ini?
-- [x] [T0391](pages/P09-jasa-tiktok-shop.md#t0391) `S03-B01` — Layanan Ini Cocok Untuk
-- [x] [T0392](pages/P09-jasa-tiktok-shop.md#t0392) `S03-B02` — Proses kerja kami
-- [x] [T0393](pages/P09-jasa-tiktok-shop.md#t0393) `S03-B03` — Setup & audit toko
-- [x] [T0394](pages/P09-jasa-tiktok-shop.md#t0394) `S03-B04` — Strategi konten jualan
-- [x] [T0395](pages/P09-jasa-tiktok-shop.md#t0395) `S03-B05` — Rekrut & kelola affiliate
-- [x] [T0396](pages/P09-jasa-tiktok-shop.md#t0396) `S03-B06` — Live shopping
-- [x] [T0397](pages/P09-jasa-tiktok-shop.md#t0397) `S03-B07` — Laporan penjualan
-- [x] [T0398](pages/P09-jasa-tiktok-shop.md#t0398) `S03-B08` — Yang termasuk dalam layanan
-- [x] [T0399](pages/P09-jasa-tiktok-shop.md#t0399) `S03-B09` — Jasa live TikTok Shop dengan host live dari Kaff
-- [x] [T0400](pages/P09-jasa-tiktok-shop.md#t0400) `S03-B10` — Kesalahan umum brand di TikTok Shop
-- [x] [T0401](pages/P09-jasa-tiktok-shop.md#t0401) `S03-B11` — Bagaimana kami mengukur keberhasilan
-- [x] [T0402](pages/P09-jasa-tiktok-shop.md#t0402) `S04` — Apa yang Termasuk dalam Layanan Kami
-- [x] [T0403](pages/P09-jasa-tiktok-shop.md#t0403) `S04-TAB01` — Kelola Toko
-- [x] [T0404](pages/P09-jasa-tiktok-shop.md#t0404) `S04-TAB02` — Strategi Konten
-- [x] [T0405](pages/P09-jasa-tiktok-shop.md#t0405) `S04-TAB03` — Kampanye UGC
-- [x] [T0406](pages/P09-jasa-tiktok-shop.md#t0406) `S04-TAB04` — Live Shopping
-- [x] [T0407](pages/P09-jasa-tiktok-shop.md#t0407) `S04-TAB05` — Jaringan Kreator
-- [x] [T0408](pages/P09-jasa-tiktok-shop.md#t0408) `S04-TAB06` — Analitik
-- [x] [T0409](pages/P09-jasa-tiktok-shop.md#t0409) `S05` — Metrik Sukses yang Kami Ukur
-- [x] [T0410](pages/P09-jasa-tiktok-shop.md#t0410) `S05-B01` — GMV (Gross Merchandise Value)
-- [x] [T0411](pages/P09-jasa-tiktok-shop.md#t0411) `S05-B02` — Jumlah Pesanan & AOV
-- [x] [T0412](pages/P09-jasa-tiktok-shop.md#t0412) `S05-B03` — Conversion Rate
-- [x] [T0413](pages/P09-jasa-tiktok-shop.md#t0413) `S05-B04` — Performa Video UGC
-- [x] [T0414](pages/P09-jasa-tiktok-shop.md#t0414) `S06` — Pertanyaan yang sering ditanyakan
-- [x] [T0415](pages/P09-jasa-tiktok-shop.md#t0415) `S06-FAQ01` — Apa saja requirement untuk setup TikTok Shop?
-- [x] [T0416](pages/P09-jasa-tiktok-shop.md#t0416) `S06-FAQ02` — Berapa biaya untuk creator/UGC campaigns?
-- [x] [T0417](pages/P09-jasa-tiktok-shop.md#t0417) `S06-FAQ03` — Berapa GMV yang bisa diharapkan?
-- [x] [T0418](pages/P09-jasa-tiktok-shop.md#t0418) `S06-FAQ04` — Berapa lama kampanye UGC biasanya berjalan?
-- [x] [T0419](pages/P09-jasa-tiktok-shop.md#t0419) `S06-FAQ05` — Produk apa yang cocok untuk TikTok Shop?
-- [x] [T0420](pages/P09-jasa-tiktok-shop.md#t0420) `S06-FAQ06` — Apakah saya perlu sudah punya TikTok Shop?
-- [x] [T0421](pages/P09-jasa-tiktok-shop.md#t0421) `S06-FAQ07` — Apakah host live shopping disediakan?
-- [x] [T0422](pages/P09-jasa-tiktok-shop.md#t0422) `S06-FAQ08` — Berapa sesi live per bulan?
-- [x] [T0423](pages/P09-jasa-tiktok-shop.md#t0423) `S06-FAQ09` — Siapa yang menyiapkan produk dan promo untuk live?
-- [x] [T0424](pages/P09-jasa-tiktok-shop.md#t0424) `S06-FAQ10` — Apa beda live dari Studio Kaff dan live dari gudang brand?
-- [x] [T0425](pages/P09-jasa-tiktok-shop.md#t0425) `S06-FAQ11` — Apakah bisa dikombinasikan dengan iklan TikTok?
-- [x] [T0426](pages/P09-jasa-tiktok-shop.md#t0426) `S07` — Layanan lainnya
-- [x] [T0427](pages/P09-jasa-tiktok-shop.md#t0427) `S08` — Siap Memanfaatkan TikTok untuk Direct Selling?
-- [x] [T0428](pages/P09-jasa-tiktok-shop.md#t0428) `GATE` — Gate halaman /jasa-tiktok-shop
+- [ ] [T0386](pages/P09-jasa-tiktok-shop.md#t0386) `prepare` — Persiapan halaman /jasa-tiktok-shop
+- [ ] [T0387](pages/P09-jasa-tiktok-shop.md#t0387) `S01` — Jasa TikTok Shop & Live Shopping
+- [ ] [T0388](pages/P09-jasa-tiktok-shop.md#t0388) `S02` — Ringkasnya
+- [ ] [T0389](pages/P09-jasa-tiktok-shop.md#t0389) `S02-B01` — Mengapa TikTok Commerce?
+- [ ] [T0390](pages/P09-jasa-tiktok-shop.md#t0390) `S03` — Untuk siapa layanan ini?
+- [ ] [T0391](pages/P09-jasa-tiktok-shop.md#t0391) `S03-B01` — Layanan Ini Cocok Untuk
+- [ ] [T0392](pages/P09-jasa-tiktok-shop.md#t0392) `S03-B02` — Proses kerja kami
+- [ ] [T0393](pages/P09-jasa-tiktok-shop.md#t0393) `S03-B03` — Setup & audit toko
+- [ ] [T0394](pages/P09-jasa-tiktok-shop.md#t0394) `S03-B04` — Strategi konten jualan
+- [ ] [T0395](pages/P09-jasa-tiktok-shop.md#t0395) `S03-B05` — Rekrut & kelola affiliate
+- [ ] [T0396](pages/P09-jasa-tiktok-shop.md#t0396) `S03-B06` — Live shopping
+- [ ] [T0397](pages/P09-jasa-tiktok-shop.md#t0397) `S03-B07` — Laporan penjualan
+- [ ] [T0398](pages/P09-jasa-tiktok-shop.md#t0398) `S03-B08` — Yang termasuk dalam layanan
+- [ ] [T0399](pages/P09-jasa-tiktok-shop.md#t0399) `S03-B09` — Jasa live TikTok Shop dengan host live dari Kaff
+- [ ] [T0400](pages/P09-jasa-tiktok-shop.md#t0400) `S03-B10` — Kesalahan umum brand di TikTok Shop
+- [ ] [T0401](pages/P09-jasa-tiktok-shop.md#t0401) `S03-B11` — Bagaimana kami mengukur keberhasilan
+- [ ] [T0402](pages/P09-jasa-tiktok-shop.md#t0402) `S04` — Apa yang Termasuk dalam Layanan Kami
+- [ ] [T0403](pages/P09-jasa-tiktok-shop.md#t0403) `S04-TAB01` — Kelola Toko
+- [ ] [T0404](pages/P09-jasa-tiktok-shop.md#t0404) `S04-TAB02` — Strategi Konten
+- [ ] [T0405](pages/P09-jasa-tiktok-shop.md#t0405) `S04-TAB03` — Kampanye UGC
+- [ ] [T0406](pages/P09-jasa-tiktok-shop.md#t0406) `S04-TAB04` — Live Shopping
+- [ ] [T0407](pages/P09-jasa-tiktok-shop.md#t0407) `S04-TAB05` — Jaringan Kreator
+- [ ] [T0408](pages/P09-jasa-tiktok-shop.md#t0408) `S04-TAB06` — Analitik
+- [ ] [T0409](pages/P09-jasa-tiktok-shop.md#t0409) `S05` — Metrik Sukses yang Kami Ukur
+- [ ] [T0410](pages/P09-jasa-tiktok-shop.md#t0410) `S05-B01` — GMV (Gross Merchandise Value)
+- [ ] [T0411](pages/P09-jasa-tiktok-shop.md#t0411) `S05-B02` — Jumlah Pesanan & AOV
+- [ ] [T0412](pages/P09-jasa-tiktok-shop.md#t0412) `S05-B03` — Conversion Rate
+- [ ] [T0413](pages/P09-jasa-tiktok-shop.md#t0413) `S05-B04` — Performa Video UGC
+- [ ] [T0414](pages/P09-jasa-tiktok-shop.md#t0414) `S06` — Pertanyaan yang sering ditanyakan
+- [ ] [T0415](pages/P09-jasa-tiktok-shop.md#t0415) `S06-FAQ01` — Apa saja requirement untuk setup TikTok Shop?
+- [ ] [T0416](pages/P09-jasa-tiktok-shop.md#t0416) `S06-FAQ02` — Berapa biaya untuk creator/UGC campaigns?
+- [ ] [T0417](pages/P09-jasa-tiktok-shop.md#t0417) `S06-FAQ03` — Berapa GMV yang bisa diharapkan?
+- [ ] [T0418](pages/P09-jasa-tiktok-shop.md#t0418) `S06-FAQ04` — Berapa lama kampanye UGC biasanya berjalan?
+- [ ] [T0419](pages/P09-jasa-tiktok-shop.md#t0419) `S06-FAQ05` — Produk apa yang cocok untuk TikTok Shop?
+- [ ] [T0420](pages/P09-jasa-tiktok-shop.md#t0420) `S06-FAQ06` — Apakah saya perlu sudah punya TikTok Shop?
+- [ ] [T0421](pages/P09-jasa-tiktok-shop.md#t0421) `S06-FAQ07` — Apakah host live shopping disediakan?
+- [ ] [T0422](pages/P09-jasa-tiktok-shop.md#t0422) `S06-FAQ08` — Berapa sesi live per bulan?
+- [ ] [T0423](pages/P09-jasa-tiktok-shop.md#t0423) `S06-FAQ09` — Siapa yang menyiapkan produk dan promo untuk live?
+- [ ] [T0424](pages/P09-jasa-tiktok-shop.md#t0424) `S06-FAQ10` — Apa beda live dari Studio Kaff dan live dari gudang brand?
+- [ ] [T0425](pages/P09-jasa-tiktok-shop.md#t0425) `S06-FAQ11` — Apakah bisa dikombinasikan dengan iklan TikTok?
+- [ ] [T0426](pages/P09-jasa-tiktok-shop.md#t0426) `S07` — Layanan lainnya
+- [ ] [T0427](pages/P09-jasa-tiktok-shop.md#t0427) `S08` — Siap Memanfaatkan TikTok untuk Direct Selling?
+- [ ] [T0428](pages/P09-jasa-tiktok-shop.md#t0428) `GATE` — Gate halaman /jasa-tiktok-shop
 ## F03 — Services: tujuh pasangan halaman satu per satu / P10 /en/tiktok-shop-agency
 
-- [x] [T0429](pages/P10-en__tiktok-shop-agency.md#t0429) `prepare` — Persiapan halaman /en/tiktok-shop-agency
-- [x] [T0430](pages/P10-en__tiktok-shop-agency.md#t0430) `S01` — TikTok Shop & Live Shopping Services
-- [x] [T0431](pages/P10-en__tiktok-shop-agency.md#t0431) `S02` — In short
-- [x] [T0432](pages/P10-en__tiktok-shop-agency.md#t0432) `S02-B01` — Why TikTok Commerce?
-- [x] [T0433](pages/P10-en__tiktok-shop-agency.md#t0433) `S03` — Who is it for?
-- [x] [T0434](pages/P10-en__tiktok-shop-agency.md#t0434) `S03-B01` — This Service is Perfect For
-- [x] [T0435](pages/P10-en__tiktok-shop-agency.md#t0435) `S03-B02` — How we work
-- [x] [T0436](pages/P10-en__tiktok-shop-agency.md#t0436) `S03-B03` — Store setup & audit
-- [x] [T0437](pages/P10-en__tiktok-shop-agency.md#t0437) `S03-B04` — Shoppable content strategy
-- [x] [T0438](pages/P10-en__tiktok-shop-agency.md#t0438) `S03-B05` — Affiliate recruitment & management
-- [x] [T0439](pages/P10-en__tiktok-shop-agency.md#t0439) `S03-B06` — Live shopping
-- [x] [T0440](pages/P10-en__tiktok-shop-agency.md#t0440) `S03-B07` — Sales reporting
-- [x] [T0441](pages/P10-en__tiktok-shop-agency.md#t0441) `S03-B08` — What is included
-- [x] [T0442](pages/P10-en__tiktok-shop-agency.md#t0442) `S03-B09` — TikTok live selling with Kaff hosts
-- [x] [T0443](pages/P10-en__tiktok-shop-agency.md#t0443) `S03-B10` — Common TikTok Shop mistakes
-- [x] [T0444](pages/P10-en__tiktok-shop-agency.md#t0444) `S03-B11` — How we measure success
-- [x] [T0445](pages/P10-en__tiktok-shop-agency.md#t0445) `S04` — What's Included in Our Service
-- [x] [T0446](pages/P10-en__tiktok-shop-agency.md#t0446) `S04-TAB01` — Shop Management
-- [x] [T0447](pages/P10-en__tiktok-shop-agency.md#t0447) `S04-TAB02` — Content Strategy
-- [x] [T0448](pages/P10-en__tiktok-shop-agency.md#t0448) `S04-TAB03` — UGC Development
-- [x] [T0449](pages/P10-en__tiktok-shop-agency.md#t0449) `S04-TAB04` — Live Commerce
-- [x] [T0450](pages/P10-en__tiktok-shop-agency.md#t0450) `S04-TAB05` — Creator Network
-- [x] [T0451](pages/P10-en__tiktok-shop-agency.md#t0451) `S04-TAB06` — Analytics
-- [x] [T0452](pages/P10-en__tiktok-shop-agency.md#t0452) `S05` — Success Metrics We Track
-- [x] [T0453](pages/P10-en__tiktok-shop-agency.md#t0453) `S05-B01` — GMV (Gross Merchandise Value)
-- [x] [T0454](pages/P10-en__tiktok-shop-agency.md#t0454) `S05-B02` — Number of Orders & AOV
-- [x] [T0455](pages/P10-en__tiktok-shop-agency.md#t0455) `S05-B03` — Conversion Rate
-- [x] [T0456](pages/P10-en__tiktok-shop-agency.md#t0456) `S05-B04` — UGC Video Performance
-- [x] [T0457](pages/P10-en__tiktok-shop-agency.md#t0457) `S06` — Frequently asked questions
-- [x] [T0458](pages/P10-en__tiktok-shop-agency.md#t0458) `S06-FAQ01` — What are the requirements for TikTok Shop setup?
-- [x] [T0459](pages/P10-en__tiktok-shop-agency.md#t0459) `S06-FAQ02` — How much does creator/UGC campaigns cost?
-- [x] [T0460](pages/P10-en__tiktok-shop-agency.md#t0460) `S06-FAQ03` — What GMV can be expected?
-- [x] [T0461](pages/P10-en__tiktok-shop-agency.md#t0461) `S06-FAQ04` — How long do UGC campaigns typically run?
-- [x] [T0462](pages/P10-en__tiktok-shop-agency.md#t0462) `S06-FAQ05` — What products are suitable for TikTok Shop?
-- [x] [T0463](pages/P10-en__tiktok-shop-agency.md#t0463) `S06-FAQ06` — Do I need an existing TikTok Shop?
-- [x] [T0464](pages/P10-en__tiktok-shop-agency.md#t0464) `S06-FAQ07` — Do you provide live shopping hosts?
-- [x] [T0465](pages/P10-en__tiktok-shop-agency.md#t0465) `S06-FAQ08` — How many live sessions do you run per month?
-- [x] [T0466](pages/P10-en__tiktok-shop-agency.md#t0466) `S06-FAQ09` — Who prepares the products and promotions for live sessions?
-- [x] [T0467](pages/P10-en__tiktok-shop-agency.md#t0467) `S06-FAQ10` — What is the difference between going live from Kaff Studio and from your own warehouse?
-- [x] [T0468](pages/P10-en__tiktok-shop-agency.md#t0468) `S06-FAQ11` — Can this be combined with TikTok ads?
-- [x] [T0469](pages/P10-en__tiktok-shop-agency.md#t0469) `S07` — Other services
-- [x] [T0470](pages/P10-en__tiktok-shop-agency.md#t0470) `S08` — Ready to Leverage TikTok for Direct Selling?
-- [x] [T0471](pages/P10-en__tiktok-shop-agency.md#t0471) `GATE` — Gate halaman /en/tiktok-shop-agency
+- [ ] [T0429](pages/P10-en__tiktok-shop-agency.md#t0429) `prepare` — Persiapan halaman /en/tiktok-shop-agency
+- [ ] [T0430](pages/P10-en__tiktok-shop-agency.md#t0430) `S01` — TikTok Shop & Live Shopping Services
+- [ ] [T0431](pages/P10-en__tiktok-shop-agency.md#t0431) `S02` — In short
+- [ ] [T0432](pages/P10-en__tiktok-shop-agency.md#t0432) `S02-B01` — Why TikTok Commerce?
+- [ ] [T0433](pages/P10-en__tiktok-shop-agency.md#t0433) `S03` — Who is it for?
+- [ ] [T0434](pages/P10-en__tiktok-shop-agency.md#t0434) `S03-B01` — This Service is Perfect For
+- [ ] [T0435](pages/P10-en__tiktok-shop-agency.md#t0435) `S03-B02` — How we work
+- [ ] [T0436](pages/P10-en__tiktok-shop-agency.md#t0436) `S03-B03` — Store setup & audit
+- [ ] [T0437](pages/P10-en__tiktok-shop-agency.md#t0437) `S03-B04` — Shoppable content strategy
+- [ ] [T0438](pages/P10-en__tiktok-shop-agency.md#t0438) `S03-B05` — Affiliate recruitment & management
+- [ ] [T0439](pages/P10-en__tiktok-shop-agency.md#t0439) `S03-B06` — Live shopping
+- [ ] [T0440](pages/P10-en__tiktok-shop-agency.md#t0440) `S03-B07` — Sales reporting
+- [ ] [T0441](pages/P10-en__tiktok-shop-agency.md#t0441) `S03-B08` — What is included
+- [ ] [T0442](pages/P10-en__tiktok-shop-agency.md#t0442) `S03-B09` — TikTok live selling with Kaff hosts
+- [ ] [T0443](pages/P10-en__tiktok-shop-agency.md#t0443) `S03-B10` — Common TikTok Shop mistakes
+- [ ] [T0444](pages/P10-en__tiktok-shop-agency.md#t0444) `S03-B11` — How we measure success
+- [ ] [T0445](pages/P10-en__tiktok-shop-agency.md#t0445) `S04` — What's Included in Our Service
+- [ ] [T0446](pages/P10-en__tiktok-shop-agency.md#t0446) `S04-TAB01` — Shop Management
+- [ ] [T0447](pages/P10-en__tiktok-shop-agency.md#t0447) `S04-TAB02` — Content Strategy
+- [ ] [T0448](pages/P10-en__tiktok-shop-agency.md#t0448) `S04-TAB03` — UGC Development
+- [ ] [T0449](pages/P10-en__tiktok-shop-agency.md#t0449) `S04-TAB04` — Live Commerce
+- [ ] [T0450](pages/P10-en__tiktok-shop-agency.md#t0450) `S04-TAB05` — Creator Network
+- [ ] [T0451](pages/P10-en__tiktok-shop-agency.md#t0451) `S04-TAB06` — Analytics
+- [ ] [T0452](pages/P10-en__tiktok-shop-agency.md#t0452) `S05` — Success Metrics We Track
+- [ ] [T0453](pages/P10-en__tiktok-shop-agency.md#t0453) `S05-B01` — GMV (Gross Merchandise Value)
+- [ ] [T0454](pages/P10-en__tiktok-shop-agency.md#t0454) `S05-B02` — Number of Orders & AOV
+- [ ] [T0455](pages/P10-en__tiktok-shop-agency.md#t0455) `S05-B03` — Conversion Rate
+- [ ] [T0456](pages/P10-en__tiktok-shop-agency.md#t0456) `S05-B04` — UGC Video Performance
+- [ ] [T0457](pages/P10-en__tiktok-shop-agency.md#t0457) `S06` — Frequently asked questions
+- [ ] [T0458](pages/P10-en__tiktok-shop-agency.md#t0458) `S06-FAQ01` — What are the requirements for TikTok Shop setup?
+- [ ] [T0459](pages/P10-en__tiktok-shop-agency.md#t0459) `S06-FAQ02` — How much does creator/UGC campaigns cost?
+- [ ] [T0460](pages/P10-en__tiktok-shop-agency.md#t0460) `S06-FAQ03` — What GMV can be expected?
+- [ ] [T0461](pages/P10-en__tiktok-shop-agency.md#t0461) `S06-FAQ04` — How long do UGC campaigns typically run?
+- [ ] [T0462](pages/P10-en__tiktok-shop-agency.md#t0462) `S06-FAQ05` — What products are suitable for TikTok Shop?
+- [ ] [T0463](pages/P10-en__tiktok-shop-agency.md#t0463) `S06-FAQ06` — Do I need an existing TikTok Shop?
+- [ ] [T0464](pages/P10-en__tiktok-shop-agency.md#t0464) `S06-FAQ07` — Do you provide live shopping hosts?
+- [ ] [T0465](pages/P10-en__tiktok-shop-agency.md#t0465) `S06-FAQ08` — How many live sessions do you run per month?
+- [ ] [T0466](pages/P10-en__tiktok-shop-agency.md#t0466) `S06-FAQ09` — Who prepares the products and promotions for live sessions?
+- [ ] [T0467](pages/P10-en__tiktok-shop-agency.md#t0467) `S06-FAQ10` — What is the difference between going live from Kaff Studio and from your own warehouse?
+- [ ] [T0468](pages/P10-en__tiktok-shop-agency.md#t0468) `S06-FAQ11` — Can this be combined with TikTok ads?
+- [ ] [T0469](pages/P10-en__tiktok-shop-agency.md#t0469) `S07` — Other services
+- [ ] [T0470](pages/P10-en__tiktok-shop-agency.md#t0470) `S08` — Ready to Leverage TikTok for Direct Selling?
+- [ ] [T0471](pages/P10-en__tiktok-shop-agency.md#t0471) `GATE` — Gate halaman /en/tiktok-shop-agency
 ## F03 — Services: tujuh pasangan halaman satu per satu / P11 /agency-konten-kreator
 
-- [x] [T0472](pages/P11-agency-konten-kreator.md#t0472) `prepare` — Persiapan halaman /agency-konten-kreator
-- [x] [T0473](pages/P11-agency-konten-kreator.md#t0473) `S01` — Agency Konten Kreator & KOL untuk Brand
-- [x] [T0474](pages/P11-agency-konten-kreator.md#t0474) `S02` — Kapan brand membutuhkan agency konten kreator?
-- [x] [T0475](pages/P11-agency-konten-kreator.md#t0475) `S02-B01` — Cara kami menjalankan kampanye KOL
-- [x] [T0476](pages/P11-agency-konten-kreator.md#t0476) `S02-B02` — Tujuan & budget
-- [x] [T0477](pages/P11-agency-konten-kreator.md#t0477) `S02-B03` — Seleksi kreator
-- [x] [T0478](pages/P11-agency-konten-kreator.md#t0478) `S02-B04` — Brief & approval
-- [x] [T0479](pages/P11-agency-konten-kreator.md#t0479) `S02-B05` — Tayang & amplifikasi
-- [x] [T0480](pages/P11-agency-konten-kreator.md#t0480) `S02-B06` — Laporan
-- [x] [T0481](pages/P11-agency-konten-kreator.md#t0481) `S02-B07` — Jaringan kreator Kaff Agency
-- [x] [T0482](pages/P11-agency-konten-kreator.md#t0482) `S02-B08` — Jenis kampanye konten kreator yang kami jalankan
-- [x] [T0483](pages/P11-agency-konten-kreator.md#t0483) `S02-B09` — Cara memilih kreator yang tepat
-- [x] [T0484](pages/P11-agency-konten-kreator.md#t0484) `S02-B10` — Peran agency dibandingkan mengelola kreator sendiri
-- [x] [T0485](pages/P11-agency-konten-kreator.md#t0485) `S03` — Dipercaya brand di berbagai industri
-- [x] [T0486](pages/P11-agency-konten-kreator.md#t0486) `S03-B01` — Hasil yang bisa dihitung
-- [x] [T0487](pages/P11-agency-konten-kreator.md#t0487) `S03-B02` — RS Priscilla Medical Center
-- [x] [T0488](pages/P11-agency-konten-kreator.md#t0488) `S03-B03` — Parfumlaundry
-- [x] [T0489](pages/P11-agency-konten-kreator.md#t0489) `S03-B04` — Wings Group
-- [x] [T0490](pages/P11-agency-konten-kreator.md#t0490) `S04` — Kata mereka yang sudah scale bareng kami
-- [x] [T0491](pages/P11-agency-konten-kreator.md#t0491) `S04-text` — Track testimoni tertulis
-- [x] [T0492](pages/P11-agency-konten-kreator.md#t0492) `S04-VIDEO1` — Video testimoni 1
-- [x] [T0493](pages/P11-agency-konten-kreator.md#t0493) `S04-VIDEO2` — Video testimoni 2
-- [x] [T0494](pages/P11-agency-konten-kreator.md#t0494) `S05` — Pertanyaan yang sering diajukan
-- [x] [T0495](pages/P11-agency-konten-kreator.md#t0495) `S05-FAQ01` — Apa bedanya KOL dan konten kreator?
-- [x] [T0496](pages/P11-agency-konten-kreator.md#t0496) `S05-FAQ02` — Apakah lebih baik memakai banyak micro influencer atau satu macro influencer?
-- [x] [T0497](pages/P11-agency-konten-kreator.md#t0497) `S05-FAQ03` — Apakah brand bisa menyetujui konten sebelum tayang?
-- [x] [T0498](pages/P11-agency-konten-kreator.md#t0498) `S05-FAQ04` — Platform apa saja yang didukung?
-- [x] [T0499](pages/P11-agency-konten-kreator.md#t0499) `S05-FAQ05` — Bagaimana hasil kampanye diukur?
-- [x] [T0500](pages/P11-agency-konten-kreator.md#t0500) `S05-FAQ06` — Saya kreator, bagaimana cara bergabung?
-- [x] [T0501](pages/P11-agency-konten-kreator.md#t0501) `S06` — Rencanakan kampanye kreator Anda
-- [x] [T0502](pages/P11-agency-konten-kreator.md#t0502) `GATE` — Gate halaman /agency-konten-kreator
+- [ ] [T0472](pages/P11-agency-konten-kreator.md#t0472) `prepare` — Persiapan halaman /agency-konten-kreator
+- [ ] [T0473](pages/P11-agency-konten-kreator.md#t0473) `S01` — Agency Konten Kreator & KOL untuk Brand
+- [ ] [T0474](pages/P11-agency-konten-kreator.md#t0474) `S02` — Kapan brand membutuhkan agency konten kreator?
+- [ ] [T0475](pages/P11-agency-konten-kreator.md#t0475) `S02-B01` — Cara kami menjalankan kampanye KOL
+- [ ] [T0476](pages/P11-agency-konten-kreator.md#t0476) `S02-B02` — Tujuan & budget
+- [ ] [T0477](pages/P11-agency-konten-kreator.md#t0477) `S02-B03` — Seleksi kreator
+- [ ] [T0478](pages/P11-agency-konten-kreator.md#t0478) `S02-B04` — Brief & approval
+- [ ] [T0479](pages/P11-agency-konten-kreator.md#t0479) `S02-B05` — Tayang & amplifikasi
+- [ ] [T0480](pages/P11-agency-konten-kreator.md#t0480) `S02-B06` — Laporan
+- [ ] [T0481](pages/P11-agency-konten-kreator.md#t0481) `S02-B07` — Jaringan kreator Kaff Agency
+- [ ] [T0482](pages/P11-agency-konten-kreator.md#t0482) `S02-B08` — Jenis kampanye konten kreator yang kami jalankan
+- [ ] [T0483](pages/P11-agency-konten-kreator.md#t0483) `S02-B09` — Cara memilih kreator yang tepat
+- [ ] [T0484](pages/P11-agency-konten-kreator.md#t0484) `S02-B10` — Peran agency dibandingkan mengelola kreator sendiri
+- [ ] [T0485](pages/P11-agency-konten-kreator.md#t0485) `S03` — Dipercaya brand di berbagai industri
+- [ ] [T0486](pages/P11-agency-konten-kreator.md#t0486) `S03-B01` — Hasil yang bisa dihitung
+- [ ] [T0487](pages/P11-agency-konten-kreator.md#t0487) `S03-B02` — RS Priscilla Medical Center
+- [ ] [T0488](pages/P11-agency-konten-kreator.md#t0488) `S03-B03` — Parfumlaundry
+- [ ] [T0489](pages/P11-agency-konten-kreator.md#t0489) `S03-B04` — Wings Group
+- [ ] [T0490](pages/P11-agency-konten-kreator.md#t0490) `S04` — Kata mereka yang sudah scale bareng kami
+- [ ] [T0491](pages/P11-agency-konten-kreator.md#t0491) `S04-text` — Track testimoni tertulis
+- [ ] [T0492](pages/P11-agency-konten-kreator.md#t0492) `S04-VIDEO1` — Video testimoni 1
+- [ ] [T0493](pages/P11-agency-konten-kreator.md#t0493) `S04-VIDEO2` — Video testimoni 2
+- [ ] [T0494](pages/P11-agency-konten-kreator.md#t0494) `S05` — Pertanyaan yang sering diajukan
+- [ ] [T0495](pages/P11-agency-konten-kreator.md#t0495) `S05-FAQ01` — Apa bedanya KOL dan konten kreator?
+- [ ] [T0496](pages/P11-agency-konten-kreator.md#t0496) `S05-FAQ02` — Apakah lebih baik memakai banyak micro influencer atau satu macro influencer?
+- [ ] [T0497](pages/P11-agency-konten-kreator.md#t0497) `S05-FAQ03` — Apakah brand bisa menyetujui konten sebelum tayang?
+- [ ] [T0498](pages/P11-agency-konten-kreator.md#t0498) `S05-FAQ04` — Platform apa saja yang didukung?
+- [ ] [T0499](pages/P11-agency-konten-kreator.md#t0499) `S05-FAQ05` — Bagaimana hasil kampanye diukur?
+- [ ] [T0500](pages/P11-agency-konten-kreator.md#t0500) `S05-FAQ06` — Saya kreator, bagaimana cara bergabung?
+- [ ] [T0501](pages/P11-agency-konten-kreator.md#t0501) `S06` — Rencanakan kampanye kreator Anda
+- [ ] [T0502](pages/P11-agency-konten-kreator.md#t0502) `GATE` — Gate halaman /agency-konten-kreator
 ## F03 — Services: tujuh pasangan halaman satu per satu / P12 /en/content-creator-agency
 
-- [x] [T0503](pages/P12-en__content-creator-agency.md#t0503) `prepare` — Persiapan halaman /en/content-creator-agency
-- [x] [T0504](pages/P12-en__content-creator-agency.md#t0504) `S01` — Content Creator & KOL Agency for Brands
-- [x] [T0505](pages/P12-en__content-creator-agency.md#t0505) `S02` — When does a brand need a creator agency?
-- [x] [T0506](pages/P12-en__content-creator-agency.md#t0506) `S02-B01` — How we run KOL campaigns
-- [x] [T0507](pages/P12-en__content-creator-agency.md#t0507) `S02-B02` — Goals & budget
-- [x] [T0508](pages/P12-en__content-creator-agency.md#t0508) `S02-B03` — Creator selection
-- [x] [T0509](pages/P12-en__content-creator-agency.md#t0509) `S02-B04` — Brief & approval
-- [x] [T0510](pages/P12-en__content-creator-agency.md#t0510) `S02-B05` — Publishing & amplification
-- [x] [T0511](pages/P12-en__content-creator-agency.md#t0511) `S02-B06` — Reporting
-- [x] [T0512](pages/P12-en__content-creator-agency.md#t0512) `S02-B07` — The Kaff Agency creator network
-- [x] [T0513](pages/P12-en__content-creator-agency.md#t0513) `S02-B08` — Types of creator campaigns we run
-- [x] [T0514](pages/P12-en__content-creator-agency.md#t0514) `S02-B09` — Choosing the right creators
-- [x] [T0515](pages/P12-en__content-creator-agency.md#t0515) `S02-B10` — Agency vs managing creators yourself
-- [x] [T0516](pages/P12-en__content-creator-agency.md#t0516) `S03` — Trusted by brands across industries
-- [x] [T0517](pages/P12-en__content-creator-agency.md#t0517) `S03-B01` — Results you can measure
-- [x] [T0518](pages/P12-en__content-creator-agency.md#t0518) `S03-B02` — RS Priscilla Medical Center
-- [x] [T0519](pages/P12-en__content-creator-agency.md#t0519) `S03-B03` — Parfumlaundry
-- [x] [T0520](pages/P12-en__content-creator-agency.md#t0520) `S03-B04` — Wings Group
-- [x] [T0521](pages/P12-en__content-creator-agency.md#t0521) `S04` — What our clients say
-- [x] [T0522](pages/P12-en__content-creator-agency.md#t0522) `S04-text` — Track testimoni tertulis
-- [x] [T0523](pages/P12-en__content-creator-agency.md#t0523) `S04-VIDEO1` — Video testimoni 1
-- [x] [T0524](pages/P12-en__content-creator-agency.md#t0524) `S04-VIDEO2` — Video testimoni 2
-- [x] [T0525](pages/P12-en__content-creator-agency.md#t0525) `S05` — Frequently asked questions
-- [x] [T0526](pages/P12-en__content-creator-agency.md#t0526) `S05-FAQ01` — What is the difference between a KOL and a content creator?
-- [x] [T0527](pages/P12-en__content-creator-agency.md#t0527) `S05-FAQ02` — Many micro influencers or one macro influencer?
-- [x] [T0528](pages/P12-en__content-creator-agency.md#t0528) `S05-FAQ03` — Can the brand approve content before it goes live?
-- [x] [T0529](pages/P12-en__content-creator-agency.md#t0529) `S05-FAQ04` — Which platforms do you support?
-- [x] [T0530](pages/P12-en__content-creator-agency.md#t0530) `S05-FAQ05` — How are results measured?
-- [x] [T0531](pages/P12-en__content-creator-agency.md#t0531) `S05-FAQ06` — I am a creator. How do I join?
-- [x] [T0532](pages/P12-en__content-creator-agency.md#t0532) `S06` — Plan your creator campaign
-- [x] [T0533](pages/P12-en__content-creator-agency.md#t0533) `GATE` — Gate halaman /en/content-creator-agency
+- [ ] [T0503](pages/P12-en__content-creator-agency.md#t0503) `prepare` — Persiapan halaman /en/content-creator-agency
+- [ ] [T0504](pages/P12-en__content-creator-agency.md#t0504) `S01` — Content Creator & KOL Agency for Brands
+- [ ] [T0505](pages/P12-en__content-creator-agency.md#t0505) `S02` — When does a brand need a creator agency?
+- [ ] [T0506](pages/P12-en__content-creator-agency.md#t0506) `S02-B01` — How we run KOL campaigns
+- [ ] [T0507](pages/P12-en__content-creator-agency.md#t0507) `S02-B02` — Goals & budget
+- [ ] [T0508](pages/P12-en__content-creator-agency.md#t0508) `S02-B03` — Creator selection
+- [ ] [T0509](pages/P12-en__content-creator-agency.md#t0509) `S02-B04` — Brief & approval
+- [ ] [T0510](pages/P12-en__content-creator-agency.md#t0510) `S02-B05` — Publishing & amplification
+- [ ] [T0511](pages/P12-en__content-creator-agency.md#t0511) `S02-B06` — Reporting
+- [ ] [T0512](pages/P12-en__content-creator-agency.md#t0512) `S02-B07` — The Kaff Agency creator network
+- [ ] [T0513](pages/P12-en__content-creator-agency.md#t0513) `S02-B08` — Types of creator campaigns we run
+- [ ] [T0514](pages/P12-en__content-creator-agency.md#t0514) `S02-B09` — Choosing the right creators
+- [ ] [T0515](pages/P12-en__content-creator-agency.md#t0515) `S02-B10` — Agency vs managing creators yourself
+- [ ] [T0516](pages/P12-en__content-creator-agency.md#t0516) `S03` — Trusted by brands across industries
+- [ ] [T0517](pages/P12-en__content-creator-agency.md#t0517) `S03-B01` — Results you can measure
+- [ ] [T0518](pages/P12-en__content-creator-agency.md#t0518) `S03-B02` — RS Priscilla Medical Center
+- [ ] [T0519](pages/P12-en__content-creator-agency.md#t0519) `S03-B03` — Parfumlaundry
+- [ ] [T0520](pages/P12-en__content-creator-agency.md#t0520) `S03-B04` — Wings Group
+- [ ] [T0521](pages/P12-en__content-creator-agency.md#t0521) `S04` — What our clients say
+- [ ] [T0522](pages/P12-en__content-creator-agency.md#t0522) `S04-text` — Track testimoni tertulis
+- [ ] [T0523](pages/P12-en__content-creator-agency.md#t0523) `S04-VIDEO1` — Video testimoni 1
+- [ ] [T0524](pages/P12-en__content-creator-agency.md#t0524) `S04-VIDEO2` — Video testimoni 2
+- [ ] [T0525](pages/P12-en__content-creator-agency.md#t0525) `S05` — Frequently asked questions
+- [ ] [T0526](pages/P12-en__content-creator-agency.md#t0526) `S05-FAQ01` — What is the difference between a KOL and a content creator?
+- [ ] [T0527](pages/P12-en__content-creator-agency.md#t0527) `S05-FAQ02` — Many micro influencers or one macro influencer?
+- [ ] [T0528](pages/P12-en__content-creator-agency.md#t0528) `S05-FAQ03` — Can the brand approve content before it goes live?
+- [ ] [T0529](pages/P12-en__content-creator-agency.md#t0529) `S05-FAQ04` — Which platforms do you support?
+- [ ] [T0530](pages/P12-en__content-creator-agency.md#t0530) `S05-FAQ05` — How are results measured?
+- [ ] [T0531](pages/P12-en__content-creator-agency.md#t0531) `S05-FAQ06` — I am a creator. How do I join?
+- [ ] [T0532](pages/P12-en__content-creator-agency.md#t0532) `S06` — Plan your creator campaign
+- [ ] [T0533](pages/P12-en__content-creator-agency.md#t0533) `GATE` — Gate halaman /en/content-creator-agency
 ## F03 — Services: tujuh pasangan halaman satu per satu / P13 /creative-agency-jakarta
 
-- [x] [T0534](pages/P13-creative-agency-jakarta.md#t0534) `prepare` — Persiapan halaman /creative-agency-jakarta
-- [x] [T0535](pages/P13-creative-agency-jakarta.md#t0535) `S01` — Creative Agency Jakarta untuk Perusahaan
-- [x] [T0536](pages/P13-creative-agency-jakarta.md#t0536) `S02` — Layanan creative agency kami
-- [x] [T0537](pages/P13-creative-agency-jakarta.md#t0537) `S02-B01` — Mengapa memilih creative agency berbasis di Jakarta?
-- [x] [T0538](pages/P13-creative-agency-jakarta.md#t0538) `S02-B02` — Cara memilih creative agency di Jakarta
-- [x] [T0539](pages/P13-creative-agency-jakarta.md#t0539) `S02-B03` — Industri yang kami pahami
-- [x] [T0540](pages/P13-creative-agency-jakarta.md#t0540) `S02-B04` — Cara kami bekerja dengan perusahaan
-- [x] [T0541](pages/P13-creative-agency-jakarta.md#t0541) `S02-B05` — Discovery
-- [x] [T0542](pages/P13-creative-agency-jakarta.md#t0542) `S02-B06` — Proposal & strategi
-- [x] [T0543](pages/P13-creative-agency-jakarta.md#t0543) `S02-B07` — Produksi kreatif
-- [x] [T0544](pages/P13-creative-agency-jakarta.md#t0544) `S02-B08` — Review & laporan
-- [x] [T0545](pages/P13-creative-agency-jakarta.md#t0545) `S03` — Layanan kami
-- [x] [T0546](pages/P13-creative-agency-jakarta.md#t0546) `S03-B01` — Jasa Kelola Sosial Media
-- [x] [T0547](pages/P13-creative-agency-jakarta.md#t0547) `S03-B02` — Digital Campaign: Meta & Google Ads
-- [x] [T0548](pages/P13-creative-agency-jakarta.md#t0548) `S03-B03` — TikTok Shop & Live Shopping
-- [x] [T0549](pages/P13-creative-agency-jakarta.md#t0549) `S03-B04` — Corporate Training Digital Marketing
-- [x] [T0550](pages/P13-creative-agency-jakarta.md#t0550) `S04` — Dipercaya brand di berbagai industri
-- [x] [T0551](pages/P13-creative-agency-jakarta.md#t0551) `S04-B01` — Hasil yang bisa dihitung
-- [x] [T0552](pages/P13-creative-agency-jakarta.md#t0552) `S04-B02` — RS Priscilla Medical Center
-- [x] [T0553](pages/P13-creative-agency-jakarta.md#t0553) `S04-B03` — Parfumlaundry
-- [x] [T0554](pages/P13-creative-agency-jakarta.md#t0554) `S04-B04` — Wings Group
-- [x] [T0555](pages/P13-creative-agency-jakarta.md#t0555) `S05` — Kata mereka yang sudah scale bareng kami
-- [x] [T0556](pages/P13-creative-agency-jakarta.md#t0556) `S05-text` — Track testimoni tertulis
-- [x] [T0557](pages/P13-creative-agency-jakarta.md#t0557) `S05-VIDEO1` — Video testimoni 1
-- [x] [T0558](pages/P13-creative-agency-jakarta.md#t0558) `S05-VIDEO2` — Video testimoni 2
-- [x] [T0559](pages/P13-creative-agency-jakarta.md#t0559) `S06` — Pertanyaan yang sering diajukan
-- [x] [T0560](pages/P13-creative-agency-jakarta.md#t0560) `S06-FAQ01` — Di mana lokasi kantor Kaff Agency?
-- [x] [T0561](pages/P13-creative-agency-jakarta.md#t0561) `S06-FAQ02` — Apakah Kaff Agency hanya melayani klien di Jakarta?
-- [x] [T0562](pages/P13-creative-agency-jakarta.md#t0562) `S06-FAQ03` — Apa bedanya creative agency dan digital marketing agency?
-- [x] [T0563](pages/P13-creative-agency-jakarta.md#t0563) `S06-FAQ04` — Apakah bisa produksi konten di lokasi kami?
-- [x] [T0564](pages/P13-creative-agency-jakarta.md#t0564) `S06-FAQ05` — Jenis perusahaan apa saja yang pernah ditangani?
-- [x] [T0565](pages/P13-creative-agency-jakarta.md#t0565) `S06-FAQ06` — Bagaimana cara memulai kerja sama?
-- [x] [T0566](pages/P13-creative-agency-jakarta.md#t0566) `S07` — Butuh creative agency di Jakarta?
-- [x] [T0567](pages/P13-creative-agency-jakarta.md#t0567) `GATE` — Gate halaman /creative-agency-jakarta
+- [ ] [T0534](pages/P13-creative-agency-jakarta.md#t0534) `prepare` — Persiapan halaman /creative-agency-jakarta
+- [ ] [T0535](pages/P13-creative-agency-jakarta.md#t0535) `S01` — Creative Agency Jakarta untuk Perusahaan
+- [ ] [T0536](pages/P13-creative-agency-jakarta.md#t0536) `S02` — Layanan creative agency kami
+- [ ] [T0537](pages/P13-creative-agency-jakarta.md#t0537) `S02-B01` — Mengapa memilih creative agency berbasis di Jakarta?
+- [ ] [T0538](pages/P13-creative-agency-jakarta.md#t0538) `S02-B02` — Cara memilih creative agency di Jakarta
+- [ ] [T0539](pages/P13-creative-agency-jakarta.md#t0539) `S02-B03` — Industri yang kami pahami
+- [ ] [T0540](pages/P13-creative-agency-jakarta.md#t0540) `S02-B04` — Cara kami bekerja dengan perusahaan
+- [ ] [T0541](pages/P13-creative-agency-jakarta.md#t0541) `S02-B05` — Discovery
+- [ ] [T0542](pages/P13-creative-agency-jakarta.md#t0542) `S02-B06` — Proposal & strategi
+- [ ] [T0543](pages/P13-creative-agency-jakarta.md#t0543) `S02-B07` — Produksi kreatif
+- [ ] [T0544](pages/P13-creative-agency-jakarta.md#t0544) `S02-B08` — Review & laporan
+- [ ] [T0545](pages/P13-creative-agency-jakarta.md#t0545) `S03` — Layanan kami
+- [ ] [T0546](pages/P13-creative-agency-jakarta.md#t0546) `S03-B01` — Jasa Kelola Sosial Media
+- [ ] [T0547](pages/P13-creative-agency-jakarta.md#t0547) `S03-B02` — Digital Campaign: Meta & Google Ads
+- [ ] [T0548](pages/P13-creative-agency-jakarta.md#t0548) `S03-B03` — TikTok Shop & Live Shopping
+- [ ] [T0549](pages/P13-creative-agency-jakarta.md#t0549) `S03-B04` — Corporate Training Digital Marketing
+- [ ] [T0550](pages/P13-creative-agency-jakarta.md#t0550) `S04` — Dipercaya brand di berbagai industri
+- [ ] [T0551](pages/P13-creative-agency-jakarta.md#t0551) `S04-B01` — Hasil yang bisa dihitung
+- [ ] [T0552](pages/P13-creative-agency-jakarta.md#t0552) `S04-B02` — RS Priscilla Medical Center
+- [ ] [T0553](pages/P13-creative-agency-jakarta.md#t0553) `S04-B03` — Parfumlaundry
+- [ ] [T0554](pages/P13-creative-agency-jakarta.md#t0554) `S04-B04` — Wings Group
+- [ ] [T0555](pages/P13-creative-agency-jakarta.md#t0555) `S05` — Kata mereka yang sudah scale bareng kami
+- [ ] [T0556](pages/P13-creative-agency-jakarta.md#t0556) `S05-text` — Track testimoni tertulis
+- [ ] [T0557](pages/P13-creative-agency-jakarta.md#t0557) `S05-VIDEO1` — Video testimoni 1
+- [ ] [T0558](pages/P13-creative-agency-jakarta.md#t0558) `S05-VIDEO2` — Video testimoni 2
+- [ ] [T0559](pages/P13-creative-agency-jakarta.md#t0559) `S06` — Pertanyaan yang sering diajukan
+- [ ] [T0560](pages/P13-creative-agency-jakarta.md#t0560) `S06-FAQ01` — Di mana lokasi kantor Kaff Agency?
+- [ ] [T0561](pages/P13-creative-agency-jakarta.md#t0561) `S06-FAQ02` — Apakah Kaff Agency hanya melayani klien di Jakarta?
+- [ ] [T0562](pages/P13-creative-agency-jakarta.md#t0562) `S06-FAQ03` — Apa bedanya creative agency dan digital marketing agency?
+- [ ] [T0563](pages/P13-creative-agency-jakarta.md#t0563) `S06-FAQ04` — Apakah bisa produksi konten di lokasi kami?
+- [ ] [T0564](pages/P13-creative-agency-jakarta.md#t0564) `S06-FAQ05` — Jenis perusahaan apa saja yang pernah ditangani?
+- [ ] [T0565](pages/P13-creative-agency-jakarta.md#t0565) `S06-FAQ06` — Bagaimana cara memulai kerja sama?
+- [ ] [T0566](pages/P13-creative-agency-jakarta.md#t0566) `S07` — Butuh creative agency di Jakarta?
+- [ ] [T0567](pages/P13-creative-agency-jakarta.md#t0567) `GATE` — Gate halaman /creative-agency-jakarta
 ## F03 — Services: tujuh pasangan halaman satu per satu / P14 /en/creative-agency-jakarta
 
-- [x] [T0568](pages/P14-en__creative-agency-jakarta.md#t0568) `prepare` — Persiapan halaman /en/creative-agency-jakarta
-- [x] [T0569](pages/P14-en__creative-agency-jakarta.md#t0569) `S01` — Creative Agency in Jakarta for Companies
-- [x] [T0570](pages/P14-en__creative-agency-jakarta.md#t0570) `S02` — Our creative agency services
-- [x] [T0571](pages/P14-en__creative-agency-jakarta.md#t0571) `S02-B01` — Why a Jakarta-based creative agency?
-- [x] [T0572](pages/P14-en__creative-agency-jakarta.md#t0572) `S02-B02` — How to choose a creative agency in Jakarta
-- [x] [T0573](pages/P14-en__creative-agency-jakarta.md#t0573) `S02-B03` — Industries we understand
-- [x] [T0574](pages/P14-en__creative-agency-jakarta.md#t0574) `S02-B04` — How we work with companies
-- [x] [T0575](pages/P14-en__creative-agency-jakarta.md#t0575) `S02-B05` — Discovery
-- [x] [T0576](pages/P14-en__creative-agency-jakarta.md#t0576) `S02-B06` — Proposal & strategy
-- [x] [T0577](pages/P14-en__creative-agency-jakarta.md#t0577) `S02-B07` — Creative production
-- [x] [T0578](pages/P14-en__creative-agency-jakarta.md#t0578) `S02-B08` — Review & reporting
-- [x] [T0579](pages/P14-en__creative-agency-jakarta.md#t0579) `S03` — Our services
-- [x] [T0580](pages/P14-en__creative-agency-jakarta.md#t0580) `S03-B01` — Social Media Management
-- [x] [T0581](pages/P14-en__creative-agency-jakarta.md#t0581) `S03-B02` — Digital Campaigns: Meta & Google Ads
-- [x] [T0582](pages/P14-en__creative-agency-jakarta.md#t0582) `S03-B03` — TikTok Shop & Live Shopping
-- [x] [T0583](pages/P14-en__creative-agency-jakarta.md#t0583) `S03-B04` — Corporate Digital Marketing Training
-- [x] [T0584](pages/P14-en__creative-agency-jakarta.md#t0584) `S04` — Trusted by brands across industries
-- [x] [T0585](pages/P14-en__creative-agency-jakarta.md#t0585) `S04-B01` — Results you can measure
-- [x] [T0586](pages/P14-en__creative-agency-jakarta.md#t0586) `S04-B02` — RS Priscilla Medical Center
-- [x] [T0587](pages/P14-en__creative-agency-jakarta.md#t0587) `S04-B03` — Parfumlaundry
-- [x] [T0588](pages/P14-en__creative-agency-jakarta.md#t0588) `S04-B04` — Wings Group
-- [x] [T0589](pages/P14-en__creative-agency-jakarta.md#t0589) `S05` — What our clients say
-- [x] [T0590](pages/P14-en__creative-agency-jakarta.md#t0590) `S05-text` — Track testimoni tertulis
-- [x] [T0591](pages/P14-en__creative-agency-jakarta.md#t0591) `S05-VIDEO1` — Video testimoni 1
-- [x] [T0592](pages/P14-en__creative-agency-jakarta.md#t0592) `S05-VIDEO2` — Video testimoni 2
-- [x] [T0593](pages/P14-en__creative-agency-jakarta.md#t0593) `S06` — Frequently asked questions
-- [x] [T0594](pages/P14-en__creative-agency-jakarta.md#t0594) `S06-FAQ01` — Where is the Kaff Agency office?
-- [x] [T0595](pages/P14-en__creative-agency-jakarta.md#t0595) `S06-FAQ02` — Do you only work with Jakarta clients?
-- [x] [T0596](pages/P14-en__creative-agency-jakarta.md#t0596) `S06-FAQ03` — What is the difference between a creative agency and a digital marketing agency?
-- [x] [T0597](pages/P14-en__creative-agency-jakarta.md#t0597) `S06-FAQ04` — Can you shoot content at our location?
-- [x] [T0598](pages/P14-en__creative-agency-jakarta.md#t0598) `S06-FAQ05` — What kinds of companies have you worked with?
-- [x] [T0599](pages/P14-en__creative-agency-jakarta.md#t0599) `S06-FAQ06` — How do we start?
-- [x] [T0600](pages/P14-en__creative-agency-jakarta.md#t0600) `S07` — Looking for a creative agency in Jakarta?
-- [x] [T0601](pages/P14-en__creative-agency-jakarta.md#t0601) `GATE` — Gate halaman /en/creative-agency-jakarta
+- [ ] [T0568](pages/P14-en__creative-agency-jakarta.md#t0568) `prepare` — Persiapan halaman /en/creative-agency-jakarta
+- [ ] [T0569](pages/P14-en__creative-agency-jakarta.md#t0569) `S01` — Creative Agency in Jakarta for Companies
+- [ ] [T0570](pages/P14-en__creative-agency-jakarta.md#t0570) `S02` — Our creative agency services
+- [ ] [T0571](pages/P14-en__creative-agency-jakarta.md#t0571) `S02-B01` — Why a Jakarta-based creative agency?
+- [ ] [T0572](pages/P14-en__creative-agency-jakarta.md#t0572) `S02-B02` — How to choose a creative agency in Jakarta
+- [ ] [T0573](pages/P14-en__creative-agency-jakarta.md#t0573) `S02-B03` — Industries we understand
+- [ ] [T0574](pages/P14-en__creative-agency-jakarta.md#t0574) `S02-B04` — How we work with companies
+- [ ] [T0575](pages/P14-en__creative-agency-jakarta.md#t0575) `S02-B05` — Discovery
+- [ ] [T0576](pages/P14-en__creative-agency-jakarta.md#t0576) `S02-B06` — Proposal & strategy
+- [ ] [T0577](pages/P14-en__creative-agency-jakarta.md#t0577) `S02-B07` — Creative production
+- [ ] [T0578](pages/P14-en__creative-agency-jakarta.md#t0578) `S02-B08` — Review & reporting
+- [ ] [T0579](pages/P14-en__creative-agency-jakarta.md#t0579) `S03` — Our services
+- [ ] [T0580](pages/P14-en__creative-agency-jakarta.md#t0580) `S03-B01` — Social Media Management
+- [ ] [T0581](pages/P14-en__creative-agency-jakarta.md#t0581) `S03-B02` — Digital Campaigns: Meta & Google Ads
+- [ ] [T0582](pages/P14-en__creative-agency-jakarta.md#t0582) `S03-B03` — TikTok Shop & Live Shopping
+- [ ] [T0583](pages/P14-en__creative-agency-jakarta.md#t0583) `S03-B04` — Corporate Digital Marketing Training
+- [ ] [T0584](pages/P14-en__creative-agency-jakarta.md#t0584) `S04` — Trusted by brands across industries
+- [ ] [T0585](pages/P14-en__creative-agency-jakarta.md#t0585) `S04-B01` — Results you can measure
+- [ ] [T0586](pages/P14-en__creative-agency-jakarta.md#t0586) `S04-B02` — RS Priscilla Medical Center
+- [ ] [T0587](pages/P14-en__creative-agency-jakarta.md#t0587) `S04-B03` — Parfumlaundry
+- [ ] [T0588](pages/P14-en__creative-agency-jakarta.md#t0588) `S04-B04` — Wings Group
+- [ ] [T0589](pages/P14-en__creative-agency-jakarta.md#t0589) `S05` — What our clients say
+- [ ] [T0590](pages/P14-en__creative-agency-jakarta.md#t0590) `S05-text` — Track testimoni tertulis
+- [ ] [T0591](pages/P14-en__creative-agency-jakarta.md#t0591) `S05-VIDEO1` — Video testimoni 1
+- [ ] [T0592](pages/P14-en__creative-agency-jakarta.md#t0592) `S05-VIDEO2` — Video testimoni 2
+- [ ] [T0593](pages/P14-en__creative-agency-jakarta.md#t0593) `S06` — Frequently asked questions
+- [ ] [T0594](pages/P14-en__creative-agency-jakarta.md#t0594) `S06-FAQ01` — Where is the Kaff Agency office?
+- [ ] [T0595](pages/P14-en__creative-agency-jakarta.md#t0595) `S06-FAQ02` — Do you only work with Jakarta clients?
+- [ ] [T0596](pages/P14-en__creative-agency-jakarta.md#t0596) `S06-FAQ03` — What is the difference between a creative agency and a digital marketing agency?
+- [ ] [T0597](pages/P14-en__creative-agency-jakarta.md#t0597) `S06-FAQ04` — Can you shoot content at our location?
+- [ ] [T0598](pages/P14-en__creative-agency-jakarta.md#t0598) `S06-FAQ05` — What kinds of companies have you worked with?
+- [ ] [T0599](pages/P14-en__creative-agency-jakarta.md#t0599) `S06-FAQ06` — How do we start?
+- [ ] [T0600](pages/P14-en__creative-agency-jakarta.md#t0600) `S07` — Looking for a creative agency in Jakarta?
+- [ ] [T0601](pages/P14-en__creative-agency-jakarta.md#t0601) `GATE` — Gate halaman /en/creative-agency-jakarta
 ## F03 — Services: tujuh pasangan halaman satu per satu / P15 /corporate-training-digital-marketing
 
-- [x] [T0602](pages/P15-corporate-training-digital-marketing.md#t0602) `prepare` — Persiapan halaman /corporate-training-digital-marketing
-- [x] [T0603](pages/P15-corporate-training-digital-marketing.md#t0603) `S01` — Corporate Training Digital Marketing
-- [x] [T0604](pages/P15-corporate-training-digital-marketing.md#t0604) `S02` — Ringkasnya
-- [x] [T0605](pages/P15-corporate-training-digital-marketing.md#t0605) `S02-B01` — Investasi untuk Pertumbuhan Tim Anda
-- [x] [T0606](pages/P15-corporate-training-digital-marketing.md#t0606) `S03` — Untuk siapa pelatihan ini?
-- [x] [T0607](pages/P15-corporate-training-digital-marketing.md#t0607) `S03-B01` — Alur program
-- [x] [T0608](pages/P15-corporate-training-digital-marketing.md#t0608) `S03-B02` — Analisis kebutuhan
-- [x] [T0609](pages/P15-corporate-training-digital-marketing.md#t0609) `S03-B03` — Penyusunan materi
-- [x] [T0610](pages/P15-corporate-training-digital-marketing.md#t0610) `S03-B04` — Sesi pelatihan
-- [x] [T0611](pages/P15-corporate-training-digital-marketing.md#t0611) `S03-B05` — Tugas & evaluasi
-- [x] [T0612](pages/P15-corporate-training-digital-marketing.md#t0612) `S03-B06` — Topik yang bisa dipilih
-- [x] [T0613](pages/P15-corporate-training-digital-marketing.md#t0613) `S03-B07` — Social Media Marketing Masterclass
-- [x] [T0614](pages/P15-corporate-training-digital-marketing.md#t0614) `S03-B08` — TikTok Marketing & Strategi UGC
-- [x] [T0615](pages/P15-corporate-training-digital-marketing.md#t0615) `S03-B09` — Fundamental Digital Advertising
-- [x] [T0616](pages/P15-corporate-training-digital-marketing.md#t0616) `S03-B10` — Format pelatihan
-- [x] [T0617](pages/P15-corporate-training-digital-marketing.md#t0617) `S03-B11` — Workshop Setengah Hari
-- [x] [T0618](pages/P15-corporate-training-digital-marketing.md#t0618) `S03-B12` — Bootcamp Satu Hari
-- [x] [T0619](pages/P15-corporate-training-digital-marketing.md#t0619) `S03-B13` — Program Multi-Hari
-- [x] [T0620](pages/P15-corporate-training-digital-marketing.md#t0620) `S03-B14` — Pelatihan Custom
-- [x] [T0621](pages/P15-corporate-training-digital-marketing.md#t0621) `S03-B15` — Contoh agenda pelatihan satu hari
-- [x] [T0622](pages/P15-corporate-training-digital-marketing.md#t0622) `S03-B16` — Sesi pagi: strategi
-- [x] [T0623](pages/P15-corporate-training-digital-marketing.md#t0623) `S03-B17` — Sesi siang: produksi
-- [x] [T0624](pages/P15-corporate-training-digital-marketing.md#t0624) `S03-B18` — Sesi sore: iklan & data
-- [x] [T0625](pages/P15-corporate-training-digital-marketing.md#t0625) `S03-B19` — Penutup: rencana aksi
-- [x] [T0626](pages/P15-corporate-training-digital-marketing.md#t0626) `S03-B20` — Apa yang dibawa pulang peserta
-- [x] [T0627](pages/P15-corporate-training-digital-marketing.md#t0627) `S03-B21` — Mengapa dibawakan oleh praktisi aktif?
-- [x] [T0628](pages/P15-corporate-training-digital-marketing.md#t0628) `S03-B22` — Cara mengukur dampak pelatihan
-- [x] [T0629](pages/P15-corporate-training-digital-marketing.md#t0629) `S04` — Mengapa Memilih Pelatihan Kaff Agency?
-- [x] [T0630](pages/P15-corporate-training-digital-marketing.md#t0630) `S04-B01` — Praktis & Dapat Diterapkan
-- [x] [T0631](pages/P15-corporate-training-digital-marketing.md#t0631) `S04-B02` — Ukuran Kelas Kecil
-- [x] [T0632](pages/P15-corporate-training-digital-marketing.md#t0632) `S04-B03` — Dukungan Pasca-Pelatihan
-- [x] [T0633](pages/P15-corporate-training-digital-marketing.md#t0633) `S05` — Pertanyaan yang sering ditanyakan
-- [x] [T0634](pages/P15-corporate-training-digital-marketing.md#t0634) `S05-FAQ01` — Apakah pelatihan bisa dilakukan di kantor kami?
-- [x] [T0635](pages/P15-corporate-training-digital-marketing.md#t0635) `S05-FAQ02` — Apakah materi bisa disesuaikan dengan industri kami?
-- [x] [T0636](pages/P15-corporate-training-digital-marketing.md#t0636) `S05-FAQ03` — Berapa jumlah peserta per kelas?
-- [x] [T0637](pages/P15-corporate-training-digital-marketing.md#t0637) `S05-FAQ04` — Apakah peserta mendapatkan materi dan sertifikat?
-- [x] [T0638](pages/P15-corporate-training-digital-marketing.md#t0638) `S05-FAQ05` — Apakah ada pendampingan setelah pelatihan?
-- [x] [T0639](pages/P15-corporate-training-digital-marketing.md#t0639) `S05-FAQ06` — Apakah pelatihan cocok untuk tim yang masih pemula?
-- [x] [T0640](pages/P15-corporate-training-digital-marketing.md#t0640) `S05-FAQ07` — Berapa lama durasi pelatihan?
-- [x] [T0641](pages/P15-corporate-training-digital-marketing.md#t0641) `S06` — Layanan lainnya
-- [x] [T0642](pages/P15-corporate-training-digital-marketing.md#t0642) `S07` — Siap Memberdayakan Tim Anda?
-- [x] [T0643](pages/P15-corporate-training-digital-marketing.md#t0643) `GATE` — Gate halaman /corporate-training-digital-marketing
+- [ ] [T0602](pages/P15-corporate-training-digital-marketing.md#t0602) `prepare` — Persiapan halaman /corporate-training-digital-marketing
+- [ ] [T0603](pages/P15-corporate-training-digital-marketing.md#t0603) `S01` — Corporate Training Digital Marketing
+- [ ] [T0604](pages/P15-corporate-training-digital-marketing.md#t0604) `S02` — Ringkasnya
+- [ ] [T0605](pages/P15-corporate-training-digital-marketing.md#t0605) `S02-B01` — Investasi untuk Pertumbuhan Tim Anda
+- [ ] [T0606](pages/P15-corporate-training-digital-marketing.md#t0606) `S03` — Untuk siapa pelatihan ini?
+- [ ] [T0607](pages/P15-corporate-training-digital-marketing.md#t0607) `S03-B01` — Alur program
+- [ ] [T0608](pages/P15-corporate-training-digital-marketing.md#t0608) `S03-B02` — Analisis kebutuhan
+- [ ] [T0609](pages/P15-corporate-training-digital-marketing.md#t0609) `S03-B03` — Penyusunan materi
+- [ ] [T0610](pages/P15-corporate-training-digital-marketing.md#t0610) `S03-B04` — Sesi pelatihan
+- [ ] [T0611](pages/P15-corporate-training-digital-marketing.md#t0611) `S03-B05` — Tugas & evaluasi
+- [ ] [T0612](pages/P15-corporate-training-digital-marketing.md#t0612) `S03-B06` — Topik yang bisa dipilih
+- [ ] [T0613](pages/P15-corporate-training-digital-marketing.md#t0613) `S03-B07` — Social Media Marketing Masterclass
+- [ ] [T0614](pages/P15-corporate-training-digital-marketing.md#t0614) `S03-B08` — TikTok Marketing & Strategi UGC
+- [ ] [T0615](pages/P15-corporate-training-digital-marketing.md#t0615) `S03-B09` — Fundamental Digital Advertising
+- [ ] [T0616](pages/P15-corporate-training-digital-marketing.md#t0616) `S03-B10` — Format pelatihan
+- [ ] [T0617](pages/P15-corporate-training-digital-marketing.md#t0617) `S03-B11` — Workshop Setengah Hari
+- [ ] [T0618](pages/P15-corporate-training-digital-marketing.md#t0618) `S03-B12` — Bootcamp Satu Hari
+- [ ] [T0619](pages/P15-corporate-training-digital-marketing.md#t0619) `S03-B13` — Program Multi-Hari
+- [ ] [T0620](pages/P15-corporate-training-digital-marketing.md#t0620) `S03-B14` — Pelatihan Custom
+- [ ] [T0621](pages/P15-corporate-training-digital-marketing.md#t0621) `S03-B15` — Contoh agenda pelatihan satu hari
+- [ ] [T0622](pages/P15-corporate-training-digital-marketing.md#t0622) `S03-B16` — Sesi pagi: strategi
+- [ ] [T0623](pages/P15-corporate-training-digital-marketing.md#t0623) `S03-B17` — Sesi siang: produksi
+- [ ] [T0624](pages/P15-corporate-training-digital-marketing.md#t0624) `S03-B18` — Sesi sore: iklan & data
+- [ ] [T0625](pages/P15-corporate-training-digital-marketing.md#t0625) `S03-B19` — Penutup: rencana aksi
+- [ ] [T0626](pages/P15-corporate-training-digital-marketing.md#t0626) `S03-B20` — Apa yang dibawa pulang peserta
+- [ ] [T0627](pages/P15-corporate-training-digital-marketing.md#t0627) `S03-B21` — Mengapa dibawakan oleh praktisi aktif?
+- [ ] [T0628](pages/P15-corporate-training-digital-marketing.md#t0628) `S03-B22` — Cara mengukur dampak pelatihan
+- [ ] [T0629](pages/P15-corporate-training-digital-marketing.md#t0629) `S04` — Mengapa Memilih Pelatihan Kaff Agency?
+- [ ] [T0630](pages/P15-corporate-training-digital-marketing.md#t0630) `S04-B01` — Praktis & Dapat Diterapkan
+- [ ] [T0631](pages/P15-corporate-training-digital-marketing.md#t0631) `S04-B02` — Ukuran Kelas Kecil
+- [ ] [T0632](pages/P15-corporate-training-digital-marketing.md#t0632) `S04-B03` — Dukungan Pasca-Pelatihan
+- [ ] [T0633](pages/P15-corporate-training-digital-marketing.md#t0633) `S05` — Pertanyaan yang sering ditanyakan
+- [ ] [T0634](pages/P15-corporate-training-digital-marketing.md#t0634) `S05-FAQ01` — Apakah pelatihan bisa dilakukan di kantor kami?
+- [ ] [T0635](pages/P15-corporate-training-digital-marketing.md#t0635) `S05-FAQ02` — Apakah materi bisa disesuaikan dengan industri kami?
+- [ ] [T0636](pages/P15-corporate-training-digital-marketing.md#t0636) `S05-FAQ03` — Berapa jumlah peserta per kelas?
+- [ ] [T0637](pages/P15-corporate-training-digital-marketing.md#t0637) `S05-FAQ04` — Apakah peserta mendapatkan materi dan sertifikat?
+- [ ] [T0638](pages/P15-corporate-training-digital-marketing.md#t0638) `S05-FAQ05` — Apakah ada pendampingan setelah pelatihan?
+- [ ] [T0639](pages/P15-corporate-training-digital-marketing.md#t0639) `S05-FAQ06` — Apakah pelatihan cocok untuk tim yang masih pemula?
+- [ ] [T0640](pages/P15-corporate-training-digital-marketing.md#t0640) `S05-FAQ07` — Berapa lama durasi pelatihan?
+- [ ] [T0641](pages/P15-corporate-training-digital-marketing.md#t0641) `S06` — Layanan lainnya
+- [ ] [T0642](pages/P15-corporate-training-digital-marketing.md#t0642) `S07` — Siap Memberdayakan Tim Anda?
+- [ ] [T0643](pages/P15-corporate-training-digital-marketing.md#t0643) `GATE` — Gate halaman /corporate-training-digital-marketing
 ## F03 — Services: tujuh pasangan halaman satu per satu / P16 /en/corporate-digital-marketing-training
 
-- [x] [T0644](pages/P16-en__corporate-digital-marketing-training.md#t0644) `prepare` — Persiapan halaman /en/corporate-digital-marketing-training
-- [x] [T0645](pages/P16-en__corporate-digital-marketing-training.md#t0645) `S01` — Corporate Digital Marketing Training
-- [x] [T0646](pages/P16-en__corporate-digital-marketing-training.md#t0646) `S02` — In short
-- [x] [T0647](pages/P16-en__corporate-digital-marketing-training.md#t0647) `S02-B01` — Invest in Your Team's Growth
-- [x] [T0648](pages/P16-en__corporate-digital-marketing-training.md#t0648) `S03` — Who is it for?
-- [x] [T0649](pages/P16-en__corporate-digital-marketing-training.md#t0649) `S03-B01` — Programme flow
-- [x] [T0650](pages/P16-en__corporate-digital-marketing-training.md#t0650) `S03-B02` — Needs analysis
-- [x] [T0651](pages/P16-en__corporate-digital-marketing-training.md#t0651) `S03-B03` — Curriculum design
-- [x] [T0652](pages/P16-en__corporate-digital-marketing-training.md#t0652) `S03-B04` — Training sessions
-- [x] [T0653](pages/P16-en__corporate-digital-marketing-training.md#t0653) `S03-B05` — Assignments & feedback
-- [x] [T0654](pages/P16-en__corporate-digital-marketing-training.md#t0654) `S03-B06` — Topics to choose from
-- [x] [T0655](pages/P16-en__corporate-digital-marketing-training.md#t0655) `S03-B07` — Social Media Marketing Masterclass
-- [x] [T0656](pages/P16-en__corporate-digital-marketing-training.md#t0656) `S03-B08` — TikTok Marketing & UGC Strategy
-- [x] [T0657](pages/P16-en__corporate-digital-marketing-training.md#t0657) `S03-B09` — Digital Advertising Fundamentals
-- [x] [T0658](pages/P16-en__corporate-digital-marketing-training.md#t0658) `S03-B10` — Training formats
-- [x] [T0659](pages/P16-en__corporate-digital-marketing-training.md#t0659) `S03-B11` — Half-Day Workshop
-- [x] [T0660](pages/P16-en__corporate-digital-marketing-training.md#t0660) `S03-B12` — Full-Day Bootcamp
-- [x] [T0661](pages/P16-en__corporate-digital-marketing-training.md#t0661) `S03-B13` — Multi-Day Program
-- [x] [T0662](pages/P16-en__corporate-digital-marketing-training.md#t0662) `S03-B14` — Custom Training
-- [x] [T0663](pages/P16-en__corporate-digital-marketing-training.md#t0663) `S03-B15` — Sample one-day agenda
-- [x] [T0664](pages/P16-en__corporate-digital-marketing-training.md#t0664) `S03-B16` — Morning: strategy
-- [x] [T0665](pages/P16-en__corporate-digital-marketing-training.md#t0665) `S03-B17` — Midday: production
-- [x] [T0666](pages/P16-en__corporate-digital-marketing-training.md#t0666) `S03-B18` — Afternoon: ads & data
-- [x] [T0667](pages/P16-en__corporate-digital-marketing-training.md#t0667) `S03-B19` — Wrap-up: action plan
-- [x] [T0668](pages/P16-en__corporate-digital-marketing-training.md#t0668) `S03-B20` — What participants take away
-- [x] [T0669](pages/P16-en__corporate-digital-marketing-training.md#t0669) `S04` — Why Choose Kaff Agency Training?
-- [x] [T0670](pages/P16-en__corporate-digital-marketing-training.md#t0670) `S04-B01` — Practical & Applicable
-- [x] [T0671](pages/P16-en__corporate-digital-marketing-training.md#t0671) `S04-B02` — Small Class Sizes
-- [x] [T0672](pages/P16-en__corporate-digital-marketing-training.md#t0672) `S04-B03` — Post-Training Support
-- [x] [T0673](pages/P16-en__corporate-digital-marketing-training.md#t0673) `S05` — Frequently asked questions
-- [x] [T0674](pages/P16-en__corporate-digital-marketing-training.md#t0674) `S05-FAQ01` — Can the training take place at our office?
-- [x] [T0675](pages/P16-en__corporate-digital-marketing-training.md#t0675) `S05-FAQ02` — Can the material be tailored to our industry?
-- [x] [T0676](pages/P16-en__corporate-digital-marketing-training.md#t0676) `S05-FAQ03` — How many participants per class?
-- [x] [T0677](pages/P16-en__corporate-digital-marketing-training.md#t0677) `S05-FAQ04` — Do participants get materials and certificates?
-- [x] [T0678](pages/P16-en__corporate-digital-marketing-training.md#t0678) `S05-FAQ05` — Is there support after the training?
-- [x] [T0679](pages/P16-en__corporate-digital-marketing-training.md#t0679) `S05-FAQ06` — Is it suitable for beginners?
-- [x] [T0680](pages/P16-en__corporate-digital-marketing-training.md#t0680) `S05-FAQ07` — How long is the training?
-- [x] [T0681](pages/P16-en__corporate-digital-marketing-training.md#t0681) `S06` — Other services
-- [x] [T0682](pages/P16-en__corporate-digital-marketing-training.md#t0682) `S07` — Ready to Empower Your Team?
-- [x] [T0683](pages/P16-en__corporate-digital-marketing-training.md#t0683) `GATE` — Gate halaman /en/corporate-digital-marketing-training
+- [ ] [T0644](pages/P16-en__corporate-digital-marketing-training.md#t0644) `prepare` — Persiapan halaman /en/corporate-digital-marketing-training
+- [ ] [T0645](pages/P16-en__corporate-digital-marketing-training.md#t0645) `S01` — Corporate Digital Marketing Training
+- [ ] [T0646](pages/P16-en__corporate-digital-marketing-training.md#t0646) `S02` — In short
+- [ ] [T0647](pages/P16-en__corporate-digital-marketing-training.md#t0647) `S02-B01` — Invest in Your Team's Growth
+- [ ] [T0648](pages/P16-en__corporate-digital-marketing-training.md#t0648) `S03` — Who is it for?
+- [ ] [T0649](pages/P16-en__corporate-digital-marketing-training.md#t0649) `S03-B01` — Programme flow
+- [ ] [T0650](pages/P16-en__corporate-digital-marketing-training.md#t0650) `S03-B02` — Needs analysis
+- [ ] [T0651](pages/P16-en__corporate-digital-marketing-training.md#t0651) `S03-B03` — Curriculum design
+- [ ] [T0652](pages/P16-en__corporate-digital-marketing-training.md#t0652) `S03-B04` — Training sessions
+- [ ] [T0653](pages/P16-en__corporate-digital-marketing-training.md#t0653) `S03-B05` — Assignments & feedback
+- [ ] [T0654](pages/P16-en__corporate-digital-marketing-training.md#t0654) `S03-B06` — Topics to choose from
+- [ ] [T0655](pages/P16-en__corporate-digital-marketing-training.md#t0655) `S03-B07` — Social Media Marketing Masterclass
+- [ ] [T0656](pages/P16-en__corporate-digital-marketing-training.md#t0656) `S03-B08` — TikTok Marketing & UGC Strategy
+- [ ] [T0657](pages/P16-en__corporate-digital-marketing-training.md#t0657) `S03-B09` — Digital Advertising Fundamentals
+- [ ] [T0658](pages/P16-en__corporate-digital-marketing-training.md#t0658) `S03-B10` — Training formats
+- [ ] [T0659](pages/P16-en__corporate-digital-marketing-training.md#t0659) `S03-B11` — Half-Day Workshop
+- [ ] [T0660](pages/P16-en__corporate-digital-marketing-training.md#t0660) `S03-B12` — Full-Day Bootcamp
+- [ ] [T0661](pages/P16-en__corporate-digital-marketing-training.md#t0661) `S03-B13` — Multi-Day Program
+- [ ] [T0662](pages/P16-en__corporate-digital-marketing-training.md#t0662) `S03-B14` — Custom Training
+- [ ] [T0663](pages/P16-en__corporate-digital-marketing-training.md#t0663) `S03-B15` — Sample one-day agenda
+- [ ] [T0664](pages/P16-en__corporate-digital-marketing-training.md#t0664) `S03-B16` — Morning: strategy
+- [ ] [T0665](pages/P16-en__corporate-digital-marketing-training.md#t0665) `S03-B17` — Midday: production
+- [ ] [T0666](pages/P16-en__corporate-digital-marketing-training.md#t0666) `S03-B18` — Afternoon: ads & data
+- [ ] [T0667](pages/P16-en__corporate-digital-marketing-training.md#t0667) `S03-B19` — Wrap-up: action plan
+- [ ] [T0668](pages/P16-en__corporate-digital-marketing-training.md#t0668) `S03-B20` — What participants take away
+- [ ] [T0669](pages/P16-en__corporate-digital-marketing-training.md#t0669) `S04` — Why Choose Kaff Agency Training?
+- [ ] [T0670](pages/P16-en__corporate-digital-marketing-training.md#t0670) `S04-B01` — Practical & Applicable
+- [ ] [T0671](pages/P16-en__corporate-digital-marketing-training.md#t0671) `S04-B02` — Small Class Sizes
+- [ ] [T0672](pages/P16-en__corporate-digital-marketing-training.md#t0672) `S04-B03` — Post-Training Support
+- [ ] [T0673](pages/P16-en__corporate-digital-marketing-training.md#t0673) `S05` — Frequently asked questions
+- [ ] [T0674](pages/P16-en__corporate-digital-marketing-training.md#t0674) `S05-FAQ01` — Can the training take place at our office?
+- [ ] [T0675](pages/P16-en__corporate-digital-marketing-training.md#t0675) `S05-FAQ02` — Can the material be tailored to our industry?
+- [ ] [T0676](pages/P16-en__corporate-digital-marketing-training.md#t0676) `S05-FAQ03` — How many participants per class?
+- [ ] [T0677](pages/P16-en__corporate-digital-marketing-training.md#t0677) `S05-FAQ04` — Do participants get materials and certificates?
+- [ ] [T0678](pages/P16-en__corporate-digital-marketing-training.md#t0678) `S05-FAQ05` — Is there support after the training?
+- [ ] [T0679](pages/P16-en__corporate-digital-marketing-training.md#t0679) `S05-FAQ06` — Is it suitable for beginners?
+- [ ] [T0680](pages/P16-en__corporate-digital-marketing-training.md#t0680) `S05-FAQ07` — How long is the training?
+- [ ] [T0681](pages/P16-en__corporate-digital-marketing-training.md#t0681) `S06` — Other services
+- [ ] [T0682](pages/P16-en__corporate-digital-marketing-training.md#t0682) `S07` — Ready to Empower Your Team?
+- [ ] [T0683](pages/P16-en__corporate-digital-marketing-training.md#t0683) `GATE` — Gate halaman /en/corporate-digital-marketing-training
 ## F04 — Portfolio ID kemudian EN / P17 /portfolio
 
-- [x] [T0684](pages/P17-portfolio.md#t0684) `prepare` — Persiapan halaman /portfolio
-- [x] [T0685](pages/P17-portfolio.md#t0685) `S01` — Portfolio Kaff Agency
-- [x] [T0686](pages/P17-portfolio.md#t0686) `S02` — Galeri / blok tanpa heading
-- [x] [T0687](pages/P17-portfolio.md#t0687) `S02-FILTER-semua` — Filter Semua
-- [x] [T0688](pages/P17-portfolio.md#t0688) `S02-FILTER-social-media` — Filter Social Media
-- [x] [T0689](pages/P17-portfolio.md#t0689) `S02-FILTER-reels-tiktok` — Filter Reels & TikTok
-- [x] [T0690](pages/P17-portfolio.md#t0690) `S02-FILTER-company-design` — Filter Company Design
-- [x] [T0691](pages/P17-portfolio.md#t0691) `S02-FILTER-website-ui` — Filter Website & UI
-- [x] [T0692](pages/P17-portfolio.md#t0692) `S02-FILTER-logo-design` — Filter Logo Design
-- [x] [T0693](pages/P17-portfolio.md#t0693) `S02-MORE` — Muat lagi
-- [x] [T0694](pages/P17-portfolio.md#t0694) `S02-LIGHTBOX` — Lightbox gambar
-- [x] [T0695](pages/P17-portfolio.md#t0695) `S02-MEDIA` — Playback video portofolio
-- [x] [T0696](pages/P17-portfolio.md#t0696) `S03` — Dipercaya brand di berbagai industri
-- [x] [T0697](pages/P17-portfolio.md#t0697) `S04` — Ceritakan target bisnis kamu, kami bantu susun rencananya
-- [x] [T0698](pages/P17-portfolio.md#t0698) `S04-B01` — Chat langsung via WhatsApp
-- [x] [T0699](pages/P17-portfolio.md#t0699) `S04-B02` — Coba AI Campaign Builder dulu
-- [x] [T0700](pages/P17-portfolio.md#t0700) `S04-B03` — Bonus untuk paket social media 6 bulan
-- [x] [T0701](pages/P17-portfolio.md#t0701) `S04-promo` — Promo musiman dan countdown
-- [x] [T0702](pages/P17-portfolio.md#t0702) `GATE` — Gate halaman /portfolio
+- [ ] [T0684](pages/P17-portfolio.md#t0684) `prepare` — Persiapan halaman /portfolio
+- [ ] [T0685](pages/P17-portfolio.md#t0685) `S01` — Portfolio Kaff Agency
+- [ ] [T0686](pages/P17-portfolio.md#t0686) `S02` — Galeri / blok tanpa heading
+- [ ] [T0687](pages/P17-portfolio.md#t0687) `S02-FILTER-semua` — Filter Semua
+- [ ] [T0688](pages/P17-portfolio.md#t0688) `S02-FILTER-social-media` — Filter Social Media
+- [ ] [T0689](pages/P17-portfolio.md#t0689) `S02-FILTER-reels-tiktok` — Filter Reels & TikTok
+- [ ] [T0690](pages/P17-portfolio.md#t0690) `S02-FILTER-company-design` — Filter Company Design
+- [ ] [T0691](pages/P17-portfolio.md#t0691) `S02-FILTER-website-ui` — Filter Website & UI
+- [ ] [T0692](pages/P17-portfolio.md#t0692) `S02-FILTER-logo-design` — Filter Logo Design
+- [ ] [T0693](pages/P17-portfolio.md#t0693) `S02-MORE` — Muat lagi
+- [ ] [T0694](pages/P17-portfolio.md#t0694) `S02-LIGHTBOX` — Lightbox gambar
+- [ ] [T0695](pages/P17-portfolio.md#t0695) `S02-MEDIA` — Playback video portofolio
+- [ ] [T0696](pages/P17-portfolio.md#t0696) `S03` — Dipercaya brand di berbagai industri
+- [ ] [T0697](pages/P17-portfolio.md#t0697) `S04` — Ceritakan target bisnis kamu, kami bantu susun rencananya
+- [ ] [T0698](pages/P17-portfolio.md#t0698) `S04-B01` — Chat langsung via WhatsApp
+- [ ] [T0699](pages/P17-portfolio.md#t0699) `S04-B02` — Coba AI Campaign Builder dulu
+- [ ] [T0700](pages/P17-portfolio.md#t0700) `S04-B03` — Bonus untuk paket social media 6 bulan
+- [ ] [T0701](pages/P17-portfolio.md#t0701) `S04-promo` — Promo musiman dan countdown
+- [ ] [T0702](pages/P17-portfolio.md#t0702) `GATE` — Gate halaman /portfolio
 ## F04 — Portfolio ID kemudian EN / P18 /en/portfolio
 
-- [x] [T0703](pages/P18-en__portfolio.md#t0703) `prepare` — Persiapan halaman /en/portfolio
-- [x] [T0704](pages/P18-en__portfolio.md#t0704) `S01` — Kaff Agency Portfolio
-- [x] [T0705](pages/P18-en__portfolio.md#t0705) `S02` — Galeri / blok tanpa heading
-- [x] [T0706](pages/P18-en__portfolio.md#t0706) `S02-FILTER-semua` — Filter Semua
-- [x] [T0707](pages/P18-en__portfolio.md#t0707) `S02-FILTER-social-media` — Filter Social Media
-- [x] [T0708](pages/P18-en__portfolio.md#t0708) `S02-FILTER-reels-tiktok` — Filter Reels & TikTok
-- [x] [T0709](pages/P18-en__portfolio.md#t0709) `S02-FILTER-company-design` — Filter Company Design
-- [x] [T0710](pages/P18-en__portfolio.md#t0710) `S02-FILTER-website-ui` — Filter Website & UI
-- [x] [T0711](pages/P18-en__portfolio.md#t0711) `S02-FILTER-logo-design` — Filter Logo Design
-- [x] [T0712](pages/P18-en__portfolio.md#t0712) `S02-MORE` — Muat lagi
-- [x] [T0713](pages/P18-en__portfolio.md#t0713) `S02-LIGHTBOX` — Lightbox gambar
-- [x] [T0714](pages/P18-en__portfolio.md#t0714) `S02-MEDIA` — Playback video portofolio
-- [x] [T0715](pages/P18-en__portfolio.md#t0715) `S03` — Trusted by brands across industries
-- [x] [T0716](pages/P18-en__portfolio.md#t0716) `S04` — Tell us your business goals, we’ll help you plan
-- [x] [T0717](pages/P18-en__portfolio.md#t0717) `S04-B01` — Chat with us on WhatsApp
-- [x] [T0718](pages/P18-en__portfolio.md#t0718) `S04-B02` — Try the AI Campaign Builder first
-- [x] [T0719](pages/P18-en__portfolio.md#t0719) `S04-B03` — Bonuses for the 6-month social media package
-- [x] [T0720](pages/P18-en__portfolio.md#t0720) `S04-promo` — Promo musiman dan countdown
-- [x] [T0721](pages/P18-en__portfolio.md#t0721) `GATE` — Gate halaman /en/portfolio
+- [ ] [T0703](pages/P18-en__portfolio.md#t0703) `prepare` — Persiapan halaman /en/portfolio
+- [ ] [T0704](pages/P18-en__portfolio.md#t0704) `S01` — Kaff Agency Portfolio
+- [ ] [T0705](pages/P18-en__portfolio.md#t0705) `S02` — Galeri / blok tanpa heading
+- [ ] [T0706](pages/P18-en__portfolio.md#t0706) `S02-FILTER-semua` — Filter Semua
+- [ ] [T0707](pages/P18-en__portfolio.md#t0707) `S02-FILTER-social-media` — Filter Social Media
+- [ ] [T0708](pages/P18-en__portfolio.md#t0708) `S02-FILTER-reels-tiktok` — Filter Reels & TikTok
+- [ ] [T0709](pages/P18-en__portfolio.md#t0709) `S02-FILTER-company-design` — Filter Company Design
+- [ ] [T0710](pages/P18-en__portfolio.md#t0710) `S02-FILTER-website-ui` — Filter Website & UI
+- [ ] [T0711](pages/P18-en__portfolio.md#t0711) `S02-FILTER-logo-design` — Filter Logo Design
+- [ ] [T0712](pages/P18-en__portfolio.md#t0712) `S02-MORE` — Muat lagi
+- [ ] [T0713](pages/P18-en__portfolio.md#t0713) `S02-LIGHTBOX` — Lightbox gambar
+- [ ] [T0714](pages/P18-en__portfolio.md#t0714) `S02-MEDIA` — Playback video portofolio
+- [ ] [T0715](pages/P18-en__portfolio.md#t0715) `S03` — Trusted by brands across industries
+- [ ] [T0716](pages/P18-en__portfolio.md#t0716) `S04` — Tell us your business goals, we’ll help you plan
+- [ ] [T0717](pages/P18-en__portfolio.md#t0717) `S04-B01` — Chat with us on WhatsApp
+- [ ] [T0718](pages/P18-en__portfolio.md#t0718) `S04-B02` — Try the AI Campaign Builder first
+- [ ] [T0719](pages/P18-en__portfolio.md#t0719) `S04-B03` — Bonuses for the 6-month social media package
+- [ ] [T0720](pages/P18-en__portfolio.md#t0720) `S04-promo` — Promo musiman dan countdown
+- [ ] [T0721](pages/P18-en__portfolio.md#t0721) `GATE` — Gate halaman /en/portfolio
 ## F05 — KOL Join ID, EN, lalu halaman sukses / P19 /kol-join
 
-- [x] [T0722](pages/P19-kol-join.md#t0722) `prepare` — Persiapan halaman /kol-join
-- [x] [T0723](pages/P19-kol-join.md#t0723) `S01` — Intro rekrutmen
-- [x] [T0724](pages/P19-kol-join.md#t0724) `S02` — Informasi personal
-- [x] [T0725](pages/P19-kol-join.md#t0725) `S03` — Platform sosial
-- [x] [T0726](pages/P19-kol-join.md#t0726) `S04` — Konten dan kolaborasi
-- [x] [T0727](pages/P19-kol-join.md#t0727) `S05` — Referral
-- [x] [T0728](pages/P19-kol-join.md#t0728) `S06` — Persetujuan
-- [x] [T0729](pages/P19-kol-join.md#t0729) `S07` — Tombol submit dan feedback
-- [x] [T0730](pages/P19-kol-join.md#t0730) `GATE` — Gate halaman /kol-join
+- [ ] [T0722](pages/P19-kol-join.md#t0722) `prepare` — Persiapan halaman /kol-join
+- [ ] [T0723](pages/P19-kol-join.md#t0723) `S01` — Intro rekrutmen
+- [ ] [T0724](pages/P19-kol-join.md#t0724) `S02` — Informasi personal
+- [ ] [T0725](pages/P19-kol-join.md#t0725) `S03` — Platform sosial
+- [ ] [T0726](pages/P19-kol-join.md#t0726) `S04` — Konten dan kolaborasi
+- [ ] [T0727](pages/P19-kol-join.md#t0727) `S05` — Referral
+- [ ] [T0728](pages/P19-kol-join.md#t0728) `S06` — Persetujuan
+- [ ] [T0729](pages/P19-kol-join.md#t0729) `S07` — Tombol submit dan feedback
+- [ ] [T0730](pages/P19-kol-join.md#t0730) `GATE` — Gate halaman /kol-join
 ## F05 — KOL Join ID, EN, lalu halaman sukses / P20 /en/kol-join
 
-- [x] [T0731](pages/P20-en__kol-join.md#t0731) `prepare` — Persiapan halaman /en/kol-join
-- [x] [T0732](pages/P20-en__kol-join.md#t0732) `S01` — Intro rekrutmen
-- [x] [T0733](pages/P20-en__kol-join.md#t0733) `S02` — Informasi personal
-- [x] [T0734](pages/P20-en__kol-join.md#t0734) `S03` — Platform sosial
-- [x] [T0735](pages/P20-en__kol-join.md#t0735) `S04` — Konten dan kolaborasi
-- [x] [T0736](pages/P20-en__kol-join.md#t0736) `S05` — Referral
-- [x] [T0737](pages/P20-en__kol-join.md#t0737) `S06` — Persetujuan
-- [x] [T0738](pages/P20-en__kol-join.md#t0738) `S07` — Tombol submit dan feedback
-- [x] [T0739](pages/P20-en__kol-join.md#t0739) `GATE` — Gate halaman /en/kol-join
+- [ ] [T0731](pages/P20-en__kol-join.md#t0731) `prepare` — Persiapan halaman /en/kol-join
+- [ ] [T0732](pages/P20-en__kol-join.md#t0732) `S01` — Intro rekrutmen
+- [ ] [T0733](pages/P20-en__kol-join.md#t0733) `S02` — Informasi personal
+- [ ] [T0734](pages/P20-en__kol-join.md#t0734) `S03` — Platform sosial
+- [ ] [T0735](pages/P20-en__kol-join.md#t0735) `S04` — Konten dan kolaborasi
+- [ ] [T0736](pages/P20-en__kol-join.md#t0736) `S05` — Referral
+- [ ] [T0737](pages/P20-en__kol-join.md#t0737) `S06` — Persetujuan
+- [ ] [T0738](pages/P20-en__kol-join.md#t0738) `S07` — Tombol submit dan feedback
+- [ ] [T0739](pages/P20-en__kol-join.md#t0739) `GATE` — Gate halaman /en/kol-join
 ## F05 — KOL Join ID, EN, lalu halaman sukses / P21 /kol-join/success
 
-- [x] [T0740](pages/P21-kol-join__success.md#t0740) `prepare` — Persiapan halaman /kol-join/success
-- [x] [T0741](pages/P21-kol-join__success.md#t0741) `S01` — Konfirmasi keberhasilan
-- [x] [T0742](pages/P21-kol-join__success.md#t0742) `S02` — Arahan email dan portal
-- [x] [T0743](pages/P21-kol-join__success.md#t0743) `S03` — Empat langkah berikutnya
-- [x] [T0744](pages/P21-kol-join__success.md#t0744) `S04` — Chat admin, grup dan Home
-- [x] [T0745](pages/P21-kol-join__success.md#t0745) `GATE` — Gate halaman /kol-join/success
+- [ ] [T0740](pages/P21-kol-join__success.md#t0740) `prepare` — Persiapan halaman /kol-join/success
+- [ ] [T0741](pages/P21-kol-join__success.md#t0741) `S01` — Konfirmasi keberhasilan
+- [ ] [T0742](pages/P21-kol-join__success.md#t0742) `S02` — Arahan email dan portal
+- [ ] [T0743](pages/P21-kol-join__success.md#t0743) `S03` — Empat langkah berikutnya
+- [ ] [T0744](pages/P21-kol-join__success.md#t0744) `S04` — Chat admin, grup dan Home
+- [ ] [T0745](pages/P21-kol-join__success.md#t0745) `GATE` — Gate halaman /kol-join/success
 ## F06 — AI Campaign Builder ID kemudian EN / P22 /ai-campaign-builder
 
-- [x] [T0746](pages/P22-ai-campaign-builder.md#t0746) `prepare` — Persiapan halaman /ai-campaign-builder
-- [x] [T0747](pages/P22-ai-campaign-builder.md#t0747) `S01` — Intro builder
-- [x] [T0748](pages/P22-ai-campaign-builder.md#t0748) `S02` — Kontak brand
-- [x] [T0749](pages/P22-ai-campaign-builder.md#t0749) `S03` — Platform brand
-- [x] [T0750](pages/P22-ai-campaign-builder.md#t0750) `S04` — Kebutuhan dan chip
-- [x] [T0751](pages/P22-ai-campaign-builder.md#t0751) `S05` — Deskripsi bisnis
-- [x] [T0752](pages/P22-ai-campaign-builder.md#t0752) `S06` — Detail tambahan
-- [x] [T0753](pages/P22-ai-campaign-builder.md#t0753) `S07` — Consent dan CTA
-- [x] [T0754](pages/P22-ai-campaign-builder.md#t0754) `S08` — Validasi dan error
-- [x] [T0755](pages/P22-ai-campaign-builder.md#t0755) `S09` — Loading analisis
-- [x] [T0756](pages/P22-ai-campaign-builder.md#t0756) `S10` — Hasil rekomendasi
-- [x] [T0757](pages/P22-ai-campaign-builder.md#t0757) `S11` — Ekspor PDF
-- [x] [T0758](pages/P22-ai-campaign-builder.md#t0758) `S12` — Regenerasi rekomendasi
-- [x] [T0759](pages/P22-ai-campaign-builder.md#t0759) `S13` — Limit dan kegagalan analisis
-- [x] [T0760](pages/P22-ai-campaign-builder.md#t0760) `GATE` — Gate halaman /ai-campaign-builder
+- [ ] [T0746](pages/P22-ai-campaign-builder.md#t0746) `prepare` — Persiapan halaman /ai-campaign-builder
+- [ ] [T0747](pages/P22-ai-campaign-builder.md#t0747) `S01` — Intro builder
+- [ ] [T0748](pages/P22-ai-campaign-builder.md#t0748) `S02` — Kontak brand
+- [ ] [T0749](pages/P22-ai-campaign-builder.md#t0749) `S03` — Platform brand
+- [ ] [T0750](pages/P22-ai-campaign-builder.md#t0750) `S04` — Kebutuhan dan chip
+- [ ] [T0751](pages/P22-ai-campaign-builder.md#t0751) `S05` — Deskripsi bisnis
+- [ ] [T0752](pages/P22-ai-campaign-builder.md#t0752) `S06` — Detail tambahan
+- [ ] [T0753](pages/P22-ai-campaign-builder.md#t0753) `S07` — Consent dan CTA
+- [ ] [T0754](pages/P22-ai-campaign-builder.md#t0754) `S08` — Validasi dan error
+- [ ] [T0755](pages/P22-ai-campaign-builder.md#t0755) `S09` — Loading analisis
+- [ ] [T0756](pages/P22-ai-campaign-builder.md#t0756) `S10` — Hasil rekomendasi
+- [ ] [T0757](pages/P22-ai-campaign-builder.md#t0757) `S11` — Ekspor PDF
+- [ ] [T0758](pages/P22-ai-campaign-builder.md#t0758) `S12` — Regenerasi rekomendasi
+- [ ] [T0759](pages/P22-ai-campaign-builder.md#t0759) `S13` — Limit dan kegagalan analisis
+- [ ] [T0760](pages/P22-ai-campaign-builder.md#t0760) `GATE` — Gate halaman /ai-campaign-builder
 ## F06 — AI Campaign Builder ID kemudian EN / P23 /en/ai-campaign-builder
 
-- [x] [T0761](pages/P23-en__ai-campaign-builder.md#t0761) `prepare` — Persiapan halaman /en/ai-campaign-builder
-- [x] [T0762](pages/P23-en__ai-campaign-builder.md#t0762) `S01` — Intro builder
-- [x] [T0763](pages/P23-en__ai-campaign-builder.md#t0763) `S02` — Kontak brand
-- [x] [T0764](pages/P23-en__ai-campaign-builder.md#t0764) `S03` — Platform brand
-- [x] [T0765](pages/P23-en__ai-campaign-builder.md#t0765) `S04` — Kebutuhan dan chip
-- [x] [T0766](pages/P23-en__ai-campaign-builder.md#t0766) `S05` — Deskripsi bisnis
-- [x] [T0767](pages/P23-en__ai-campaign-builder.md#t0767) `S06` — Detail tambahan
-- [x] [T0768](pages/P23-en__ai-campaign-builder.md#t0768) `S07` — Consent dan CTA
-- [x] [T0769](pages/P23-en__ai-campaign-builder.md#t0769) `S08` — Validasi dan error
-- [x] [T0770](pages/P23-en__ai-campaign-builder.md#t0770) `S09` — Loading analisis
-- [x] [T0771](pages/P23-en__ai-campaign-builder.md#t0771) `S10` — Hasil rekomendasi
-- [x] [T0772](pages/P23-en__ai-campaign-builder.md#t0772) `S11` — Ekspor PDF
-- [x] [T0773](pages/P23-en__ai-campaign-builder.md#t0773) `S12` — Regenerasi rekomendasi
-- [x] [T0774](pages/P23-en__ai-campaign-builder.md#t0774) `S13` — Limit dan kegagalan analisis
-- [x] [T0775](pages/P23-en__ai-campaign-builder.md#t0775) `GATE` — Gate halaman /en/ai-campaign-builder
+- [ ] [T0761](pages/P23-en__ai-campaign-builder.md#t0761) `prepare` — Persiapan halaman /en/ai-campaign-builder
+- [ ] [T0762](pages/P23-en__ai-campaign-builder.md#t0762) `S01` — Intro builder
+- [ ] [T0763](pages/P23-en__ai-campaign-builder.md#t0763) `S02` — Kontak brand
+- [ ] [T0764](pages/P23-en__ai-campaign-builder.md#t0764) `S03` — Platform brand
+- [ ] [T0765](pages/P23-en__ai-campaign-builder.md#t0765) `S04` — Kebutuhan dan chip
+- [ ] [T0766](pages/P23-en__ai-campaign-builder.md#t0766) `S05` — Deskripsi bisnis
+- [ ] [T0767](pages/P23-en__ai-campaign-builder.md#t0767) `S06` — Detail tambahan
+- [ ] [T0768](pages/P23-en__ai-campaign-builder.md#t0768) `S07` — Consent dan CTA
+- [ ] [T0769](pages/P23-en__ai-campaign-builder.md#t0769) `S08` — Validasi dan error
+- [ ] [T0770](pages/P23-en__ai-campaign-builder.md#t0770) `S09` — Loading analisis
+- [ ] [T0771](pages/P23-en__ai-campaign-builder.md#t0771) `S10` — Hasil rekomendasi
+- [ ] [T0772](pages/P23-en__ai-campaign-builder.md#t0772) `S11` — Ekspor PDF
+- [ ] [T0773](pages/P23-en__ai-campaign-builder.md#t0773) `S12` — Regenerasi rekomendasi
+- [ ] [T0774](pages/P23-en__ai-campaign-builder.md#t0774) `S13` — Limit dan kegagalan analisis
+- [ ] [T0775](pages/P23-en__ai-campaign-builder.md#t0775) `GATE` — Gate halaman /en/ai-campaign-builder
 ## F07 — Blog index ID kemudian EN / P24 /blog
 
-- [x] [T0776](pages/P24-blog.md#t0776) `prepare` — Persiapan halaman /blog
-- [x] [T0777](pages/P24-blog.md#t0777) `S01` — Blog Kaff Agency
-- [x] [T0778](pages/P24-blog.md#t0778) `S02` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
-- [x] [T0779](pages/P24-blog.md#t0779) `S02-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
-- [x] [T0780](pages/P24-blog.md#t0780) `S02-B02` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
-- [x] [T0781](pages/P24-blog.md#t0781) `S02-B03` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T0782](pages/P24-blog.md#t0782) `S02-B04` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
-- [x] [T0783](pages/P24-blog.md#t0783) `S02-B05` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T0784](pages/P24-blog.md#t0784) `S02-B06` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T0785](pages/P24-blog.md#t0785) `S02-B07` — Cara Membangun Loyalitas Audiens di Media Sosial
-- [x] [T0786](pages/P24-blog.md#t0786) `S02-B08` — Perbedaan Social Media Strategist, Specialist & Marketing
-- [x] [T0787](pages/P24-blog.md#t0787) `S02-B09` — In-House vs Agency Sosial Media: Mana yang Lebih Tepat?
-- [x] [T0788](pages/P24-blog.md#t0788) `S02-B10` — Biaya Jasa Kelola Sosial Media: 7 Faktor Penentunya
-- [x] [T0789](pages/P24-blog.md#t0789) `S02-B11` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
-- [x] [T0790](pages/P24-blog.md#t0790) `S02-FILTER01` — Filter topik Semua
-- [x] [T0791](pages/P24-blog.md#t0791) `S02-FILTER02` — Filter topik TikTok Shop
-- [x] [T0792](pages/P24-blog.md#t0792) `S02-FILTER03` — Filter topik Digital Marketing
-- [x] [T0793](pages/P24-blog.md#t0793) `S02-FILTER04` — Filter topik Influencer Marketing
-- [x] [T0794](pages/P24-blog.md#t0794) `S02-FILTER05` — Filter topik Social Media
-- [x] [T0795](pages/P24-blog.md#t0795) `GATE` — Gate halaman /blog
+- [ ] [T0776](pages/P24-blog.md#t0776) `prepare` — Persiapan halaman /blog
+- [ ] [T0777](pages/P24-blog.md#t0777) `S01` — Blog Kaff Agency
+- [ ] [T0778](pages/P24-blog.md#t0778) `S02` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
+- [ ] [T0779](pages/P24-blog.md#t0779) `S02-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
+- [ ] [T0780](pages/P24-blog.md#t0780) `S02-B02` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
+- [ ] [T0781](pages/P24-blog.md#t0781) `S02-B03` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T0782](pages/P24-blog.md#t0782) `S02-B04` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
+- [ ] [T0783](pages/P24-blog.md#t0783) `S02-B05` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T0784](pages/P24-blog.md#t0784) `S02-B06` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T0785](pages/P24-blog.md#t0785) `S02-B07` — Cara Membangun Loyalitas Audiens di Media Sosial
+- [ ] [T0786](pages/P24-blog.md#t0786) `S02-B08` — Perbedaan Social Media Strategist, Specialist & Marketing
+- [ ] [T0787](pages/P24-blog.md#t0787) `S02-B09` — In-House vs Agency Sosial Media: Mana yang Lebih Tepat?
+- [ ] [T0788](pages/P24-blog.md#t0788) `S02-B10` — Biaya Jasa Kelola Sosial Media: 7 Faktor Penentunya
+- [ ] [T0789](pages/P24-blog.md#t0789) `S02-B11` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
+- [ ] [T0790](pages/P24-blog.md#t0790) `S02-FILTER01` — Filter topik Semua
+- [ ] [T0791](pages/P24-blog.md#t0791) `S02-FILTER02` — Filter topik TikTok Shop
+- [ ] [T0792](pages/P24-blog.md#t0792) `S02-FILTER03` — Filter topik Digital Marketing
+- [ ] [T0793](pages/P24-blog.md#t0793) `S02-FILTER04` — Filter topik Influencer Marketing
+- [ ] [T0794](pages/P24-blog.md#t0794) `S02-FILTER05` — Filter topik Social Media
+- [ ] [T0795](pages/P24-blog.md#t0795) `GATE` — Gate halaman /blog
 ## F07 — Blog index ID kemudian EN / P25 /en/blog
 
-- [x] [T0796](pages/P25-en__blog.md#t0796) `prepare` — Persiapan halaman /en/blog
-- [x] [T0797](pages/P25-en__blog.md#t0797) `S01` — Kaff Agency Blog
-- [x] [T0798](pages/P25-en__blog.md#t0798) `S02` — TikTok Live Shopping: How to Structure a Session That Sells
-- [x] [T0799](pages/P25-en__blog.md#t0799) `S02-B01` — What Is a Creative Agency and When Does a Company Need One?
-- [x] [T0800](pages/P25-en__blog.md#t0800) `S02-B02` — Influencer Marketing for Small Businesses on a Budget
-- [x] [T0801](pages/P25-en__blog.md#t0801) `S02-B03` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T0802](pages/P25-en__blog.md#t0802) `S02-B04` — How to Choose a GEO Provider: Questions Before You Hire
-- [x] [T0803](pages/P25-en__blog.md#t0803) `S02-B05` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T0804](pages/P25-en__blog.md#t0804) `S02-B06` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T0805](pages/P25-en__blog.md#t0805) `S02-B07` — How to Build Audience Loyalty on Social Media
-- [x] [T0806](pages/P25-en__blog.md#t0806) `S02-B08` — Social Media Strategist vs Specialist vs Marketing Roles
-- [x] [T0807](pages/P25-en__blog.md#t0807) `S02-B09` — In-House Team vs Social Media Agency: Which Fits?
-- [x] [T0808](pages/P25-en__blog.md#t0808) `S02-B10` — Social Media Management Cost in Indonesia: 7 Factors
-- [x] [T0809](pages/P25-en__blog.md#t0809) `S02-B11` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
-- [x] [T0810](pages/P25-en__blog.md#t0810) `S02-FILTER01` — Filter topik Semua
-- [x] [T0811](pages/P25-en__blog.md#t0811) `S02-FILTER02` — Filter topik TikTok Shop
-- [x] [T0812](pages/P25-en__blog.md#t0812) `S02-FILTER03` — Filter topik Digital Marketing
-- [x] [T0813](pages/P25-en__blog.md#t0813) `S02-FILTER04` — Filter topik Influencer Marketing
-- [x] [T0814](pages/P25-en__blog.md#t0814) `S02-FILTER05` — Filter topik Social Media
-- [x] [T0815](pages/P25-en__blog.md#t0815) `GATE` — Gate halaman /en/blog
+- [ ] [T0796](pages/P25-en__blog.md#t0796) `prepare` — Persiapan halaman /en/blog
+- [ ] [T0797](pages/P25-en__blog.md#t0797) `S01` — Kaff Agency Blog
+- [ ] [T0798](pages/P25-en__blog.md#t0798) `S02` — TikTok Live Shopping: How to Structure a Session That Sells
+- [ ] [T0799](pages/P25-en__blog.md#t0799) `S02-B01` — What Is a Creative Agency and When Does a Company Need One?
+- [ ] [T0800](pages/P25-en__blog.md#t0800) `S02-B02` — Influencer Marketing for Small Businesses on a Budget
+- [ ] [T0801](pages/P25-en__blog.md#t0801) `S02-B03` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T0802](pages/P25-en__blog.md#t0802) `S02-B04` — How to Choose a GEO Provider: Questions Before You Hire
+- [ ] [T0803](pages/P25-en__blog.md#t0803) `S02-B05` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T0804](pages/P25-en__blog.md#t0804) `S02-B06` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T0805](pages/P25-en__blog.md#t0805) `S02-B07` — How to Build Audience Loyalty on Social Media
+- [ ] [T0806](pages/P25-en__blog.md#t0806) `S02-B08` — Social Media Strategist vs Specialist vs Marketing Roles
+- [ ] [T0807](pages/P25-en__blog.md#t0807) `S02-B09` — In-House Team vs Social Media Agency: Which Fits?
+- [ ] [T0808](pages/P25-en__blog.md#t0808) `S02-B10` — Social Media Management Cost in Indonesia: 7 Factors
+- [ ] [T0809](pages/P25-en__blog.md#t0809) `S02-B11` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
+- [ ] [T0810](pages/P25-en__blog.md#t0810) `S02-FILTER01` — Filter topik Semua
+- [ ] [T0811](pages/P25-en__blog.md#t0811) `S02-FILTER02` — Filter topik TikTok Shop
+- [ ] [T0812](pages/P25-en__blog.md#t0812) `S02-FILTER03` — Filter topik Digital Marketing
+- [ ] [T0813](pages/P25-en__blog.md#t0813) `S02-FILTER04` — Filter topik Influencer Marketing
+- [ ] [T0814](pages/P25-en__blog.md#t0814) `S02-FILTER05` — Filter topik Social Media
+- [ ] [T0815](pages/P25-en__blog.md#t0815) `GATE` — Gate halaman /en/blog
 ## F08 — Dua belas artikel: satu pasangan per subfase / P26 /blog/struktur-live-shopping-tiktok
 
-- [x] [T0816](pages/P26-blog__struktur-live-shopping-tiktok.md#t0816) `prepare` — Persiapan halaman /blog/struktur-live-shopping-tiktok
-- [x] [T0817](pages/P26-blog__struktur-live-shopping-tiktok.md#t0817) `S01` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
-- [x] [T0818](pages/P26-blog__struktur-live-shopping-tiktok.md#t0818) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0819](pages/P26-blog__struktur-live-shopping-tiktok.md#t0819) `BODY-01` — Apa itu live shopping TikTok dan kenapa strukturnya penting?
-- [x] [T0820](pages/P26-blog__struktur-live-shopping-tiktok.md#t0820) `BODY-02` — Struktur sesi live shopping yang menjual
-- [x] [T0821](pages/P26-blog__struktur-live-shopping-tiktok.md#t0821) `BODY-03` — 1. Persiapan sebelum live
-- [x] [T0822](pages/P26-blog__struktur-live-shopping-tiktok.md#t0822) `BODY-04` — 2. Pembuka
-- [x] [T0823](pages/P26-blog__struktur-live-shopping-tiktok.md#t0823) `BODY-05` — 3. Demo produk
-- [x] [T0824](pages/P26-blog__struktur-live-shopping-tiktok.md#t0824) `BODY-06` — 4. Promo khusus live
-- [x] [T0825](pages/P26-blog__struktur-live-shopping-tiktok.md#t0825) `BODY-07` — 5. Penutupan
-- [x] [T0826](pages/P26-blog__struktur-live-shopping-tiktok.md#t0826) `BODY-08` — 6. Evaluasi per sesi
-- [x] [T0827](pages/P26-blog__struktur-live-shopping-tiktok.md#t0827) `BODY-09` — Siapa saja yang dibutuhkan dalam satu sesi live?
-- [x] [T0828](pages/P26-blog__struktur-live-shopping-tiktok.md#t0828) `BODY-10` — Metrik untuk mengevaluasi sesi live
-- [x] [T0829](pages/P26-blog__struktur-live-shopping-tiktok.md#t0829) `BODY-11` — Dari pengalaman Kaff
-- [x] [T0830](pages/P26-blog__struktur-live-shopping-tiktok.md#t0830) `BODY-12` — Pertanyaan yang Sering Diajukan
-- [x] [T0831](pages/P26-blog__struktur-live-shopping-tiktok.md#t0831) `BODY-13` — Berapa lama durasi ideal satu sesi live shopping?
-- [x] [T0832](pages/P26-blog__struktur-live-shopping-tiktok.md#t0832) `BODY-14` — Berapa sesi live per bulan yang dibutuhkan?
-- [x] [T0833](pages/P26-blog__struktur-live-shopping-tiktok.md#t0833) `BODY-15` — Apa beda live dari Studio Kaff dengan live dari toko atau gudang brand?
-- [x] [T0834](pages/P26-blog__struktur-live-shopping-tiktok.md#t0834) `BODY-16` — Apakah live shopping perlu iklan?
-- [x] [T0835](pages/P26-blog__struktur-live-shopping-tiktok.md#t0835) `BODY-17` — Kesimpulan
-- [x] [T0836](pages/P26-blog__struktur-live-shopping-tiktok.md#t0836) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T0837](pages/P26-blog__struktur-live-shopping-tiktok.md#t0837) `S03` — Artikel lainnya
-- [x] [T0838](pages/P26-blog__struktur-live-shopping-tiktok.md#t0838) `S03-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
-- [x] [T0839](pages/P26-blog__struktur-live-shopping-tiktok.md#t0839) `S03-B02` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
-- [x] [T0840](pages/P26-blog__struktur-live-shopping-tiktok.md#t0840) `S03-B03` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T0841](pages/P26-blog__struktur-live-shopping-tiktok.md#t0841) `GATE` — Gate halaman /blog/struktur-live-shopping-tiktok
+- [ ] [T0816](pages/P26-blog__struktur-live-shopping-tiktok.md#t0816) `prepare` — Persiapan halaman /blog/struktur-live-shopping-tiktok
+- [ ] [T0817](pages/P26-blog__struktur-live-shopping-tiktok.md#t0817) `S01` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
+- [ ] [T0818](pages/P26-blog__struktur-live-shopping-tiktok.md#t0818) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0819](pages/P26-blog__struktur-live-shopping-tiktok.md#t0819) `BODY-01` — Apa itu live shopping TikTok dan kenapa strukturnya penting?
+- [ ] [T0820](pages/P26-blog__struktur-live-shopping-tiktok.md#t0820) `BODY-02` — Struktur sesi live shopping yang menjual
+- [ ] [T0821](pages/P26-blog__struktur-live-shopping-tiktok.md#t0821) `BODY-03` — 1. Persiapan sebelum live
+- [ ] [T0822](pages/P26-blog__struktur-live-shopping-tiktok.md#t0822) `BODY-04` — 2. Pembuka
+- [ ] [T0823](pages/P26-blog__struktur-live-shopping-tiktok.md#t0823) `BODY-05` — 3. Demo produk
+- [ ] [T0824](pages/P26-blog__struktur-live-shopping-tiktok.md#t0824) `BODY-06` — 4. Promo khusus live
+- [ ] [T0825](pages/P26-blog__struktur-live-shopping-tiktok.md#t0825) `BODY-07` — 5. Penutupan
+- [ ] [T0826](pages/P26-blog__struktur-live-shopping-tiktok.md#t0826) `BODY-08` — 6. Evaluasi per sesi
+- [ ] [T0827](pages/P26-blog__struktur-live-shopping-tiktok.md#t0827) `BODY-09` — Siapa saja yang dibutuhkan dalam satu sesi live?
+- [ ] [T0828](pages/P26-blog__struktur-live-shopping-tiktok.md#t0828) `BODY-10` — Metrik untuk mengevaluasi sesi live
+- [ ] [T0829](pages/P26-blog__struktur-live-shopping-tiktok.md#t0829) `BODY-11` — Dari pengalaman Kaff
+- [ ] [T0830](pages/P26-blog__struktur-live-shopping-tiktok.md#t0830) `BODY-12` — Pertanyaan yang Sering Diajukan
+- [ ] [T0831](pages/P26-blog__struktur-live-shopping-tiktok.md#t0831) `BODY-13` — Berapa lama durasi ideal satu sesi live shopping?
+- [ ] [T0832](pages/P26-blog__struktur-live-shopping-tiktok.md#t0832) `BODY-14` — Berapa sesi live per bulan yang dibutuhkan?
+- [ ] [T0833](pages/P26-blog__struktur-live-shopping-tiktok.md#t0833) `BODY-15` — Apa beda live dari Studio Kaff dengan live dari toko atau gudang brand?
+- [ ] [T0834](pages/P26-blog__struktur-live-shopping-tiktok.md#t0834) `BODY-16` — Apakah live shopping perlu iklan?
+- [ ] [T0835](pages/P26-blog__struktur-live-shopping-tiktok.md#t0835) `BODY-17` — Kesimpulan
+- [ ] [T0836](pages/P26-blog__struktur-live-shopping-tiktok.md#t0836) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T0837](pages/P26-blog__struktur-live-shopping-tiktok.md#t0837) `S03` — Artikel lainnya
+- [ ] [T0838](pages/P26-blog__struktur-live-shopping-tiktok.md#t0838) `S03-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
+- [ ] [T0839](pages/P26-blog__struktur-live-shopping-tiktok.md#t0839) `S03-B02` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
+- [ ] [T0840](pages/P26-blog__struktur-live-shopping-tiktok.md#t0840) `S03-B03` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T0841](pages/P26-blog__struktur-live-shopping-tiktok.md#t0841) `GATE` — Gate halaman /blog/struktur-live-shopping-tiktok
 ## F08 — Dua belas artikel: satu pasangan per subfase / P27 /en/blog/tiktok-live-shopping-session-structure
 
-- [x] [T0842](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0842) `prepare` — Persiapan halaman /en/blog/tiktok-live-shopping-session-structure
-- [x] [T0843](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0843) `S01` — TikTok Live Shopping: How to Structure a Session That Sells
-- [x] [T0844](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0844) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0845](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0845) `BODY-01` — What is TikTok live shopping, and why does structure matter?
-- [x] [T0846](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0846) `BODY-02` — The structure of a live shopping session that sells
-- [x] [T0847](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0847) `BODY-03` — 1. Prep before going live
-- [x] [T0848](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0848) `BODY-04` — 2. Opening
-- [x] [T0849](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0849) `BODY-05` — 3. Product demo
-- [x] [T0850](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0850) `BODY-06` — 4. Live-only promo
-- [x] [T0851](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0851) `BODY-07` — 5. Close
-- [x] [T0852](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0852) `BODY-08` — 6. Review every session
-- [x] [T0853](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0853) `BODY-09` — Who do you need for a live session?
-- [x] [T0854](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0854) `BODY-10` — Metrics for reviewing a live session
-- [x] [T0855](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0855) `BODY-11` — From our work at Kaff
-- [x] [T0856](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0856) `BODY-12` — Frequently asked questions
-- [x] [T0857](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0857) `BODY-13` — How long should a live shopping session be?
-- [x] [T0858](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0858) `BODY-14` — How many live sessions a month do you need?
-- [x] [T0859](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0859) `BODY-15` — What's the difference between going live from Kaff Studio and from the brand's own store or warehouse?
-- [x] [T0860](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0860) `BODY-16` — Does live shopping need ads?
-- [x] [T0861](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0861) `BODY-17` — Conclusion
-- [x] [T0862](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0862) `S02` — Want this applied to your brand?
-- [x] [T0863](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0863) `S03` — Keep reading
-- [x] [T0864](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0864) `S03-B01` — What Is a Creative Agency and When Does a Company Need One?
-- [x] [T0865](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0865) `S03-B02` — Influencer Marketing for Small Businesses on a Budget
-- [x] [T0866](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0866) `S03-B03` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T0867](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0867) `GATE` — Gate halaman /en/blog/tiktok-live-shopping-session-structure
+- [ ] [T0842](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0842) `prepare` — Persiapan halaman /en/blog/tiktok-live-shopping-session-structure
+- [ ] [T0843](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0843) `S01` — TikTok Live Shopping: How to Structure a Session That Sells
+- [ ] [T0844](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0844) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0845](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0845) `BODY-01` — What is TikTok live shopping, and why does structure matter?
+- [ ] [T0846](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0846) `BODY-02` — The structure of a live shopping session that sells
+- [ ] [T0847](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0847) `BODY-03` — 1. Prep before going live
+- [ ] [T0848](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0848) `BODY-04` — 2. Opening
+- [ ] [T0849](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0849) `BODY-05` — 3. Product demo
+- [ ] [T0850](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0850) `BODY-06` — 4. Live-only promo
+- [ ] [T0851](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0851) `BODY-07` — 5. Close
+- [ ] [T0852](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0852) `BODY-08` — 6. Review every session
+- [ ] [T0853](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0853) `BODY-09` — Who do you need for a live session?
+- [ ] [T0854](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0854) `BODY-10` — Metrics for reviewing a live session
+- [ ] [T0855](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0855) `BODY-11` — From our work at Kaff
+- [ ] [T0856](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0856) `BODY-12` — Frequently asked questions
+- [ ] [T0857](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0857) `BODY-13` — How long should a live shopping session be?
+- [ ] [T0858](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0858) `BODY-14` — How many live sessions a month do you need?
+- [ ] [T0859](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0859) `BODY-15` — What's the difference between going live from Kaff Studio and from the brand's own store or warehouse?
+- [ ] [T0860](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0860) `BODY-16` — Does live shopping need ads?
+- [ ] [T0861](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0861) `BODY-17` — Conclusion
+- [ ] [T0862](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0862) `S02` — Want this applied to your brand?
+- [ ] [T0863](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0863) `S03` — Keep reading
+- [ ] [T0864](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0864) `S03-B01` — What Is a Creative Agency and When Does a Company Need One?
+- [ ] [T0865](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0865) `S03-B02` — Influencer Marketing for Small Businesses on a Budget
+- [ ] [T0866](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0866) `S03-B03` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T0867](pages/P27-en__blog__tiktok-live-shopping-session-structure.md#t0867) `GATE` — Gate halaman /en/blog/tiktok-live-shopping-session-structure
 ## F08 — Dua belas artikel: satu pasangan per subfase / P28 /blog/apa-itu-creative-agency
 
-- [x] [T0868](pages/P28-blog__apa-itu-creative-agency.md#t0868) `prepare` — Persiapan halaman /blog/apa-itu-creative-agency
-- [x] [T0869](pages/P28-blog__apa-itu-creative-agency.md#t0869) `S01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
-- [x] [T0870](pages/P28-blog__apa-itu-creative-agency.md#t0870) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0871](pages/P28-blog__apa-itu-creative-agency.md#t0871) `BODY-01` — Apa yang dikerjakan creative agency?
-- [x] [T0872](pages/P28-blog__apa-itu-creative-agency.md#t0872) `BODY-02` — Creative agency dibanding jenis agency lain
-- [x] [T0873](pages/P28-blog__apa-itu-creative-agency.md#t0873) `BODY-03` — Retainer atau proyek: dua cara bekerja dengan creative agency
-- [x] [T0874](pages/P28-blog__apa-itu-creative-agency.md#t0874) `BODY-04` — Kapan perusahaan di Indonesia membutuhkan creative agency?
-- [x] [T0875](pages/P28-blog__apa-itu-creative-agency.md#t0875) `BODY-05` — Kapan tidak perlu creative agency
-- [x] [T0876](pages/P28-blog__apa-itu-creative-agency.md#t0876) `BODY-06` — Dari pengalaman Kaff
-- [x] [T0877](pages/P28-blog__apa-itu-creative-agency.md#t0877) `BODY-07` — Pertanyaan yang Sering Diajukan
-- [x] [T0878](pages/P28-blog__apa-itu-creative-agency.md#t0878) `BODY-08` — Apa bedanya creative agency dan advertising agency?
-- [x] [T0879](pages/P28-blog__apa-itu-creative-agency.md#t0879) `BODY-09` — Apakah creative agency hanya untuk perusahaan besar?
-- [x] [T0880](pages/P28-blog__apa-itu-creative-agency.md#t0880) `BODY-10` — Berapa lama kerja sama dengan creative agency biasanya?
-- [x] [T0881](pages/P28-blog__apa-itu-creative-agency.md#t0881) `BODY-11` — Apa yang perlu disiapkan sebelum menghubungi creative agency?
-- [x] [T0882](pages/P28-blog__apa-itu-creative-agency.md#t0882) `BODY-12` — Kesimpulan
-- [x] [T0883](pages/P28-blog__apa-itu-creative-agency.md#t0883) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T0884](pages/P28-blog__apa-itu-creative-agency.md#t0884) `S03` — Artikel lainnya
-- [x] [T0885](pages/P28-blog__apa-itu-creative-agency.md#t0885) `S03-B01` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
-- [x] [T0886](pages/P28-blog__apa-itu-creative-agency.md#t0886) `S03-B02` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
-- [x] [T0887](pages/P28-blog__apa-itu-creative-agency.md#t0887) `S03-B03` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
-- [x] [T0888](pages/P28-blog__apa-itu-creative-agency.md#t0888) `GATE` — Gate halaman /blog/apa-itu-creative-agency
+- [ ] [T0868](pages/P28-blog__apa-itu-creative-agency.md#t0868) `prepare` — Persiapan halaman /blog/apa-itu-creative-agency
+- [ ] [T0869](pages/P28-blog__apa-itu-creative-agency.md#t0869) `S01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
+- [ ] [T0870](pages/P28-blog__apa-itu-creative-agency.md#t0870) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0871](pages/P28-blog__apa-itu-creative-agency.md#t0871) `BODY-01` — Apa yang dikerjakan creative agency?
+- [ ] [T0872](pages/P28-blog__apa-itu-creative-agency.md#t0872) `BODY-02` — Creative agency dibanding jenis agency lain
+- [ ] [T0873](pages/P28-blog__apa-itu-creative-agency.md#t0873) `BODY-03` — Retainer atau proyek: dua cara bekerja dengan creative agency
+- [ ] [T0874](pages/P28-blog__apa-itu-creative-agency.md#t0874) `BODY-04` — Kapan perusahaan di Indonesia membutuhkan creative agency?
+- [ ] [T0875](pages/P28-blog__apa-itu-creative-agency.md#t0875) `BODY-05` — Kapan tidak perlu creative agency
+- [ ] [T0876](pages/P28-blog__apa-itu-creative-agency.md#t0876) `BODY-06` — Dari pengalaman Kaff
+- [ ] [T0877](pages/P28-blog__apa-itu-creative-agency.md#t0877) `BODY-07` — Pertanyaan yang Sering Diajukan
+- [ ] [T0878](pages/P28-blog__apa-itu-creative-agency.md#t0878) `BODY-08` — Apa bedanya creative agency dan advertising agency?
+- [ ] [T0879](pages/P28-blog__apa-itu-creative-agency.md#t0879) `BODY-09` — Apakah creative agency hanya untuk perusahaan besar?
+- [ ] [T0880](pages/P28-blog__apa-itu-creative-agency.md#t0880) `BODY-10` — Berapa lama kerja sama dengan creative agency biasanya?
+- [ ] [T0881](pages/P28-blog__apa-itu-creative-agency.md#t0881) `BODY-11` — Apa yang perlu disiapkan sebelum menghubungi creative agency?
+- [ ] [T0882](pages/P28-blog__apa-itu-creative-agency.md#t0882) `BODY-12` — Kesimpulan
+- [ ] [T0883](pages/P28-blog__apa-itu-creative-agency.md#t0883) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T0884](pages/P28-blog__apa-itu-creative-agency.md#t0884) `S03` — Artikel lainnya
+- [ ] [T0885](pages/P28-blog__apa-itu-creative-agency.md#t0885) `S03-B01` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
+- [ ] [T0886](pages/P28-blog__apa-itu-creative-agency.md#t0886) `S03-B02` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
+- [ ] [T0887](pages/P28-blog__apa-itu-creative-agency.md#t0887) `S03-B03` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
+- [ ] [T0888](pages/P28-blog__apa-itu-creative-agency.md#t0888) `GATE` — Gate halaman /blog/apa-itu-creative-agency
 ## F08 — Dua belas artikel: satu pasangan per subfase / P29 /en/blog/what-is-a-creative-agency
 
-- [x] [T0889](pages/P29-en__blog__what-is-a-creative-agency.md#t0889) `prepare` — Persiapan halaman /en/blog/what-is-a-creative-agency
-- [x] [T0890](pages/P29-en__blog__what-is-a-creative-agency.md#t0890) `S01` — What Is a Creative Agency and When Does a Company Need One?
-- [x] [T0891](pages/P29-en__blog__what-is-a-creative-agency.md#t0891) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0892](pages/P29-en__blog__what-is-a-creative-agency.md#t0892) `BODY-01` — What does a creative agency do?
-- [x] [T0893](pages/P29-en__blog__what-is-a-creative-agency.md#t0893) `BODY-02` — Creative agencies compared with other agency types
-- [x] [T0894](pages/P29-en__blog__what-is-a-creative-agency.md#t0894) `BODY-03` — Retainer or project: two ways to work with a creative agency
-- [x] [T0895](pages/P29-en__blog__what-is-a-creative-agency.md#t0895) `BODY-04` — When does a company in Indonesia need a creative agency?
-- [x] [T0896](pages/P29-en__blog__what-is-a-creative-agency.md#t0896) `BODY-05` — When you don't need a creative agency
-- [x] [T0897](pages/P29-en__blog__what-is-a-creative-agency.md#t0897) `BODY-06` — From our work at Kaff
-- [x] [T0898](pages/P29-en__blog__what-is-a-creative-agency.md#t0898) `BODY-07` — Frequently asked questions
-- [x] [T0899](pages/P29-en__blog__what-is-a-creative-agency.md#t0899) `BODY-08` — What is the difference between a creative agency and an advertising agency?
-- [x] [T0900](pages/P29-en__blog__what-is-a-creative-agency.md#t0900) `BODY-09` — Are creative agencies only for large companies?
-- [x] [T0901](pages/P29-en__blog__what-is-a-creative-agency.md#t0901) `BODY-10` — How long does a creative agency engagement usually last?
-- [x] [T0902](pages/P29-en__blog__what-is-a-creative-agency.md#t0902) `BODY-11` — What should we prepare before contacting a creative agency?
-- [x] [T0903](pages/P29-en__blog__what-is-a-creative-agency.md#t0903) `BODY-12` — Conclusion
-- [x] [T0904](pages/P29-en__blog__what-is-a-creative-agency.md#t0904) `S02` — Want this applied to your brand?
-- [x] [T0905](pages/P29-en__blog__what-is-a-creative-agency.md#t0905) `S03` — Keep reading
-- [x] [T0906](pages/P29-en__blog__what-is-a-creative-agency.md#t0906) `S03-B01` — How to Choose a GEO Provider: Questions Before You Hire
-- [x] [T0907](pages/P29-en__blog__what-is-a-creative-agency.md#t0907) `S03-B02` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
-- [x] [T0908](pages/P29-en__blog__what-is-a-creative-agency.md#t0908) `S03-B03` — TikTok Live Shopping: How to Structure a Session That Sells
-- [x] [T0909](pages/P29-en__blog__what-is-a-creative-agency.md#t0909) `GATE` — Gate halaman /en/blog/what-is-a-creative-agency
+- [ ] [T0889](pages/P29-en__blog__what-is-a-creative-agency.md#t0889) `prepare` — Persiapan halaman /en/blog/what-is-a-creative-agency
+- [ ] [T0890](pages/P29-en__blog__what-is-a-creative-agency.md#t0890) `S01` — What Is a Creative Agency and When Does a Company Need One?
+- [ ] [T0891](pages/P29-en__blog__what-is-a-creative-agency.md#t0891) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0892](pages/P29-en__blog__what-is-a-creative-agency.md#t0892) `BODY-01` — What does a creative agency do?
+- [ ] [T0893](pages/P29-en__blog__what-is-a-creative-agency.md#t0893) `BODY-02` — Creative agencies compared with other agency types
+- [ ] [T0894](pages/P29-en__blog__what-is-a-creative-agency.md#t0894) `BODY-03` — Retainer or project: two ways to work with a creative agency
+- [ ] [T0895](pages/P29-en__blog__what-is-a-creative-agency.md#t0895) `BODY-04` — When does a company in Indonesia need a creative agency?
+- [ ] [T0896](pages/P29-en__blog__what-is-a-creative-agency.md#t0896) `BODY-05` — When you don't need a creative agency
+- [ ] [T0897](pages/P29-en__blog__what-is-a-creative-agency.md#t0897) `BODY-06` — From our work at Kaff
+- [ ] [T0898](pages/P29-en__blog__what-is-a-creative-agency.md#t0898) `BODY-07` — Frequently asked questions
+- [ ] [T0899](pages/P29-en__blog__what-is-a-creative-agency.md#t0899) `BODY-08` — What is the difference between a creative agency and an advertising agency?
+- [ ] [T0900](pages/P29-en__blog__what-is-a-creative-agency.md#t0900) `BODY-09` — Are creative agencies only for large companies?
+- [ ] [T0901](pages/P29-en__blog__what-is-a-creative-agency.md#t0901) `BODY-10` — How long does a creative agency engagement usually last?
+- [ ] [T0902](pages/P29-en__blog__what-is-a-creative-agency.md#t0902) `BODY-11` — What should we prepare before contacting a creative agency?
+- [ ] [T0903](pages/P29-en__blog__what-is-a-creative-agency.md#t0903) `BODY-12` — Conclusion
+- [ ] [T0904](pages/P29-en__blog__what-is-a-creative-agency.md#t0904) `S02` — Want this applied to your brand?
+- [ ] [T0905](pages/P29-en__blog__what-is-a-creative-agency.md#t0905) `S03` — Keep reading
+- [ ] [T0906](pages/P29-en__blog__what-is-a-creative-agency.md#t0906) `S03-B01` — How to Choose a GEO Provider: Questions Before You Hire
+- [ ] [T0907](pages/P29-en__blog__what-is-a-creative-agency.md#t0907) `S03-B02` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
+- [ ] [T0908](pages/P29-en__blog__what-is-a-creative-agency.md#t0908) `S03-B03` — TikTok Live Shopping: How to Structure a Session That Sells
+- [ ] [T0909](pages/P29-en__blog__what-is-a-creative-agency.md#t0909) `GATE` — Gate halaman /en/blog/what-is-a-creative-agency
 ## F08 — Dua belas artikel: satu pasangan per subfase / P30 /blog/influencer-marketing-untuk-ukm
 
-- [x] [T0910](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0910) `prepare` — Persiapan halaman /blog/influencer-marketing-untuk-ukm
-- [x] [T0911](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0911) `S01` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
-- [x] [T0912](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0912) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0913](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0913) `BODY-01` — Apa itu influencer marketing untuk UKM?
-- [x] [T0914](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0914) `BODY-02` — Kenapa kreator kecil cocok untuk budget terbatas?
-- [x] [T0915](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0915) `BODY-03` — Model kerja sama yang bisa dipilih UKM
-- [x] [T0916](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0916) `BODY-04` — 7 langkah memulai influencer marketing dengan budget terbatas
-- [x] [T0917](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0917) `BODY-05` — 1. Tetapkan satu tujuan dan satu angka ukur
-- [x] [T0918](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0918) `BODY-06` — 2. Tentukan budget total dan pecah sejak awal
-- [x] [T0919](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0919) `BODY-07` — 3. Cari kreator dari audiens Anda sendiri
-- [x] [T0920](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0920) `BODY-08` — 4. Pilih model kerja sama dan tuliskan kesepakatannya
-- [x] [T0921](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0921) `BODY-09` — 5. Buat brief singkat yang tetap memberi ruang kreator
-- [x] [T0922](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0922) `BODY-10` — 6. Pastikan kreator memakai label konten berbayar
-- [x] [T0923](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0923) `BODY-11` — 7. Ukur, pilih yang berhasil, lalu ulangi
-- [x] [T0924](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0924) `BODY-12` — Dari pengalaman Kaff
-- [x] [T0925](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0925) `BODY-13` — Kesalahan umum UKM saat memulai influencer marketing
-- [x] [T0926](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0926) `BODY-14` — Pertanyaan yang Sering Diajukan
-- [x] [T0927](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0927) `BODY-15` — Berapa budget minimal untuk influencer marketing UKM?
-- [x] [T0928](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0928) `BODY-16` — Lebih baik pakai nano atau micro influencer?
-- [x] [T0929](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0929) `BODY-17` — Apakah kerja sama barter juga harus memakai label iklan?
-- [x] [T0930](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0930) `BODY-18` — Bagaimana mengukur hasil influencer marketing?
-- [x] [T0931](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0931) `BODY-19` — Kesimpulan
-- [x] [T0932](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0932) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T0933](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0933) `S03` — Artikel lainnya
-- [x] [T0934](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0934) `S03-B01` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
-- [x] [T0935](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0935) `S03-B02` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
-- [x] [T0936](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0936) `S03-B03` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T0937](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0937) `GATE` — Gate halaman /blog/influencer-marketing-untuk-ukm
+- [ ] [T0910](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0910) `prepare` — Persiapan halaman /blog/influencer-marketing-untuk-ukm
+- [ ] [T0911](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0911) `S01` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
+- [ ] [T0912](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0912) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0913](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0913) `BODY-01` — Apa itu influencer marketing untuk UKM?
+- [ ] [T0914](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0914) `BODY-02` — Kenapa kreator kecil cocok untuk budget terbatas?
+- [ ] [T0915](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0915) `BODY-03` — Model kerja sama yang bisa dipilih UKM
+- [ ] [T0916](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0916) `BODY-04` — 7 langkah memulai influencer marketing dengan budget terbatas
+- [ ] [T0917](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0917) `BODY-05` — 1. Tetapkan satu tujuan dan satu angka ukur
+- [ ] [T0918](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0918) `BODY-06` — 2. Tentukan budget total dan pecah sejak awal
+- [ ] [T0919](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0919) `BODY-07` — 3. Cari kreator dari audiens Anda sendiri
+- [ ] [T0920](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0920) `BODY-08` — 4. Pilih model kerja sama dan tuliskan kesepakatannya
+- [ ] [T0921](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0921) `BODY-09` — 5. Buat brief singkat yang tetap memberi ruang kreator
+- [ ] [T0922](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0922) `BODY-10` — 6. Pastikan kreator memakai label konten berbayar
+- [ ] [T0923](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0923) `BODY-11` — 7. Ukur, pilih yang berhasil, lalu ulangi
+- [ ] [T0924](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0924) `BODY-12` — Dari pengalaman Kaff
+- [ ] [T0925](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0925) `BODY-13` — Kesalahan umum UKM saat memulai influencer marketing
+- [ ] [T0926](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0926) `BODY-14` — Pertanyaan yang Sering Diajukan
+- [ ] [T0927](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0927) `BODY-15` — Berapa budget minimal untuk influencer marketing UKM?
+- [ ] [T0928](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0928) `BODY-16` — Lebih baik pakai nano atau micro influencer?
+- [ ] [T0929](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0929) `BODY-17` — Apakah kerja sama barter juga harus memakai label iklan?
+- [ ] [T0930](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0930) `BODY-18` — Bagaimana mengukur hasil influencer marketing?
+- [ ] [T0931](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0931) `BODY-19` — Kesimpulan
+- [ ] [T0932](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0932) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T0933](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0933) `S03` — Artikel lainnya
+- [ ] [T0934](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0934) `S03-B01` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
+- [ ] [T0935](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0935) `S03-B02` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
+- [ ] [T0936](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0936) `S03-B03` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T0937](pages/P30-blog__influencer-marketing-untuk-ukm.md#t0937) `GATE` — Gate halaman /blog/influencer-marketing-untuk-ukm
 ## F08 — Dua belas artikel: satu pasangan per subfase / P31 /en/blog/influencer-marketing-for-small-businesses
 
-- [x] [T0938](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0938) `prepare` — Persiapan halaman /en/blog/influencer-marketing-for-small-businesses
-- [x] [T0939](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0939) `S01` — Influencer Marketing for Small Businesses on a Budget
-- [x] [T0940](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0940) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0941](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0941) `BODY-01` — What does influencer marketing look like for a small business?
-- [x] [T0942](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0942) `BODY-02` — Why do small creators suit a limited budget?
-- [x] [T0943](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0943) `BODY-03` — Partnership models a small business can choose from
-- [x] [T0944](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0944) `BODY-04` — 7 steps to start influencer marketing on a limited budget
-- [x] [T0945](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0945) `BODY-05` — 1. Set one goal and one number to track
-- [x] [T0946](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0946) `BODY-06` — 2. Set a total budget and split it from the start
-- [x] [T0947](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0947) `BODY-07` — 3. Look for creators in your own audience first
-- [x] [T0948](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0948) `BODY-08` — 4. Choose a partnership model and write the agreement down
-- [x] [T0949](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0949) `BODY-09` — 5. Write a short brief that still leaves room for the creator
-- [x] [T0950](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0950) `BODY-10` — 6. Make sure creators label paid content
-- [x] [T0951](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0951) `BODY-11` — 7. Measure, keep what works, then repeat
-- [x] [T0952](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0952) `BODY-12` — From our work at Kaff
-- [x] [T0953](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0953) `BODY-13` — Common mistakes small businesses make when starting out
-- [x] [T0954](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0954) `BODY-14` — Frequently asked questions
-- [x] [T0955](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0955) `BODY-15` — What's the minimum budget for small-business influencer marketing?
-- [x] [T0956](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0956) `BODY-16` — Should I use nano or micro influencers?
-- [x] [T0957](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0957) `BODY-17` — Do gifted partnerships also need a paid partnership label?
-- [x] [T0958](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0958) `BODY-18` — How do I measure influencer marketing results?
-- [x] [T0959](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0959) `BODY-19` — Conclusion
-- [x] [T0960](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0960) `S02` — Want this applied to your brand?
-- [x] [T0961](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0961) `S03` — Keep reading
-- [x] [T0962](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0962) `S03-B01` — TikTok Live Shopping: How to Structure a Session That Sells
-- [x] [T0963](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0963) `S03-B02` — What Is a Creative Agency and When Does a Company Need One?
-- [x] [T0964](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0964) `S03-B03` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T0965](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0965) `GATE` — Gate halaman /en/blog/influencer-marketing-for-small-businesses
+- [ ] [T0938](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0938) `prepare` — Persiapan halaman /en/blog/influencer-marketing-for-small-businesses
+- [ ] [T0939](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0939) `S01` — Influencer Marketing for Small Businesses on a Budget
+- [ ] [T0940](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0940) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0941](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0941) `BODY-01` — What does influencer marketing look like for a small business?
+- [ ] [T0942](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0942) `BODY-02` — Why do small creators suit a limited budget?
+- [ ] [T0943](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0943) `BODY-03` — Partnership models a small business can choose from
+- [ ] [T0944](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0944) `BODY-04` — 7 steps to start influencer marketing on a limited budget
+- [ ] [T0945](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0945) `BODY-05` — 1. Set one goal and one number to track
+- [ ] [T0946](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0946) `BODY-06` — 2. Set a total budget and split it from the start
+- [ ] [T0947](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0947) `BODY-07` — 3. Look for creators in your own audience first
+- [ ] [T0948](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0948) `BODY-08` — 4. Choose a partnership model and write the agreement down
+- [ ] [T0949](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0949) `BODY-09` — 5. Write a short brief that still leaves room for the creator
+- [ ] [T0950](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0950) `BODY-10` — 6. Make sure creators label paid content
+- [ ] [T0951](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0951) `BODY-11` — 7. Measure, keep what works, then repeat
+- [ ] [T0952](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0952) `BODY-12` — From our work at Kaff
+- [ ] [T0953](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0953) `BODY-13` — Common mistakes small businesses make when starting out
+- [ ] [T0954](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0954) `BODY-14` — Frequently asked questions
+- [ ] [T0955](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0955) `BODY-15` — What's the minimum budget for small-business influencer marketing?
+- [ ] [T0956](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0956) `BODY-16` — Should I use nano or micro influencers?
+- [ ] [T0957](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0957) `BODY-17` — Do gifted partnerships also need a paid partnership label?
+- [ ] [T0958](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0958) `BODY-18` — How do I measure influencer marketing results?
+- [ ] [T0959](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0959) `BODY-19` — Conclusion
+- [ ] [T0960](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0960) `S02` — Want this applied to your brand?
+- [ ] [T0961](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0961) `S03` — Keep reading
+- [ ] [T0962](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0962) `S03-B01` — TikTok Live Shopping: How to Structure a Session That Sells
+- [ ] [T0963](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0963) `S03-B02` — What Is a Creative Agency and When Does a Company Need One?
+- [ ] [T0964](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0964) `S03-B03` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T0965](pages/P31-en__blog__influencer-marketing-for-small-businesses.md#t0965) `GATE` — Gate halaman /en/blog/influencer-marketing-for-small-businesses
 ## F08 — Dua belas artikel: satu pasangan per subfase / P32 /blog/apa-itu-social-media-agency
 
-- [x] [T0966](pages/P32-blog__apa-itu-social-media-agency.md#t0966) `prepare` — Persiapan halaman /blog/apa-itu-social-media-agency
-- [x] [T0967](pages/P32-blog__apa-itu-social-media-agency.md#t0967) `S01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T0968](pages/P32-blog__apa-itu-social-media-agency.md#t0968) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0969](pages/P32-blog__apa-itu-social-media-agency.md#t0969) `BODY-01` — Apa yang dikerjakan social media agency?
-- [x] [T0970](pages/P32-blog__apa-itu-social-media-agency.md#t0970) `BODY-02` — Kenapa pekerjaan ini makin sulit dikerjakan sambil lalu
-- [x] [T0971](pages/P32-blog__apa-itu-social-media-agency.md#t0971) `BODY-03` — Jenis-jenis social media agency
-- [x] [T0972](pages/P32-blog__apa-itu-social-media-agency.md#t0972) `BODY-04` — Social media agency, freelancer, atau tim internal?
-- [x] [T0973](pages/P32-blog__apa-itu-social-media-agency.md#t0973) `BODY-05` — Tanda perusahaan Anda butuh social media agency
-- [x] [T0974](pages/P32-blog__apa-itu-social-media-agency.md#t0974) `BODY-06` — Kapan belum perlu agency
-- [x] [T0975](pages/P32-blog__apa-itu-social-media-agency.md#t0975) `BODY-07` — Dari pengalaman Kaff
-- [x] [T0976](pages/P32-blog__apa-itu-social-media-agency.md#t0976) `BODY-08` — Pertanyaan yang Sering Diajukan
-- [x] [T0977](pages/P32-blog__apa-itu-social-media-agency.md#t0977) `BODY-09` — Apa bedanya social media agency dan digital marketing agency?
-- [x] [T0978](pages/P32-blog__apa-itu-social-media-agency.md#t0978) `BODY-10` — Apakah perusahaan kecil juga bisa memakai social media agency?
-- [x] [T0979](pages/P32-blog__apa-itu-social-media-agency.md#t0979) `BODY-11` — Apakah social media agency bisa memastikan followers naik?
-- [x] [T0980](pages/P32-blog__apa-itu-social-media-agency.md#t0980) `BODY-12` — Berapa lama kontrak social media agency biasanya?
-- [x] [T0981](pages/P32-blog__apa-itu-social-media-agency.md#t0981) `BODY-13` — Kesimpulan
-- [x] [T0982](pages/P32-blog__apa-itu-social-media-agency.md#t0982) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T0983](pages/P32-blog__apa-itu-social-media-agency.md#t0983) `S03` — Artikel lainnya
-- [x] [T0984](pages/P32-blog__apa-itu-social-media-agency.md#t0984) `S03-B01` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T0985](pages/P32-blog__apa-itu-social-media-agency.md#t0985) `S03-B02` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T0986](pages/P32-blog__apa-itu-social-media-agency.md#t0986) `S03-B03` — Cara Membangun Loyalitas Audiens di Media Sosial
-- [x] [T0987](pages/P32-blog__apa-itu-social-media-agency.md#t0987) `GATE` — Gate halaman /blog/apa-itu-social-media-agency
+- [ ] [T0966](pages/P32-blog__apa-itu-social-media-agency.md#t0966) `prepare` — Persiapan halaman /blog/apa-itu-social-media-agency
+- [ ] [T0967](pages/P32-blog__apa-itu-social-media-agency.md#t0967) `S01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T0968](pages/P32-blog__apa-itu-social-media-agency.md#t0968) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0969](pages/P32-blog__apa-itu-social-media-agency.md#t0969) `BODY-01` — Apa yang dikerjakan social media agency?
+- [ ] [T0970](pages/P32-blog__apa-itu-social-media-agency.md#t0970) `BODY-02` — Kenapa pekerjaan ini makin sulit dikerjakan sambil lalu
+- [ ] [T0971](pages/P32-blog__apa-itu-social-media-agency.md#t0971) `BODY-03` — Jenis-jenis social media agency
+- [ ] [T0972](pages/P32-blog__apa-itu-social-media-agency.md#t0972) `BODY-04` — Social media agency, freelancer, atau tim internal?
+- [ ] [T0973](pages/P32-blog__apa-itu-social-media-agency.md#t0973) `BODY-05` — Tanda perusahaan Anda butuh social media agency
+- [ ] [T0974](pages/P32-blog__apa-itu-social-media-agency.md#t0974) `BODY-06` — Kapan belum perlu agency
+- [ ] [T0975](pages/P32-blog__apa-itu-social-media-agency.md#t0975) `BODY-07` — Dari pengalaman Kaff
+- [ ] [T0976](pages/P32-blog__apa-itu-social-media-agency.md#t0976) `BODY-08` — Pertanyaan yang Sering Diajukan
+- [ ] [T0977](pages/P32-blog__apa-itu-social-media-agency.md#t0977) `BODY-09` — Apa bedanya social media agency dan digital marketing agency?
+- [ ] [T0978](pages/P32-blog__apa-itu-social-media-agency.md#t0978) `BODY-10` — Apakah perusahaan kecil juga bisa memakai social media agency?
+- [ ] [T0979](pages/P32-blog__apa-itu-social-media-agency.md#t0979) `BODY-11` — Apakah social media agency bisa memastikan followers naik?
+- [ ] [T0980](pages/P32-blog__apa-itu-social-media-agency.md#t0980) `BODY-12` — Berapa lama kontrak social media agency biasanya?
+- [ ] [T0981](pages/P32-blog__apa-itu-social-media-agency.md#t0981) `BODY-13` — Kesimpulan
+- [ ] [T0982](pages/P32-blog__apa-itu-social-media-agency.md#t0982) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T0983](pages/P32-blog__apa-itu-social-media-agency.md#t0983) `S03` — Artikel lainnya
+- [ ] [T0984](pages/P32-blog__apa-itu-social-media-agency.md#t0984) `S03-B01` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T0985](pages/P32-blog__apa-itu-social-media-agency.md#t0985) `S03-B02` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T0986](pages/P32-blog__apa-itu-social-media-agency.md#t0986) `S03-B03` — Cara Membangun Loyalitas Audiens di Media Sosial
+- [ ] [T0987](pages/P32-blog__apa-itu-social-media-agency.md#t0987) `GATE` — Gate halaman /blog/apa-itu-social-media-agency
 ## F08 — Dua belas artikel: satu pasangan per subfase / P33 /en/blog/what-is-a-social-media-agency
 
-- [x] [T0988](pages/P33-en__blog__what-is-a-social-media-agency.md#t0988) `prepare` — Persiapan halaman /en/blog/what-is-a-social-media-agency
-- [x] [T0989](pages/P33-en__blog__what-is-a-social-media-agency.md#t0989) `S01` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T0990](pages/P33-en__blog__what-is-a-social-media-agency.md#t0990) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T0991](pages/P33-en__blog__what-is-a-social-media-agency.md#t0991) `BODY-01` — What does a social media agency do?
-- [x] [T0992](pages/P33-en__blog__what-is-a-social-media-agency.md#t0992) `BODY-02` — Why this work is hard to do on the side
-- [x] [T0993](pages/P33-en__blog__what-is-a-social-media-agency.md#t0993) `BODY-03` — Types of social media agency
-- [x] [T0994](pages/P33-en__blog__what-is-a-social-media-agency.md#t0994) `BODY-04` — Social media agency, freelancer or in-house team?
-- [x] [T0995](pages/P33-en__blog__what-is-a-social-media-agency.md#t0995) `BODY-05` — Signs your company needs a social media agency
-- [x] [T0996](pages/P33-en__blog__what-is-a-social-media-agency.md#t0996) `BODY-06` — When you don't need an agency yet
-- [x] [T0997](pages/P33-en__blog__what-is-a-social-media-agency.md#t0997) `BODY-07` — From our work at Kaff
-- [x] [T0998](pages/P33-en__blog__what-is-a-social-media-agency.md#t0998) `BODY-08` — Frequently asked questions
-- [x] [T0999](pages/P33-en__blog__what-is-a-social-media-agency.md#t0999) `BODY-09` — What is the difference between a social media agency and a digital marketing agency?
-- [x] [T1000](pages/P33-en__blog__what-is-a-social-media-agency.md#t1000) `BODY-10` — Can small companies use a social media agency?
-- [x] [T1001](pages/P33-en__blog__what-is-a-social-media-agency.md#t1001) `BODY-11` — Can a social media agency promise follower growth?
-- [x] [T1002](pages/P33-en__blog__what-is-a-social-media-agency.md#t1002) `BODY-12` — How long is a typical social media agency contract?
-- [x] [T1003](pages/P33-en__blog__what-is-a-social-media-agency.md#t1003) `BODY-13` — Conclusion
-- [x] [T1004](pages/P33-en__blog__what-is-a-social-media-agency.md#t1004) `S02` — Want this applied to your brand?
-- [x] [T1005](pages/P33-en__blog__what-is-a-social-media-agency.md#t1005) `S03` — Keep reading
-- [x] [T1006](pages/P33-en__blog__what-is-a-social-media-agency.md#t1006) `S03-B01` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T1007](pages/P33-en__blog__what-is-a-social-media-agency.md#t1007) `S03-B02` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T1008](pages/P33-en__blog__what-is-a-social-media-agency.md#t1008) `S03-B03` — How to Build Audience Loyalty on Social Media
-- [x] [T1009](pages/P33-en__blog__what-is-a-social-media-agency.md#t1009) `GATE` — Gate halaman /en/blog/what-is-a-social-media-agency
+- [ ] [T0988](pages/P33-en__blog__what-is-a-social-media-agency.md#t0988) `prepare` — Persiapan halaman /en/blog/what-is-a-social-media-agency
+- [ ] [T0989](pages/P33-en__blog__what-is-a-social-media-agency.md#t0989) `S01` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T0990](pages/P33-en__blog__what-is-a-social-media-agency.md#t0990) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T0991](pages/P33-en__blog__what-is-a-social-media-agency.md#t0991) `BODY-01` — What does a social media agency do?
+- [ ] [T0992](pages/P33-en__blog__what-is-a-social-media-agency.md#t0992) `BODY-02` — Why this work is hard to do on the side
+- [ ] [T0993](pages/P33-en__blog__what-is-a-social-media-agency.md#t0993) `BODY-03` — Types of social media agency
+- [ ] [T0994](pages/P33-en__blog__what-is-a-social-media-agency.md#t0994) `BODY-04` — Social media agency, freelancer or in-house team?
+- [ ] [T0995](pages/P33-en__blog__what-is-a-social-media-agency.md#t0995) `BODY-05` — Signs your company needs a social media agency
+- [ ] [T0996](pages/P33-en__blog__what-is-a-social-media-agency.md#t0996) `BODY-06` — When you don't need an agency yet
+- [ ] [T0997](pages/P33-en__blog__what-is-a-social-media-agency.md#t0997) `BODY-07` — From our work at Kaff
+- [ ] [T0998](pages/P33-en__blog__what-is-a-social-media-agency.md#t0998) `BODY-08` — Frequently asked questions
+- [ ] [T0999](pages/P33-en__blog__what-is-a-social-media-agency.md#t0999) `BODY-09` — What is the difference between a social media agency and a digital marketing agency?
+- [ ] [T1000](pages/P33-en__blog__what-is-a-social-media-agency.md#t1000) `BODY-10` — Can small companies use a social media agency?
+- [ ] [T1001](pages/P33-en__blog__what-is-a-social-media-agency.md#t1001) `BODY-11` — Can a social media agency promise follower growth?
+- [ ] [T1002](pages/P33-en__blog__what-is-a-social-media-agency.md#t1002) `BODY-12` — How long is a typical social media agency contract?
+- [ ] [T1003](pages/P33-en__blog__what-is-a-social-media-agency.md#t1003) `BODY-13` — Conclusion
+- [ ] [T1004](pages/P33-en__blog__what-is-a-social-media-agency.md#t1004) `S02` — Want this applied to your brand?
+- [ ] [T1005](pages/P33-en__blog__what-is-a-social-media-agency.md#t1005) `S03` — Keep reading
+- [ ] [T1006](pages/P33-en__blog__what-is-a-social-media-agency.md#t1006) `S03-B01` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T1007](pages/P33-en__blog__what-is-a-social-media-agency.md#t1007) `S03-B02` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T1008](pages/P33-en__blog__what-is-a-social-media-agency.md#t1008) `S03-B03` — How to Build Audience Loyalty on Social Media
+- [ ] [T1009](pages/P33-en__blog__what-is-a-social-media-agency.md#t1009) `GATE` — Gate halaman /en/blog/what-is-a-social-media-agency
 ## F08 — Dua belas artikel: satu pasangan per subfase / P34 /blog/cara-memilih-penyedia-geo
 
-- [x] [T1010](pages/P34-blog__cara-memilih-penyedia-geo.md#t1010) `prepare` — Persiapan halaman /blog/cara-memilih-penyedia-geo
-- [x] [T1011](pages/P34-blog__cara-memilih-penyedia-geo.md#t1011) `S01` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
-- [x] [T1012](pages/P34-blog__cara-memilih-penyedia-geo.md#t1012) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1013](pages/P34-blog__cara-memilih-penyedia-geo.md#t1013) `BODY-01` — Kenapa memilih penyedia GEO lebih sulit daripada memilih jasa SEO
-- [x] [T1014](pages/P34-blog__cara-memilih-penyedia-geo.md#t1014) `BODY-02` — Checklist menilai penyedia GEO
-- [x] [T1015](pages/P34-blog__cara-memilih-penyedia-geo.md#t1015) `BODY-03` — 10 pertanyaan untuk calon penyedia GEO
-- [x] [T1016](pages/P34-blog__cara-memilih-penyedia-geo.md#t1016) `BODY-04` — Strategi dan dasar teknis
-- [x] [T1017](pages/P34-blog__cara-memilih-penyedia-geo.md#t1017) `BODY-05` — Konten dan reputasi
-- [x] [T1018](pages/P34-blog__cara-memilih-penyedia-geo.md#t1018) `BODY-06` — Pengukuran dan laporan
-- [x] [T1019](pages/P34-blog__cara-memilih-penyedia-geo.md#t1019) `BODY-07` — Tanda bahaya dalam penawaran GEO
-- [x] [T1020](pages/P34-blog__cara-memilih-penyedia-geo.md#t1020) `BODY-08` — Cara membandingkan proposal GEO
-- [x] [T1021](pages/P34-blog__cara-memilih-penyedia-geo.md#t1021) `BODY-09` — 1. Samakan daftar pertanyaan yang ingin dimenangkan
-- [x] [T1022](pages/P34-blog__cara-memilih-penyedia-geo.md#t1022) `BODY-10` — 2. Pisahkan pekerjaan dasar dari pekerjaan tambahan
-- [x] [T1023](pages/P34-blog__cara-memilih-penyedia-geo.md#t1023) `BODY-11` — 3. Minta metode pengukuran tertulis
-- [x] [T1024](pages/P34-blog__cara-memilih-penyedia-geo.md#t1024) `BODY-12` — 4. Cek akses dan kepemilikan data
-- [x] [T1025](pages/P34-blog__cara-memilih-penyedia-geo.md#t1025) `BODY-13` — Dari pengalaman Kaff
-- [x] [T1026](pages/P34-blog__cara-memilih-penyedia-geo.md#t1026) `BODY-14` — Pertanyaan yang Sering Diajukan
-- [x] [T1027](pages/P34-blog__cara-memilih-penyedia-geo.md#t1027) `BODY-15` — Apa bedanya penyedia GEO dengan jasa SEO biasa?
-- [x] [T1028](pages/P34-blog__cara-memilih-penyedia-geo.md#t1028) `BODY-16` — Apakah penyedia GEO bisa menjamin brand kami muncul di ChatGPT?
-- [x] [T1029](pages/P34-blog__cara-memilih-penyedia-geo.md#t1029) `BODY-17` — Apakah kami perlu membuat llms.txt?
-- [x] [T1030](pages/P34-blog__cara-memilih-penyedia-geo.md#t1030) `BODY-18` — Bagaimana cara mengecek hasil kerja penyedia GEO?
-- [x] [T1031](pages/P34-blog__cara-memilih-penyedia-geo.md#t1031) `BODY-19` — Kesimpulan
-- [x] [T1032](pages/P34-blog__cara-memilih-penyedia-geo.md#t1032) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1033](pages/P34-blog__cara-memilih-penyedia-geo.md#t1033) `S03` — Artikel lainnya
-- [x] [T1034](pages/P34-blog__cara-memilih-penyedia-geo.md#t1034) `S03-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
-- [x] [T1035](pages/P34-blog__cara-memilih-penyedia-geo.md#t1035) `S03-B02` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
-- [x] [T1036](pages/P34-blog__cara-memilih-penyedia-geo.md#t1036) `S03-B03` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
-- [x] [T1037](pages/P34-blog__cara-memilih-penyedia-geo.md#t1037) `GATE` — Gate halaman /blog/cara-memilih-penyedia-geo
+- [ ] [T1010](pages/P34-blog__cara-memilih-penyedia-geo.md#t1010) `prepare` — Persiapan halaman /blog/cara-memilih-penyedia-geo
+- [ ] [T1011](pages/P34-blog__cara-memilih-penyedia-geo.md#t1011) `S01` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
+- [ ] [T1012](pages/P34-blog__cara-memilih-penyedia-geo.md#t1012) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1013](pages/P34-blog__cara-memilih-penyedia-geo.md#t1013) `BODY-01` — Kenapa memilih penyedia GEO lebih sulit daripada memilih jasa SEO
+- [ ] [T1014](pages/P34-blog__cara-memilih-penyedia-geo.md#t1014) `BODY-02` — Checklist menilai penyedia GEO
+- [ ] [T1015](pages/P34-blog__cara-memilih-penyedia-geo.md#t1015) `BODY-03` — 10 pertanyaan untuk calon penyedia GEO
+- [ ] [T1016](pages/P34-blog__cara-memilih-penyedia-geo.md#t1016) `BODY-04` — Strategi dan dasar teknis
+- [ ] [T1017](pages/P34-blog__cara-memilih-penyedia-geo.md#t1017) `BODY-05` — Konten dan reputasi
+- [ ] [T1018](pages/P34-blog__cara-memilih-penyedia-geo.md#t1018) `BODY-06` — Pengukuran dan laporan
+- [ ] [T1019](pages/P34-blog__cara-memilih-penyedia-geo.md#t1019) `BODY-07` — Tanda bahaya dalam penawaran GEO
+- [ ] [T1020](pages/P34-blog__cara-memilih-penyedia-geo.md#t1020) `BODY-08` — Cara membandingkan proposal GEO
+- [ ] [T1021](pages/P34-blog__cara-memilih-penyedia-geo.md#t1021) `BODY-09` — 1. Samakan daftar pertanyaan yang ingin dimenangkan
+- [ ] [T1022](pages/P34-blog__cara-memilih-penyedia-geo.md#t1022) `BODY-10` — 2. Pisahkan pekerjaan dasar dari pekerjaan tambahan
+- [ ] [T1023](pages/P34-blog__cara-memilih-penyedia-geo.md#t1023) `BODY-11` — 3. Minta metode pengukuran tertulis
+- [ ] [T1024](pages/P34-blog__cara-memilih-penyedia-geo.md#t1024) `BODY-12` — 4. Cek akses dan kepemilikan data
+- [ ] [T1025](pages/P34-blog__cara-memilih-penyedia-geo.md#t1025) `BODY-13` — Dari pengalaman Kaff
+- [ ] [T1026](pages/P34-blog__cara-memilih-penyedia-geo.md#t1026) `BODY-14` — Pertanyaan yang Sering Diajukan
+- [ ] [T1027](pages/P34-blog__cara-memilih-penyedia-geo.md#t1027) `BODY-15` — Apa bedanya penyedia GEO dengan jasa SEO biasa?
+- [ ] [T1028](pages/P34-blog__cara-memilih-penyedia-geo.md#t1028) `BODY-16` — Apakah penyedia GEO bisa menjamin brand kami muncul di ChatGPT?
+- [ ] [T1029](pages/P34-blog__cara-memilih-penyedia-geo.md#t1029) `BODY-17` — Apakah kami perlu membuat llms.txt?
+- [ ] [T1030](pages/P34-blog__cara-memilih-penyedia-geo.md#t1030) `BODY-18` — Bagaimana cara mengecek hasil kerja penyedia GEO?
+- [ ] [T1031](pages/P34-blog__cara-memilih-penyedia-geo.md#t1031) `BODY-19` — Kesimpulan
+- [ ] [T1032](pages/P34-blog__cara-memilih-penyedia-geo.md#t1032) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1033](pages/P34-blog__cara-memilih-penyedia-geo.md#t1033) `S03` — Artikel lainnya
+- [ ] [T1034](pages/P34-blog__cara-memilih-penyedia-geo.md#t1034) `S03-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
+- [ ] [T1035](pages/P34-blog__cara-memilih-penyedia-geo.md#t1035) `S03-B02` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
+- [ ] [T1036](pages/P34-blog__cara-memilih-penyedia-geo.md#t1036) `S03-B03` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
+- [ ] [T1037](pages/P34-blog__cara-memilih-penyedia-geo.md#t1037) `GATE` — Gate halaman /blog/cara-memilih-penyedia-geo
 ## F08 — Dua belas artikel: satu pasangan per subfase / P35 /en/blog/how-to-choose-a-geo-provider
 
-- [x] [T1038](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1038) `prepare` — Persiapan halaman /en/blog/how-to-choose-a-geo-provider
-- [x] [T1039](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1039) `S01` — How to Choose a GEO Provider: Questions Before You Hire
-- [x] [T1040](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1040) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1041](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1041) `BODY-01` — Why choosing a GEO provider is harder than choosing an SEO agency
-- [x] [T1042](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1042) `BODY-02` — GEO provider checklist
-- [x] [T1043](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1043) `BODY-03` — 10 questions to ask a prospective GEO provider
-- [x] [T1044](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1044) `BODY-04` — Strategy and technical groundwork
-- [x] [T1045](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1045) `BODY-05` — Content and reputation
-- [x] [T1046](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1046) `BODY-06` — Measurement and reporting
-- [x] [T1047](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1047) `BODY-07` — Red flags in a GEO proposal
-- [x] [T1048](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1048) `BODY-08` — How to compare GEO proposals
-- [x] [T1049](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1049) `BODY-09` — 1. Agree the questions you want to win
-- [x] [T1050](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1050) `BODY-10` — 2. Separate groundwork from extras
-- [x] [T1051](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1051) `BODY-11` — 3. Ask for the measurement method in writing
-- [x] [T1052](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1052) `BODY-12` — 4. Check access and data ownership
-- [x] [T1053](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1053) `BODY-13` — From our work at Kaff
-- [x] [T1054](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1054) `BODY-14` — Frequently asked questions
-- [x] [T1055](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1055) `BODY-15` — How is a GEO provider different from a regular SEO agency?
-- [x] [T1056](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1056) `BODY-16` — Can a GEO provider guarantee our brand appears in ChatGPT?
-- [x] [T1057](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1057) `BODY-17` — Do we need an llms.txt file?
-- [x] [T1058](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1058) `BODY-18` — How do we check a GEO provider's work?
-- [x] [T1059](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1059) `BODY-19` — Conclusion
-- [x] [T1060](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1060) `S02` — Want this applied to your brand?
-- [x] [T1061](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1061) `S03` — Keep reading
-- [x] [T1062](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1062) `S03-B01` — What Is a Creative Agency and When Does a Company Need One?
-- [x] [T1063](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1063) `S03-B02` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
-- [x] [T1064](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1064) `S03-B03` — TikTok Live Shopping: How to Structure a Session That Sells
-- [x] [T1065](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1065) `GATE` — Gate halaman /en/blog/how-to-choose-a-geo-provider
+- [ ] [T1038](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1038) `prepare` — Persiapan halaman /en/blog/how-to-choose-a-geo-provider
+- [ ] [T1039](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1039) `S01` — How to Choose a GEO Provider: Questions Before You Hire
+- [ ] [T1040](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1040) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1041](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1041) `BODY-01` — Why choosing a GEO provider is harder than choosing an SEO agency
+- [ ] [T1042](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1042) `BODY-02` — GEO provider checklist
+- [ ] [T1043](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1043) `BODY-03` — 10 questions to ask a prospective GEO provider
+- [ ] [T1044](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1044) `BODY-04` — Strategy and technical groundwork
+- [ ] [T1045](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1045) `BODY-05` — Content and reputation
+- [ ] [T1046](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1046) `BODY-06` — Measurement and reporting
+- [ ] [T1047](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1047) `BODY-07` — Red flags in a GEO proposal
+- [ ] [T1048](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1048) `BODY-08` — How to compare GEO proposals
+- [ ] [T1049](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1049) `BODY-09` — 1. Agree the questions you want to win
+- [ ] [T1050](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1050) `BODY-10` — 2. Separate groundwork from extras
+- [ ] [T1051](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1051) `BODY-11` — 3. Ask for the measurement method in writing
+- [ ] [T1052](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1052) `BODY-12` — 4. Check access and data ownership
+- [ ] [T1053](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1053) `BODY-13` — From our work at Kaff
+- [ ] [T1054](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1054) `BODY-14` — Frequently asked questions
+- [ ] [T1055](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1055) `BODY-15` — How is a GEO provider different from a regular SEO agency?
+- [ ] [T1056](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1056) `BODY-16` — Can a GEO provider guarantee our brand appears in ChatGPT?
+- [ ] [T1057](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1057) `BODY-17` — Do we need an llms.txt file?
+- [ ] [T1058](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1058) `BODY-18` — How do we check a GEO provider's work?
+- [ ] [T1059](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1059) `BODY-19` — Conclusion
+- [ ] [T1060](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1060) `S02` — Want this applied to your brand?
+- [ ] [T1061](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1061) `S03` — Keep reading
+- [ ] [T1062](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1062) `S03-B01` — What Is a Creative Agency and When Does a Company Need One?
+- [ ] [T1063](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1063) `S03-B02` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
+- [ ] [T1064](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1064) `S03-B03` — TikTok Live Shopping: How to Structure a Session That Sells
+- [ ] [T1065](pages/P35-en__blog__how-to-choose-a-geo-provider.md#t1065) `GATE` — Gate halaman /en/blog/how-to-choose-a-geo-provider
 ## F08 — Dua belas artikel: satu pasangan per subfase / P36 /blog/cara-memilih-social-media-agency
 
-- [x] [T1066](pages/P36-blog__cara-memilih-social-media-agency.md#t1066) `prepare` — Persiapan halaman /blog/cara-memilih-social-media-agency
-- [x] [T1067](pages/P36-blog__cara-memilih-social-media-agency.md#t1067) `S01` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T1068](pages/P36-blog__cara-memilih-social-media-agency.md#t1068) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1069](pages/P36-blog__cara-memilih-social-media-agency.md#t1069) `BODY-01` — Sebelum menghubungi agency, siapkan tiga hal ini
-- [x] [T1070](pages/P36-blog__cara-memilih-social-media-agency.md#t1070) `BODY-02` — Checklist memilih social media agency
-- [x] [T1071](pages/P36-blog__cara-memilih-social-media-agency.md#t1071) `BODY-03` — 12 pertanyaan untuk calon social media agency
-- [x] [T1072](pages/P36-blog__cara-memilih-social-media-agency.md#t1072) `BODY-04` — Strategi dan tim
-- [x] [T1073](pages/P36-blog__cara-memilih-social-media-agency.md#t1073) `BODY-05` — Produksi dan persetujuan
-- [x] [T1074](pages/P36-blog__cara-memilih-social-media-agency.md#t1074) `BODY-06` — Laporan dan hasil
-- [x] [T1075](pages/P36-blog__cara-memilih-social-media-agency.md#t1075) `BODY-07` — Akses akun, data, dan kontrak
-- [x] [T1076](pages/P36-blog__cara-memilih-social-media-agency.md#t1076) `BODY-08` — Tanda bahaya yang sebaiknya tidak diabaikan
-- [x] [T1077](pages/P36-blog__cara-memilih-social-media-agency.md#t1077) `BODY-09` — Cara membandingkan proposal dari beberapa agency
-- [x] [T1078](pages/P36-blog__cara-memilih-social-media-agency.md#t1078) `BODY-10` — 1. Samakan brief
-- [x] [T1079](pages/P36-blog__cara-memilih-social-media-agency.md#t1079) `BODY-11` — 2. Bandingkan ruang lingkup, bukan hanya harga
-- [x] [T1080](pages/P36-blog__cara-memilih-social-media-agency.md#t1080) `BODY-12` — 3. Nilai jawaban 12 pertanyaan
-- [x] [T1081](pages/P36-blog__cara-memilih-social-media-agency.md#t1081) `BODY-13` — 4. Mulai dengan durasi yang masuk akal
-- [x] [T1082](pages/P36-blog__cara-memilih-social-media-agency.md#t1082) `BODY-14` — Apa yang kami tunjukkan saat konsultasi pertama di Kaff
-- [x] [T1083](pages/P36-blog__cara-memilih-social-media-agency.md#t1083) `BODY-15` — Pertanyaan yang Sering Diajukan
-- [x] [T1084](pages/P36-blog__cara-memilih-social-media-agency.md#t1084) `BODY-16` — Apa yang paling penting saat memilih social media agency?
-- [x] [T1085](pages/P36-blog__cara-memilih-social-media-agency.md#t1085) `BODY-17` — Apakah agency boleh meminta password akun Instagram atau TikTok kami?
-- [x] [T1086](pages/P36-blog__cara-memilih-social-media-agency.md#t1086) `BODY-18` — Berapa banyak agency yang sebaiknya dibandingkan?
-- [x] [T1087](pages/P36-blog__cara-memilih-social-media-agency.md#t1087) `BODY-19` — Apakah agency yang menjamin followers pasti buruk?
-- [x] [T1088](pages/P36-blog__cara-memilih-social-media-agency.md#t1088) `BODY-20` — Kesimpulan
-- [x] [T1089](pages/P36-blog__cara-memilih-social-media-agency.md#t1089) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1090](pages/P36-blog__cara-memilih-social-media-agency.md#t1090) `S03` — Artikel lainnya
-- [x] [T1091](pages/P36-blog__cara-memilih-social-media-agency.md#t1091) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T1092](pages/P36-blog__cara-memilih-social-media-agency.md#t1092) `S03-B02` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T1093](pages/P36-blog__cara-memilih-social-media-agency.md#t1093) `S03-B03` — Cara Membangun Loyalitas Audiens di Media Sosial
-- [x] [T1094](pages/P36-blog__cara-memilih-social-media-agency.md#t1094) `GATE` — Gate halaman /blog/cara-memilih-social-media-agency
+- [ ] [T1066](pages/P36-blog__cara-memilih-social-media-agency.md#t1066) `prepare` — Persiapan halaman /blog/cara-memilih-social-media-agency
+- [ ] [T1067](pages/P36-blog__cara-memilih-social-media-agency.md#t1067) `S01` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T1068](pages/P36-blog__cara-memilih-social-media-agency.md#t1068) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1069](pages/P36-blog__cara-memilih-social-media-agency.md#t1069) `BODY-01` — Sebelum menghubungi agency, siapkan tiga hal ini
+- [ ] [T1070](pages/P36-blog__cara-memilih-social-media-agency.md#t1070) `BODY-02` — Checklist memilih social media agency
+- [ ] [T1071](pages/P36-blog__cara-memilih-social-media-agency.md#t1071) `BODY-03` — 12 pertanyaan untuk calon social media agency
+- [ ] [T1072](pages/P36-blog__cara-memilih-social-media-agency.md#t1072) `BODY-04` — Strategi dan tim
+- [ ] [T1073](pages/P36-blog__cara-memilih-social-media-agency.md#t1073) `BODY-05` — Produksi dan persetujuan
+- [ ] [T1074](pages/P36-blog__cara-memilih-social-media-agency.md#t1074) `BODY-06` — Laporan dan hasil
+- [ ] [T1075](pages/P36-blog__cara-memilih-social-media-agency.md#t1075) `BODY-07` — Akses akun, data, dan kontrak
+- [ ] [T1076](pages/P36-blog__cara-memilih-social-media-agency.md#t1076) `BODY-08` — Tanda bahaya yang sebaiknya tidak diabaikan
+- [ ] [T1077](pages/P36-blog__cara-memilih-social-media-agency.md#t1077) `BODY-09` — Cara membandingkan proposal dari beberapa agency
+- [ ] [T1078](pages/P36-blog__cara-memilih-social-media-agency.md#t1078) `BODY-10` — 1. Samakan brief
+- [ ] [T1079](pages/P36-blog__cara-memilih-social-media-agency.md#t1079) `BODY-11` — 2. Bandingkan ruang lingkup, bukan hanya harga
+- [ ] [T1080](pages/P36-blog__cara-memilih-social-media-agency.md#t1080) `BODY-12` — 3. Nilai jawaban 12 pertanyaan
+- [ ] [T1081](pages/P36-blog__cara-memilih-social-media-agency.md#t1081) `BODY-13` — 4. Mulai dengan durasi yang masuk akal
+- [ ] [T1082](pages/P36-blog__cara-memilih-social-media-agency.md#t1082) `BODY-14` — Apa yang kami tunjukkan saat konsultasi pertama di Kaff
+- [ ] [T1083](pages/P36-blog__cara-memilih-social-media-agency.md#t1083) `BODY-15` — Pertanyaan yang Sering Diajukan
+- [ ] [T1084](pages/P36-blog__cara-memilih-social-media-agency.md#t1084) `BODY-16` — Apa yang paling penting saat memilih social media agency?
+- [ ] [T1085](pages/P36-blog__cara-memilih-social-media-agency.md#t1085) `BODY-17` — Apakah agency boleh meminta password akun Instagram atau TikTok kami?
+- [ ] [T1086](pages/P36-blog__cara-memilih-social-media-agency.md#t1086) `BODY-18` — Berapa banyak agency yang sebaiknya dibandingkan?
+- [ ] [T1087](pages/P36-blog__cara-memilih-social-media-agency.md#t1087) `BODY-19` — Apakah agency yang menjamin followers pasti buruk?
+- [ ] [T1088](pages/P36-blog__cara-memilih-social-media-agency.md#t1088) `BODY-20` — Kesimpulan
+- [ ] [T1089](pages/P36-blog__cara-memilih-social-media-agency.md#t1089) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1090](pages/P36-blog__cara-memilih-social-media-agency.md#t1090) `S03` — Artikel lainnya
+- [ ] [T1091](pages/P36-blog__cara-memilih-social-media-agency.md#t1091) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T1092](pages/P36-blog__cara-memilih-social-media-agency.md#t1092) `S03-B02` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T1093](pages/P36-blog__cara-memilih-social-media-agency.md#t1093) `S03-B03` — Cara Membangun Loyalitas Audiens di Media Sosial
+- [ ] [T1094](pages/P36-blog__cara-memilih-social-media-agency.md#t1094) `GATE` — Gate halaman /blog/cara-memilih-social-media-agency
 ## F08 — Dua belas artikel: satu pasangan per subfase / P37 /en/blog/how-to-choose-a-social-media-agency
 
-- [x] [T1095](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1095) `prepare` — Persiapan halaman /en/blog/how-to-choose-a-social-media-agency
-- [x] [T1096](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1096) `S01` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T1097](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1097) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1098](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1098) `BODY-01` — Before you contact any agency, get these three things ready
-- [x] [T1099](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1099) `BODY-02` — Social media agency checklist
-- [x] [T1100](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1100) `BODY-03` — 12 questions to ask a prospective social media agency
-- [x] [T1101](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1101) `BODY-04` — Strategy and team
-- [x] [T1102](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1102) `BODY-05` — Production and approval
-- [x] [T1103](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1103) `BODY-06` — Reporting and results
-- [x] [T1104](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1104) `BODY-07` — Account access, data and contract
-- [x] [T1105](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1105) `BODY-08` — Red flags you should not ignore
-- [x] [T1106](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1106) `BODY-09` — How to compare proposals from several agencies
-- [x] [T1107](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1107) `BODY-10` — 1. Send the same brief
-- [x] [T1108](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1108) `BODY-11` — 2. Compare scope, not just price
-- [x] [T1109](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1109) `BODY-12` — 3. Score the answers to the 12 questions
-- [x] [T1110](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1110) `BODY-13` — 4. Start with a sensible duration
-- [x] [T1111](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1111) `BODY-14` — What we show in a first consultation at Kaff
-- [x] [T1112](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1112) `BODY-15` — Frequently asked questions
-- [x] [T1113](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1113) `BODY-16` — What matters most when choosing a social media agency?
-- [x] [T1114](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1114) `BODY-17` — Should an agency ask for our Instagram or TikTok password?
-- [x] [T1115](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1115) `BODY-18` — How many agencies should we compare?
-- [x] [T1116](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1116) `BODY-19` — Is an agency that guarantees followers always a bad choice?
-- [x] [T1117](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1117) `BODY-20` — Conclusion
-- [x] [T1118](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1118) `S02` — Want this applied to your brand?
-- [x] [T1119](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1119) `S03` — Keep reading
-- [x] [T1120](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1120) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T1121](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1121) `S03-B02` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T1122](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1122) `S03-B03` — How to Build Audience Loyalty on Social Media
-- [x] [T1123](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1123) `GATE` — Gate halaman /en/blog/how-to-choose-a-social-media-agency
+- [ ] [T1095](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1095) `prepare` — Persiapan halaman /en/blog/how-to-choose-a-social-media-agency
+- [ ] [T1096](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1096) `S01` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T1097](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1097) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1098](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1098) `BODY-01` — Before you contact any agency, get these three things ready
+- [ ] [T1099](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1099) `BODY-02` — Social media agency checklist
+- [ ] [T1100](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1100) `BODY-03` — 12 questions to ask a prospective social media agency
+- [ ] [T1101](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1101) `BODY-04` — Strategy and team
+- [ ] [T1102](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1102) `BODY-05` — Production and approval
+- [ ] [T1103](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1103) `BODY-06` — Reporting and results
+- [ ] [T1104](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1104) `BODY-07` — Account access, data and contract
+- [ ] [T1105](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1105) `BODY-08` — Red flags you should not ignore
+- [ ] [T1106](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1106) `BODY-09` — How to compare proposals from several agencies
+- [ ] [T1107](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1107) `BODY-10` — 1. Send the same brief
+- [ ] [T1108](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1108) `BODY-11` — 2. Compare scope, not just price
+- [ ] [T1109](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1109) `BODY-12` — 3. Score the answers to the 12 questions
+- [ ] [T1110](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1110) `BODY-13` — 4. Start with a sensible duration
+- [ ] [T1111](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1111) `BODY-14` — What we show in a first consultation at Kaff
+- [ ] [T1112](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1112) `BODY-15` — Frequently asked questions
+- [ ] [T1113](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1113) `BODY-16` — What matters most when choosing a social media agency?
+- [ ] [T1114](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1114) `BODY-17` — Should an agency ask for our Instagram or TikTok password?
+- [ ] [T1115](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1115) `BODY-18` — How many agencies should we compare?
+- [ ] [T1116](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1116) `BODY-19` — Is an agency that guarantees followers always a bad choice?
+- [ ] [T1117](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1117) `BODY-20` — Conclusion
+- [ ] [T1118](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1118) `S02` — Want this applied to your brand?
+- [ ] [T1119](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1119) `S03` — Keep reading
+- [ ] [T1120](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1120) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T1121](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1121) `S03-B02` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T1122](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1122) `S03-B03` — How to Build Audience Loyalty on Social Media
+- [ ] [T1123](pages/P37-en__blog__how-to-choose-a-social-media-agency.md#t1123) `GATE` — Gate halaman /en/blog/how-to-choose-a-social-media-agency
 ## F08 — Dua belas artikel: satu pasangan per subfase / P38 /blog/cara-membuat-kalender-konten-media-sosial
 
-- [x] [T1124](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1124) `prepare` — Persiapan halaman /blog/cara-membuat-kalender-konten-media-sosial
-- [x] [T1125](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1125) `S01` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T1126](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1126) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1127](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1127) `BODY-01` — Kenapa bisnis butuh kalender konten?
-- [x] [T1128](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1128) `BODY-02` — 7 langkah membuat kalender konten media sosial
-- [x] [T1129](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1129) `BODY-03` — 1. Tetapkan tujuan bulan ini
-- [x] [T1130](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1130) `BODY-04` — 2. Petakan tanggal penting lebih dulu
-- [x] [T1131](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1131) `BODY-05` — 3. Tentukan ritme yang realistis
-- [x] [T1132](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1132) `BODY-06` — 4. Bagi konten ke beberapa pilar
-- [x] [T1133](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1133) `BODY-07` — 5. Isi ide konten dan formatnya
-- [x] [T1134](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1134) `BODY-08` — 6. Tetapkan alur produksi dan persetujuan
-- [x] [T1135](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1135) `BODY-09` — 7. Tinjau hasilnya setiap bulan
-- [x] [T1136](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1136) `BODY-10` — Template kalender konten media sosial
-- [x] [T1137](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1137) `BODY-11` — Bagaimana Kaff Agency menyusun kalender konten?
-- [x] [T1138](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1138) `BODY-12` — Kesalahan umum saat membuat kalender konten
-- [x] [T1139](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1139) `BODY-13` — Pertanyaan yang Sering Diajukan
-- [x] [T1140](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1140) `BODY-14` — Berapa jauh ke depan kalender konten sebaiknya disusun?
-- [x] [T1141](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1141) `BODY-15` — Apa tool terbaik untuk membuat kalender konten?
-- [x] [T1142](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1142) `BODY-16` — Berapa kali sebaiknya bisnis posting di media sosial?
-- [x] [T1143](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1143) `BODY-17` — Bolehkah konten di luar kalender diposting?
-- [x] [T1144](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1144) `BODY-18` — Kesimpulan
-- [x] [T1145](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1145) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1146](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1146) `S03` — Artikel lainnya
-- [x] [T1147](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1147) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T1148](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1148) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T1149](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1149) `S03-B03` — Cara Membangun Loyalitas Audiens di Media Sosial
-- [x] [T1150](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1150) `GATE` — Gate halaman /blog/cara-membuat-kalender-konten-media-sosial
+- [ ] [T1124](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1124) `prepare` — Persiapan halaman /blog/cara-membuat-kalender-konten-media-sosial
+- [ ] [T1125](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1125) `S01` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T1126](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1126) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1127](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1127) `BODY-01` — Kenapa bisnis butuh kalender konten?
+- [ ] [T1128](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1128) `BODY-02` — 7 langkah membuat kalender konten media sosial
+- [ ] [T1129](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1129) `BODY-03` — 1. Tetapkan tujuan bulan ini
+- [ ] [T1130](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1130) `BODY-04` — 2. Petakan tanggal penting lebih dulu
+- [ ] [T1131](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1131) `BODY-05` — 3. Tentukan ritme yang realistis
+- [ ] [T1132](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1132) `BODY-06` — 4. Bagi konten ke beberapa pilar
+- [ ] [T1133](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1133) `BODY-07` — 5. Isi ide konten dan formatnya
+- [ ] [T1134](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1134) `BODY-08` — 6. Tetapkan alur produksi dan persetujuan
+- [ ] [T1135](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1135) `BODY-09` — 7. Tinjau hasilnya setiap bulan
+- [ ] [T1136](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1136) `BODY-10` — Template kalender konten media sosial
+- [ ] [T1137](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1137) `BODY-11` — Bagaimana Kaff Agency menyusun kalender konten?
+- [ ] [T1138](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1138) `BODY-12` — Kesalahan umum saat membuat kalender konten
+- [ ] [T1139](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1139) `BODY-13` — Pertanyaan yang Sering Diajukan
+- [ ] [T1140](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1140) `BODY-14` — Berapa jauh ke depan kalender konten sebaiknya disusun?
+- [ ] [T1141](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1141) `BODY-15` — Apa tool terbaik untuk membuat kalender konten?
+- [ ] [T1142](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1142) `BODY-16` — Berapa kali sebaiknya bisnis posting di media sosial?
+- [ ] [T1143](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1143) `BODY-17` — Bolehkah konten di luar kalender diposting?
+- [ ] [T1144](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1144) `BODY-18` — Kesimpulan
+- [ ] [T1145](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1145) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1146](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1146) `S03` — Artikel lainnya
+- [ ] [T1147](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1147) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T1148](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1148) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T1149](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1149) `S03-B03` — Cara Membangun Loyalitas Audiens di Media Sosial
+- [ ] [T1150](pages/P38-blog__cara-membuat-kalender-konten-media-sosial.md#t1150) `GATE` — Gate halaman /blog/cara-membuat-kalender-konten-media-sosial
 ## F08 — Dua belas artikel: satu pasangan per subfase / P39 /en/blog/social-media-content-calendar-for-business
 
-- [x] [T1151](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1151) `prepare` — Persiapan halaman /en/blog/social-media-content-calendar-for-business
-- [x] [T1152](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1152) `S01` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T1153](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1153) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1154](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1154) `BODY-01` — Why does a business need a content calendar?
-- [x] [T1155](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1155) `BODY-02` — 7 steps to build a social media content calendar
-- [x] [T1156](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1156) `BODY-03` — 1. Set this month's goals
-- [x] [T1157](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1157) `BODY-04` — 2. Map the key dates first
-- [x] [T1158](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1158) `BODY-05` — 3. Pick a realistic rhythm
-- [x] [T1159](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1159) `BODY-06` — 4. Split content into a few pillars
-- [x] [T1160](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1160) `BODY-07` — 5. Fill in ideas and formats
-- [x] [T1161](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1161) `BODY-08` — 6. Set up production and approval
-- [x] [T1162](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1162) `BODY-09` — 7. Review results every month
-- [x] [T1163](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1163) `BODY-10` — Social media content calendar template
-- [x] [T1164](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1164) `BODY-11` — How does Kaff Agency build a content calendar?
-- [x] [T1165](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1165) `BODY-12` — Common content calendar mistakes
-- [x] [T1166](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1166) `BODY-13` — Frequently asked questions
-- [x] [T1167](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1167) `BODY-14` — How far ahead should a content calendar be planned?
-- [x] [T1168](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1168) `BODY-15` — What's the best tool for a content calendar?
-- [x] [T1169](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1169) `BODY-16` — How often should a business post on social media?
-- [x] [T1170](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1170) `BODY-17` — Can we post content that isn't on the calendar?
-- [x] [T1171](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1171) `BODY-18` — Conclusion
-- [x] [T1172](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1172) `S02` — Want this applied to your brand?
-- [x] [T1173](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1173) `S03` — Keep reading
-- [x] [T1174](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1174) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T1175](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1175) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T1176](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1176) `S03-B03` — How to Build Audience Loyalty on Social Media
-- [x] [T1177](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1177) `GATE` — Gate halaman /en/blog/social-media-content-calendar-for-business
+- [ ] [T1151](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1151) `prepare` — Persiapan halaman /en/blog/social-media-content-calendar-for-business
+- [ ] [T1152](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1152) `S01` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T1153](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1153) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1154](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1154) `BODY-01` — Why does a business need a content calendar?
+- [ ] [T1155](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1155) `BODY-02` — 7 steps to build a social media content calendar
+- [ ] [T1156](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1156) `BODY-03` — 1. Set this month's goals
+- [ ] [T1157](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1157) `BODY-04` — 2. Map the key dates first
+- [ ] [T1158](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1158) `BODY-05` — 3. Pick a realistic rhythm
+- [ ] [T1159](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1159) `BODY-06` — 4. Split content into a few pillars
+- [ ] [T1160](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1160) `BODY-07` — 5. Fill in ideas and formats
+- [ ] [T1161](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1161) `BODY-08` — 6. Set up production and approval
+- [ ] [T1162](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1162) `BODY-09` — 7. Review results every month
+- [ ] [T1163](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1163) `BODY-10` — Social media content calendar template
+- [ ] [T1164](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1164) `BODY-11` — How does Kaff Agency build a content calendar?
+- [ ] [T1165](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1165) `BODY-12` — Common content calendar mistakes
+- [ ] [T1166](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1166) `BODY-13` — Frequently asked questions
+- [ ] [T1167](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1167) `BODY-14` — How far ahead should a content calendar be planned?
+- [ ] [T1168](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1168) `BODY-15` — What's the best tool for a content calendar?
+- [ ] [T1169](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1169) `BODY-16` — How often should a business post on social media?
+- [ ] [T1170](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1170) `BODY-17` — Can we post content that isn't on the calendar?
+- [ ] [T1171](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1171) `BODY-18` — Conclusion
+- [ ] [T1172](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1172) `S02` — Want this applied to your brand?
+- [ ] [T1173](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1173) `S03` — Keep reading
+- [ ] [T1174](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1174) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T1175](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1175) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T1176](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1176) `S03-B03` — How to Build Audience Loyalty on Social Media
+- [ ] [T1177](pages/P39-en__blog__social-media-content-calendar-for-business.md#t1177) `GATE` — Gate halaman /en/blog/social-media-content-calendar-for-business
 ## F08 — Dua belas artikel: satu pasangan per subfase / P40 /blog/membangun-loyalitas-audiens-media-sosial
 
-- [x] [T1178](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1178) `prepare` — Persiapan halaman /blog/membangun-loyalitas-audiens-media-sosial
-- [x] [T1179](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1179) `S01` — Cara Membangun Loyalitas Audiens di Media Sosial
-- [x] [T1180](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1180) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1181](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1181) `BODY-01` — Apa yang dimaksud loyalitas audiens di media sosial?
-- [x] [T1182](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1182) `BODY-02` — Kenapa loyalitas audiens penting untuk brand?
-- [x] [T1183](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1183) `BODY-03` — 7 cara membangun loyalitas audiens
-- [x] [T1184](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1184) `BODY-04` — 1. Tentukan audiens inti yang ingin Anda layani
-- [x] [T1185](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1185) `BODY-05` — 2. Buat konten yang layak disimpan dan dibagikan
-- [x] [T1186](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1186) `BODY-06` — 3. Balas dengan cepat, dan akui di depan umum dulu
-- [x] [T1187](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1187) `BODY-07` — 4. Ajak audiens ikut bicara dan ikut memutuskan
-- [x] [T1188](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1188) `BODY-08` — 5. Sediakan ruang yang lebih dekat untuk audiens setia
-- [x] [T1189](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1189) `BODY-09` — 6. Jaga konsistensi suara dan janji
-- [x] [T1190](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1190) `BODY-10` — 7. Akui dan hargai audiens yang sudah setia
-- [x] [T1191](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1191) `BODY-11` — Bagaimana mengukur loyalitas audiens?
-- [x] [T1192](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1192) `BODY-12` — Bagaimana Kaff menerapkannya?
-- [x] [T1193](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1193) `BODY-13` — Kesalahan yang membuat audiens pergi
-- [x] [T1194](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1194) `BODY-14` — Pertanyaan yang Sering Diajukan
-- [x] [T1195](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1195) `BODY-15` — Apa bedanya engagement dengan loyalitas audiens?
-- [x] [T1196](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1196) `BODY-16` — Berapa lama membangun loyalitas audiens di media sosial?
-- [x] [T1197](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1197) `BODY-17` — Apakah giveaway membantu membangun loyalitas?
-- [x] [T1198](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1198) `BODY-18` — Platform mana yang paling cocok untuk membangun komunitas brand?
-- [x] [T1199](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1199) `BODY-19` — Kesimpulan
-- [x] [T1200](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1200) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1201](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1201) `S03` — Artikel lainnya
-- [x] [T1202](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1202) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T1203](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1203) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T1204](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1204) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T1205](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1205) `GATE` — Gate halaman /blog/membangun-loyalitas-audiens-media-sosial
+- [ ] [T1178](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1178) `prepare` — Persiapan halaman /blog/membangun-loyalitas-audiens-media-sosial
+- [ ] [T1179](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1179) `S01` — Cara Membangun Loyalitas Audiens di Media Sosial
+- [ ] [T1180](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1180) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1181](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1181) `BODY-01` — Apa yang dimaksud loyalitas audiens di media sosial?
+- [ ] [T1182](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1182) `BODY-02` — Kenapa loyalitas audiens penting untuk brand?
+- [ ] [T1183](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1183) `BODY-03` — 7 cara membangun loyalitas audiens
+- [ ] [T1184](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1184) `BODY-04` — 1. Tentukan audiens inti yang ingin Anda layani
+- [ ] [T1185](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1185) `BODY-05` — 2. Buat konten yang layak disimpan dan dibagikan
+- [ ] [T1186](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1186) `BODY-06` — 3. Balas dengan cepat, dan akui di depan umum dulu
+- [ ] [T1187](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1187) `BODY-07` — 4. Ajak audiens ikut bicara dan ikut memutuskan
+- [ ] [T1188](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1188) `BODY-08` — 5. Sediakan ruang yang lebih dekat untuk audiens setia
+- [ ] [T1189](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1189) `BODY-09` — 6. Jaga konsistensi suara dan janji
+- [ ] [T1190](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1190) `BODY-10` — 7. Akui dan hargai audiens yang sudah setia
+- [ ] [T1191](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1191) `BODY-11` — Bagaimana mengukur loyalitas audiens?
+- [ ] [T1192](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1192) `BODY-12` — Bagaimana Kaff menerapkannya?
+- [ ] [T1193](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1193) `BODY-13` — Kesalahan yang membuat audiens pergi
+- [ ] [T1194](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1194) `BODY-14` — Pertanyaan yang Sering Diajukan
+- [ ] [T1195](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1195) `BODY-15` — Apa bedanya engagement dengan loyalitas audiens?
+- [ ] [T1196](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1196) `BODY-16` — Berapa lama membangun loyalitas audiens di media sosial?
+- [ ] [T1197](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1197) `BODY-17` — Apakah giveaway membantu membangun loyalitas?
+- [ ] [T1198](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1198) `BODY-18` — Platform mana yang paling cocok untuk membangun komunitas brand?
+- [ ] [T1199](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1199) `BODY-19` — Kesimpulan
+- [ ] [T1200](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1200) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1201](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1201) `S03` — Artikel lainnya
+- [ ] [T1202](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1202) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T1203](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1203) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T1204](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1204) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T1205](pages/P40-blog__membangun-loyalitas-audiens-media-sosial.md#t1205) `GATE` — Gate halaman /blog/membangun-loyalitas-audiens-media-sosial
 ## F08 — Dua belas artikel: satu pasangan per subfase / P41 /en/blog/build-audience-loyalty-on-social-media
 
-- [x] [T1206](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1206) `prepare` — Persiapan halaman /en/blog/build-audience-loyalty-on-social-media
-- [x] [T1207](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1207) `S01` — How to Build Audience Loyalty on Social Media
-- [x] [T1208](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1208) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1209](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1209) `BODY-01` — What does audience loyalty on social media mean?
-- [x] [T1210](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1210) `BODY-02` — Why does audience loyalty matter for brands?
-- [x] [T1211](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1211) `BODY-03` — 7 ways to build audience loyalty
-- [x] [T1212](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1212) `BODY-04` — 1. Define the core audience you want to serve
-- [x] [T1213](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1213) `BODY-05` — 2. Create content worth saving and sharing
-- [x] [T1214](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1214) `BODY-06` — 3. Reply quickly, and acknowledge publicly first
-- [x] [T1215](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1215) `BODY-07` — 4. Invite your audience into the conversation and the decisions
-- [x] [T1216](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1216) `BODY-08` — 5. Give loyal followers a closer space
-- [x] [T1217](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1217) `BODY-09` — 6. Keep your voice and your promises consistent
-- [x] [T1218](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1218) `BODY-10` — 7. Recognize and reward the people who are already loyal
-- [x] [T1219](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1219) `BODY-11` — How do you measure audience loyalty?
-- [x] [T1220](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1220) `BODY-12` — How does Kaff put this into practice?
-- [x] [T1221](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1221) `BODY-13` — Mistakes that drive audiences away
-- [x] [T1222](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1222) `BODY-14` — Frequently asked questions
-- [x] [T1223](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1223) `BODY-15` — What's the difference between engagement and audience loyalty?
-- [x] [T1224](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1224) `BODY-16` — How long does it take to build audience loyalty on social media?
-- [x] [T1225](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1225) `BODY-17` — Do giveaways help build loyalty?
-- [x] [T1226](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1226) `BODY-18` — Which platform is best for building a brand community?
-- [x] [T1227](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1227) `BODY-19` — Conclusion
-- [x] [T1228](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1228) `S02` — Want this applied to your brand?
-- [x] [T1229](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1229) `S03` — Keep reading
-- [x] [T1230](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1230) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T1231](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1231) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T1232](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1232) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T1233](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1233) `GATE` — Gate halaman /en/blog/build-audience-loyalty-on-social-media
+- [ ] [T1206](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1206) `prepare` — Persiapan halaman /en/blog/build-audience-loyalty-on-social-media
+- [ ] [T1207](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1207) `S01` — How to Build Audience Loyalty on Social Media
+- [ ] [T1208](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1208) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1209](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1209) `BODY-01` — What does audience loyalty on social media mean?
+- [ ] [T1210](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1210) `BODY-02` — Why does audience loyalty matter for brands?
+- [ ] [T1211](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1211) `BODY-03` — 7 ways to build audience loyalty
+- [ ] [T1212](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1212) `BODY-04` — 1. Define the core audience you want to serve
+- [ ] [T1213](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1213) `BODY-05` — 2. Create content worth saving and sharing
+- [ ] [T1214](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1214) `BODY-06` — 3. Reply quickly, and acknowledge publicly first
+- [ ] [T1215](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1215) `BODY-07` — 4. Invite your audience into the conversation and the decisions
+- [ ] [T1216](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1216) `BODY-08` — 5. Give loyal followers a closer space
+- [ ] [T1217](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1217) `BODY-09` — 6. Keep your voice and your promises consistent
+- [ ] [T1218](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1218) `BODY-10` — 7. Recognize and reward the people who are already loyal
+- [ ] [T1219](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1219) `BODY-11` — How do you measure audience loyalty?
+- [ ] [T1220](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1220) `BODY-12` — How does Kaff put this into practice?
+- [ ] [T1221](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1221) `BODY-13` — Mistakes that drive audiences away
+- [ ] [T1222](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1222) `BODY-14` — Frequently asked questions
+- [ ] [T1223](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1223) `BODY-15` — What's the difference between engagement and audience loyalty?
+- [ ] [T1224](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1224) `BODY-16` — How long does it take to build audience loyalty on social media?
+- [ ] [T1225](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1225) `BODY-17` — Do giveaways help build loyalty?
+- [ ] [T1226](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1226) `BODY-18` — Which platform is best for building a brand community?
+- [ ] [T1227](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1227) `BODY-19` — Conclusion
+- [ ] [T1228](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1228) `S02` — Want this applied to your brand?
+- [ ] [T1229](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1229) `S03` — Keep reading
+- [ ] [T1230](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1230) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T1231](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1231) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T1232](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1232) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T1233](pages/P41-en__blog__build-audience-loyalty-on-social-media.md#t1233) `GATE` — Gate halaman /en/blog/build-audience-loyalty-on-social-media
 ## F08 — Dua belas artikel: satu pasangan per subfase / P42 /blog/perbedaan-social-media-strategist-specialist-marketing
 
-- [x] [T1234](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1234) `prepare` — Persiapan halaman /blog/perbedaan-social-media-strategist-specialist-marketing
-- [x] [T1235](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1235) `S01` — Perbedaan Social Media Strategist, Specialist & Marketing
-- [x] [T1236](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1236) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1237](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1237) `BODY-01` — Kenapa ketiga peran ini sering tertukar?
-- [x] [T1238](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1238) `BODY-02` — Apa itu social media strategist?
-- [x] [T1239](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1239) `BODY-03` — Apa itu social media specialist?
-- [x] [T1240](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1240) `BODY-04` — Lalu, apa bedanya dengan social media marketing?
-- [x] [T1241](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1241) `BODY-05` — Tabel perbandingan: strategist vs specialist vs marketing
-- [x] [T1242](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1242) `BODY-06` — Bagaimana Kaff membagi peran ini di dalam tim?
-- [x] [T1243](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1243) `BODY-07` — 1. Brief dan audit
-- [x] [T1244](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1244) `BODY-08` — 2. Strategi dan kalender
-- [x] [T1245](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1245) `BODY-09` — 3. Review dan persetujuan
-- [x] [T1246](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1246) `BODY-10` — 4. Produksi, posting, dan evaluasi
-- [x] [T1247](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1247) `BODY-11` — Peran mana yang Anda butuhkan lebih dulu?
-- [x] [T1248](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1248) `BODY-12` — Pertanyaan yang Sering Diajukan
-- [x] [T1249](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1249) `BODY-13` — Social media strategist adalah apa, secara singkat?
-- [x] [T1250](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1250) `BODY-14` — Apakah social media specialist sama dengan admin media sosial?
-- [x] [T1251](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1251) `BODY-15` — Mana yang lebih senior, strategist atau specialist?
-- [x] [T1252](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1252) `BODY-16` — Apakah perusahaan kecil perlu merekrut ketiganya?
-- [x] [T1253](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1253) `BODY-17` — Kesimpulan
-- [x] [T1254](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1254) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1255](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1255) `S03` — Artikel lainnya
-- [x] [T1256](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1256) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T1257](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1257) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T1258](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1258) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T1259](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1259) `GATE` — Gate halaman /blog/perbedaan-social-media-strategist-specialist-marketing
+- [ ] [T1234](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1234) `prepare` — Persiapan halaman /blog/perbedaan-social-media-strategist-specialist-marketing
+- [ ] [T1235](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1235) `S01` — Perbedaan Social Media Strategist, Specialist & Marketing
+- [ ] [T1236](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1236) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1237](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1237) `BODY-01` — Kenapa ketiga peran ini sering tertukar?
+- [ ] [T1238](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1238) `BODY-02` — Apa itu social media strategist?
+- [ ] [T1239](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1239) `BODY-03` — Apa itu social media specialist?
+- [ ] [T1240](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1240) `BODY-04` — Lalu, apa bedanya dengan social media marketing?
+- [ ] [T1241](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1241) `BODY-05` — Tabel perbandingan: strategist vs specialist vs marketing
+- [ ] [T1242](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1242) `BODY-06` — Bagaimana Kaff membagi peran ini di dalam tim?
+- [ ] [T1243](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1243) `BODY-07` — 1. Brief dan audit
+- [ ] [T1244](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1244) `BODY-08` — 2. Strategi dan kalender
+- [ ] [T1245](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1245) `BODY-09` — 3. Review dan persetujuan
+- [ ] [T1246](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1246) `BODY-10` — 4. Produksi, posting, dan evaluasi
+- [ ] [T1247](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1247) `BODY-11` — Peran mana yang Anda butuhkan lebih dulu?
+- [ ] [T1248](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1248) `BODY-12` — Pertanyaan yang Sering Diajukan
+- [ ] [T1249](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1249) `BODY-13` — Social media strategist adalah apa, secara singkat?
+- [ ] [T1250](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1250) `BODY-14` — Apakah social media specialist sama dengan admin media sosial?
+- [ ] [T1251](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1251) `BODY-15` — Mana yang lebih senior, strategist atau specialist?
+- [ ] [T1252](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1252) `BODY-16` — Apakah perusahaan kecil perlu merekrut ketiganya?
+- [ ] [T1253](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1253) `BODY-17` — Kesimpulan
+- [ ] [T1254](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1254) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1255](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1255) `S03` — Artikel lainnya
+- [ ] [T1256](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1256) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T1257](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1257) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T1258](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1258) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T1259](pages/P42-blog__perbedaan-social-media-strategist-specialist-marketing.md#t1259) `GATE` — Gate halaman /blog/perbedaan-social-media-strategist-specialist-marketing
 ## F08 — Dua belas artikel: satu pasangan per subfase / P43 /en/blog/social-media-strategist-vs-specialist-vs-marketing
 
-- [x] [T1260](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1260) `prepare` — Persiapan halaman /en/blog/social-media-strategist-vs-specialist-vs-marketing
-- [x] [T1261](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1261) `S01` — Social Media Strategist vs Specialist vs Marketing Roles
-- [x] [T1262](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1262) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1263](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1263) `BODY-01` — Why do these three roles get mixed up?
-- [x] [T1264](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1264) `BODY-02` — What is a social media strategist?
-- [x] [T1265](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1265) `BODY-03` — What is a social media specialist?
-- [x] [T1266](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1266) `BODY-04` — So how is that different from social media marketing?
-- [x] [T1267](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1267) `BODY-05` — Comparison table: strategist vs specialist vs marketing
-- [x] [T1268](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1268) `BODY-06` — How does Kaff split these roles in a team?
-- [x] [T1269](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1269) `BODY-07` — 1. Brief and audit
-- [x] [T1270](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1270) `BODY-08` — 2. Strategy and calendar
-- [x] [T1271](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1271) `BODY-09` — 3. Review and approval
-- [x] [T1272](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1272) `BODY-10` — 4. Production, posting and review
-- [x] [T1273](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1273) `BODY-11` — Which role do you need first?
-- [x] [T1274](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1274) `BODY-12` — Frequently asked questions
-- [x] [T1275](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1275) `BODY-13` — What is a social media strategist, in short?
-- [x] [T1276](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1276) `BODY-14` — Is a social media specialist the same as a social media admin?
-- [x] [T1277](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1277) `BODY-15` — Which is more senior, a strategist or a specialist?
-- [x] [T1278](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1278) `BODY-16` — Does a small company need to hire all three?
-- [x] [T1279](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1279) `BODY-17` — Conclusion
-- [x] [T1280](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1280) `S02` — Want this applied to your brand?
-- [x] [T1281](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1281) `S03` — Keep reading
-- [x] [T1282](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1282) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T1283](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1283) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T1284](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1284) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T1285](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1285) `GATE` — Gate halaman /en/blog/social-media-strategist-vs-specialist-vs-marketing
+- [ ] [T1260](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1260) `prepare` — Persiapan halaman /en/blog/social-media-strategist-vs-specialist-vs-marketing
+- [ ] [T1261](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1261) `S01` — Social Media Strategist vs Specialist vs Marketing Roles
+- [ ] [T1262](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1262) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1263](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1263) `BODY-01` — Why do these three roles get mixed up?
+- [ ] [T1264](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1264) `BODY-02` — What is a social media strategist?
+- [ ] [T1265](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1265) `BODY-03` — What is a social media specialist?
+- [ ] [T1266](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1266) `BODY-04` — So how is that different from social media marketing?
+- [ ] [T1267](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1267) `BODY-05` — Comparison table: strategist vs specialist vs marketing
+- [ ] [T1268](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1268) `BODY-06` — How does Kaff split these roles in a team?
+- [ ] [T1269](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1269) `BODY-07` — 1. Brief and audit
+- [ ] [T1270](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1270) `BODY-08` — 2. Strategy and calendar
+- [ ] [T1271](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1271) `BODY-09` — 3. Review and approval
+- [ ] [T1272](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1272) `BODY-10` — 4. Production, posting and review
+- [ ] [T1273](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1273) `BODY-11` — Which role do you need first?
+- [ ] [T1274](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1274) `BODY-12` — Frequently asked questions
+- [ ] [T1275](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1275) `BODY-13` — What is a social media strategist, in short?
+- [ ] [T1276](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1276) `BODY-14` — Is a social media specialist the same as a social media admin?
+- [ ] [T1277](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1277) `BODY-15` — Which is more senior, a strategist or a specialist?
+- [ ] [T1278](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1278) `BODY-16` — Does a small company need to hire all three?
+- [ ] [T1279](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1279) `BODY-17` — Conclusion
+- [ ] [T1280](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1280) `S02` — Want this applied to your brand?
+- [ ] [T1281](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1281) `S03` — Keep reading
+- [ ] [T1282](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1282) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T1283](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1283) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T1284](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1284) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T1285](pages/P43-en__blog__social-media-strategist-vs-specialist-vs-marketing.md#t1285) `GATE` — Gate halaman /en/blog/social-media-strategist-vs-specialist-vs-marketing
 ## F08 — Dua belas artikel: satu pasangan per subfase / P44 /blog/in-house-vs-agency-sosial-media
 
-- [x] [T1286](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1286) `prepare` — Persiapan halaman /blog/in-house-vs-agency-sosial-media
-- [x] [T1287](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1287) `S01` — In-House vs Agency Sosial Media: Mana yang Lebih Tepat?
-- [x] [T1288](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1288) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1289](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1289) `BODY-01` — Apa bedanya tim in-house dan agency sosial media?
-- [x] [T1290](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1290) `BODY-02` — Berapa biaya sebenarnya untuk satu karyawan sosial media?
-- [x] [T1291](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1291) `BODY-03` — Berapa lama sampai konten mulai berjalan?
-- [x] [T1292](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1292) `BODY-04` — 1. Brief dan audit akun
-- [x] [T1293](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1293) `BODY-05` — 2. Strategi dan content pillar
-- [x] [T1294](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1294) `BODY-06` — 3. Review dan persetujuan
-- [x] [T1295](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1295) `BODY-07` — 4. Produksi, posting, dan laporan
-- [x] [T1296](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1296) `BODY-08` — Perbandingan in-house vs agency
-- [x] [T1297](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1297) `BODY-09` — Kapan sebaiknya memilih in-house, agency, atau gabungan?
-- [x] [T1298](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1298) `BODY-10` — Pertanyaan yang Sering Diajukan
-- [x] [T1299](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1299) `BODY-11` — Apakah agency selalu lebih murah daripada tim in-house?
-- [x] [T1300](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1300) `BODY-12` — Apa saja biaya tim in-house selain gaji?
-- [x] [T1301](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1301) `BODY-13` — Bisakah memakai agency sekaligus punya tim internal?
-- [x] [T1302](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1302) `BODY-14` — Siapa pemilik akun dan aset kalau memakai agency?
-- [x] [T1303](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1303) `BODY-15` — Kesimpulan
-- [x] [T1304](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1304) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1305](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1305) `S03` — Artikel lainnya
-- [x] [T1306](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1306) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T1307](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1307) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T1308](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1308) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T1309](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1309) `GATE` — Gate halaman /blog/in-house-vs-agency-sosial-media
+- [ ] [T1286](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1286) `prepare` — Persiapan halaman /blog/in-house-vs-agency-sosial-media
+- [ ] [T1287](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1287) `S01` — In-House vs Agency Sosial Media: Mana yang Lebih Tepat?
+- [ ] [T1288](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1288) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1289](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1289) `BODY-01` — Apa bedanya tim in-house dan agency sosial media?
+- [ ] [T1290](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1290) `BODY-02` — Berapa biaya sebenarnya untuk satu karyawan sosial media?
+- [ ] [T1291](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1291) `BODY-03` — Berapa lama sampai konten mulai berjalan?
+- [ ] [T1292](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1292) `BODY-04` — 1. Brief dan audit akun
+- [ ] [T1293](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1293) `BODY-05` — 2. Strategi dan content pillar
+- [ ] [T1294](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1294) `BODY-06` — 3. Review dan persetujuan
+- [ ] [T1295](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1295) `BODY-07` — 4. Produksi, posting, dan laporan
+- [ ] [T1296](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1296) `BODY-08` — Perbandingan in-house vs agency
+- [ ] [T1297](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1297) `BODY-09` — Kapan sebaiknya memilih in-house, agency, atau gabungan?
+- [ ] [T1298](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1298) `BODY-10` — Pertanyaan yang Sering Diajukan
+- [ ] [T1299](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1299) `BODY-11` — Apakah agency selalu lebih murah daripada tim in-house?
+- [ ] [T1300](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1300) `BODY-12` — Apa saja biaya tim in-house selain gaji?
+- [ ] [T1301](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1301) `BODY-13` — Bisakah memakai agency sekaligus punya tim internal?
+- [ ] [T1302](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1302) `BODY-14` — Siapa pemilik akun dan aset kalau memakai agency?
+- [ ] [T1303](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1303) `BODY-15` — Kesimpulan
+- [ ] [T1304](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1304) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1305](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1305) `S03` — Artikel lainnya
+- [ ] [T1306](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1306) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T1307](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1307) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T1308](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1308) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T1309](pages/P44-blog__in-house-vs-agency-sosial-media.md#t1309) `GATE` — Gate halaman /blog/in-house-vs-agency-sosial-media
 ## F08 — Dua belas artikel: satu pasangan per subfase / P45 /en/blog/in-house-vs-social-media-agency
 
-- [x] [T1310](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1310) `prepare` — Persiapan halaman /en/blog/in-house-vs-social-media-agency
-- [x] [T1311](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1311) `S01` — In-House Team vs Social Media Agency: Which Fits?
-- [x] [T1312](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1312) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1313](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1313) `BODY-01` — What is the difference between an in-house team and a social media agency?
-- [x] [T1314](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1314) `BODY-02` — What does one social media employee really cost?
-- [x] [T1315](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1315) `BODY-03` — How long until content is up and running?
-- [x] [T1316](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1316) `BODY-04` — 1. Brief and account audit
-- [x] [T1317](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1317) `BODY-05` — 2. Strategy and content pillars
-- [x] [T1318](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1318) `BODY-06` — 3. Review and approval
-- [x] [T1319](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1319) `BODY-07` — 4. Production, posting and reporting
-- [x] [T1320](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1320) `BODY-08` — In-house vs agency at a glance
-- [x] [T1321](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1321) `BODY-09` — When should you choose in-house, an agency or both?
-- [x] [T1322](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1322) `BODY-10` — Frequently asked questions
-- [x] [T1323](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1323) `BODY-11` — Is an agency always cheaper than an in-house team?
-- [x] [T1324](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1324) `BODY-12` — What does an in-house team cost besides salary?
-- [x] [T1325](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1325) `BODY-13` — Can you use an agency and keep an internal team?
-- [x] [T1326](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1326) `BODY-14` — Who owns the accounts and assets when you work with an agency?
-- [x] [T1327](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1327) `BODY-15` — Conclusion
-- [x] [T1328](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1328) `S02` — Want this applied to your brand?
-- [x] [T1329](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1329) `S03` — Keep reading
-- [x] [T1330](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1330) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T1331](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1331) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T1332](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1332) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T1333](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1333) `GATE` — Gate halaman /en/blog/in-house-vs-social-media-agency
+- [ ] [T1310](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1310) `prepare` — Persiapan halaman /en/blog/in-house-vs-social-media-agency
+- [ ] [T1311](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1311) `S01` — In-House Team vs Social Media Agency: Which Fits?
+- [ ] [T1312](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1312) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1313](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1313) `BODY-01` — What is the difference between an in-house team and a social media agency?
+- [ ] [T1314](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1314) `BODY-02` — What does one social media employee really cost?
+- [ ] [T1315](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1315) `BODY-03` — How long until content is up and running?
+- [ ] [T1316](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1316) `BODY-04` — 1. Brief and account audit
+- [ ] [T1317](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1317) `BODY-05` — 2. Strategy and content pillars
+- [ ] [T1318](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1318) `BODY-06` — 3. Review and approval
+- [ ] [T1319](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1319) `BODY-07` — 4. Production, posting and reporting
+- [ ] [T1320](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1320) `BODY-08` — In-house vs agency at a glance
+- [ ] [T1321](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1321) `BODY-09` — When should you choose in-house, an agency or both?
+- [ ] [T1322](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1322) `BODY-10` — Frequently asked questions
+- [ ] [T1323](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1323) `BODY-11` — Is an agency always cheaper than an in-house team?
+- [ ] [T1324](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1324) `BODY-12` — What does an in-house team cost besides salary?
+- [ ] [T1325](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1325) `BODY-13` — Can you use an agency and keep an internal team?
+- [ ] [T1326](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1326) `BODY-14` — Who owns the accounts and assets when you work with an agency?
+- [ ] [T1327](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1327) `BODY-15` — Conclusion
+- [ ] [T1328](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1328) `S02` — Want this applied to your brand?
+- [ ] [T1329](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1329) `S03` — Keep reading
+- [ ] [T1330](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1330) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T1331](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1331) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T1332](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1332) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T1333](pages/P45-en__blog__in-house-vs-social-media-agency.md#t1333) `GATE` — Gate halaman /en/blog/in-house-vs-social-media-agency
 ## F08 — Dua belas artikel: satu pasangan per subfase / P46 /blog/biaya-jasa-kelola-sosial-media
 
-- [x] [T1334](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1334) `prepare` — Persiapan halaman /blog/biaya-jasa-kelola-sosial-media
-- [x] [T1335](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1335) `S01` — Biaya Jasa Kelola Sosial Media: 7 Faktor Penentunya
-- [x] [T1336](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1336) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1337](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1337) `BODY-01` — Kenapa harga jasa kelola sosial media sangat bervariasi?
-- [x] [T1338](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1338) `BODY-02` — 7 faktor yang menentukan biaya
-- [x] [T1339](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1339) `BODY-03` — 1. Jumlah dan jenis platform
-- [x] [T1340](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1340) `BODY-04` — 2. Volume dan format konten
-- [x] [T1341](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1341) `BODY-05` — 3. Kebutuhan produksi
-- [x] [T1342](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1342) `BODY-06` — 4. Community management
-- [x] [T1343](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1343) `BODY-07` — 5. Strategi, riset, dan pelaporan
-- [x] [T1344](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1344) `BODY-08` — 6. Iklan berbayar
-- [x] [T1345](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1345) `BODY-09` — 7. Durasi kontrak dan tambahan seperti KOL
-- [x] [T1346](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1346) `BODY-10` — Biaya apa yang biasanya termasuk, dan apa yang terpisah?
-- [x] [T1347](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1347) `BODY-11` — Bagaimana dibandingkan dengan tim in-house?
-- [x] [T1348](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1348) `BODY-12` — Cara membandingkan proposal agensi
-- [x] [T1349](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1349) `BODY-13` — 1. Samakan ruang lingkupnya dulu
-- [x] [T1350](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1350) `BODY-14` — 2. Hitung biaya per konten, bukan hanya total
-- [x] [T1351](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1351) `BODY-15` — 3. Tanyakan proses persetujuan dan revisi
-- [x] [T1352](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1352) `BODY-16` — 4. Pastikan kepemilikan akun dan aset jelas
-- [x] [T1353](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1353) `BODY-17` — 5. Cek isi laporan bulanan
-- [x] [T1354](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1354) `BODY-18` — Pertanyaan yang Sering Diajukan
-- [x] [T1355](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1355) `BODY-19` — Berapa biaya minimum jasa kelola sosial media?
-- [x] [T1356](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1356) `BODY-20` — Apakah budget iklan sudah termasuk dalam biaya kelola sosial media?
-- [x] [T1357](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1357) `BODY-21` — Lebih hemat kontrak bulanan atau jangka panjang?
-- [x] [T1358](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1358) `BODY-22` — Apa yang perlu disiapkan sebelum meminta penawaran?
-- [x] [T1359](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1359) `BODY-23` — Kesimpulan
-- [x] [T1360](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1360) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1361](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1361) `S03` — Artikel lainnya
-- [x] [T1362](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1362) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
-- [x] [T1363](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1363) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
-- [x] [T1364](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1364) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
-- [x] [T1365](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1365) `GATE` — Gate halaman /blog/biaya-jasa-kelola-sosial-media
+- [ ] [T1334](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1334) `prepare` — Persiapan halaman /blog/biaya-jasa-kelola-sosial-media
+- [ ] [T1335](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1335) `S01` — Biaya Jasa Kelola Sosial Media: 7 Faktor Penentunya
+- [ ] [T1336](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1336) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1337](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1337) `BODY-01` — Kenapa harga jasa kelola sosial media sangat bervariasi?
+- [ ] [T1338](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1338) `BODY-02` — 7 faktor yang menentukan biaya
+- [ ] [T1339](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1339) `BODY-03` — 1. Jumlah dan jenis platform
+- [ ] [T1340](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1340) `BODY-04` — 2. Volume dan format konten
+- [ ] [T1341](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1341) `BODY-05` — 3. Kebutuhan produksi
+- [ ] [T1342](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1342) `BODY-06` — 4. Community management
+- [ ] [T1343](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1343) `BODY-07` — 5. Strategi, riset, dan pelaporan
+- [ ] [T1344](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1344) `BODY-08` — 6. Iklan berbayar
+- [ ] [T1345](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1345) `BODY-09` — 7. Durasi kontrak dan tambahan seperti KOL
+- [ ] [T1346](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1346) `BODY-10` — Biaya apa yang biasanya termasuk, dan apa yang terpisah?
+- [ ] [T1347](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1347) `BODY-11` — Bagaimana dibandingkan dengan tim in-house?
+- [ ] [T1348](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1348) `BODY-12` — Cara membandingkan proposal agensi
+- [ ] [T1349](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1349) `BODY-13` — 1. Samakan ruang lingkupnya dulu
+- [ ] [T1350](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1350) `BODY-14` — 2. Hitung biaya per konten, bukan hanya total
+- [ ] [T1351](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1351) `BODY-15` — 3. Tanyakan proses persetujuan dan revisi
+- [ ] [T1352](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1352) `BODY-16` — 4. Pastikan kepemilikan akun dan aset jelas
+- [ ] [T1353](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1353) `BODY-17` — 5. Cek isi laporan bulanan
+- [ ] [T1354](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1354) `BODY-18` — Pertanyaan yang Sering Diajukan
+- [ ] [T1355](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1355) `BODY-19` — Berapa biaya minimum jasa kelola sosial media?
+- [ ] [T1356](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1356) `BODY-20` — Apakah budget iklan sudah termasuk dalam biaya kelola sosial media?
+- [ ] [T1357](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1357) `BODY-21` — Lebih hemat kontrak bulanan atau jangka panjang?
+- [ ] [T1358](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1358) `BODY-22` — Apa yang perlu disiapkan sebelum meminta penawaran?
+- [ ] [T1359](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1359) `BODY-23` — Kesimpulan
+- [ ] [T1360](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1360) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1361](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1361) `S03` — Artikel lainnya
+- [ ] [T1362](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1362) `S03-B01` — Apa Itu Social Media Agency dan Kapan Perusahaan Butuh?
+- [ ] [T1363](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1363) `S03-B02` — Cara Memilih Social Media Agency: Checklist & Pertanyaan
+- [ ] [T1364](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1364) `S03-B03` — Cara Membuat Kalender Konten Media Sosial + Template
+- [ ] [T1365](pages/P46-blog__biaya-jasa-kelola-sosial-media.md#t1365) `GATE` — Gate halaman /blog/biaya-jasa-kelola-sosial-media
 ## F08 — Dua belas artikel: satu pasangan per subfase / P47 /en/blog/social-media-management-cost-indonesia
 
-- [x] [T1366](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1366) `prepare` — Persiapan halaman /en/blog/social-media-management-cost-indonesia
-- [x] [T1367](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1367) `S01` — Social Media Management Cost in Indonesia: 7 Factors
-- [x] [T1368](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1368) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1369](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1369) `BODY-01` — Why do social media management prices vary so much?
-- [x] [T1370](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1370) `BODY-02` — 7 factors that set the cost
-- [x] [T1371](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1371) `BODY-03` — 1. How many platforms, and which ones
-- [x] [T1372](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1372) `BODY-04` — 2. Content volume and format
-- [x] [T1373](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1373) `BODY-05` — 3. Production needs
-- [x] [T1374](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1374) `BODY-06` — 4. Community management
-- [x] [T1375](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1375) `BODY-07` — 5. Strategy, research and reporting
-- [x] [T1376](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1376) `BODY-08` — 6. Paid ads
-- [x] [T1377](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1377) `BODY-09` — 7. Contract length and add-ons such as KOLs
-- [x] [T1378](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1378) `BODY-10` — What is usually included, and what is billed separately?
-- [x] [T1379](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1379) `BODY-11` — How does it compare with an in-house team?
-- [x] [T1380](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1380) `BODY-12` — How to compare agency proposals
-- [x] [T1381](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1381) `BODY-13` — 1. Align the scope first
-- [x] [T1382](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1382) `BODY-14` — 2. Work out the cost per piece of content, not just the total
-- [x] [T1383](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1383) `BODY-15` — 3. Ask about approvals and revisions
-- [x] [T1384](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1384) `BODY-16` — 4. Make sure account and asset ownership is clear
-- [x] [T1385](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1385) `BODY-17` — 5. Check what the monthly report covers
-- [x] [T1386](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1386) `BODY-18` — Frequently asked questions
-- [x] [T1387](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1387) `BODY-19` — What is the minimum cost of social media management?
-- [x] [T1388](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1388) `BODY-20` — Is ad spend included in the social media management fee?
-- [x] [T1389](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1389) `BODY-21` — Is a monthly or a long-term contract better value?
-- [x] [T1390](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1390) `BODY-22` — What should I prepare before asking for a quote?
-- [x] [T1391](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1391) `BODY-23` — Conclusion
-- [x] [T1392](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1392) `S02` — Want this applied to your brand?
-- [x] [T1393](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1393) `S03` — Keep reading
-- [x] [T1394](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1394) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
-- [x] [T1395](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1395) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
-- [x] [T1396](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1396) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
-- [x] [T1397](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1397) `GATE` — Gate halaman /en/blog/social-media-management-cost-indonesia
+- [ ] [T1366](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1366) `prepare` — Persiapan halaman /en/blog/social-media-management-cost-indonesia
+- [ ] [T1367](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1367) `S01` — Social Media Management Cost in Indonesia: 7 Factors
+- [ ] [T1368](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1368) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1369](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1369) `BODY-01` — Why do social media management prices vary so much?
+- [ ] [T1370](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1370) `BODY-02` — 7 factors that set the cost
+- [ ] [T1371](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1371) `BODY-03` — 1. How many platforms, and which ones
+- [ ] [T1372](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1372) `BODY-04` — 2. Content volume and format
+- [ ] [T1373](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1373) `BODY-05` — 3. Production needs
+- [ ] [T1374](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1374) `BODY-06` — 4. Community management
+- [ ] [T1375](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1375) `BODY-07` — 5. Strategy, research and reporting
+- [ ] [T1376](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1376) `BODY-08` — 6. Paid ads
+- [ ] [T1377](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1377) `BODY-09` — 7. Contract length and add-ons such as KOLs
+- [ ] [T1378](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1378) `BODY-10` — What is usually included, and what is billed separately?
+- [ ] [T1379](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1379) `BODY-11` — How does it compare with an in-house team?
+- [ ] [T1380](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1380) `BODY-12` — How to compare agency proposals
+- [ ] [T1381](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1381) `BODY-13` — 1. Align the scope first
+- [ ] [T1382](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1382) `BODY-14` — 2. Work out the cost per piece of content, not just the total
+- [ ] [T1383](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1383) `BODY-15` — 3. Ask about approvals and revisions
+- [ ] [T1384](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1384) `BODY-16` — 4. Make sure account and asset ownership is clear
+- [ ] [T1385](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1385) `BODY-17` — 5. Check what the monthly report covers
+- [ ] [T1386](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1386) `BODY-18` — Frequently asked questions
+- [ ] [T1387](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1387) `BODY-19` — What is the minimum cost of social media management?
+- [ ] [T1388](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1388) `BODY-20` — Is ad spend included in the social media management fee?
+- [ ] [T1389](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1389) `BODY-21` — Is a monthly or a long-term contract better value?
+- [ ] [T1390](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1390) `BODY-22` — What should I prepare before asking for a quote?
+- [ ] [T1391](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1391) `BODY-23` — Conclusion
+- [ ] [T1392](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1392) `S02` — Want this applied to your brand?
+- [ ] [T1393](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1393) `S03` — Keep reading
+- [ ] [T1394](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1394) `S03-B01` — What Is a Social Media Agency, and When Do You Need One?
+- [ ] [T1395](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1395) `S03-B02` — How to Choose a Social Media Agency: Checklist & Questions
+- [ ] [T1396](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1396) `S03-B03` — How to Build a Social Media Content Calendar (+ Template)
+- [ ] [T1397](pages/P47-en__blog__social-media-management-cost-indonesia.md#t1397) `GATE` — Gate halaman /en/blog/social-media-management-cost-indonesia
 ## F08 — Dua belas artikel: satu pasangan per subfase / P48 /blog/seo-vs-geo-agar-brand-dikutip-ai
 
-- [x] [T1398](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1398) `prepare` — Persiapan halaman /blog/seo-vs-geo-agar-brand-dikutip-ai
-- [x] [T1399](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1399) `S01` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
-- [x] [T1400](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1400) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1401](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1401) `BODY-01` — Apa itu SEO dan apa itu GEO?
-- [x] [T1402](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1402) `BODY-02` — Kenapa GEO tetap butuh SEO
-- [x] [T1403](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1403) `BODY-03` — Apa yang membuat konten dikutip mesin AI
-- [x] [T1404](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1404) `BODY-04` — 7 langkah praktis untuk website perusahaan
-- [x] [T1405](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1405) `BODY-05` — 1. Pastikan konten terbaca tanpa JavaScript
-- [x] [T1406](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1406) `BODY-06` — 2. Jawab satu pertanyaan per artikel
-- [x] [T1407](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1407) `BODY-07` — 3. Bangun topic cluster, bukan artikel acak
-- [x] [T1408](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1408) `BODY-08` — 4. Masukkan data dan sumber
-- [x] [T1409](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1409) `BODY-09` — 5. Pakai structured data sebagai bagian SEO biasa
-- [x] [T1410](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1410) `BODY-10` — 6. Perbarui artikel lama secara berkala
-- [x] [T1411](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1411) `BODY-11` — 7. Bangun reputasi di luar website
-- [x] [T1412](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1412) `BODY-12` — Cara memantau apakah brand Anda disebut di jawaban AI
-- [x] [T1413](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1413) `BODY-13` — Dari pengalaman Kaff
-- [x] [T1414](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1414) `BODY-14` — Kesalahan yang perlu dihindari
-- [x] [T1415](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1415) `BODY-15` — Pertanyaan yang Sering Diajukan
-- [x] [T1416](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1416) `BODY-16` — Apakah SEO masih relevan setelah ada AI Overviews?
-- [x] [T1417](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1417) `BODY-17` — Apakah website dan konten SEO berpengaruh ke iklan di ChatGPT?
-- [x] [T1418](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1418) `BODY-18` — Apakah perlu membuat file llms.txt?
-- [x] [T1419](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1419) `BODY-19` — Berapa lama hasil SEO dan GEO terlihat?
-- [x] [T1420](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1420) `BODY-20` — Bolehkah menulis artikel dengan bantuan AI?
-- [x] [T1421](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1421) `BODY-21` — Kesimpulan
-- [x] [T1422](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1422) `S02` — Mau strategi ini diterapkan di brand Anda?
-- [x] [T1423](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1423) `S03` — Artikel lainnya
-- [x] [T1424](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1424) `S03-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
-- [x] [T1425](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1425) `S03-B02` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
-- [x] [T1426](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1426) `S03-B03` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
-- [x] [T1427](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1427) `GATE` — Gate halaman /blog/seo-vs-geo-agar-brand-dikutip-ai
+- [ ] [T1398](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1398) `prepare` — Persiapan halaman /blog/seo-vs-geo-agar-brand-dikutip-ai
+- [ ] [T1399](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1399) `S01` — SEO vs GEO: Cara Agar Brand Disebut ChatGPT & Google AI
+- [ ] [T1400](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1400) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1401](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1401) `BODY-01` — Apa itu SEO dan apa itu GEO?
+- [ ] [T1402](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1402) `BODY-02` — Kenapa GEO tetap butuh SEO
+- [ ] [T1403](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1403) `BODY-03` — Apa yang membuat konten dikutip mesin AI
+- [ ] [T1404](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1404) `BODY-04` — 7 langkah praktis untuk website perusahaan
+- [ ] [T1405](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1405) `BODY-05` — 1. Pastikan konten terbaca tanpa JavaScript
+- [ ] [T1406](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1406) `BODY-06` — 2. Jawab satu pertanyaan per artikel
+- [ ] [T1407](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1407) `BODY-07` — 3. Bangun topic cluster, bukan artikel acak
+- [ ] [T1408](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1408) `BODY-08` — 4. Masukkan data dan sumber
+- [ ] [T1409](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1409) `BODY-09` — 5. Pakai structured data sebagai bagian SEO biasa
+- [ ] [T1410](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1410) `BODY-10` — 6. Perbarui artikel lama secara berkala
+- [ ] [T1411](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1411) `BODY-11` — 7. Bangun reputasi di luar website
+- [ ] [T1412](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1412) `BODY-12` — Cara memantau apakah brand Anda disebut di jawaban AI
+- [ ] [T1413](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1413) `BODY-13` — Dari pengalaman Kaff
+- [ ] [T1414](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1414) `BODY-14` — Kesalahan yang perlu dihindari
+- [ ] [T1415](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1415) `BODY-15` — Pertanyaan yang Sering Diajukan
+- [ ] [T1416](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1416) `BODY-16` — Apakah SEO masih relevan setelah ada AI Overviews?
+- [ ] [T1417](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1417) `BODY-17` — Apakah website dan konten SEO berpengaruh ke iklan di ChatGPT?
+- [ ] [T1418](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1418) `BODY-18` — Apakah perlu membuat file llms.txt?
+- [ ] [T1419](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1419) `BODY-19` — Berapa lama hasil SEO dan GEO terlihat?
+- [ ] [T1420](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1420) `BODY-20` — Bolehkah menulis artikel dengan bantuan AI?
+- [ ] [T1421](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1421) `BODY-21` — Kesimpulan
+- [ ] [T1422](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1422) `S02` — Mau strategi ini diterapkan di brand Anda?
+- [ ] [T1423](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1423) `S03` — Artikel lainnya
+- [ ] [T1424](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1424) `S03-B01` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
+- [ ] [T1425](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1425) `S03-B02` — Cara Memilih Penyedia GEO: Pertanyaan Sebelum Menyewa
+- [ ] [T1426](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1426) `S03-B03` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
+- [ ] [T1427](pages/P48-blog__seo-vs-geo-agar-brand-dikutip-ai.md#t1427) `GATE` — Gate halaman /blog/seo-vs-geo-agar-brand-dikutip-ai
 ## F08 — Dua belas artikel: satu pasangan per subfase / P49 /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
 
-- [x] [T1428](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1428) `prepare` — Persiapan halaman /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
-- [x] [T1429](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1429) `S01` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
-- [x] [T1430](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1430) `BODY-TOC` — Kerangka body dan daftar isi
-- [x] [T1431](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1431) `BODY-01` — What are SEO and GEO?
-- [x] [T1432](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1432) `BODY-02` — Why GEO still needs SEO
-- [x] [T1433](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1433) `BODY-03` — What makes content get cited by AI engines
-- [x] [T1434](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1434) `BODY-04` — 7 practical steps for a company website
-- [x] [T1435](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1435) `BODY-05` — 1. Make sure content loads without JavaScript
-- [x] [T1436](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1436) `BODY-06` — 2. Answer one question per article
-- [x] [T1437](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1437) `BODY-07` — 3. Build a topic cluster, not random posts
-- [x] [T1438](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1438) `BODY-08` — 4. Add data and sources
-- [x] [T1439](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1439) `BODY-09` — 5. Use structured data as part of normal SEO
-- [x] [T1440](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1440) `BODY-10` — 6. Refresh old articles on a schedule
-- [x] [T1441](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1441) `BODY-11` — 7. Build your reputation beyond your website
-- [x] [T1442](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1442) `BODY-12` — How to check whether AI answers mention your brand
-- [x] [T1443](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1443) `BODY-13` — From our work at Kaff
-- [x] [T1444](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1444) `BODY-14` — Mistakes to avoid
-- [x] [T1445](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1445) `BODY-15` — Frequently asked questions
-- [x] [T1446](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1446) `BODY-16` — Is SEO still relevant now that AI Overviews exist?
-- [x] [T1447](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1447) `BODY-17` — Do my website and SEO content affect ads in ChatGPT?
-- [x] [T1448](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1448) `BODY-18` — Do I need an llms.txt file?
-- [x] [T1449](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1449) `BODY-19` — How long until SEO and GEO show results?
-- [x] [T1450](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1450) `BODY-20` — Can we write articles with help from AI?
-- [x] [T1451](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1451) `BODY-21` — Conclusion
-- [x] [T1452](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1452) `S02` — Want this applied to your brand?
-- [x] [T1453](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1453) `S03` — Keep reading
-- [x] [T1454](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1454) `S03-B01` — What Is a Creative Agency and When Does a Company Need One?
-- [x] [T1455](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1455) `S03-B02` — How to Choose a GEO Provider: Questions Before You Hire
-- [x] [T1456](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1456) `S03-B03` — TikTok Live Shopping: How to Structure a Session That Sells
-- [x] [T1457](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1457) `GATE` — Gate halaman /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
+- [ ] [T1428](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1428) `prepare` — Persiapan halaman /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
+- [ ] [T1429](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1429) `S01` — SEO vs GEO: Get Your Brand Cited by ChatGPT & Google AI
+- [ ] [T1430](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1430) `BODY-TOC` — Kerangka body dan daftar isi
+- [ ] [T1431](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1431) `BODY-01` — What are SEO and GEO?
+- [ ] [T1432](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1432) `BODY-02` — Why GEO still needs SEO
+- [ ] [T1433](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1433) `BODY-03` — What makes content get cited by AI engines
+- [ ] [T1434](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1434) `BODY-04` — 7 practical steps for a company website
+- [ ] [T1435](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1435) `BODY-05` — 1. Make sure content loads without JavaScript
+- [ ] [T1436](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1436) `BODY-06` — 2. Answer one question per article
+- [ ] [T1437](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1437) `BODY-07` — 3. Build a topic cluster, not random posts
+- [ ] [T1438](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1438) `BODY-08` — 4. Add data and sources
+- [ ] [T1439](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1439) `BODY-09` — 5. Use structured data as part of normal SEO
+- [ ] [T1440](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1440) `BODY-10` — 6. Refresh old articles on a schedule
+- [ ] [T1441](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1441) `BODY-11` — 7. Build your reputation beyond your website
+- [ ] [T1442](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1442) `BODY-12` — How to check whether AI answers mention your brand
+- [ ] [T1443](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1443) `BODY-13` — From our work at Kaff
+- [ ] [T1444](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1444) `BODY-14` — Mistakes to avoid
+- [ ] [T1445](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1445) `BODY-15` — Frequently asked questions
+- [ ] [T1446](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1446) `BODY-16` — Is SEO still relevant now that AI Overviews exist?
+- [ ] [T1447](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1447) `BODY-17` — Do my website and SEO content affect ads in ChatGPT?
+- [ ] [T1448](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1448) `BODY-18` — Do I need an llms.txt file?
+- [ ] [T1449](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1449) `BODY-19` — How long until SEO and GEO show results?
+- [ ] [T1450](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1450) `BODY-20` — Can we write articles with help from AI?
+- [ ] [T1451](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1451) `BODY-21` — Conclusion
+- [ ] [T1452](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1452) `S02` — Want this applied to your brand?
+- [ ] [T1453](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1453) `S03` — Keep reading
+- [ ] [T1454](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1454) `S03-B01` — What Is a Creative Agency and When Does a Company Need One?
+- [ ] [T1455](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1455) `S03-B02` — How to Choose a GEO Provider: Questions Before You Hire
+- [ ] [T1456](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1456) `S03-B03` — TikTok Live Shopping: How to Structure a Session That Sells
+- [ ] [T1457](pages/P49-en__blog__seo-vs-geo-get-your-brand-cited-by-ai.md#t1457) `GATE` — Gate halaman /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
 ## F09 — Tentang Kami ID kemudian EN / P50 /tentang-kami
 
-- [x] [T1458](pages/P50-tentang-kami.md#t1458) `prepare` — Persiapan halaman /tentang-kami
-- [x] [T1459](pages/P50-tentang-kami.md#t1459) `S01` — Tentang Kaff Agency
-- [x] [T1460](pages/P50-tentang-kami.md#t1460) `S02` — Apa yang kami kerjakan
-- [x] [T1461](pages/P50-tentang-kami.md#t1461) `S02-B01` — Cara kami bekerja
-- [x] [T1462](pages/P50-tentang-kami.md#t1462) `S02-B02` — Wilayah layanan
-- [x] [T1463](pages/P50-tentang-kami.md#t1463) `S02-B03` — Bagian dari ekosistem Kaff
-- [x] [T1464](pages/P50-tentang-kami.md#t1464) `S03` — Dipercaya brand di berbagai industri
-- [x] [T1465](pages/P50-tentang-kami.md#t1465) `S03-B01` — Hasil yang bisa dihitung
-- [x] [T1466](pages/P50-tentang-kami.md#t1466) `S03-B02` — RS Priscilla Medical Center
-- [x] [T1467](pages/P50-tentang-kami.md#t1467) `S03-B03` — Parfumlaundry
-- [x] [T1468](pages/P50-tentang-kami.md#t1468) `S03-B04` — Wings Group
-- [x] [T1469](pages/P50-tentang-kami.md#t1469) `S04` — Pertanyaan yang sering diajukan
-- [x] [T1470](pages/P50-tentang-kami.md#t1470) `S04-FAQ01` — Apa nama badan hukum Kaff Agency?
-- [x] [T1471](pages/P50-tentang-kami.md#t1471) `S04-FAQ02` — Di mana kantor Kaff Agency?
-- [x] [T1472](pages/P50-tentang-kami.md#t1472) `S04-FAQ03` — Bagaimana cara menghubungi Kaff Agency?
-- [x] [T1473](pages/P50-tentang-kami.md#t1473) `S05` — Mari berdiskusi tentang bisnis Anda
-- [x] [T1474](pages/P50-tentang-kami.md#t1474) `GATE` — Gate halaman /tentang-kami
+- [ ] [T1458](pages/P50-tentang-kami.md#t1458) `prepare` — Persiapan halaman /tentang-kami
+- [ ] [T1459](pages/P50-tentang-kami.md#t1459) `S01` — Tentang Kaff Agency
+- [ ] [T1460](pages/P50-tentang-kami.md#t1460) `S02` — Apa yang kami kerjakan
+- [ ] [T1461](pages/P50-tentang-kami.md#t1461) `S02-B01` — Cara kami bekerja
+- [ ] [T1462](pages/P50-tentang-kami.md#t1462) `S02-B02` — Wilayah layanan
+- [ ] [T1463](pages/P50-tentang-kami.md#t1463) `S02-B03` — Bagian dari ekosistem Kaff
+- [ ] [T1464](pages/P50-tentang-kami.md#t1464) `S03` — Dipercaya brand di berbagai industri
+- [ ] [T1465](pages/P50-tentang-kami.md#t1465) `S03-B01` — Hasil yang bisa dihitung
+- [ ] [T1466](pages/P50-tentang-kami.md#t1466) `S03-B02` — RS Priscilla Medical Center
+- [ ] [T1467](pages/P50-tentang-kami.md#t1467) `S03-B03` — Parfumlaundry
+- [ ] [T1468](pages/P50-tentang-kami.md#t1468) `S03-B04` — Wings Group
+- [ ] [T1469](pages/P50-tentang-kami.md#t1469) `S04` — Pertanyaan yang sering diajukan
+- [ ] [T1470](pages/P50-tentang-kami.md#t1470) `S04-FAQ01` — Apa nama badan hukum Kaff Agency?
+- [ ] [T1471](pages/P50-tentang-kami.md#t1471) `S04-FAQ02` — Di mana kantor Kaff Agency?
+- [ ] [T1472](pages/P50-tentang-kami.md#t1472) `S04-FAQ03` — Bagaimana cara menghubungi Kaff Agency?
+- [ ] [T1473](pages/P50-tentang-kami.md#t1473) `S05` — Mari berdiskusi tentang bisnis Anda
+- [ ] [T1474](pages/P50-tentang-kami.md#t1474) `GATE` — Gate halaman /tentang-kami
 ## F09 — Tentang Kami ID kemudian EN / P51 /en/about-us
 
-- [x] [T1475](pages/P51-en__about-us.md#t1475) `prepare` — Persiapan halaman /en/about-us
-- [x] [T1476](pages/P51-en__about-us.md#t1476) `S01` — About Kaff Agency
-- [x] [T1477](pages/P51-en__about-us.md#t1477) `S02` — What we do
-- [x] [T1478](pages/P51-en__about-us.md#t1478) `S02-B01` — How we work
-- [x] [T1479](pages/P51-en__about-us.md#t1479) `S02-B02` — Where we work
-- [x] [T1480](pages/P51-en__about-us.md#t1480) `S02-B03` — Part of the Kaff ecosystem
-- [x] [T1481](pages/P51-en__about-us.md#t1481) `S03` — Trusted by brands across industries
-- [x] [T1482](pages/P51-en__about-us.md#t1482) `S03-B01` — Results you can measure
-- [x] [T1483](pages/P51-en__about-us.md#t1483) `S03-B02` — RS Priscilla Medical Center
-- [x] [T1484](pages/P51-en__about-us.md#t1484) `S03-B03` — Parfumlaundry
-- [x] [T1485](pages/P51-en__about-us.md#t1485) `S03-B04` — Wings Group
-- [x] [T1486](pages/P51-en__about-us.md#t1486) `S04` — Frequently asked questions
-- [x] [T1487](pages/P51-en__about-us.md#t1487) `S04-FAQ01` — What is Kaff Agency’s legal entity?
-- [x] [T1488](pages/P51-en__about-us.md#t1488) `S04-FAQ02` — Where is the office?
-- [x] [T1489](pages/P51-en__about-us.md#t1489) `S04-FAQ03` — How can I contact Kaff Agency?
-- [x] [T1490](pages/P51-en__about-us.md#t1490) `S05` — Let’s talk about your business
-- [x] [T1491](pages/P51-en__about-us.md#t1491) `GATE` — Gate halaman /en/about-us
+- [ ] [T1475](pages/P51-en__about-us.md#t1475) `prepare` — Persiapan halaman /en/about-us
+- [ ] [T1476](pages/P51-en__about-us.md#t1476) `S01` — About Kaff Agency
+- [ ] [T1477](pages/P51-en__about-us.md#t1477) `S02` — What we do
+- [ ] [T1478](pages/P51-en__about-us.md#t1478) `S02-B01` — How we work
+- [ ] [T1479](pages/P51-en__about-us.md#t1479) `S02-B02` — Where we work
+- [ ] [T1480](pages/P51-en__about-us.md#t1480) `S02-B03` — Part of the Kaff ecosystem
+- [ ] [T1481](pages/P51-en__about-us.md#t1481) `S03` — Trusted by brands across industries
+- [ ] [T1482](pages/P51-en__about-us.md#t1482) `S03-B01` — Results you can measure
+- [ ] [T1483](pages/P51-en__about-us.md#t1483) `S03-B02` — RS Priscilla Medical Center
+- [ ] [T1484](pages/P51-en__about-us.md#t1484) `S03-B03` — Parfumlaundry
+- [ ] [T1485](pages/P51-en__about-us.md#t1485) `S03-B04` — Wings Group
+- [ ] [T1486](pages/P51-en__about-us.md#t1486) `S04` — Frequently asked questions
+- [ ] [T1487](pages/P51-en__about-us.md#t1487) `S04-FAQ01` — What is Kaff Agency’s legal entity?
+- [ ] [T1488](pages/P51-en__about-us.md#t1488) `S04-FAQ02` — Where is the office?
+- [ ] [T1489](pages/P51-en__about-us.md#t1489) `S04-FAQ03` — How can I contact Kaff Agency?
+- [ ] [T1490](pages/P51-en__about-us.md#t1490) `S05` — Let’s talk about your business
+- [ ] [T1491](pages/P51-en__about-us.md#t1491) `GATE` — Gate halaman /en/about-us
 ## F10 — Kontak ID kemudian EN / P52 /kontak
 
-- [x] [T1492](pages/P52-kontak.md#t1492) `prepare` — Persiapan halaman /kontak
-- [x] [T1493](pages/P52-kontak.md#t1493) `S01` — Kontak Kaff Agency
-- [x] [T1494](pages/P52-kontak.md#t1494) `S02` — Informasi kontak
-- [x] [T1495](pages/P52-kontak.md#t1495) `S03` — Agar konsultasi lebih efektif, siapkan:
-- [x] [T1496](pages/P52-kontak.md#t1496) `S04` — Pertanyaan yang sering diajukan
-- [x] [T1497](pages/P52-kontak.md#t1497) `S04-FAQ01` — Apakah bisa bertemu langsung?
-- [x] [T1498](pages/P52-kontak.md#t1498) `S04-FAQ02` — Apakah konsultasi dikenakan biaya?
-- [x] [T1499](pages/P52-kontak.md#t1499) `S05` — Mulai konsultasi sekarang
-- [x] [T1500](pages/P52-kontak.md#t1500) `GATE` — Gate halaman /kontak
+- [ ] [T1492](pages/P52-kontak.md#t1492) `prepare` — Persiapan halaman /kontak
+- [ ] [T1493](pages/P52-kontak.md#t1493) `S01` — Kontak Kaff Agency
+- [ ] [T1494](pages/P52-kontak.md#t1494) `S02` — Informasi kontak
+- [ ] [T1495](pages/P52-kontak.md#t1495) `S03` — Agar konsultasi lebih efektif, siapkan:
+- [ ] [T1496](pages/P52-kontak.md#t1496) `S04` — Pertanyaan yang sering diajukan
+- [ ] [T1497](pages/P52-kontak.md#t1497) `S04-FAQ01` — Apakah bisa bertemu langsung?
+- [ ] [T1498](pages/P52-kontak.md#t1498) `S04-FAQ02` — Apakah konsultasi dikenakan biaya?
+- [ ] [T1499](pages/P52-kontak.md#t1499) `S05` — Mulai konsultasi sekarang
+- [ ] [T1500](pages/P52-kontak.md#t1500) `GATE` — Gate halaman /kontak
 ## F10 — Kontak ID kemudian EN / P53 /en/contact
 
-- [x] [T1501](pages/P53-en__contact.md#t1501) `prepare` — Persiapan halaman /en/contact
-- [x] [T1502](pages/P53-en__contact.md#t1502) `S01` — Contact Kaff Agency
-- [x] [T1503](pages/P53-en__contact.md#t1503) `S02` — Contact details
-- [x] [T1504](pages/P53-en__contact.md#t1504) `S03` — To make the consultation useful, please prepare:
-- [x] [T1505](pages/P53-en__contact.md#t1505) `S04` — Frequently asked questions
-- [x] [T1506](pages/P53-en__contact.md#t1506) `S04-FAQ01` — Can we meet in person?
-- [x] [T1507](pages/P53-en__contact.md#t1507) `S04-FAQ02` — Is the consultation free?
-- [x] [T1508](pages/P53-en__contact.md#t1508) `S05` — Start a conversation
-- [x] [T1509](pages/P53-en__contact.md#t1509) `GATE` — Gate halaman /en/contact
+- [ ] [T1501](pages/P53-en__contact.md#t1501) `prepare` — Persiapan halaman /en/contact
+- [ ] [T1502](pages/P53-en__contact.md#t1502) `S01` — Contact Kaff Agency
+- [ ] [T1503](pages/P53-en__contact.md#t1503) `S02` — Contact details
+- [ ] [T1504](pages/P53-en__contact.md#t1504) `S03` — To make the consultation useful, please prepare:
+- [ ] [T1505](pages/P53-en__contact.md#t1505) `S04` — Frequently asked questions
+- [ ] [T1506](pages/P53-en__contact.md#t1506) `S04-FAQ01` — Can we meet in person?
+- [ ] [T1507](pages/P53-en__contact.md#t1507) `S04-FAQ02` — Is the consultation free?
+- [ ] [T1508](pages/P53-en__contact.md#t1508) `S05` — Start a conversation
+- [ ] [T1509](pages/P53-en__contact.md#t1509) `GATE` — Gate halaman /en/contact
 ## F11 — Regresi seluruh situs dan penutupan gap
 
-- [x] [T1510](closing.md#t1510) `regression-P01` — Regresi akhir P01 — /
-- [x] [T1511](closing.md#t1511) `regression-P02` — Regresi akhir P02 — /en
-- [x] [T1512](closing.md#t1512) `regression-P03` — Regresi akhir P03 — /jasa-kelola-sosial-media
-- [x] [T1513](closing.md#t1513) `regression-P04` — Regresi akhir P04 — /en/social-media-management
-- [x] [T1514](closing.md#t1514) `regression-P05` — Regresi akhir P05 — /jasa-kelola-instagram
-- [x] [T1515](closing.md#t1515) `regression-P06` — Regresi akhir P06 — /en/instagram-management
-- [x] [T1516](closing.md#t1516) `regression-P07` — Regresi akhir P07 — /digital-campaign-agency
-- [x] [T1517](closing.md#t1517) `regression-P08` — Regresi akhir P08 — /en/digital-campaign-agency
-- [x] [T1518](closing.md#t1518) `regression-P09` — Regresi akhir P09 — /jasa-tiktok-shop
-- [x] [T1519](closing.md#t1519) `regression-P10` — Regresi akhir P10 — /en/tiktok-shop-agency
-- [x] [T1520](closing.md#t1520) `regression-P11` — Regresi akhir P11 — /agency-konten-kreator
-- [x] [T1521](closing.md#t1521) `regression-P12` — Regresi akhir P12 — /en/content-creator-agency
-- [x] [T1522](closing.md#t1522) `regression-P13` — Regresi akhir P13 — /creative-agency-jakarta
-- [x] [T1523](closing.md#t1523) `regression-P14` — Regresi akhir P14 — /en/creative-agency-jakarta
-- [x] [T1524](closing.md#t1524) `regression-P15` — Regresi akhir P15 — /corporate-training-digital-marketing
-- [x] [T1525](closing.md#t1525) `regression-P16` — Regresi akhir P16 — /en/corporate-digital-marketing-training
-- [x] [T1526](closing.md#t1526) `regression-P17` — Regresi akhir P17 — /portfolio
-- [x] [T1527](closing.md#t1527) `regression-P18` — Regresi akhir P18 — /en/portfolio
-- [x] [T1528](closing.md#t1528) `regression-P19` — Regresi akhir P19 — /kol-join
-- [x] [T1529](closing.md#t1529) `regression-P20` — Regresi akhir P20 — /en/kol-join
-- [x] [T1530](closing.md#t1530) `regression-P21` — Regresi akhir P21 — /kol-join/success
-- [x] [T1531](closing.md#t1531) `regression-P22` — Regresi akhir P22 — /ai-campaign-builder
-- [x] [T1532](closing.md#t1532) `regression-P23` — Regresi akhir P23 — /en/ai-campaign-builder
-- [x] [T1533](closing.md#t1533) `regression-P24` — Regresi akhir P24 — /blog
-- [x] [T1534](closing.md#t1534) `regression-P25` — Regresi akhir P25 — /en/blog
-- [x] [T1535](closing.md#t1535) `regression-P26` — Regresi akhir P26 — /blog/struktur-live-shopping-tiktok
-- [x] [T1536](closing.md#t1536) `regression-P27` — Regresi akhir P27 — /en/blog/tiktok-live-shopping-session-structure
-- [x] [T1537](closing.md#t1537) `regression-P28` — Regresi akhir P28 — /blog/apa-itu-creative-agency
-- [x] [T1538](closing.md#t1538) `regression-P29` — Regresi akhir P29 — /en/blog/what-is-a-creative-agency
-- [x] [T1539](closing.md#t1539) `regression-P30` — Regresi akhir P30 — /blog/influencer-marketing-untuk-ukm
-- [x] [T1540](closing.md#t1540) `regression-P31` — Regresi akhir P31 — /en/blog/influencer-marketing-for-small-businesses
-- [x] [T1541](closing.md#t1541) `regression-P32` — Regresi akhir P32 — /blog/apa-itu-social-media-agency
-- [x] [T1542](closing.md#t1542) `regression-P33` — Regresi akhir P33 — /en/blog/what-is-a-social-media-agency
-- [x] [T1543](closing.md#t1543) `regression-P34` — Regresi akhir P34 — /blog/cara-memilih-penyedia-geo
-- [x] [T1544](closing.md#t1544) `regression-P35` — Regresi akhir P35 — /en/blog/how-to-choose-a-geo-provider
-- [x] [T1545](closing.md#t1545) `regression-P36` — Regresi akhir P36 — /blog/cara-memilih-social-media-agency
-- [x] [T1546](closing.md#t1546) `regression-P37` — Regresi akhir P37 — /en/blog/how-to-choose-a-social-media-agency
-- [x] [T1547](closing.md#t1547) `regression-P38` — Regresi akhir P38 — /blog/cara-membuat-kalender-konten-media-sosial
-- [x] [T1548](closing.md#t1548) `regression-P39` — Regresi akhir P39 — /en/blog/social-media-content-calendar-for-business
-- [x] [T1549](closing.md#t1549) `regression-P40` — Regresi akhir P40 — /blog/membangun-loyalitas-audiens-media-sosial
-- [x] [T1550](closing.md#t1550) `regression-P41` — Regresi akhir P41 — /en/blog/build-audience-loyalty-on-social-media
-- [x] [T1551](closing.md#t1551) `regression-P42` — Regresi akhir P42 — /blog/perbedaan-social-media-strategist-specialist-marketing
-- [x] [T1552](closing.md#t1552) `regression-P43` — Regresi akhir P43 — /en/blog/social-media-strategist-vs-specialist-vs-marketing
-- [x] [T1553](closing.md#t1553) `regression-P44` — Regresi akhir P44 — /blog/in-house-vs-agency-sosial-media
-- [x] [T1554](closing.md#t1554) `regression-P45` — Regresi akhir P45 — /en/blog/in-house-vs-social-media-agency
-- [x] [T1555](closing.md#t1555) `regression-P46` — Regresi akhir P46 — /blog/biaya-jasa-kelola-sosial-media
-- [x] [T1556](closing.md#t1556) `regression-P47` — Regresi akhir P47 — /en/blog/social-media-management-cost-indonesia
-- [x] [T1557](closing.md#t1557) `regression-P48` — Regresi akhir P48 — /blog/seo-vs-geo-agar-brand-dikutip-ai
-- [x] [T1558](closing.md#t1558) `regression-P49` — Regresi akhir P49 — /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
-- [x] [T1559](closing.md#t1559) `regression-P50` — Regresi akhir P50 — /tentang-kami
-- [x] [T1560](closing.md#t1560) `regression-P51` — Regresi akhir P51 — /en/about-us
-- [x] [T1561](closing.md#t1561) `regression-P52` — Regresi akhir P52 — /kontak
-- [x] [T1562](closing.md#t1562) `regression-P53` — Regresi akhir P53 — /en/contact
+- [ ] [T1510](closing.md#t1510) `regression-P01` — Regresi akhir P01 — /
+- [ ] [T1511](closing.md#t1511) `regression-P02` — Regresi akhir P02 — /en
+- [ ] [T1512](closing.md#t1512) `regression-P03` — Regresi akhir P03 — /jasa-kelola-sosial-media
+- [ ] [T1513](closing.md#t1513) `regression-P04` — Regresi akhir P04 — /en/social-media-management
+- [ ] [T1514](closing.md#t1514) `regression-P05` — Regresi akhir P05 — /jasa-kelola-instagram
+- [ ] [T1515](closing.md#t1515) `regression-P06` — Regresi akhir P06 — /en/instagram-management
+- [ ] [T1516](closing.md#t1516) `regression-P07` — Regresi akhir P07 — /digital-campaign-agency
+- [ ] [T1517](closing.md#t1517) `regression-P08` — Regresi akhir P08 — /en/digital-campaign-agency
+- [ ] [T1518](closing.md#t1518) `regression-P09` — Regresi akhir P09 — /jasa-tiktok-shop
+- [ ] [T1519](closing.md#t1519) `regression-P10` — Regresi akhir P10 — /en/tiktok-shop-agency
+- [ ] [T1520](closing.md#t1520) `regression-P11` — Regresi akhir P11 — /agency-konten-kreator
+- [ ] [T1521](closing.md#t1521) `regression-P12` — Regresi akhir P12 — /en/content-creator-agency
+- [ ] [T1522](closing.md#t1522) `regression-P13` — Regresi akhir P13 — /creative-agency-jakarta
+- [ ] [T1523](closing.md#t1523) `regression-P14` — Regresi akhir P14 — /en/creative-agency-jakarta
+- [ ] [T1524](closing.md#t1524) `regression-P15` — Regresi akhir P15 — /corporate-training-digital-marketing
+- [ ] [T1525](closing.md#t1525) `regression-P16` — Regresi akhir P16 — /en/corporate-digital-marketing-training
+- [ ] [T1526](closing.md#t1526) `regression-P17` — Regresi akhir P17 — /portfolio
+- [ ] [T1527](closing.md#t1527) `regression-P18` — Regresi akhir P18 — /en/portfolio
+- [ ] [T1528](closing.md#t1528) `regression-P19` — Regresi akhir P19 — /kol-join
+- [ ] [T1529](closing.md#t1529) `regression-P20` — Regresi akhir P20 — /en/kol-join
+- [ ] [T1530](closing.md#t1530) `regression-P21` — Regresi akhir P21 — /kol-join/success
+- [ ] [T1531](closing.md#t1531) `regression-P22` — Regresi akhir P22 — /ai-campaign-builder
+- [ ] [T1532](closing.md#t1532) `regression-P23` — Regresi akhir P23 — /en/ai-campaign-builder
+- [ ] [T1533](closing.md#t1533) `regression-P24` — Regresi akhir P24 — /blog
+- [ ] [T1534](closing.md#t1534) `regression-P25` — Regresi akhir P25 — /en/blog
+- [ ] [T1535](closing.md#t1535) `regression-P26` — Regresi akhir P26 — /blog/struktur-live-shopping-tiktok
+- [ ] [T1536](closing.md#t1536) `regression-P27` — Regresi akhir P27 — /en/blog/tiktok-live-shopping-session-structure
+- [ ] [T1537](closing.md#t1537) `regression-P28` — Regresi akhir P28 — /blog/apa-itu-creative-agency
+- [ ] [T1538](closing.md#t1538) `regression-P29` — Regresi akhir P29 — /en/blog/what-is-a-creative-agency
+- [ ] [T1539](closing.md#t1539) `regression-P30` — Regresi akhir P30 — /blog/influencer-marketing-untuk-ukm
+- [ ] [T1540](closing.md#t1540) `regression-P31` — Regresi akhir P31 — /en/blog/influencer-marketing-for-small-businesses
+- [ ] [T1541](closing.md#t1541) `regression-P32` — Regresi akhir P32 — /blog/apa-itu-social-media-agency
+- [ ] [T1542](closing.md#t1542) `regression-P33` — Regresi akhir P33 — /en/blog/what-is-a-social-media-agency
+- [ ] [T1543](closing.md#t1543) `regression-P34` — Regresi akhir P34 — /blog/cara-memilih-penyedia-geo
+- [ ] [T1544](closing.md#t1544) `regression-P35` — Regresi akhir P35 — /en/blog/how-to-choose-a-geo-provider
+- [ ] [T1545](closing.md#t1545) `regression-P36` — Regresi akhir P36 — /blog/cara-memilih-social-media-agency
+- [ ] [T1546](closing.md#t1546) `regression-P37` — Regresi akhir P37 — /en/blog/how-to-choose-a-social-media-agency
+- [ ] [T1547](closing.md#t1547) `regression-P38` — Regresi akhir P38 — /blog/cara-membuat-kalender-konten-media-sosial
+- [ ] [T1548](closing.md#t1548) `regression-P39` — Regresi akhir P39 — /en/blog/social-media-content-calendar-for-business
+- [ ] [T1549](closing.md#t1549) `regression-P40` — Regresi akhir P40 — /blog/membangun-loyalitas-audiens-media-sosial
+- [ ] [T1550](closing.md#t1550) `regression-P41` — Regresi akhir P41 — /en/blog/build-audience-loyalty-on-social-media
+- [ ] [T1551](closing.md#t1551) `regression-P42` — Regresi akhir P42 — /blog/perbedaan-social-media-strategist-specialist-marketing
+- [ ] [T1552](closing.md#t1552) `regression-P43` — Regresi akhir P43 — /en/blog/social-media-strategist-vs-specialist-vs-marketing
+- [ ] [T1553](closing.md#t1553) `regression-P44` — Regresi akhir P44 — /blog/in-house-vs-agency-sosial-media
+- [ ] [T1554](closing.md#t1554) `regression-P45` — Regresi akhir P45 — /en/blog/in-house-vs-social-media-agency
+- [ ] [T1555](closing.md#t1555) `regression-P46` — Regresi akhir P46 — /blog/biaya-jasa-kelola-sosial-media
+- [ ] [T1556](closing.md#t1556) `regression-P47` — Regresi akhir P47 — /en/blog/social-media-management-cost-indonesia
+- [ ] [T1557](closing.md#t1557) `regression-P48` — Regresi akhir P48 — /blog/seo-vs-geo-agar-brand-dikutip-ai
+- [ ] [T1558](closing.md#t1558) `regression-P49` — Regresi akhir P49 — /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
+- [ ] [T1559](closing.md#t1559) `regression-P50` — Regresi akhir P50 — /tentang-kami
+- [ ] [T1560](closing.md#t1560) `regression-P51` — Regresi akhir P51 — /en/about-us
+- [ ] [T1561](closing.md#t1561) `regression-P52` — Regresi akhir P52 — /kontak
+- [ ] [T1562](closing.md#t1562) `regression-P53` — Regresi akhir P53 — /en/contact
 - [x] [T1563](closing.md#t1563) `forms-kol` — Penutupan gap integrasi KOL
 - [x] [T1564](closing.md#t1564) `forms-ai` — Penutupan gap integrasi AI
-- [x] [T1565](closing.md#t1565) `quality` — Rangkuman kualitas dan aksesibilitas
-- [x] [T1566](closing.md#t1566) `freeze` — Bekukan baseline clone
+- [ ] [T1565](closing.md#t1565) `quality` — Rangkuman kualitas dan aksesibilitas
+- [ ] [T1566](closing.md#t1566) `freeze` — Bekukan baseline clone
 ## F12 — Redesign Velora setelah baseline clone selesai
 
 - [ ] [T1567](closing.md#t1567) `redesign-plan` — Rencana redesign setelah clone dibekukan

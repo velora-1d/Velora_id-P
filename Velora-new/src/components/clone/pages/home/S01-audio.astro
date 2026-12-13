@@ -1,0 +1,252 @@
+---
+interface Props {
+  lang?: 'id' | 'en';
+}
+
+const { lang = 'id' } = Astro.props;
+const labelMuted = lang === 'en' ? 'Enable hero sound effects' : 'Aktifkan efek suara hero';
+const labelActive = lang === 'en' ? 'Mute hero sound effects' : 'Bisukan efek suara hero';
+const textMuted = lang === 'en' ? 'Sound Off' : 'Suara Mati';
+const textActive = lang === 'en' ? 'Sound On' : 'Suara Aktif';
+---
+
+<button
+  type="button"
+  class="hero-audio-toggle"
+  data-hero-audio-toggle
+  data-lang={lang}
+  data-label-muted={labelMuted}
+  data-label-active={labelActive}
+  data-text-muted={textMuted}
+  data-text-active={textActive}
+  aria-pressed="false"
+  aria-label={labelMuted}
+>
+  <svg
+    class="hero-audio-icon"
+    data-icon-muted
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+    <line x1="23" y1="9" x2="17" y2="15" />
+    <line x1="17" y1="9" x2="23" y2="15" />
+  </svg>
+  <svg
+    class="hero-audio-icon"
+    data-icon-active
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+    style="display:none"
+  >
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+    <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+  </svg>
+  <span data-hero-audio-text>{textMuted}</span>
+</button>
+
+<style>
+  .hero-audio-toggle {
+    position: absolute;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 0.85rem;
+    min-height: 38px;
+    border-radius: 9999px;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    background: rgba(255, 255, 255, 0.9);
+    color: #0f172a;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  }
+
+  .hero-audio-toggle:hover {
+    background: #ffffff;
+    border-color: rgba(37, 99, 235, 0.35);
+    transform: translateY(-1px);
+  }
+
+  .hero-audio-toggle[aria-pressed='true'] {
+    background: #0f172a;
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.22);
+  }
+
+  .hero-audio-toggle:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+</style>
+
+<script>
+  type CueKind = 'whoosh' | 'whooshDeep' | 'tick' | 'pop' | 'click' | 'ding' | 'chime';
+
+  interface AudioCue {
+    t: number;
+    sound: CueKind;
+  }
+
+  const BASE_CUES: AudioCue[] = [
+    { t: 1, sound: 'whoosh' },
+    { t: 2.1, sound: 'tick' },
+    { t: 2.27, sound: 'tick' },
+    { t: 2.5, sound: 'tick' },
+    { t: 2.77, sound: 'tick' },
+    { t: 3.4, sound: 'tick' },
+    { t: 3.67, sound: 'tick' },
+    { t: 3.93, sound: 'pop' },
+    { t: 4.9, sound: 'whooshDeep' },
+    { t: 7.35, sound: 'whoosh' },
+    { t: 9.53, sound: 'click' },
+    { t: 9.62, sound: 'ding' },
+    { t: 10.35, sound: 'whoosh' },
+    { t: 10.53, sound: 'pop' },
+    { t: 10.77, sound: 'pop' },
+    { t: 11, sound: 'pop' },
+    { t: 12.7, sound: 'whoosh' },
+    { t: 13.6, sound: 'chime' },
+  ];
+
+  const hero = document.querySelector<HTMLElement>('[data-hero-section]');
+  const btn = document.querySelector<HTMLButtonElement>('[data-hero-audio-toggle]');
+
+  if (hero && btn && btn.dataset.bound !== 'true') {
+    btn.dataset.bound = 'true';
+
+    const lang = btn.dataset.lang === 'en' ? 'en' : 'id';
+    const cues = lang === 'en' ? BASE_CUES.filter((c) => c.t !== 2.77) : BASE_CUES;
+    const iconMuted = btn.querySelector<SVGElement>('[data-icon-muted]');
+    const iconActive = btn.querySelector<SVGElement>('[data-icon-active]');
+    const labelNode = btn.querySelector<HTMLSpanElement>('[data-hero-audio-text]');
+
+    let enabled = false;
+    let ctx: AudioContext | null = null;
+    let lastSec = 0;
+
+    const ensureCtx = () => {
+      if (!ctx) {
+        const AudioCtor = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+        if (AudioCtor) ctx = new AudioCtor();
+      }
+      if (ctx && ctx.state === 'suspended') {
+        void ctx.resume();
+      }
+      return ctx;
+    };
+
+    const playTone = (kind: CueKind) => {
+      if (!enabled) return;
+      const audio = ensureCtx();
+      if (!audio) return;
+      const now = audio.currentTime;
+      const osc = audio.createOscillator();
+      const gain = audio.createGain();
+      osc.connect(gain);
+      gain.connect(audio.destination);
+
+      if (kind === 'whoosh' || kind === 'whooshDeep') {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(kind === 'whooshDeep' ? 140 : 220, now);
+        osc.frequency.exponentialRampToValueAtTime(kind === 'whooshDeep' ? 60 : 95, now + 0.22);
+        gain.gain.setValueAtTime(0.06, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+        osc.start(now);
+        osc.stop(now + 0.25);
+        return;
+      }
+
+      if (kind === 'tick' || kind === 'click') {
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(kind === 'click' ? 920 : 680, now);
+        gain.gain.setValueAtTime(0.04, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.045);
+        osc.start(now);
+        osc.stop(now + 0.05);
+        return;
+      }
+
+      if (kind === 'pop') {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(420, now);
+        osc.frequency.exponentialRampToValueAtTime(640, now + 0.08);
+        gain.gain.setValueAtTime(0.05, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+        osc.start(now);
+        osc.stop(now + 0.1);
+        return;
+      }
+
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(kind === 'chime' ? 880 : 740, now);
+      gain.gain.setValueAtTime(0.05, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+      osc.start(now);
+      osc.stop(now + 0.23);
+    };
+
+    const syncButton = () => {
+      btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+      btn.setAttribute('aria-label', (enabled ? btn.dataset.labelActive : btn.dataset.labelMuted) || '');
+      if (labelNode) {
+        labelNode.textContent = (enabled ? btn.dataset.textActive : btn.dataset.textMuted) || '';
+      }
+      if (iconMuted) iconMuted.style.display = enabled ? 'none' : 'block';
+      if (iconActive) iconActive.style.display = enabled ? 'block' : 'none';
+    };
+
+    btn.addEventListener('click', () => {
+      enabled = !enabled;
+      if (enabled) {
+        ensureCtx();
+        playTone('click');
+      }
+      syncButton();
+    });
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    hero.addEventListener('hero:frame', (event: Event) => {
+      const frame = (event as CustomEvent<{ frame: number }>).detail?.frame ?? 0;
+      const currentSec = frame / 30;
+      if (!enabled || reducedMotion) {
+        lastSec = currentSec;
+        return;
+      }
+      const lo = Math.min(lastSec, currentSec);
+      const hi = Math.max(lastSec, currentSec);
+      if (hi - lo > 0.01 && hi - lo < 2) {
+        for (const cue of cues) {
+          if (cue.t > lo && cue.t <= hi) {
+            playTone(cue.sound);
+            break;
+          }
+        }
+      }
+      lastSec = currentSec;
+    });
+
+    syncButton();
+  }
+</script>

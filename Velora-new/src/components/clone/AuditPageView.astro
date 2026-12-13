@@ -24,3 +24,8 @@ const page = loadAuditedPage(staticFile);
 >
   <Fragment set:html={page.mainHtml} />
 </BaseLayout>
+
+<script>
+  import { initInteractivePages } from '../../lib/clone/interactivePages';
+  initInteractivePages();
+</script>
