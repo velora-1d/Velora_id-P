@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import type { APIRoute } from 'astro';
 import { dbQuery } from '../../lib/db/pool';
 import { getAdminFromCookies } from '../../lib/auth/session';
+import { isSupabaseS3Configured, uploadToSupabaseS3 } from '../../lib/storage/supabase-s3';
 
 const ALLOWED_IMAGE_MIME = new Map<string, string>([
   ['image/jpeg', '.jpg'],
@@ -83,19 +84,29 @@ export const POST: APIRoute = async ({ request, cookies }) => {
     const mediaKind = isImage ? 'image' : 'video';
     const ext = ALLOWED_IMAGE_MIME.get(file.type) ?? ALLOWED_VIDEO_MIME.get(file.type) ?? '';
     const safeName = `${Date.now()}-${crypto.randomUUID().slice(0, 8)}${ext}`;
-    const uploadDir = path.resolve(process.cwd(), 'public/uploads/media/user');
-    await fs.mkdir(uploadDir, { recursive: true });
-
-    const destPath = path.join(uploadDir, safeName);
     const bytes = Buffer.from(await file.arrayBuffer());
-    await fs.writeFile(destPath, bytes);
 
-    const publicUrl = `/uploads/media/user/${safeName}`;
+    let storagePath: string;
+    let publicUrl: string;
+
+    if (isSupabaseS3Configured()) {
+      const uploaded = await uploadToSupabaseS3(`media/user/${safeName}`, bytes, file.type);
+      storagePath = uploaded.storagePath;
+      publicUrl = uploaded.publicUrl;
+    } else {
+      const uploadDir = path.resolve(process.cwd(), 'public/uploads/media/user');
+      await fs.mkdir(uploadDir, { recursive: true });
+      const destPath = path.join(uploadDir, safeName);
+      await fs.writeFile(destPath, bytes);
+      storagePath = destPath;
+      publicUrl = `/uploads/media/user/${safeName}`;
+    }
+
     const inserted = await dbQuery(
       `INSERT INTO media_assets (filename, original_name, mime_type, media_kind, size_bytes, storage_path, public_url, alt_text)
        VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
        RETURNING id, filename, original_name, mime_type, media_kind, size_bytes, public_url, alt_text, created_at`,
-      [safeName, file.name, file.type, mediaKind, file.size, destPath, publicUrl, altText],
+      [safeName, file.name, file.type, mediaKind, file.size, storagePath, publicUrl, altText],
     );
 
     return new Response(JSON.stringify({ ok: true, item: inserted.rows[0] }), {
