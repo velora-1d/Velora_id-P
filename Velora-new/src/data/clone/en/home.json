@@ -5,13 +5,13 @@
     "canonicalPath": "/en"
   },
   "hero": {
-    "srTitle": "Velora ID — Precision Software Engineering & Enterprise Systems",
-    "srDescription": "From Golang & PostgreSQL backends and Flutter mobile apps to integrated school and pesantren management systems.",
+    "srTitle": "Velora ID — Precision Website & Digital Systems Engineering",
+    "srDescription": "We build custom websites, school and boarding school information systems, and modern business applications that are fast, secure and integrated with payment gateways.",
     "posters": {
-      "desktop": "/uploads/media/hero/kaff-hero-desktop-poster-en.jpg",
-      "tabletLandscape": "/uploads/media/hero/kaff-hero-tablet-landscape-poster-en.jpg",
-      "tabletPortrait": "/uploads/media/hero/kaff-hero-tablet-portrait-poster-en.jpg",
-      "mobile": "/uploads/media/hero/kaff-hero-mobile-poster-en.jpg"
+      "desktop": "/uploads/media/user/1797159525850-5078adf6.png",
+      "tabletLandscape": "/uploads/media/user/1797159527867-80f96386.png",
+      "tabletPortrait": "/uploads/media/user/1797159530330-53018e9b.png",
+      "mobile": "/uploads/media/user/1797159532443-f338fb6b.png"
     }
   }
 }

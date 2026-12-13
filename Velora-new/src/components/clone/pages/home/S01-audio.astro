@@ -1,19 +1,21 @@
 ---
 interface Props {
   lang?: 'id' | 'en';
+  labels?: { labelMuted: string; labelActive: string; textMuted: string; textActive: string };
 }
 
-const { lang = 'id' } = Astro.props;
-const labelMuted = lang === 'en' ? 'Enable hero sound effects' : 'Aktifkan efek suara hero';
-const labelActive = lang === 'en' ? 'Mute hero sound effects' : 'Bisukan efek suara hero';
-const textMuted = lang === 'en' ? 'Sound Off' : 'Suara Mati';
-const textActive = lang === 'en' ? 'Sound On' : 'Suara Aktif';
+const { lang = 'id', labels } = Astro.props;
+const labelMuted = labels?.labelMuted ?? (lang === 'en' ? 'Enable hero sound effects' : 'Aktifkan efek suara hero');
+const labelActive = labels?.labelActive ?? (lang === 'en' ? 'Mute hero sound effects' : 'Bisukan efek suara hero');
+const textMuted = labels?.textMuted ?? (lang === 'en' ? 'Sound Off' : 'Suara Mati');
+const textActive = labels?.textActive ?? (lang === 'en' ? 'Sound On' : 'Suara Aktif');
 ---
 
 <button
   type="button"
   class="hero-audio-toggle"
   data-hero-audio-toggle
+  data-branded-audio={labels ? "true" : undefined}
   data-lang={lang}
   data-label-muted={labelMuted}
   data-label-active={labelActive}
@@ -70,7 +72,7 @@ const textActive = lang === 'en' ? 'Sound On' : 'Suara Aktif';
     align-items: center;
     gap: 0.45rem;
     padding: 0.5rem 0.85rem;
-    min-height: 38px;
+    min-height: 44px;
     border-radius: 9999px;
     border: 1px solid rgba(15, 23, 42, 0.12);
     background: rgba(255, 255, 255, 0.9);
@@ -98,6 +100,9 @@ const textActive = lang === 'en' ? 'Sound On' : 'Suara Aktif';
   .hero-audio-toggle:focus-visible {
     outline: 2px solid #2563eb;
     outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-audio-toggle[data-branded-audio='true'] { display: none; }
   }
 </style>
 

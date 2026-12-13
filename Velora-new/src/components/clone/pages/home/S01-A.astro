@@ -1,16 +1,26 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import { getBrandSettings } from '../../../../lib/velora/brand';
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const pillText =
-  lang === 'en'
-    ? '✦ Bespoke IT & Digital Studio · Since 2023'
-    : '✦ Bespoke IT & Digital Studio · Sejak 2023';
-const taglineText =
-  lang === 'en'
-    ? 'Precision Software Engineering & Enterprise Systems'
-    : 'Solusi Rekayasa Web & Sistem Enterprise Presisi';
+const brand = await getBrandSettings();
+const sceneCopy = await getSectionText('home', 'S01-hero', 'sceneA', lang, lang === 'en' ? {
+  pill: 'Website & Digital Systems Engineering',
+  tagline: 'Precision Website & Digital Systems Engineering',
+  supportValue: '24/7', supportLabel: 'Support',
+  projectsValue: '50+', projectsLabel: 'Completed Projects',
+  satisfactionValue: '98%', satisfactionLabel: 'Satisfied Clients',
+} : {
+  pill: 'Rekayasa Website & Sistem Digital',
+  tagline: 'Rekayasa Website & Sistem Digital Presisi',
+  supportValue: '24/7', supportLabel: 'Dukungan',
+  projectsValue: '50+', projectsLabel: 'Proyek Selesai',
+  satisfactionValue: '98%', satisfactionLabel: 'Klien Puas',
+});
+const pillText = sceneCopy.pill;
+const taglineText = sceneCopy.tagline;
 ---
 
 <div class="hero-scene-a" data-hero-scene-a aria-hidden="true">
@@ -80,8 +90,8 @@ const taglineText =
       </svg>
     </div>
     <div>
-      <div class="hero-chip-val">99.9%</div>
-      <div class="hero-chip-lbl">Uptime SLA</div>
+      <div class="hero-chip-val">{sceneCopy.supportValue}</div>
+      <div class="hero-chip-lbl">{sceneCopy.supportLabel}</div>
     </div>
   </div>
 
@@ -94,8 +104,8 @@ const taglineText =
       </svg>
     </div>
     <div>
-      <div class="hero-chip-val">50+</div>
-      <div class="hero-chip-lbl">Sistem Live</div>
+      <div class="hero-chip-val">{sceneCopy.projectsValue}</div>
+      <div class="hero-chip-lbl">{sceneCopy.projectsLabel}</div>
     </div>
   </div>
 
@@ -107,8 +117,8 @@ const taglineText =
       </svg>
     </div>
     <div>
-      <div class="hero-chip-val">98%</div>
-      <div class="hero-chip-lbl">Klien Puas</div>
+      <div class="hero-chip-val">{sceneCopy.satisfactionValue}</div>
+      <div class="hero-chip-lbl">{sceneCopy.satisfactionLabel}</div>
     </div>
   </div>
 
@@ -117,12 +127,12 @@ const taglineText =
     <div class="hero-brand-pill" data-brand-pill>{pillText}</div>
     <div class="hero-brand-logo" data-brand-logo style="display:flex;align-items:center;justify-content:center;gap:0.9rem;">
       <img
-        src="/uploads/velora/logo.webp"
-        alt="Velora ID"
+        src={brand.logoUrl}
+        alt={brand.name}
         style="height:4.2rem;width:auto;border-radius:16px;object-fit:contain;"
       />
       <span style="font-family:var(--font-heading);font-size:clamp(2.6rem,6vw,4.5rem);font-weight:800;letter-spacing:-0.04em;color:#0F172A;line-height:1;">
-        velora<span style="color:#2563EB;">.</span><span style="color:#F97316;">id</span>
+        Velora<span style="color:#2563EB;">.</span><span style="color:#F97316;">id</span>
       </span>
     </div>
     <div class="hero-brand-tagline" data-brand-tagline>{taglineText}</div>

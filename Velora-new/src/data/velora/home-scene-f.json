@@ -1,0 +1,18 @@
+{
+  "id": {
+    "progressLabel": "Menyiapkan brief proyek · Demo",
+    "titlePrefix": "Siap ",
+    "titleAccent": "membangun",
+    "titleSuffix": " sistem digital?",
+    "primaryLabel": "Konsultasi Proyek →",
+    "secondaryLabel": "Isi Brief Proyek"
+  },
+  "en": {
+    "progressLabel": "Preparing your project brief · Demo",
+    "titlePrefix": "Ready to ",
+    "titleAccent": "build",
+    "titleSuffix": " your digital system?",
+    "primaryLabel": "Project Consultation →",
+    "secondaryLabel": "Write a Project Brief"
+  }
+}

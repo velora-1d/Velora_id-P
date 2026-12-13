@@ -1,9 +1,19 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
 const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S01-hero', 'sceneB', lang, isEn ? {
+  word0: 'Websites,', word1: 'apps,', word2: 'education systems,', word3: '',
+  result0: 'engineered with', result1: 'precision.',
+  pillBefore: 'Plan, build, ', pillAccent: 'integrate', pillAfter: ' ✓',
+} : {
+  word0: 'Website,', word1: 'aplikasi,', word2: 'sistem', word3: 'pendidikan.',
+  result0: 'Dibangun', result1: 'presisi.',
+  pillBefore: 'Rancang, bangun, ', pillAccent: 'integrasikan', pillAfter: ' ✓',
+});
 ---
 
 <div class="hero-scene-b" data-hero-scene-b aria-hidden="true">
@@ -11,16 +21,16 @@ const isEn = lang === 'en';
     {
       isEn ? (
         <>
-          <span class="hero-b-word hero-b-accent" data-b-w1="0">Ideas,&nbsp;</span>
-          <span class="hero-b-word hero-b-accent" data-b-w1="1">content,&nbsp;</span>
-          <span class="hero-b-word hero-b-accent" data-b-w1="2">campaigns,</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="0">{copy.word0}&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="1">{copy.word1}&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="2">{copy.word2}</span>
         </>
       ) : (
         <>
-          <span class="hero-b-word" data-b-w1="0">Dari&nbsp;</span>
-          <span class="hero-b-word hero-b-accent" data-b-w1="1">ide,&nbsp;</span>
-          <span class="hero-b-word hero-b-accent" data-b-w1="2">konten,&nbsp;</span>
-          <span class="hero-b-word hero-b-accent" data-b-w1="3">campaign,</span>
+          <span class="hero-b-word" data-b-w1="0">{copy.word0}&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="1">{copy.word1}&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="2">{copy.word2}&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="3">{copy.word3}</span>
         </>
       )
     }
@@ -30,13 +40,13 @@ const isEn = lang === 'en';
     {
       isEn ? (
         <>
-          <span class="hero-b-word" data-b-w2="0">all the way to&nbsp;</span>
-          <span class="hero-b-word hero-b-accent" data-b-w2="1">closing.</span>
+          <span class="hero-b-word" data-b-w2="0">{copy.result0}&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w2="1">{copy.result1}</span>
         </>
       ) : (
         <>
-          <span class="hero-b-word" data-b-w2="0">sampai&nbsp;</span>
-          <span class="hero-b-word hero-b-accent" data-b-w2="1">closing.</span>
+          <span class="hero-b-word" data-b-w2="0">{copy.result0}&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w2="1">{copy.result1}</span>
         </>
       )
     }
@@ -46,9 +56,9 @@ const isEn = lang === 'en';
     <div class="hero-b-pill" data-b-pill>
       {
         isEn ? (
-          <>We <span style="color: #1A2CFF;">handle</span> it all ✓</>
+          <>{copy.pillBefore}<span style="color: #1A2CFF;">{copy.pillAccent}</span>{copy.pillAfter}</>
         ) : (
-          <>Semua kami <span style="color: #1A2CFF;">handle</span> ✓</>
+          <>{copy.pillBefore}<span style="color: #1A2CFF;">{copy.pillAccent}</span>{copy.pillAfter}</>
         )
       }
     </div>

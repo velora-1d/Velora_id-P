@@ -4,6 +4,8 @@ import './page.css';
 interface Props {
   srTitle: string;
   srDescription: string;
+  posterAlt?: string;
+  brandedPoster?: boolean;
   posters: {
     desktop: string;
     tabletLandscape: string;
@@ -12,10 +14,10 @@ interface Props {
   };
 }
 
-const { srTitle, srDescription, posters } = Astro.props;
+const { srTitle, srDescription, posters, posterAlt = '', brandedPoster = false } = Astro.props;
 ---
 
-<section aria-labelledby="hero-title" class="hero-section" data-hero-section>
+<section aria-labelledby="hero-title" class="hero-section" data-hero-section data-branded-poster={brandedPoster ? "true" : undefined}>
   <h1 id="hero-title" class="sr-only">{srTitle}</h1>
   <p class="sr-only">{srDescription}</p>
   <div class="hero-sticky" data-hero-sticky>
@@ -25,7 +27,7 @@ const { srTitle, srDescription, posters } = Astro.props;
       <source media="(min-aspect-ratio: 31/50)" srcset={posters.tabletPortrait} />
       <img
         src={posters.mobile}
-        alt=""
+        alt={posterAlt}
         fetchpriority="high"
         class="hero-poster"
       />
@@ -57,6 +59,7 @@ const { srTitle, srDescription, posters } = Astro.props;
       const mobileOpen = mobileToggle?.getAttribute('aria-expanded') === 'true';
       const isPinned = rect.top < -8 && rect.bottom > window.innerHeight + 8 && !mobileOpen;
       header.classList.toggle('is-hero-hidden', isPinned);
+      if (hero.dataset.brandedPoster === 'true') header.inert = isPinned;
     };
 
     const computeTargetFrame = () => {
@@ -66,7 +69,7 @@ const { srTitle, srDescription, posters } = Astro.props;
       const progress = Math.min(1, Math.max(0, -rect.top / scrollable));
       targetFrame = progress * 449;
       if (posterWrap) {
-        posterWrap.style.opacity = '0';
+        posterWrap.style.opacity = reducedMotion && hero.dataset.brandedPoster === 'true' ? '1' : '0';
         posterWrap.style.pointerEvents = 'none';
       }
     };

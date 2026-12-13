@@ -1,73 +1,75 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sceneData from '../../../../data/velora/home-scene-c.json';
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S01-hero', 'sceneC', lang, sceneData[lang]);
 ---
 
 <div class="hero-scene-c" data-hero-scene-c aria-hidden="true">
   <div class="hero-c-perspective" data-c-perspective>
     <div class="hero-c-world" data-c-world>
       <div class="hero-c-card" data-c-card="0" data-type="video" data-name="v1">
-        <img src="/uploads/media/hero/reels/v1.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image0} alt={copy.alt0} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="1" data-type="image" data-name="c1.webp">
-        <img src="/uploads/media/hero/content/c1.webp" alt="" class="hero-c-media" />
+        <img src={copy.image1} alt={copy.alt1} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="2" data-type="video" data-name="v2">
-        <img src="/uploads/media/hero/reels/v2.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image2} alt={copy.alt2} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="3" data-type="image" data-name="c2.webp">
-        <img src="/uploads/media/hero/content/c2.webp" alt="" class="hero-c-media" />
+        <img src={copy.image3} alt={copy.alt3} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="4" data-type="video" data-name="v3">
-        <img src="/uploads/media/hero/reels/v3.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image4} alt={copy.alt4} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="5" data-type="video" data-name="v4">
-        <img src="/uploads/media/hero/reels/v4.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image5} alt={copy.alt5} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="6" data-type="image" data-name="c3.webp">
-        <img src="/uploads/media/hero/content/c3.webp" alt="" class="hero-c-media" />
+        <img src={copy.image6} alt={copy.alt6} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="7" data-type="video" data-name="v5">
-        <img src="/uploads/media/hero/reels/v5.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image7} alt={copy.alt7} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="8" data-type="image" data-name="c4.webp">
-        <img src="/uploads/media/hero/content/c4.webp" alt="" class="hero-c-media" />
+        <img src={copy.image8} alt={copy.alt8} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="9" data-type="video" data-name="v6">
-        <img src="/uploads/media/hero/reels/v6.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image9} alt={copy.alt9} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="10" data-type="image" data-name="c5.webp">
-        <img src="/uploads/media/hero/content/c5.webp" alt="" class="hero-c-media" />
+        <img src={copy.image10} alt={copy.alt10} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="11" data-type="video" data-name="v7">
-        <img src="/uploads/media/hero/reels/v7.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image11} alt={copy.alt11} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="12" data-type="image" data-name="c6.webp">
-        <img src="/uploads/media/hero/content/c6.webp" alt="" class="hero-c-media" />
+        <img src={copy.image12} alt={copy.alt12} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="13" data-type="video" data-name="v8">
-        <img src="/uploads/media/hero/reels/v8.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image13} alt={copy.alt13} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="14" data-type="image" data-name="c7.webp">
-        <img src="/uploads/media/hero/content/c7.webp" alt="" class="hero-c-media" />
+        <img src={copy.image14} alt={copy.alt14} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="15" data-type="video" data-name="v9">
-        <img src="/uploads/media/hero/reels/v9.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image15} alt={copy.alt15} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="16" data-type="image" data-name="c10.webp">
-        <img src="/uploads/media/hero/content/c10.webp" alt="" class="hero-c-media" />
+        <img src={copy.image16} alt={copy.alt16} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="17" data-type="video" data-name="v10">
-        <img src="/uploads/media/hero/reels/v10.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image17} alt={copy.alt17} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="18" data-type="image" data-name="c11.jpg">
-        <img src="/uploads/media/hero/content/c11.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image18} alt={copy.alt18} class="hero-c-media" />
       </div>
       <div class="hero-c-card" data-c-card="19" data-type="image" data-name="c12.jpg">
-        <img src="/uploads/media/hero/content/c12.jpg" alt="" class="hero-c-media" />
+        <img src={copy.image19} alt={copy.alt19} class="hero-c-media" />
       </div>
     </div>
   </div>
@@ -75,13 +77,11 @@ const isEn = lang === 'en';
   <div class="hero-c-overlay">
     <div class="hero-c-headline-box" data-c-headline>
       <div>
-        {isEn ? 'Content that ' : 'Konten yang '}
-        <span class="hero-b-accent">{isEn ? 'converts.' : 'menghasilkan.'}</span>
+        {copy.heading}
+        <span class="hero-b-accent">{copy.accent}</span>
       </div>
       <div class="hero-c-subtitle" data-c-subtitle>
-        {isEn
-          ? 'Planning, KOL sourcing, shooting, design, editing, ads and posting.'
-          : 'Planning, Listing KOL, Shooting, Design, Editing, Iklan, sampai Posting.'}
+        {copy.subtitle}
       </div>
     </div>
   </div>

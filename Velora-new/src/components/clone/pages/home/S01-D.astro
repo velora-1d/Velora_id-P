@@ -1,34 +1,42 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sceneData from '../../../../data/velora/home-scene-d.json';
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S01-hero', 'sceneD', lang, sceneData[lang]);
+const safeNumber = (value: string, fallback: string, max: number) => Number.isFinite(Number(value)) && Number(value) >= 0 && Number(value) <= max ? Number(value) : Number(fallback);
+const kpiConfig = [0, 1, 2, 3].map(i => ({
+  to: safeNumber(copy[`target${i}` as keyof typeof copy], sceneData.id[`target${i}` as keyof typeof sceneData.id], 1e10),
+  dec: Math.floor(safeNumber(copy[`decimals${i}` as keyof typeof copy], '0', 2)),
+  pre: copy[`prefix${i}` as keyof typeof copy], suf: copy[`suffix${i}` as keyof typeof copy],
+}));
 ---
 
-<div class="hero-scene-d" data-hero-scene-d data-lang={lang} aria-hidden="true">
+<div class="hero-scene-d" data-hero-scene-d data-lang={lang} data-kpi-config={JSON.stringify(kpiConfig)} data-done={copy.done} data-review={copy.review} data-approved={copy.approved} aria-hidden="true">
   <div class="hero-d-head" data-d-head>
     <div class="hero-d-title">
-      {isEn ? 'Track every result in ' : 'Pantau semua progres di '}
-      <span class="hero-b-accent">Kaff OS</span>
+      {copy.headingPrefix}
+      <span class="hero-b-accent">{copy.headingAccent}</span>
     </div>
     <div class="hero-d-sub">
-      {isEn ? 'Transparent. Real-time. Available anytime.' : 'Transparan. Real-time. Bisa dicek kapan saja.'}
+      {copy.subtitle}
     </div>
   </div>
 
   <div class="hero-d-frame" data-d-frame>
     <div class="hero-d-banner">
       <div>
-        <div class="hero-d-banner-title">{isEn ? 'Your Brand Growth' : 'Pertumbuhan Brand Anda'}</div>
+        <div class="hero-d-banner-title">{copy.bannerTitle}</div>
         <div class="hero-d-banner-sub">
-          {isEn ? 'Real-time report · last 30 days' : 'Laporan real-time · 30 hari terakhir'}
+          {copy.bannerSub}
         </div>
       </div>
       <div class="hero-d-milestone">
         <div class="hero-d-milestone-row">
-          <span>{isEn ? 'Campaign milestones' : 'Milestone campaign'}</span>
-          <span data-d-milestone-text>{isEn ? '1/6 done' : '1/6 selesai'}</span>
+          <span>{copy.milestoneLabel}</span>
+          <span data-d-milestone-text>{`1/6 ${copy.done}`}</span>
         </div>
         <div class="hero-d-milestone-track">
           <div class="hero-d-milestone-fill" data-d-milestone-fill style="width: 16%;"></div>
@@ -38,32 +46,32 @@ const isEn = lang === 'en';
 
     <div class="hero-d-kpis">
       <div class="hero-d-card" data-d-kpi="0">
-        <div class="hero-d-kpi-lbl">Reach</div>
-        <div class="hero-d-kpi-val" data-d-kpi-val="0">{isEn ? '0.0M' : '0,0 Jt'}</div>
-        <div class="hero-d-kpi-delta">▲ +38% {isEn ? 'this month' : 'bulan ini'}</div>
+        <div class="hero-d-kpi-lbl">{copy.label0}</div>
+        <div class="hero-d-kpi-val" data-d-kpi-val="0">{copy.initial0}</div>
+        <div class="hero-d-kpi-delta">{copy.delta0}</div>
       </div>
       <div class="hero-d-card" data-d-kpi="1">
-        <div class="hero-d-kpi-lbl">Engagement</div>
-        <div class="hero-d-kpi-val" data-d-kpi-val="1">+0%</div>
-        <div class="hero-d-kpi-delta">▲ +12% {isEn ? 'this month' : 'bulan ini'}</div>
+        <div class="hero-d-kpi-lbl">{copy.label1}</div>
+        <div class="hero-d-kpi-val" data-d-kpi-val="1">{copy.initial1}</div>
+        <div class="hero-d-kpi-delta">{copy.delta1}</div>
       </div>
       <div class="hero-d-card" data-d-kpi="2">
-        <div class="hero-d-kpi-lbl">{isEn ? 'New followers' : 'Followers baru'}</div>
-        <div class="hero-d-kpi-val" data-d-kpi-val="2">{isEn ? '+0K' : '+0 Rb'}</div>
-        <div class="hero-d-kpi-delta">▲ +21% {isEn ? 'this month' : 'bulan ini'}</div>
+        <div class="hero-d-kpi-lbl">{copy.label2}</div>
+        <div class="hero-d-kpi-val" data-d-kpi-val="2">{copy.initial2}</div>
+        <div class="hero-d-kpi-delta">{copy.delta2}</div>
       </div>
       <div class="hero-d-card" data-d-kpi="3">
-        <div class="hero-d-kpi-lbl">{isEn ? 'Conversions' : 'Konversi'}</div>
-        <div class="hero-d-kpi-val" data-d-kpi-val="3">0+</div>
-        <div class="hero-d-kpi-delta">▲ +9% {isEn ? 'this month' : 'bulan ini'}</div>
+        <div class="hero-d-kpi-lbl">{copy.label3}</div>
+        <div class="hero-d-kpi-val" data-d-kpi-val="3">{copy.initial3}</div>
+        <div class="hero-d-kpi-delta">{copy.delta3}</div>
       </div>
     </div>
 
     <div class="hero-d-bottom">
       <div class="hero-d-card hero-d-chart-card">
         <div class="hero-d-panel-head">
-          <span>Engagement Rate</span>
-          <span class="hero-d-range">{isEn ? '30 days' : '30 hari'}</span>
+          <span>{copy.chartLabel}</span>
+          <span class="hero-d-range">{copy.range}</span>
         </div>
         <svg viewBox="0 0 600 220" class="hero-d-svg">
           <defs>
@@ -94,29 +102,29 @@ const isEn = lang === 'en';
 
       <div class="hero-d-card hero-d-planner-card">
         <div class="hero-d-panel-head">
-          <span>Planner Konten</span>
+          <span>{copy.planner}</span>
         </div>
         <div class="hero-d-posts">
           <div class="hero-d-post" data-d-post="0">
             <div>
-              <div class="hero-d-post-title">Reels · Promo Ramadan</div>
-              <div class="hero-d-post-time">Hari ini, 19.00</div>
+              <div class="hero-d-post-title">{copy.post0}</div>
+              <div class="hero-d-post-time">{copy.time0}</div>
             </div>
-            <span class="hero-d-status is-review" data-d-status-0>Butuh Review</span>
+            <span class="hero-d-status is-review" data-d-status-0>{copy.review}</span>
           </div>
           <div class="hero-d-post" data-d-post="1">
             <div>
-              <div class="hero-d-post-title">Carousel · Edukasi Produk</div>
-              <div class="hero-d-post-time">Besok, 12.00</div>
+              <div class="hero-d-post-title">{copy.post1}</div>
+              <div class="hero-d-post-time">{copy.time1}</div>
             </div>
-            <span class="hero-d-status is-scheduled">Terjadwal</span>
+            <span class="hero-d-status is-scheduled">{copy.scheduled}</span>
           </div>
           <div class="hero-d-post" data-d-post="2">
             <div>
-              <div class="hero-d-post-title">TikTok · Behind the Scene</div>
-              <div class="hero-d-post-time">Kemarin</div>
+              <div class="hero-d-post-title">{copy.post2}</div>
+              <div class="hero-d-post-time">{copy.time2}</div>
             </div>
-            <span class="hero-d-status is-posted">Sudah tayang</span>
+            <span class="hero-d-status is-posted">{copy.posted}</span>
           </div>
         </div>
       </div>
@@ -159,19 +167,7 @@ const isEn = lang === 'en';
     const cursorSvg = sceneD.querySelector<SVGElement>('[data-d-cursor-svg]');
 
     const isEn = sceneD.dataset.lang === 'en';
-    const kpiCfg = isEn
-      ? [
-          { to: 2.4, dec: 1, pre: '', suf: 'M' },
-          { to: 500, dec: 0, pre: '+', suf: '%' },
-          { to: 45, dec: 0, pre: '+', suf: 'K' },
-          { to: 800, dec: 0, pre: '', suf: '+' },
-        ]
-      : [
-          { to: 2.4, dec: 1, pre: '', suf: ' Jt' },
-          { to: 500, dec: 0, pre: '+', suf: '%' },
-          { to: 45, dec: 0, pre: '+', suf: ' Rb' },
-          { to: 800, dec: 0, pre: '', suf: '+' },
-        ];
+    const kpiCfg = JSON.parse(sceneD.dataset.kpiConfig ?? '[]') as Array<{ to: number; dec: number; pre: string; suf: string }>;
 
     const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
     const lerpRange = (t: number, a: number, b: number) => clamp01((t - a) / (b - a));
@@ -225,7 +221,7 @@ const isEn = lang === 'en';
       }
 
       const mProg = easeOut(lerpRange(t, 18, 60));
-      if (mText) mText.textContent = `${Math.round(1 + 4 * mProg)}/6 ${isEn ? 'done' : 'selesai'}`;
+      if (mText) mText.textContent = `${Math.round(1 + 4 * mProg)}/6 ${sceneD.dataset.done ?? (isEn ? 'done' : 'selesai')}`;
       if (mFill) mFill.style.width = `${16 + 67 * mProg}%`;
 
       const kProg = easeOut(lerpRange(t, 18, 56));
@@ -237,7 +233,7 @@ const isEn = lang === 'en';
       });
       kpiVals.forEach((el, idx) => {
         const cfg = kpiCfg[idx];
-        const val = (cfg.to * kProg).toLocaleString('id-ID', {
+        const val = (cfg.to * kProg).toLocaleString(isEn ? 'en-US' : 'id-ID', {
           minimumFractionDigits: cfg.dec,
           maximumFractionDigits: cfg.dec,
         });
@@ -255,7 +251,7 @@ const isEn = lang === 'en';
 
       const approved = t >= 66;
       if (status0) {
-        status0.textContent = approved ? 'Approved ✓' : isEn ? 'Needs Review' : 'Butuh Review';
+        status0.textContent = approved ? (sceneD.dataset.approved ?? 'Approved ✓') : (sceneD.dataset.review ?? (isEn ? 'Needs Review' : 'Butuh Review'));
         status0.classList.toggle('is-approved', approved);
         status0.classList.toggle('is-review', !approved);
         const bounce = t >= 66 && t <= 76 ? 1 + Math.sin(((t - 66) / 10) * Math.PI) * 0.15 : 1;
