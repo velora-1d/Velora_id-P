@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-13T04:28:55.574Z",
+  "executablePath": "/usr/bin/chromium",
+  "clockFixture": "2026-12-12T10:00:00+07:00",
+  "freezeCss": true,
+  "maskSelectors": [],
+  "results": [
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/kontak",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 3097,
+        "title": "Kontak Kaff Agency: WhatsApp, Email & Alamat | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://www.google.com/maps?q=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540&output=embed",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P52/P52.reference.desktop.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/kontak",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 3921,
+        "title": "Kontak Kaff Agency: WhatsApp, Email & Alamat | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://www.google.com/maps?q=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540&output=embed",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P52/P52.reference.mobile.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/kontak",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 3097,
+        "title": "Kontak Kaff Agency: WhatsApp, Email & Alamat | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P52/P52.local.desktop.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/kontak",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 3921,
+        "title": "Kontak Kaff Agency: WhatsApp, Email & Alamat | Kaff Agency"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P52/P52.local.mobile.full.png"
+        }
+      ]
+    }
+  ]
+}
