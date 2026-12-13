@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { dbQuery } from '../../../lib/db/pool';
+import type { VeloraPortfolio } from '../../../lib/velora/content';
+
+const { slug } = Astro.params;
+const res = await dbQuery<VeloraPortfolio>(
+  'SELECT * FROM portfolio_projects WHERE slug = $1 AND published = TRUE LIMIT 1',
+  [slug ?? ''],
+);
+const project = res.rows[0];
+if (!project) {
+  return Astro.redirect('/en/portfolio');
+}
+---
+
+<BaseLayout
+  lang="en"
+  title={`${project.title} | Velora ID Portfolio`}
+  description={project.description.slice(0, 155)}
+  canonicalPath={`/en/portfolio/${project.slug}`}
+  alternateHref={`/portfolio/${project.slug}`}
+>
+  <section style="max-width:960px;margin:0 auto;padding:7rem 1.25rem 4rem;">
+    <a href="/en/portfolio" style="display:inline-flex;align-items:center;gap:0.4rem;color:#2563EB;font-weight:600;text-decoration:none;margin-bottom:1.25rem;">
+      ← Back to Portfolio
+    </a>
+    <div style="display:inline-block;padding:0.25rem 0.75rem;border-radius:9999px;background:#EFF6FF;color:#1D4ED8;font-size:0.75rem;font-weight:700;margin-bottom:0.75rem;">
+      {project.category}
+    </div>
+    <h1 style="font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:800;color:#0F172A;line-height:1.2;margin:0 0 0.75rem;">
+      {project.title}
+    </h1>
+    <p style="color:#475569;font-size:0.95rem;margin:0 0 1.75rem;">Client: <strong>{project.client}</strong></p>
+
+    <img
+      src={project.image_url}
+      alt={project.title}
+      style="width:100%;max-height:480px;object-fit:cover;border-radius:20px;border:1px solid #E2E8F0;margin-bottom:2rem;"
+    />
+
+    <div style="display:grid;gap:1.5rem;">
+      <div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:16px;padding:1.5rem;">
+        <h2 style="font-size:1.125rem;font-weight:700;color:#0F172A;margin:0 0 0.5rem;">Project Summary</h2>
+        <p style="color:#334155;line-height:1.7;margin:0;">{project.description}</p>
+      </div>
+      {project.challenge && (
+        <div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:16px;padding:1.5rem;">
+          <h2 style="font-size:1.125rem;font-weight:700;color:#0F172A;margin:0 0 0.5rem;">Technical Challenge</h2>
+          <p style="color:#334155;line-height:1.7;margin:0;">{project.challenge}</p>
+        </div>
+      )}
+      {project.solution && (
+        <div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:16px;padding:1.5rem;">
+          <h2 style="font-size:1.125rem;font-weight:700;color:#0F172A;margin:0 0 0.5rem;">Architecture Solution</h2>
+          <p style="color:#334155;line-height:1.7;margin:0;">{project.solution}</p>
+        </div>
+      )}
+      {project.tech && (
+        <div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:16px;padding:1.5rem;">
+          <h2 style="font-size:1rem;font-weight:700;color:#0F172A;margin:0 0 0.65rem;">Tech Stack</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+            {project.tech.split(',').map((t) => (
+              <span style="padding:0.3rem 0.75rem;border-radius:9999px;background:#EFF6FF;color:#1D4ED8;font-size:0.8rem;font-weight:600;">
+                {t.trim()}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

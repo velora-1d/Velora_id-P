@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getBrandSettings } from '../../lib/velora/brand';
+const brand = await getBrandSettings();
 ---
 
 <BaseLayout
   lang="id"
   title="Kontak & Konsultasi | Velora ID"
-  description="Hubungi Tim Engineering Velora ID (PT Velora Teknologi Digital) Bandung via WhatsApp, email, atau form konsultasi proyek."
+  description="Hubungi Tim Engineering Velora ID Bandung via WhatsApp, email, atau form konsultasi proyek."
   canonicalPath="/kontak"
   alternateHref="/en/contact"
 >
@@ -22,7 +24,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </p>
       <div style="border:1px solid #E2E8F0;border-radius:16px;background:#FFFFFF;padding:1.25rem;display:grid;gap:0.75rem;">
         <div><small style="color:#64748B;">WhatsApp</small><a href="https://wa.me/6285117776596" style="display:block;font-weight:700;color:#2563EB;text-decoration:none;">+62 851-1777-6596</a></div>
-        <div><small style="color:#64748B;">Email</small><a href="mailto:halo@velora.id" style="display:block;font-weight:700;color:#0F172A;text-decoration:none;">halo@velora.id</a></div>
+        <div><small style="color:#64748B;">Email</small><a href={`mailto:${brand.email}`} style="display:block;font-weight:700;color:#0F172A;text-decoration:none;">{brand.email}</a></div>
         <div><small style="color:#64748B;">Studio</small><strong style="display:block;color:#0F172A;">Pasirjambu, Kabupaten Bandung, Jawa Barat</strong></div>
       </div>
     </div>

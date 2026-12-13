@@ -1,10 +1,88 @@
 ---
-import AuditPageView from '../../../components/clone/AuditPageView.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getBrandSettings } from '../../../lib/velora/brand';
+const brand = await getBrandSettings();
 ---
 
-<AuditPageView
-  staticFile="en__contact.html"
+<BaseLayout
   lang="en"
+  title="Contact & Consultation | Velora ID"
+  description="Contact the Velora ID Engineering Team in Bandung via WhatsApp, email, or the project consultation form."
   canonicalPath="/en/contact"
   alternateHref="/kontak"
-/>
+>
+  <section style="max-width:1040px;margin:0 auto;padding:7rem 1.25rem 4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:start;">
+    <div style="display:grid;gap:1.25rem;">
+      <span style="display:inline-block;width:fit-content;padding:0.35rem 0.9rem;border-radius:9999px;background:#EFF6FF;color:#1D4ED8;font-size:0.75rem;font-weight:700;">
+        CONTACT VELORA ID
+      </span>
+      <h1 style="font-size:clamp(2rem,4vw,2.75rem);font-weight:800;color:#0F172A;margin:0;">
+        Discuss Your <span style="color:#2563EB;">Digital</span> Project
+      </h1>
+      <p style="color:#475569;line-height:1.7;margin:0;">
+        Consult directly with our engineering team on websites, Flutter mobile apps, Islamic boarding school or school systems, or ISP billing platforms.
+      </p>
+      <div style="border:1px solid #E2E8F0;border-radius:16px;background:#FFFFFF;padding:1.25rem;display:grid;gap:0.75rem;">
+        <div><small style="color:#64748B;">WhatsApp</small><a href="https://wa.me/6285117776596" style="display:block;font-weight:700;color:#2563EB;text-decoration:none;">+62 851-1777-6596</a></div>
+        <div><small style="color:#64748B;">Email</small><a href={`mailto:${brand.email}`} style="display:block;font-weight:700;color:#0F172A;text-decoration:none;">{brand.email}</a></div>
+        <div><small style="color:#64748B;">Studio</small><strong style="display:block;color:#0F172A;">Pasirjambu, Bandung Regency, West Java</strong></div>
+      </div>
+    </div>
+
+    <form data-velora-contact style="border:1px solid #E2E8F0;border-radius:20px;background:#FFFFFF;padding:1.75rem;display:grid;gap:1rem;">
+      <h2 style="font-size:1.25rem;font-weight:800;color:#0F172A;margin:0;">Send a Consultation Message</h2>
+      <div style="display:grid;gap:0.35rem;">
+        <label style="font-size:0.82rem;font-weight:700;color:#334155;">Full Name *</label>
+        <input type="text" name="name" required placeholder="Your name" style="padding:0.7rem 0.85rem;border:1px solid #CBD5E1;border-radius:10px;" />
+      </div>
+      <div style="display:grid;gap:0.35rem;">
+        <label style="font-size:0.82rem;font-weight:700;color:#334155;">Email *</label>
+        <input type="email" name="email" required placeholder="email@company.com" style="padding:0.7rem 0.85rem;border:1px solid #CBD5E1;border-radius:10px;" />
+      </div>
+      <div style="display:grid;gap:0.35rem;">
+        <label style="font-size:0.82rem;font-weight:700;color:#334155;">WhatsApp Number</label>
+        <input type="text" name="phone" placeholder="+62 812..." style="padding:0.7rem 0.85rem;border:1px solid #CBD5E1;border-radius:10px;" />
+      </div>
+      <div style="display:grid;gap:0.35rem;">
+        <label style="font-size:0.82rem;font-weight:700;color:#334155;">Organization / Company</label>
+        <input type="text" name="company" placeholder="Company or organization name" style="padding:0.7rem 0.85rem;border:1px solid #CBD5E1;border-radius:10px;" />
+      </div>
+      <div style="display:grid;gap:0.35rem;">
+        <label style="font-size:0.82rem;font-weight:700;color:#334155;">Message / Requirements *</label>
+        <textarea name="message" rows={4} required placeholder="Tell us about the system or website you want to build..." style="padding:0.7rem 0.85rem;border:1px solid #CBD5E1;border-radius:10px;"></textarea>
+      </div>
+      <button type="submit" style="padding:0.8rem 1.25rem;border:none;border-radius:12px;background:linear-gradient(135deg,#2563EB,#F97316);color:#FFFFFF;font-weight:700;cursor:pointer;">
+        Send Message
+      </button>
+      <p data-contact-status style="margin:0;font-size:0.85rem;font-weight:600;color:#2563EB;"></p>
+    </form>
+  </section>
+</BaseLayout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-velora-contact]');
+  const status = document.querySelector<HTMLElement>('[data-contact-status]');
+  form?.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const fd = new FormData(form);
+    const payload = {
+      name: String(fd.get('name') || ''),
+      email: String(fd.get('email') || ''),
+      phone: String(fd.get('phone') || ''),
+      company: String(fd.get('company') || ''),
+      service_interest: 'Velora ID Consultation',
+      message: String(fd.get('message') || ''),
+    };
+    const res = await fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) {
+      if (status) status.textContent = 'Message sent to Velora ID PostgreSQL! Our team will contact you shortly.';
+      form.reset();
+    } else if (status) {
+      status.textContent = 'Failed to send message, please check your input.';
+    }
+  });
+</script>
