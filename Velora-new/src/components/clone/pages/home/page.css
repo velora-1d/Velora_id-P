@@ -11,6 +11,10 @@
   height: 100svh;
   width: 100%;
   overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 22%, rgba(14, 165, 233, 0.18), transparent 46%),
+    radial-gradient(circle at 88% 30%, rgba(37, 99, 235, 0.14), transparent 46%),
+    #f5f7ff;
 }
 
 .hero-picture {

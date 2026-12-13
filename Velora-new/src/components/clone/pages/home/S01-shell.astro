@@ -65,14 +65,9 @@ const { srTitle, srDescription, posters } = Astro.props;
       const scrollable = Math.max(1, hero.offsetHeight - window.innerHeight);
       const progress = Math.min(1, Math.max(0, -rect.top / scrollable));
       targetFrame = progress * 449;
-      if (posterWrap && !reducedMotion) {
-        const posterScrollProgress = Math.min(1, Math.max(0, -rect.top / (window.innerHeight * 0.7)));
-        const scale = 1 - 0.1 * posterScrollProgress;
-        const opacity = 1 - 0.7 * posterScrollProgress;
-        const blur = 8 * posterScrollProgress;
-        posterWrap.style.transform = `scale(${scale.toFixed(3)})`;
-        posterWrap.style.opacity = `${opacity.toFixed(3)}`;
-        posterWrap.style.filter = `blur(${blur.toFixed(2)}px)`;
+      if (posterWrap) {
+        posterWrap.style.opacity = '0';
+        posterWrap.style.pointerEvents = 'none';
       }
     };
 
