@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-12T17:19:52.404Z",
+  "executablePath": "/usr/bin/chromium",
+  "clockFixture": "2026-12-12T10:00:00+07:00",
+  "freezeCss": false,
+  "maskSelectors": [],
+  "results": [
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 15529,
+        "title": "Kaff Agency | Social Media & Creative Agency Jakarta"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "viewport",
+          "scrollY": 650,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-b/s01-b.reference.desktop.y650.viewport.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://localhost:4329/",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 4206,
+        "title": "Kaff Agency | Social Media & Creative Agency Jakarta"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w5aXo.woff2",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "captures": [
+        {
+          "kind": "viewport",
+          "scrollY": 650,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-b/s01-b.local.desktop.y650.viewport.png"
+        }
+      ]
+    }
+  ]
+}

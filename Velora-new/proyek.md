@@ -1,6 +1,6 @@
 # Proyek Velora-new
 
-Terakhir diperbarui: **12 Desember 2026**.
+Terakhir diperbarui: **13 Desember 2026**.
 
 ## Ringkasan
 
@@ -12,9 +12,9 @@ Target awal adalah kesamaan struktur halaman, konten, aset, tata letak, responsi
 
 ## Stack yang dipilih
 
-**Astro** adalah framework proyek baru. Halaman dan layout memakai `.astro`; styling memakai CSS dan logika interaktif memakai TypeScript browser seperlunya. Situs marketing direncanakan sebagai output statis, dengan integrasi server form/AI diputuskan terpisah berdasarkan kontrak yang tersedia.
+**Fullstack Astro** adalah arsitektur proyek baru dengan database **PostgreSQL lokal** terlebih dahulu. Halaman dan layout memakai `.astro`; styling memakai CSS, logika interaktif memakai TypeScript browser seperlunya, dan endpoint server memakai API routes Astro (`src/pages/api/`).
 
-Struktur route: `src/pages/index.astro` dan `src/pages/<path>/index.astro`; data tampilan berada di `src/data/clone/`. React bukan dependency wajib. Versi Astro dan dependency final dikunci pada F00, sebelum scaffold F01. Lihat [keputusan implementasi](tasks/implementation-decisions.md).
+Struktur route: `src/pages/index.astro` dan `src/pages/<path>/index.astro`; data tampilan awal baseline berada di `src/data/clone/`, sedangkan persistensi form/backend serta **semua gambar dan video wajib dikelola melalui upload** (storage lokal/terkelola + metadata di PostgreSQL lokal). Selain itu, **semua kolom password wajib memiliki tombol ikon mata** (show/hide password). React bukan dependency wajib. Versi Astro, adapter server, driver/migrasi Postgres, dan dependency final dikunci pada F00, sebelum scaffold F01. Lihat [keputusan implementasi](tasks/implementation-decisions.md).
 
 ## Pengguna dan alur
 
@@ -119,7 +119,9 @@ Threshold dan prosedur rinci terdapat dalam [kontrak rencana](tasks/plan.md). Ha
 - Baseline clone menggunakan tampilan referensi terlebih dahulu. Perbedaan dengan aturan warna/font Velora lama ditangani secara eksplisit dalam rencana, bukan dicampur diam-diam.
 - Redesign berikutnya kembali memakai konteks produk dan brand Velora melalui PRODUCT.md/DESIGN.md yang berlaku.
 - Website lama dan environment lamanya tidak disalin atau diubah otomatis.
-- OS, login, portal KOL dan Kaff Labs berada di luar cakupan marketing 53 halaman ini.
+- Dashboard OS, login, portal KOL, dan Kaff Labs berada di luar cakupan baseline marketing 53 halaman ini; untuk **dashboard admin** yang dibangun pada tahap backend/CMS, wajib memenuhi:
+  1. **Sidebar wajib sesuai dengan menu navbar di landing** (menu utama beserta submenu layanannya).
+  2. **Setiap menu memiliki pengaturan per-section sedetail mungkin** (mengatur konten, teks, media upload gambar/video, urutan, visibilitas, CTA, dan parameter section terkait).
 - Pengiriman form, email, AI, PDF dan layanan server membutuhkan scope, kontrak, validasi serta data uji sendiri. Preview lokal tidak mengirim data ke situs referensi.
 - Deployment belum menjadi bagian pekerjaan yang dilakukan. Tidak ada klaim production-ready dari audit dan plan saja.
 

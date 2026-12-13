@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-12T17:16:16.868Z",
+  "threshold": 0.1,
+  "maxMismatch": 1,
+  "totalCount": 2,
+  "passedCount": 0,
+  "failedCount": 2,
+  "results": [
+    {
+      "refPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.reference.desktop.section.png",
+      "localPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.local.desktop.section.png",
+      "diffPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.diff.desktop.section.png",
+      "overlayPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.overlay.desktop.section.png",
+      "refSize": {
+        "width": 1440,
+        "height": 607
+      },
+      "localSize": {
+        "width": 1440,
+        "height": 606
+      },
+      "dimensionMismatch": true,
+      "diffPixels": 15416,
+      "totalPixels": 874080,
+      "mismatchPercent": 1.7637,
+      "passed": false
+    },
+    {
+      "refPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.reference.mobile.section.png",
+      "localPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.local.mobile.section.png",
+      "diffPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.diff.mobile.section.png",
+      "overlayPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.overlay.mobile.section.png",
+      "refSize": {
+        "width": 390,
+        "height": 1313
+      },
+      "localSize": {
+        "width": 390,
+        "height": 1313
+      },
+      "dimensionMismatch": false,
+      "diffPixels": 62833,
+      "totalPixels": 512070,
+      "mismatchPercent": 12.2704,
+      "passed": false
+    }
+  ]
+}

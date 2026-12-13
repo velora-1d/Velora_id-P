@@ -1,0 +1,178 @@
+---
+const row1Logos = [
+  '1(1)-DWy1B5Wf.webp',
+  '1(2)-ec4DsMs6.webp',
+  '1-B3-bqNjA.webp',
+  '2(1)-Ch8C6mge.webp',
+  '2(2)-yRxU2Sfg.webp',
+  '2-CxGQqr_A.webp',
+  '3(1)-7KQDlqWv.webp',
+  '3.png-DH9nPlLj.webp',
+  '3-CX_6mjEZ.webp',
+  '4(1)-DCy19QGC.webp',
+  '4-CFy69kMF.webp',
+  '5(1)-C5i8HGaU.webp',
+  '5-WsN5vCd4.webp',
+  'Asset-32-dm8L2jHE.webp',
+  'Asset-33-e8ppOBz2.webp',
+  'Asset-34-BQPfxjcL.webp',
+  'Asset-35-CqpiTeG9.webp',
+  'Asset-36-DxHAX3tA.webp',
+  'Asset-37-va_SL7V1.webp',
+];
+
+const row2Logos = [
+  'Asset-38-21I78dt6.webp',
+  'Asset-39-tysbyO8L.webp',
+  'Asset-40-DROj3qH1.webp',
+  'Asset-41-zyBQPZ_P.webp',
+  'Asset-42-ZnT6PXgR.webp',
+  'Asset-43-D-x0cjij.webp',
+  'Asset-44-BROO2td9.webp',
+  'Asset-45-CNTmPRBB.webp',
+  'Asset-46-Co9lL19G.webp',
+  'Asset-47-UcGDkr7w.webp',
+  'Asset-48-150x150-CR1EXGih.webp',
+  'Asset-50-150x150-BiBdaSXh.webp',
+  'Asset-51-By1FJeD4.webp',
+  'Asset-52-DhEahhX3.webp',
+  'Asset-53-Dx0VzDt5.webp',
+  'Asset-54-BtJLIBLg.webp',
+  'Asset-55-b9lbjHns.webp',
+  'Asset-56-CLpPA_6h.webp',
+  'Asset-57-Dezm9rxn.webp',
+];
+
+const cases = [
+  {
+    img: '/uploads/media/home/case1-DaqLIVaD.webp',
+    alt: 'Konten video edukasi kesehatan untuk RS Priscilla Medical Center',
+    tag: 'Healthcare & medical',
+    title: 'RS Priscilla Medical Center',
+    metric: '10M+ views',
+    desc: 'Strategi konten edukasi yang viral, dengan engagement naik lebih dari 500%.',
+    href: '/jasa-kelola-sosial-media',
+  },
+  {
+    img: '/uploads/media/home/case2-DvmoGtD8.webp',
+    alt: 'Grafik traffic dan konversi website Parfumlaundry setelah optimasi iklan',
+    tag: 'Retail & e-commerce',
+    title: 'Parfumlaundry',
+    metric: '800+ konversi',
+    desc: 'Optimasi website dan iklan membawa 8.000+ kunjungan berkualitas.',
+    href: '/digital-campaign-agency',
+  },
+  {
+    img: '/uploads/media/home/case3-CaDLrMH2.webp',
+    alt: 'Dashboard GMV TikTok Shop Wings Group',
+    tag: 'FMCG & enterprise',
+    title: 'Wings Group',
+    metric: 'Rp 892 jt+',
+    desc: 'Revenue TikTok Commerce dalam satu bulan, dengan ROI 225%.',
+    href: '/jasa-tiktok-shop',
+  },
+];
+---
+
+<section class="s03-section" aria-labelledby="clients-title">
+  <div class="container-custom">
+    <div class="glass s03-marquee-box">
+      <div class="s03-marquee-head">
+        <h2 id="clients-title" class="font-heading s03-marquee-title">
+          Dipercaya brand di berbagai industri
+        </h2>
+        <p class="s03-marquee-sub">
+          Dari layanan kesehatan, BUMN, perbankan, sampai FMCG.
+        </p>
+      </div>
+
+      <div class="s03-marquee-tracks">
+        <div class="marquee marquee-x">
+          <div class="marquee-track" style="--marquee-duration: 70s;">
+            {[...row1Logos, ...row1Logos].map((file, idx) => (
+              <div class="marquee-item" aria-hidden={idx >= row1Logos.length ? 'true' : undefined}>
+                <div class="s03-logo-slot">
+                  <img
+                    src={`/uploads/media/home/${file}`}
+                    alt={idx < row1Logos.length ? 'Logo klien Kaff Agency' : ''}
+                    loading="lazy"
+                    decoding="async"
+                    class="s03-logo-img"
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="marquee marquee-x">
+          <div class="marquee-track reverse" style="--marquee-duration: 70s;">
+            {[...row2Logos, ...row2Logos].map((file, idx) => (
+              <div class="marquee-item" aria-hidden={idx >= row2Logos.length ? 'true' : undefined}>
+                <div class="s03-logo-slot">
+                  <img
+                    src={`/uploads/media/home/${file}`}
+                    alt={idx < row2Logos.length ? 'Logo klien Kaff Agency' : ''}
+                    loading="lazy"
+                    decoding="async"
+                    class="s03-logo-img"
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="s03-cases-wrap">
+      <div class="s03-cases-head">
+        <span class="eyebrow">Studi kasus singkat</span>
+        <h2 class="font-heading s02-title">Hasil yang bisa dihitung</h2>
+        <p class="s03-cases-sub">Tiga contoh dari klien di industri yang berbeda.</p>
+      </div>
+
+      <div class="s03-cases-grid">
+        {cases.map((c) => (
+          <article class="glass s03-case-card">
+            <figure class="s03-case-fig">
+              <img
+                src={c.img}
+                alt={c.alt}
+                width="1041"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="s03-case-img"
+              />
+            </figure>
+            <div class="s03-case-body">
+              <span class="s03-case-tag">{c.tag}</span>
+              <h3 class="font-heading s03-case-title">{c.title}</h3>
+              <p class="text-grad font-heading s03-case-metric">{c.metric}</p>
+              <p class="s03-case-desc">{c.desc}</p>
+              <a class="s03-case-link" href={c.href}>
+                Lihat layanan terkait
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

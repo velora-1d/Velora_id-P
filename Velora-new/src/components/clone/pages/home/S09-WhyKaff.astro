@@ -1,0 +1,41 @@
+---
+const reasons = [
+  {
+    title: 'Satu tim, semua peran',
+    desc: 'Copywriter, desainer, videografer, dan ads specialist ada di tim yang sama. Tidak perlu koordinasi ke banyak vendor.',
+  },
+  {
+    title: 'Diukur dari hasil',
+    desc: 'Konten bagus itu penting, tapi kami menilainya dari leads dan penjualan. Tiap bulan ada evaluasi dan perbaikan.',
+  },
+  {
+    title: 'Gampang dihubungi',
+    desc: 'Ada grup WhatsApp langsung dengan tim. Di jam kerja, biasanya kami balas dalam 2 jam.',
+  },
+];
+---
+
+<section class="s09-section" aria-labelledby="why-title">
+  <div class="container-custom">
+    <div class="s02-header">
+      <span class="eyebrow">Kenapa Kaff</span>
+      <h2 id="why-title" class="font-heading s02-title">
+        Kenapa 300+ brand memilih Kaff Agency
+      </h2>
+    </div>
+
+    <div class="s09-grid">
+      {reasons.map((r) => (
+        <article class="glass s09-card">
+          <h3 class="font-heading s09-card-title">{r.title}</h3>
+          <p class="s09-card-desc">{r.desc}</p>
+        </article>
+      ))}
+    </div>
+
+    <p class="s09-note">
+      Tim kami bekerja dari kantor di Ragunan, Jakarta Selatan, jadi rapat brief dan produksi di lokasi klien bisa diatur tanpa banyak jeda. Lihat layanan lengkap kami sebagai{' '}
+      <a href="/creative-agency-jakarta" class="s09-link">creative agency Jakarta</a>.
+    </p>
+  </div>
+</section>

@@ -1,0 +1,219 @@
+---
+const confettiColors = ['#1A2CFF', '#00B8FF', '#7A00B8', '#00A8CC', '#FF6B6B', '#A5B4FC'];
+const particles = Array.from({ length: 46 }, (_, i) => {
+  const hash = (seed: string) => {
+    let h = 2166136261;
+    for (let j = 0; j < seed.length; j += 1) {
+      h ^= seed.charCodeAt(j);
+      h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0) / 4294967295;
+  };
+  return {
+    idx: i,
+    angle: hash(`a${i}`) * Math.PI * 2,
+    speed: 14 + hash(`s${i}`) * 22,
+    size: 14 + hash(`w${i}`) * 18,
+    flat: hash(`h${i}`) > 0.5,
+    round: hash(`r${i}`) > 0.6,
+    rot: hash(`t${i}`) * 360,
+    color: confettiColors[i % confettiColors.length],
+  };
+});
+---
+
+<div class="hero-scene-f" data-hero-scene-f aria-hidden="true">
+  <div class="hero-f-progress-card" data-f-progress-card>
+    <div class="hero-f-progress-head">
+      <span>Strategi campaign kamu</span>
+      <span class="hero-f-score">
+        <span class="hero-b-accent" data-f-score>0</span><span style="color: #64748b;">/100</span>
+      </span>
+    </div>
+    <div class="hero-f-bar-track">
+      <div class="hero-f-bar-fill" data-f-bar style="width: 0%;"></div>
+    </div>
+  </div>
+
+  <div class="hero-f-check-circle" data-f-check>
+    <svg viewBox="0 0 24 24" fill="none" class="hero-f-check-svg">
+      <path
+        d="M5 12.5l4.5 4.5L19 7.5"
+        stroke="#1A2CFF"
+        stroke-width="2.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-dasharray="24"
+        stroke-dashoffset="24"
+        data-f-check-path
+      />
+    </svg>
+  </div>
+
+  {particles.map((p) => (
+    <div
+      class="hero-f-confetti"
+      data-f-confetti
+      data-angle={p.angle}
+      data-speed={p.speed}
+      data-size={p.size}
+      data-flat={p.flat ? '1' : '0'}
+      data-round={p.round ? '1' : '0'}
+      data-rot={p.rot}
+      style={`background-color: ${p.color};`}
+    />
+  ))}
+
+  <div class="hero-f-cta-wrap" data-f-cta>
+    <img
+      src="/uploads/media/hero/kaff-logo.png"
+      alt=""
+      class="hero-f-logo"
+      data-f-logo
+    />
+    <div class="hero-f-title" data-f-title>
+      Siap <span class="hero-b-accent">scale-up</span> bisnis kamu?
+    </div>
+    <div class="hero-f-buttons" data-f-buttons>
+      <a
+        href="https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary hero-f-btn"
+      >
+        Konsultasi Gratis →
+      </a>
+      <a href="/ai-campaign-builder" class="btn btn-glass hero-f-btn">
+        Coba AI Campaign Builder
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const hero = document.querySelector<HTMLElement>('[data-hero-section]');
+  const sceneF = document.querySelector<HTMLElement>('[data-hero-scene-f]');
+
+  if (hero && sceneF && sceneF.dataset.bound !== 'true') {
+    sceneF.dataset.bound = 'true';
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const progressCard = sceneF.querySelector<HTMLElement>('[data-f-progress-card]');
+    const scoreEl = sceneF.querySelector<HTMLElement>('[data-f-score]');
+    const barEl = sceneF.querySelector<HTMLElement>('[data-f-bar]');
+    const checkCircle = sceneF.querySelector<HTMLElement>('[data-f-check]');
+    const checkPath = sceneF.querySelector<SVGPathElement>('[data-f-check-path]');
+    const confettiEls = Array.from(sceneF.querySelectorAll<HTMLElement>('[data-f-confetti]'));
+    const ctaWrap = sceneF.querySelector<HTMLElement>('[data-f-cta]');
+    const logoEl = sceneF.querySelector<HTMLElement>('[data-f-logo]');
+    const titleEl = sceneF.querySelector<HTMLElement>('[data-f-title]');
+    const btnsEl = sceneF.querySelector<HTMLElement>('[data-f-buttons]');
+
+    const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
+    const lerpRange = (t: number, a: number, b: number) => clamp01((t - a) / (b - a));
+    const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+    const easeInOut = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+
+    const getViewportScale = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const ratio = w / Math.max(1, h);
+      const kind: 'wide' | 'tall' | 'mobile' = ratio > 1.2 ? 'wide' : ratio > 0.62 ? 'tall' : 'mobile';
+      const factor = kind === 'wide' ? 0.78 : kind === 'tall' ? 0.82 : 0.86;
+      const u = (kind === 'wide' ? Math.min((w / 1920) * 1.13, h / 1080) : w / 1080) * factor;
+      return { u, isWide: kind === 'wide' };
+    };
+
+    const renderSceneF = (globalFrame: number) => {
+      if (reducedMotion || globalFrame < 378) {
+        sceneF.style.display = 'none';
+        return;
+      }
+      sceneF.style.display = 'flex';
+
+      const t = globalFrame - 380;
+      const { u, isWide } = getViewportScale();
+      sceneF.style.opacity = `${easeOut(lerpRange(t, 3, 11))}`;
+
+      const pProg = easeInOut(lerpRange(t, 8, 26));
+      const pOut = easeInOut(lerpRange(t, 24, 32));
+      if (progressCard) {
+        progressCard.style.width = `${(isWide ? 900 : 860) * u}px`;
+        progressCard.style.borderRadius = `${32 * u}px`;
+        progressCard.style.padding = `${34 * u}px ${40 * u}px`;
+        progressCard.style.opacity = `${1 - pOut}`;
+        progressCard.style.transform = `scale(${1 - pOut * 0.4})`;
+      }
+      if (scoreEl) scoreEl.textContent = `${Math.round(pProg * 100)}`;
+      if (barEl) barEl.style.width = `${pProg * 100}%`;
+
+      const cIn = easeOut(lerpRange(t, 26, 38));
+      const cOut = easeInOut(lerpRange(t, 42, 52));
+      if (checkCircle) {
+        checkCircle.style.width = `${220 * u}px`;
+        checkCircle.style.height = `${220 * u}px`;
+        checkCircle.style.opacity = `${cIn * (1 - cOut)}`;
+        checkCircle.style.transform = `translateY(${-cOut * 160 * u}px) scale(${(0.3 + 0.7 * cIn) * (1 - cOut * 0.5)})`;
+      }
+      if (checkPath) {
+        const dash = 24 * (1 - easeOut(lerpRange(t, 30, 40)));
+        checkPath.style.strokeDashoffset = `${dash}`;
+      }
+
+      const s = Math.max(0, t - 28);
+      confettiEls.forEach((el) => {
+        if (t < 28) {
+          el.style.opacity = '0';
+          return;
+        }
+        const angle = Number(el.dataset.angle ?? '0');
+        const speed = Number(el.dataset.speed ?? '18') * u;
+        const size = Number(el.dataset.size ?? '16') * u;
+        const flat = el.dataset.flat === '1';
+        const round = el.dataset.round === '1';
+        const rot0 = Number(el.dataset.rot ?? '0');
+        const x = Math.cos(angle) * speed * s;
+        const y = Math.sin(angle) * speed * s * 0.8 + 0.9 * u * s * s;
+        let op = 0;
+        if (s <= 4) op = s / 4;
+        else if (s <= 26) op = 1;
+        else if (s <= 34) op = 1 - (s - 26) / 8;
+
+        el.style.width = `${size}px`;
+        el.style.height = `${size * (flat ? 0.45 : 1)}px`;
+        el.style.borderRadius = round ? '99px' : `${4 * u}px`;
+        el.style.opacity = `${op}`;
+        el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${(rot0 + s * 14).toFixed(1)}deg)`;
+      });
+
+      const ctaIn = easeOut(lerpRange(t, 44, 58));
+      const btnsIn = easeOut(lerpRange(t, 53, 67));
+      if (ctaWrap) {
+        ctaWrap.style.gap = `${(isWide ? 30 : 40) * u}px`;
+        ctaWrap.style.pointerEvents = btnsIn > 0.5 ? 'auto' : 'none';
+      }
+      if (logoEl) {
+        logoEl.style.width = `${(isWide ? 400 : 520) * u}px`;
+        logoEl.style.opacity = `${ctaIn}`;
+        logoEl.style.transform = `scale(${0.85 + 0.15 * ctaIn})`;
+      }
+      if (titleEl) {
+        titleEl.style.fontSize = `${(isWide ? 72 : 68) * u}px`;
+        titleEl.style.opacity = `${ctaIn}`;
+      }
+      if (btnsEl) {
+        btnsEl.style.opacity = `${btnsIn}`;
+        btnsEl.style.transform = `translateY(${(1 - btnsIn) * 20 * u}px)`;
+      }
+    };
+
+    hero.addEventListener('hero:frame', (ev: Event) => {
+      renderSceneF((ev as CustomEvent<{ frame: number }>).detail.frame);
+    });
+    window.addEventListener('resize', () => {
+      renderSceneF(Number(hero.dataset.heroFrame ?? '0'));
+    });
+
+    renderSceneF(0);
+  }
+</script>

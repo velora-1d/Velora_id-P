@@ -1,0 +1,17 @@
+{
+  "seo": {
+    "title": "Kaff Agency | Social Media & Creative Agency Jakarta",
+    "description": "Creative agency untuk perusahaan: jasa kelola sosial media, iklan Meta & Google Ads, TikTok Shop, dan KOL. Melayani Jabodetabek, Surabaya & Jawa Tengah.",
+    "canonicalPath": "/"
+  },
+  "hero": {
+    "srTitle": "Creative Partner yang Scale-Up Bisnis Kamu Lewat Social Media Campaign & Konten Berkualitas",
+    "srDescription": "Dari planning konten, produksi kreatif, campaign ads, sampai closing—semua kami handle supaya kamu fokus grow bisnis.",
+    "posters": {
+      "desktop": "/uploads/media/hero/kaff-hero-desktop-poster.jpg",
+      "tabletLandscape": "/uploads/media/hero/kaff-hero-tablet-landscape-poster.jpg",
+      "tabletPortrait": "/uploads/media/hero/kaff-hero-tablet-portrait-poster.jpg",
+      "mobile": "/uploads/media/hero/kaff-hero-mobile-poster.jpg"
+    }
+  }
+}

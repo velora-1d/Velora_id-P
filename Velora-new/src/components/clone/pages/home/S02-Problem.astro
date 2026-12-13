@@ -1,0 +1,95 @@
+---
+const problems = [
+  {
+    img: '/uploads/media/home/problem1-CexIj7yl.webp',
+    title: 'Posting naik turun',
+    desc: 'Ingin akun Instagram dan TikTok aktif setiap minggu, tapi belum ada orang yang pegang khusus.',
+    spanClass: 's02-col-2',
+    bars: false,
+  },
+  {
+    img: '/uploads/media/home/problem2-DRetHPNL.webp',
+    title: 'Konten tenggelam di feed',
+    desc: 'Desainnya seadanya dan hook-nya lemah. Orang terus scroll tanpa berhenti di konten kamu.',
+    spanClass: 's02-col-2',
+    bars: false,
+  },
+  {
+    img: '/uploads/media/home/problem3-BoZW35FR.webp',
+    title: 'Tim internal mahal, freelancer tidak konsisten',
+    desc: 'Rekrut tim lengkap bisa sekitar 15 juta per bulan. Freelancer lebih murah, tapi sering telat dan kualitasnya berubah-ubah.',
+    spanClass: 's02-col-2',
+    bars: false,
+  },
+  {
+    img: '/uploads/media/home/problem4-CeYnC4it.webp',
+    title: 'Iklan jalan, hasilnya tidak jelas',
+    desc: 'Budget ads sudah keluar, tapi laporannya hanya berisi likes dan reach. Penjualan datang dari iklan yang mana, tidak ada yang tahu.',
+    spanClass: 's02-col-4',
+    bars: true,
+  },
+  {
+    img: '/uploads/media/home/problem5-CkHi7c7P.webp',
+    title: 'Mau scale, belum ada arah',
+    desc: 'Belum ada content pillar dan riset audiens, jadi tiap bulan mulai lagi dari nol.',
+    spanClass: 's02-col-2 s02-col-sm-2',
+    bars: false,
+  },
+];
+---
+
+<section class="s02-section" aria-labelledby="problem-title">
+  <div class="container-custom">
+    <div class="s02-header">
+      <span class="eyebrow">
+        <span class="s02-eyebrow-icon" aria-hidden="true">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+        </span>
+        Masalah yang sering kami temui
+      </span>
+      <h2 id="problem-title" class="font-heading s02-title">
+        Kenapa social media marketing bisnis kamu <span class="text-grad">belum menghasilkan penjualan?</span>
+      </h2>
+    </div>
+
+    <div class="s02-grid">
+      {problems.map((item) => (
+        <article class={`glass s02-card ${item.spanClass}`}>
+          <img
+            src={item.img}
+            alt=""
+            width="96"
+            height="96"
+            loading="lazy"
+            decoding="async"
+            class={`s02-card-img ${item.bars ? 's02-card-img-wide' : ''}`}
+          />
+          <h3 class="font-heading s02-card-title">{item.title}</h3>
+          <p class="s02-card-desc">{item.desc}</p>
+          {item.bars && (
+            <div class="s02-bars" aria-hidden="true">
+              <span class="s02-bar is-active" />
+              <span class="s02-bar is-active" />
+              <span class="s02-bar" />
+              <span class="s02-bar" />
+              <span class="s02-bar" />
+            </div>
+          )}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

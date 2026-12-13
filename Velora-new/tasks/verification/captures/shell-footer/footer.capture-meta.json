@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-12-12T17:16:16.320Z",
+  "executablePath": "/usr/bin/chromium",
+  "clockFixture": "2026-12-12T10:00:00+07:00",
+  "freezeCss": true,
+  "maskSelectors": [],
+  "results": [
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "reduce",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 12929,
+        "title": "Kaff Agency | Social Media & Creative Agency Jakarta"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "section",
+          "selector": "footer",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.reference.desktop.section.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "reduce",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 20153,
+        "title": "Kaff Agency | Social Media & Creative Agency Jakarta"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "section",
+          "selector": "footer",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.reference.mobile.section.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://localhost:4329/",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "reduce",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 1073,
+        "title": "Kaff Agency | Social Media & Creative Agency Jakarta"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "section",
+          "selector": "footer",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.local.desktop.section.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://localhost:4329/",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "reduce",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 1875,
+        "title": "Kaff Agency | Social Media & Creative Agency Jakarta"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "section",
+          "selector": "footer",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/shell-footer/footer.local.mobile.section.png"
+        }
+      ]
+    }
+  ]
+}

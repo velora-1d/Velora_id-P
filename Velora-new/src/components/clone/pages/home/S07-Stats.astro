@@ -1,0 +1,88 @@
+---
+const stats = [
+  { to: 300, suffix: '+', label: 'Klien yang sudah kami tangani' },
+  { to: 599, suffix: '+', label: 'Campaign dijalankan' },
+  { to: 95, suffix: '%', label: 'Klien memperpanjang kontrak' },
+  { to: 7, suffix: '+', label: 'Tahun pengalaman' },
+];
+
+const badges = [
+  {
+    src: '/uploads/media/home/google-partner-RGB-search-1-e1586437375508-2OIFOLs6.jpg',
+    alt: 'Google Partner',
+  },
+  {
+    src: '/uploads/media/home/Meta-Badge-1-DrhuVkXA.webp',
+    alt: 'Meta Business Partner',
+  },
+  {
+    src: '/uploads/media/home/LOGO-BNSP-1067x800-1-e1691513523852-300x143-CBt8-rP4.png',
+    alt: 'BNSP Certified',
+  },
+];
+---
+
+<section class="s07-section" aria-labelledby="stats-title" data-s07-stats>
+  <div class="container-custom">
+    <div class="glass s07-box">
+      <div class="s07-head">
+        <h2 id="stats-title" class="font-heading s02-title">
+          Kaff Agency dalam angka
+        </h2>
+      </div>
+
+      <div class="s07-grid">
+        {stats.map((st) => (
+          <div class="s07-item">
+            <div class="font-heading text-grad s07-num">
+              <span data-countup={st.to}>{st.to}</span><span>{st.suffix}</span>
+            </div>
+            <p class="s07-label">{st.label}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="s07-badges">
+        {badges.map((b) => (
+          <div class="s07-badge-slot">
+            <img src={b.src} alt={b.alt} loading="lazy" decoding="async" class="s07-badge-img" />
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const statsSection = document.querySelector<HTMLElement>('[data-s07-stats]');
+  if (statsSection && statsSection.dataset.bound !== 'true') {
+    statsSection.dataset.bound = 'true';
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const nums = Array.from(statsSection.querySelectorAll<HTMLElement>('[data-countup]'));
+
+    if (!reduced && nums.length > 0) {
+      let played = false;
+      const io = new IntersectionObserver(
+        (entries) => {
+          if (played || !entries.some((e) => e.isIntersecting)) return;
+          played = true;
+          io.disconnect();
+          const start = performance.now();
+          const duration = 1200;
+          const step = (now: number) => {
+            const p = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - p, 3);
+            for (const el of nums) {
+              const target = Number(el.dataset.countup ?? '0');
+              el.textContent = String(Math.round(target * eased));
+            }
+            if (p < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        },
+        { threshold: 0.25 },
+      );
+      io.observe(statsSection);
+    }
+  }
+</script>

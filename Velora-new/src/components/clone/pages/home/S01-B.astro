@@ -1,0 +1,119 @@
+---
+---
+
+<div class="hero-scene-b" data-hero-scene-b aria-hidden="true">
+  <div class="hero-b-line1" data-b-line1>
+    <span class="hero-b-word" data-b-w1="0">Dari&nbsp;</span>
+    <span class="hero-b-word hero-b-accent" data-b-w1="1">ide,&nbsp;</span>
+    <span class="hero-b-word hero-b-accent" data-b-w1="2">konten,&nbsp;</span>
+    <span class="hero-b-word hero-b-accent" data-b-w1="3">campaign,</span>
+  </div>
+
+  <div class="hero-b-line2" data-b-line2>
+    <span class="hero-b-word" data-b-w2="0">sampai&nbsp;</span>
+    <span class="hero-b-word hero-b-accent" data-b-w2="1">closing.</span>
+  </div>
+
+  <div class="hero-b-pill-wrap" data-b-pill-wrap>
+    <div class="hero-b-pill" data-b-pill>
+      Semua kami <span style="color: #1A2CFF;">handle</span> ✓
+    </div>
+  </div>
+</div>
+
+<script>
+  const hero = document.querySelector<HTMLElement>('[data-hero-section]');
+  const sceneB = document.querySelector<HTMLElement>('[data-hero-scene-b]');
+
+  if (hero && sceneB && sceneB.dataset.bound !== 'true') {
+    sceneB.dataset.bound = 'true';
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const line1 = sceneB.querySelector<HTMLElement>('[data-b-line1]');
+    const line2 = sceneB.querySelector<HTMLElement>('[data-b-line2]');
+    const pillWrap = sceneB.querySelector<HTMLElement>('[data-b-pill-wrap]');
+    const pill = sceneB.querySelector<HTMLElement>('[data-b-pill]');
+    const w1 = Array.from(sceneB.querySelectorAll<HTMLElement>('[data-b-w1]'));
+    const w2 = Array.from(sceneB.querySelectorAll<HTMLElement>('[data-b-w2]'));
+
+    const at1 = [3, 8, 15, 23];
+    const at2 = [42, 50];
+
+    const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
+    const lerpRange = (t: number, a: number, b: number) => clamp01((t - a) / (b - a));
+    const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+    const easeInOut = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+
+    const getViewportScale = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const ratio = w / Math.max(1, h);
+      const kind: 'wide' | 'tall' | 'mobile' = ratio > 1.2 ? 'wide' : ratio > 0.62 ? 'tall' : 'mobile';
+      const factor = kind === 'wide' ? 0.78 : kind === 'tall' ? 0.82 : 0.86;
+      const u = (kind === 'wide' ? Math.min((w / 1920) * 1.13, h / 1080) : w / 1080) * factor;
+      return { u, isWide: kind === 'wide' };
+    };
+
+    const animateWord = (el: HTMLElement, t: number, at: number) => {
+      const op = easeOut(lerpRange(t, at, at + 10));
+      const y = (1 - easeOut(lerpRange(t, at, at + 14))) * 0.45;
+      const blur = (1 - easeOut(lerpRange(t, at, at + 12))) * 12;
+      el.style.opacity = `${op}`;
+      el.style.transform = `translateY(${y.toFixed(3)}em)`;
+      el.style.filter = blur > 0.05 ? `blur(${blur.toFixed(2)}px)` : 'none';
+    };
+
+    const renderSceneB = (globalFrame: number) => {
+      if (reducedMotion || globalFrame < 58 || globalFrame > 147) {
+        sceneB.style.display = 'none';
+        return;
+      }
+      sceneB.style.display = 'flex';
+
+      const t = globalFrame - 60;
+      const { u, isWide } = getViewportScale();
+      const r = easeInOut(lerpRange(t, 40, 56));
+      const a = easeInOut(lerpRange(t, 72, 83));
+      const fontSize = (isWide ? 120 : 112) * u;
+
+      sceneB.style.opacity = `${1 - a}`;
+      sceneB.style.transform = `scale(${1 + a * 0.08})`;
+      sceneB.style.filter = a > 0.01 ? `blur(${(a * 10).toFixed(2)}px)` : 'none';
+
+      if (line1) {
+        line1.style.fontSize = `${fontSize}px`;
+        line1.style.maxWidth = `${(isWide ? 1700 : 960) * u}px`;
+        line1.style.transform = `translate(0px, ${-r * (isWide ? 90 : 170) * u}px) scale(${1 - r * 0.22})`;
+        line1.style.opacity = `${1 - r * 0.55}`;
+      }
+      w1.forEach((el, idx) => animateWord(el, t, at1[idx]));
+
+      if (line2) {
+        line2.style.fontSize = `${fontSize * 1.1}px`;
+        line2.style.maxWidth = `${(isWide ? 1700 : 960) * u}px`;
+        line2.style.transform = `translate(0px, ${(isWide ? 10 : 60) * u}px)`;
+      }
+      w2.forEach((el, idx) => animateWord(el, t, at2[idx]));
+
+      if (pillWrap) {
+        const pOp = easeOut(lerpRange(t, 58, 68));
+        const pSc = 0.85 + 0.15 * easeOut(lerpRange(t, 58, 70));
+        pillWrap.style.transform = `translate(0px, ${(isWide ? 230 : 420) * u}px) scale(${pSc})`;
+        pillWrap.style.opacity = `${pOp}`;
+      }
+      if (pill) {
+        pill.style.padding = `${18 * u}px ${40 * u}px`;
+        pill.style.fontSize = `${(isWide ? 40 : 46) * u}px`;
+      }
+    };
+
+    hero.addEventListener('hero:frame', (ev: Event) => {
+      renderSceneB((ev as CustomEvent<{ frame: number }>).detail.frame);
+    });
+    window.addEventListener('resize', () => {
+      renderSceneB(Number(hero.dataset.heroFrame ?? '0'));
+    });
+
+    renderSceneB(0);
+  }
+</script>

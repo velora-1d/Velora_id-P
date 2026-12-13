@@ -1,0 +1,50 @@
+---
+const steps = [
+  {
+    num: '1',
+    title: 'Discovery call',
+    desc: 'Ceritakan bisnis, target, dan budget lewat WhatsApp atau video call.',
+    duration: '1 hari',
+  },
+  {
+    num: '2',
+    title: 'Proposal',
+    desc: 'Kami kirim ruang lingkup, timeline, dan biaya. Kamu review sebelum tanda tangan.',
+    duration: '2–3 hari',
+  },
+  {
+    num: '3',
+    title: 'Eksekusi',
+    desc: 'Konten tayang sesuai kalender, iklan dioptimasi, dan progres dilaporkan rutin.',
+    duration: 'Setiap bulan',
+  },
+  {
+    num: '4',
+    title: 'Review & perbaikan',
+    desc: 'Meeting evaluasi: apa yang berhasil, dan apa yang diubah untuk bulan depan.',
+    duration: 'Akhir bulan',
+  },
+];
+---
+
+<section class="s10-section" aria-labelledby="process-title">
+  <div class="container-custom">
+    <div class="s02-header">
+      <span class="eyebrow">Alur kerja</span>
+      <h2 id="process-title" class="font-heading s02-title">
+        Dari chat pertama sampai laporan bulanan
+      </h2>
+    </div>
+
+    <div class="s10-grid">
+      {steps.map((st) => (
+        <article class="glass s10-card">
+          <span class="font-heading s10-num">{st.num}</span>
+          <h3 class="font-heading s10-card-title">{st.title}</h3>
+          <p class="s10-card-desc">{st.desc}</p>
+          <span class="s10-duration">{st.duration}</span>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

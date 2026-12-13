@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "frozen_at": "2026-12-12",
+  "timezone": "Asia/Jakarta",
+  "target_origin": "https://kaffagency.com",
+  "promo_deadline": "2026-12-31",
+  "viewports": {
+    "desktop": { "width": 1440, "height": 1000, "captured_pages": 52 },
+    "mobile": { "width": 390, "height": 844, "captured_pages": 15 }
+  },
+  "fonts": [
+    { "family": "DM Sans", "weights": [500, 700, 800] },
+    { "family": "Inter", "weights": [400, 500, 600, 700] },
+    { "family": "Montserrat", "weights": [600] }
+  ],
+  "counts": {
+    "sitemap_urls": 52,
+    "extra_verified_urls": 1,
+    "total_target_pages": 53,
+    "id_pages": 27,
+    "en_pages": 26,
+    "excluded_404": ["/en/kol-join/success"]
+  },
+  "gaps": [
+    {
+      "id": "GAP-SOURCE-ONLY",
+      "label": "source-only",
+      "description": "Deklarasi CSS/JS publik (mis. floatUp/floatDown, aurora pseudo-element, cabang loading) tidak otomatis terbukti aktif di setiap state runtime."
+    },
+    {
+      "id": "GAP-BACKEND",
+      "label": "backend",
+      "description": "Form KOL Join & AI Campaign Builder tidak disubmit; kontrak API, PDF generator, CRM/OS (os.kaffagency.com), dan /login belum teramati."
+    },
+    {
+      "id": "GAP-AUDIO",
+      "label": "audio",
+      "description": "Hero synth audio cue (default off) belum diaudisi secara empiris."
+    },
+    {
+      "id": "GAP-MOBILE-COVERAGE",
+      "label": "mobile",
+      "description": "Hanya 15 halaman memiliki runtime capture mobile 390x844; 37 halaman lain belum tercapture di mobile. Corporate Training EN juga tidak identik 2 subbagian H2 dengan versi ID."
+    }
+  ],
+  "evidence_hashes": {
+    "AUDIT.md": "322b1b2e50e1ccdbd6c6cfbc6328ba960ce686772e811608958bea397e24af22",
+    "MOTION-SOURCE.md": "0cd3827d9a89750e4713c3613f5f3fee0d05abe024c64530e95dfd215131a68f",
+    "SECTION-MOTION-MATRIX.md": "b6b54dfa91637cd0d34b473440839ac43076bd6fcfb6b3118bb00ac95fee1a9f",
+    "STATIC-INVENTORY.md": "51643a7e3760e3a6abbe414510831737a8f80e9f3892e7d8ceae60963750d72d",
+    "public-asset-references.json": "f23e447b491ec8a828e33d79fcb8aa70d7ed5effbcf28bf9329a0a429a5262d4"
+  },
+  "pages": [
+    { "id": "P01", "path": "/", "lang": "id", "in_sitemap": true, "gaps": ["GAP-SOURCE-ONLY", "GAP-AUDIO"] },
+    { "id": "P02", "path": "/en", "lang": "en", "in_sitemap": true, "gaps": ["GAP-SOURCE-ONLY", "GAP-AUDIO", "GAP-MOBILE-COVERAGE"] },
+    { "id": "P03", "path": "/jasa-kelola-sosial-media", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P04", "path": "/en/social-media-management", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P05", "path": "/jasa-kelola-instagram", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P06", "path": "/en/instagram-management", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P07", "path": "/digital-campaign-agency", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P08", "path": "/en/digital-campaign-agency", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P09", "path": "/jasa-tiktok-shop", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P10", "path": "/en/tiktok-shop-agency", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P11", "path": "/corporate-training-digital-marketing", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P12", "path": "/en/corporate-digital-marketing-training", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P13", "path": "/agency-konten-kreator", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P14", "path": "/en/content-creator-agency", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P15", "path": "/creative-agency-jakarta", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P16", "path": "/en/creative-agency-jakarta", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P17", "path": "/portfolio", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P18", "path": "/en/portfolio", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P19", "path": "/tentang-kami", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P20", "path": "/en/about-us", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P21", "path": "/kontak", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P22", "path": "/en/contact", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P23", "path": "/kol-join", "lang": "id", "in_sitemap": true, "gaps": ["GAP-BACKEND"] },
+    { "id": "P24", "path": "/en/kol-join", "lang": "en", "in_sitemap": true, "gaps": ["GAP-BACKEND", "GAP-MOBILE-COVERAGE"] },
+    { "id": "P25", "path": "/ai-campaign-builder", "lang": "id", "in_sitemap": true, "gaps": ["GAP-BACKEND"] },
+    { "id": "P26", "path": "/en/ai-campaign-builder", "lang": "en", "in_sitemap": true, "gaps": ["GAP-BACKEND", "GAP-MOBILE-COVERAGE"] },
+    { "id": "P27", "path": "/blog", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P28", "path": "/en/blog", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P29", "path": "/blog/struktur-live-shopping-tiktok", "lang": "id", "in_sitemap": true, "gaps": [] },
+    { "id": "P30", "path": "/en/blog/tiktok-live-shopping-session-structure", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P31", "path": "/blog/apa-itu-creative-agency", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P32", "path": "/en/blog/what-is-a-creative-agency", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P33", "path": "/blog/influencer-marketing-untuk-ukm", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P34", "path": "/en/blog/influencer-marketing-for-small-businesses", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P35", "path": "/blog/apa-itu-social-media-agency", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P36", "path": "/en/blog/what-is-a-social-media-agency", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P37", "path": "/blog/cara-memilih-penyedia-geo", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P38", "path": "/en/blog/how-to-choose-a-geo-provider", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P39", "path": "/blog/cara-memilih-social-media-agency", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P40", "path": "/en/blog/how-to-choose-a-social-media-agency", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P41", "path": "/blog/cara-membuat-kalender-konten-media-sosial", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P42", "path": "/en/blog/social-media-content-calendar-for-business", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P43", "path": "/blog/membangun-loyalitas-audiens-media-sosial", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P44", "path": "/en/blog/build-audience-loyalty-on-social-media", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P45", "path": "/blog/perbedaan-social-media-strategist-specialist-marketing", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P46", "path": "/en/blog/social-media-strategist-vs-specialist-vs-marketing", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P47", "path": "/blog/in-house-vs-agency-sosial-media", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P48", "path": "/en/blog/in-house-vs-social-media-agency", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P49", "path": "/blog/biaya-jasa-kelola-sosial-media", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P50", "path": "/en/blog/social-media-management-cost-indonesia", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P51", "path": "/blog/seo-vs-geo-agar-brand-dikutip-ai", "lang": "id", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P52", "path": "/en/blog/seo-vs-geo-get-your-brand-cited-by-ai", "lang": "en", "in_sitemap": true, "gaps": ["GAP-MOBILE-COVERAGE"] },
+    { "id": "P53", "path": "/kol-join/success", "lang": "id", "in_sitemap": false, "gaps": ["GAP-BACKEND", "GAP-MOBILE-COVERAGE"] }
+  ]
+}

@@ -1,0 +1,51 @@
+---
+import '../styles/global.css';
+import Header from '../components/clone/layout/Header.astro';
+import Footer from '../components/clone/layout/Footer.astro';
+import type { Lang } from '../data/clone/shell';
+
+interface Props {
+  title?: string;
+  description?: string;
+  lang?: Lang;
+  canonicalPath?: string;
+  alternateHref?: string;
+}
+
+const {
+  title = 'Kaff Agency | Social Media & Creative Agency Jakarta',
+  description = 'Creative agency untuk perusahaan: jasa kelola sosial media, iklan Meta & Google Ads, TikTok Shop, dan KOL. Melayani Jabodetabek, Surabaya & Jawa Tengah.',
+  lang = 'id',
+  canonicalPath = '/',
+  alternateHref,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/webp" href="/uploads/media/favicon.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600&display=swap"
+    />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta data-canonical-path={canonicalPath} />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="aurora" aria-hidden="true"></div>
+      <Header lang={lang} alternateHref={alternateHref} />
+      <main class="page-main">
+        <slot />
+      </main>
+      <Footer lang={lang} />
+    </div>
+  </body>
+</html>

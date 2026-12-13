@@ -1,0 +1,31 @@
+{
+  "pageId": "P01",
+  "route": "/",
+  "lang": "id",
+  "heroPosters": [
+    {
+      "media": "(min-aspect-ratio: 31/20)",
+      "referenceSrc": "/hero/kaff-hero-desktop-poster.jpg",
+      "localSrc": "/uploads/media/hero/kaff-hero-desktop-poster.jpg",
+      "status": "seeded_local"
+    },
+    {
+      "media": "(min-aspect-ratio: 1/1)",
+      "referenceSrc": "/hero/kaff-hero-tablet-landscape-poster.jpg",
+      "localSrc": "/uploads/media/hero/kaff-hero-tablet-landscape-poster.jpg",
+      "status": "seeded_local"
+    },
+    {
+      "media": "(min-aspect-ratio: 31/50)",
+      "referenceSrc": "/hero/kaff-hero-tablet-portrait-poster.jpg",
+      "localSrc": "/uploads/media/hero/kaff-hero-tablet-portrait-poster.jpg",
+      "status": "seeded_local"
+    },
+    {
+      "media": "fallback",
+      "referenceSrc": "/hero/kaff-hero-mobile-poster.jpg",
+      "localSrc": "/uploads/media/hero/kaff-hero-mobile-poster.jpg",
+      "status": "seeded_local"
+    }
+  ]
+}

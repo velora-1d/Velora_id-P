@@ -1,6 +1,6 @@
 # Konteks kerja Velora-new
 
-Terakhir diperbarui: **12 Desember 2026**.
+Terakhir diperbarui: **13 Desember 2026**.
 
 Dokumen ini membantu melanjutkan pekerjaan setelah pergantian sesi atau pemadatan konteks. Status tugas aktual tetap mengikuti [tasks/progress.md](tasks/progress.md) dan checklist [tasks/todo.md](tasks/todo.md).
 
@@ -38,10 +38,10 @@ Dokumen ini membantu melanjutkan pekerjaan setelah pergantian sesi atau pemadata
 - Tugas implementasi selesai: 0.
 - Langkah berikutnya menurut checkpoint: **T0001 — bekukan baseline audit**.
 - Halaman pertama setelah fondasi: **P01 — Home Indonesia**, dimulai pada T0014.
-- **Framework baru diputuskan: Astro.** Versi/dependency rinci belum dikunci; aplikasi baru belum dibuat. Stack web lama tidak dijadikan default Velora-new.
-- Route memakai `src/pages/**/index.astro`, layout `src/layouts/BaseLayout.astro`, komponen `.astro`, dan interaksi TypeScript browser seperlunya.
+- **Stack baru diputuskan: Fullstack Astro + PostgreSQL lokal terlebih dahulu, semua gambar & video wajib melalui upload, dan semua kolom password wajib memiliki ikon mata (show/hide).** Versi/dependency rinci, adapter server, skema media/upload, dan driver/skema Postgres belum dikunci; aplikasi baru belum dibuat. Stack web lama tidak dijadikan default Velora-new.
+- Route memakai `src/pages/**/index.astro`, API routes `src/pages/api/**/*.ts`, layout `src/layouts/BaseLayout.astro`, komponen `.astro`, dan interaksi TypeScript browser seperlunya.
 - Keputusan teknis: [implementation-decisions.md](tasks/implementation-decisions.md). Prosedur check/build: [verification-commands.md](tasks/verification-commands.md).
-- Tidak ada deployment, pengiriman form referensi, atau integrasi backend baru dalam pekerjaan persiapan ini.
+- Tidak ada deployment atau pengiriman form referensi dalam pekerjaan persiapan ini; koneksi dan skema PostgreSQL lokal dikunci pada F00/F01 tanpa menyalin `.env` dari `Velora-old`.
 
 Nilai di atas adalah snapshot saat dokumen dibuat. Bila berbeda dari checkpoint/checklist yang lebih baru, gunakan checkpoint/checklist dan perbarui dokumen ini.
 
@@ -90,7 +90,7 @@ Tautan praktis:
 
 - Audit tidak mengirim form KOL/AI. Hasil backend, email, rekomendasi AI, PDF, regenerasi dan limit belum terverifikasi penuh.
 - Audio hero belum diaudisi. Deklarasi sumber dan hasil runtime harus dibedakan.
-- Dashboard OS, login, portal KOL dan Kaff Labs adalah target terpisah dari cakupan marketing ini.
+- Dashboard OS, login, portal KOL dan Kaff Labs adalah target terpisah dari cakupan marketing ini. Untuk **dashboard admin**, ditetapkan: 1) **sidebar wajib sesuai menu navbar di landing**, dan 2) **setiap menu memiliki pengaturan section sedetail mungkin**.
 - Fixture lokal tidak membuktikan hasil layanan referensi. Gunakan label runtime, source, fixture atau unknown sesuai bukti.
 - Promo mengikuti tanggal Desember 2026; gunakan baseline waktu yang terkunci ketika membandingkan.
 

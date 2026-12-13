@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-12T17:17:39.314Z",
+  "threshold": 0.1,
+  "maxMismatch": 1,
+  "totalCount": 2,
+  "passedCount": 0,
+  "failedCount": 2,
+  "results": [
+    {
+      "refPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.reference.desktop.viewport.png",
+      "localPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.local.desktop.viewport.png",
+      "diffPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.diff.desktop.viewport.png",
+      "overlayPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.overlay.desktop.viewport.png",
+      "refSize": {
+        "width": 1440,
+        "height": 1000
+      },
+      "localSize": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dimensionMismatch": false,
+      "diffPixels": 109369,
+      "totalPixels": 1440000,
+      "mismatchPercent": 7.5951,
+      "passed": false
+    },
+    {
+      "refPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.reference.mobile.viewport.png",
+      "localPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.local.mobile.viewport.png",
+      "diffPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.diff.mobile.viewport.png",
+      "overlayPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/p01-s01-shell/s01-shell.overlay.mobile.viewport.png",
+      "refSize": {
+        "width": 390,
+        "height": 844
+      },
+      "localSize": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensionMismatch": false,
+      "diffPixels": 30746,
+      "totalPixels": 329160,
+      "mismatchPercent": 9.3407,
+      "passed": false
+    }
+  ]
+}

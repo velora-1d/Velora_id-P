@@ -1,0 +1,110 @@
+---
+const services = [
+  {
+    badge: 'Paling banyak dipilih',
+    title: 'Jasa Kelola Sosial Media',
+    desc: 'Akun Instagram, TikTok, dan LinkedIn yang aktif dan konsisten, tanpa perlu membangun tim sendiri.',
+    bullets: [
+      'Content plan dan kalender bulanan',
+      'Desain feed, carousel, dan video pendek',
+      'Balas komentar dan DM setiap hari',
+      'Laporan performa tiap bulan',
+    ],
+    fit: 'klinik, skincare, F&B, fashion',
+    href: '/jasa-kelola-sosial-media',
+    highlight: true,
+  },
+  {
+    badge: 'Fokus konversi',
+    title: 'Digital Campaign: Meta & Google Ads',
+    desc: 'Iklan yang dipantau setiap hari dan dilaporkan sampai ke angka leads atau penjualan.',
+    bullets: [
+      'Meta, Google, TikTok, dan LinkedIn Ads',
+      'Landing page khusus campaign',
+      'A/B testing materi iklan',
+      'Dashboard dan laporan mingguan',
+    ],
+    fit: 'e-commerce, B2B, peluncuran produk',
+    href: '/digital-campaign-agency',
+    highlight: false,
+  },
+  {
+    badge: 'Cepat jualan',
+    title: 'TikTok Shop & Live Shopping',
+    desc: 'Dari setup toko dan rekrut affiliate creator, sampai jadwal live yang berjalan rutin.',
+    bullets: [
+      'Setup dan pengelolaan TikTok Shop',
+      'Jaringan affiliate dan kreator UGC',
+      'Host dan produksi live shopping',
+      'Tracking GMV dan konversi',
+    ],
+    fit: 'brand D2C dan produk konsumen',
+    href: '/jasa-tiktok-shop',
+    highlight: false,
+  },
+  {
+    badge: 'Untuk tim internal',
+    title: 'Corporate Training Digital Marketing',
+    desc: 'Workshop praktik untuk tim marketing, dibawakan praktisi yang menangani klien setiap hari.',
+    bullets: [
+      'Workshop 4 sampai 16 jam',
+      'Maksimal 25 peserta per kelas',
+      'Kurikulum disesuaikan perusahaan',
+      'Pendampingan pasca-training 30–60 hari',
+    ],
+    fit: 'tim marketing perusahaan & korporasi',
+    href: '/corporate-training-digital-marketing',
+    highlight: false,
+  },
+];
+---
+
+<section class="s05-section" aria-labelledby="services-title">
+  <div class="container-custom">
+    <div class="s02-header">
+      <span class="eyebrow">Layanan</span>
+      <h2 id="services-title" class="font-heading s02-title">Layanan kami</h2>
+      <p class="s03-cases-sub">
+        Pilih satu, atau gabungkan sesuai target bisnis kamu.
+      </p>
+    </div>
+
+    <div class="s05-grid">
+      {services.map((s) => (
+        <article class={`glass s05-card ${s.highlight ? 'is-highlight' : ''}`}>
+          <span class="s05-badge">{s.badge}</span>
+          <h3 class="font-heading s05-card-title">{s.title}</h3>
+          <p class="s05-card-desc">{s.desc}</p>
+          <ul class="s05-bullets">
+            {s.bullets.map((b) => (
+              <li class="s05-bullet">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="s05-check"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <span>{b}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="s05-fit">
+            <strong>Cocok untuk:</strong> {s.fit}
+          </p>
+          <a href={s.href} class="s03-case-link">
+            Lihat detail layanan →
+          </a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

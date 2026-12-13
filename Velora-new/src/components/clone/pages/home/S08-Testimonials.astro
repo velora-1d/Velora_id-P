@@ -1,0 +1,78 @@
+---
+const testimonials = [
+  {
+    quote:
+      'Bekerja dengan Kaff Agency telah membawa perubahan signifikan bagi strategi digital RS YPK Mandiri. Tim mereka tidak hanya memahami kebutuhan industri kesehatan, tetapi juga mampu menerjemahkannya ke dalam konten media sosial yang engaging dan edukatif. Fikri dan timnya sangat responsif, profesional, dan selalu memberikan ide-ide kreatif yang sesuai dengan nilai-nilai rumah sakit kami.',
+    name: 'Pak Hari',
+    role: 'Direktur RS YPK Mandiri',
+  },
+  {
+    quote:
+      'Kaff Agency benar-benar partner yang tepat untuk mengembangkan bisnis digital kami. Mereka memahami industri musik dan entertainment dengan sangat baik. Strategi konten mereka tidak hanya kreatif, tapi juga data-driven dan menghasilkan engagement yang nyata.',
+    name: 'Pak Deden',
+    role: 'Owner Dagadigimusic',
+  },
+  {
+    quote:
+      'Kami sangat puas dengan kinerja Kaff Agency dalam mengelola media sosial RS Priscilla Medical Center. Tim mereka profesional, memiliki pemahaman mendalam tentang strategi konten kesehatan, dan berhasil mencapai 10M+ views organik.',
+    name: 'Manajemen',
+    role: 'RS Priscilla Medical Center',
+  },
+];
+
+const videoTestimonials = [
+  {
+    poster: '/uploads/media/home/testimoni klinik dr popy-DRJD8rd7.jpg',
+    label: 'Testimoni Klinik Dr. Popy',
+  },
+  {
+    poster: '/uploads/media/home/testimoni rs ypk-o3k78yp1.jpg',
+    label: 'Testimoni RS YPK Mandiri',
+  },
+];
+---
+
+<section class="s08-section" aria-labelledby="testimonials-title">
+  <div class="container-custom">
+    <div class="s02-header">
+      <span class="eyebrow">Testimoni</span>
+      <h2 id="testimonials-title" class="font-heading s02-title">
+        Kata mereka yang sudah scale bareng kami
+      </h2>
+      <p class="s03-cases-sub">
+        Dari direktur rumah sakit sampai pemilik bisnis yang sudah bekerja bersama kami.
+      </p>
+    </div>
+
+    <div class="s08-layout">
+      <div class="s08-text-col">
+        <div class="s08-cards">
+          {testimonials.map((t) => (
+            <article class="glass s08-card">
+              <p class="s08-quote">“{t.quote}”</p>
+              <div class="s08-author">
+                <strong class="font-heading s08-name">{t.name}</strong>
+                <span class="s08-role">{t.role}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+
+      <div class="s08-video-col">
+        {videoTestimonials.map((v) => (
+          <div class="glass s08-video-card">
+            <img
+              src={v.poster}
+              alt={v.label}
+              loading="lazy"
+              decoding="async"
+              class="s08-video-poster"
+            />
+            <span class="s08-video-caption">{v.label}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

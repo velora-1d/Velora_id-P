@@ -1,0 +1,72 @@
+---
+const steps = [
+  {
+    num: '1',
+    img: '/uploads/media/home/step1-ByJpL5IY.webp',
+    title: 'Ceritakan bisnis kamu',
+    desc: 'Isi produk, target, dan budget. Bisa juga tempel link Instagram atau website.',
+  },
+  {
+    num: '2',
+    img: '/uploads/media/home/step2-DblfsAtI.webp',
+    title: 'AI membaca pasar',
+    desc: 'Riset industri, kompetitor, dan profil audiens kamu.',
+  },
+  {
+    num: '3',
+    img: '/uploads/media/home/step3-DIHQQfZy.webp',
+    title: 'Dapat draft strategi',
+    desc: 'Rekomendasi layanan, pembagian budget, dan jadwal eksekusi.',
+  },
+  {
+    num: '4',
+    img: '/uploads/media/home/step4-o9hiNsDq.webp',
+    title: 'Lanjut bareng tim Kaff',
+    desc: 'Kalau cocok, langsung diskusikan via WhatsApp.',
+  },
+];
+---
+
+<section class="s06-section" aria-labelledby="ai-intro-title">
+  <div class="container-custom">
+    <div class="glass s06-box">
+      <div class="s02-header">
+        <span class="eyebrow">Gratis</span>
+        <h2 id="ai-intro-title" class="font-heading s02-title">
+          Belum yakin butuh <span class="text-grad">layanan yang mana?</span>
+        </h2>
+        <p class="s03-cases-sub">
+          Ceritakan bisnis kamu ke AI Campaign Builder. Dalam sekitar 3 menit kamu dapat rekomendasi layanan, pembagian budget, dan timeline.
+        </p>
+      </div>
+
+      <div class="s06-grid">
+        {steps.map((st) => (
+          <article class="glass-lite s06-card">
+            <div class="s06-step-top">
+              <span class="s06-step-badge">Langkah {st.num}</span>
+              <img
+                src={st.img}
+                alt=""
+                width="56"
+                height="56"
+                loading="lazy"
+                decoding="async"
+                class="s06-step-img"
+              />
+            </div>
+            <h3 class="font-heading s06-card-title">{st.title}</h3>
+            <p class="s06-card-desc">{st.desc}</p>
+          </article>
+        ))}
+      </div>
+
+      <div class="s06-cta">
+        <a href="/ai-campaign-builder" class="btn btn-primary btn-lg">
+          Coba AI Campaign Builder
+        </a>
+        <p class="s06-note">Sudah dipakai 200+ brand untuk merencanakan campaign.</p>
+      </div>
+    </div>
+  </div>
+</section>

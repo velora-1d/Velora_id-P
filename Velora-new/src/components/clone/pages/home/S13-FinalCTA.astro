@@ -1,0 +1,109 @@
+---
+---
+
+<section class="s13-section" aria-labelledby="final-cta-title" data-s13-cta>
+  <div class="container-custom">
+    <div class="glass s13-box">
+      <div class="s13-main">
+        <h2 id="final-cta-title" class="font-heading s02-title" style="text-align: left;">
+          Ceritakan target bisnis kamu, kami bantu susun rencananya
+        </h2>
+        <p class="s13-sub">
+          Konsultasi pertama gratis dan tanpa ikatan. Di jam kerja, biasanya kami balas dalam 2 jam.
+        </p>
+
+        <div class="s13-actions">
+          <a
+            href="https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-lite s13-action-card"
+          >
+            <strong class="font-heading s13-action-title">Chat langsung via WhatsApp</strong>
+            <span class="s13-action-desc">Ngobrol dengan tim kami soal kebutuhan dan budget kamu.</span>
+            <span class="btn btn-primary btn-sm" style="margin-top: 0.75rem; width: fit-content;">
+              Chat WhatsApp sekarang
+            </span>
+          </a>
+
+          <a href="/ai-campaign-builder" class="glass-lite s13-action-card">
+            <strong class="font-heading s13-action-title">Coba AI Campaign Builder dulu</strong>
+            <span class="s13-action-desc">Dapat draft strategi dalam sekitar 3 menit, sebelum ngobrol dengan tim.</span>
+            <span class="btn btn-glass btn-sm" style="margin-top: 0.75rem; width: fit-content;">
+              Coba AI Builder
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <aside class="s13-promo">
+        <span class="s13-promo-badge">PROMO AKHIR TAHUN 2026</span>
+        <h3 class="font-heading s13-promo-title">Bonus untuk paket social media 6 bulan</h3>
+        <ul class="s13-promo-list">
+          <li>Gratis KOL management senilai <strong>Rp 1,5 juta</strong></li>
+          <li>Diskon 15% untuk pembayaran 6 bulan di muka</li>
+          <li>Gratis strategy call 60 menit senilai <strong>Rp 500 ribu</strong> untuk 10 klien pertama</li>
+        </ul>
+        <p class="s13-promo-deadline">Promo berakhir 31 Desember 2026, 23.59 WIB</p>
+
+        <div class="s13-countdown" data-countdown-target="2026-12-31T23:59:00+07:00">
+          <div class="s13-cd-box">
+            <strong data-cd-days>--</strong>
+            <span>Hari</span>
+          </div>
+          <div class="s13-cd-box">
+            <strong data-cd-hours>--</strong>
+            <span>Jam</span>
+          </div>
+          <div class="s13-cd-box">
+            <strong data-cd-mins>--</strong>
+            <span>Menit</span>
+          </div>
+          <div class="s13-cd-box">
+            <strong data-cd-secs>--</strong>
+            <span>Detik</span>
+          </div>
+        </div>
+
+        <div class="s13-promo-foot">
+          <span class="s13-slots">Slot tersisa <strong>4 / 10</strong></span>
+          <a
+            href="https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20ambil%20promo%20akhir%20tahun"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            Ambil promo via WhatsApp
+          </a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<script>
+  const cdWrap = document.querySelector<HTMLElement>('[data-countdown-target]');
+  if (cdWrap && cdWrap.dataset.bound !== 'true') {
+    cdWrap.dataset.bound = 'true';
+    const targetMs = new Date(cdWrap.dataset.countdownTarget ?? '').getTime();
+    const dEl = cdWrap.querySelector<HTMLElement>('[data-cd-days]');
+    const hEl = cdWrap.querySelector<HTMLElement>('[data-cd-hours]');
+    const mEl = cdWrap.querySelector<HTMLElement>('[data-cd-mins]');
+    const sEl = cdWrap.querySelector<HTMLElement>('[data-cd-secs]');
+
+    const update = () => {
+      const diff = Math.max(0, targetMs - Date.now());
+      const days = Math.floor(diff / 86400000);
+      const hours = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+      if (dEl) dEl.textContent = String(days).padStart(2, '0');
+      if (hEl) hEl.textContent = String(hours).padStart(2, '0');
+      if (mEl) mEl.textContent = String(mins).padStart(2, '0');
+      if (sEl) sEl.textContent = String(secs).padStart(2, '0');
+    };
+
+    update();
+    window.setInterval(update, 1000);
+  }
+</script>

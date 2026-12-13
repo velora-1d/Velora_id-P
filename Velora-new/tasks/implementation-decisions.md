@@ -1,6 +1,6 @@
 # Keputusan implementasi Velora-new
 
-Tanggal: **12 Desember 2026**. Framework dipilih langsung oleh pengguna: **Astro**.
+Tanggal: **13 Desember 2026**. Stack dipilih langsung oleh pengguna: **Fullstack Astro** dengan database **PostgreSQL lokal** terlebih dahulu.
 
 ## Status
 
@@ -10,18 +10,20 @@ Keputusan framework sudah tetap. Versi paket, lockfile, scaffold, konfigurasi da
 
 | Bagian | Keputusan |
 |---|---|
-| Framework | Astro; tidak menggunakan Next.js untuk proyek baru |
+| Framework | Fullstack Astro (SSR / server endpoints + halaman `.astro`); tidak menggunakan Next.js untuk proyek baru |
 | Halaman | `src/pages/index.astro` dan `src/pages/<path>/index.astro` |
+| API / Server Routes | `src/pages/api/<endpoint>.ts` untuk handler backend, form, dan integrasi AI |
 | Bahasa | Route ID dan EN mengikuti URL audit; bukan terjemahan massal |
 | Layout | `src/layouts/BaseLayout.astro` |
 | Komponen | `.astro` di `src/components/clone/`, diperkenalkan pada section aktif |
 | Styling | CSS; `<style>` scoped pada komponen untuk aturan lokal, file CSS bersama untuk token/reset/font yang diperlukan |
-| Interaksi | TypeScript browser untuk menu, hero, marquee lifecycle, filter, lightbox, counter dan form UI |
-| Data tampilan | JSON lokal di `src/data/clone/id/` dan `src/data/clone/en/`; bukan Content Collections yang belum dikonfigurasi |
-| Aset publik | `public/` atau sumber aset yang sesuai proses build; audit/tasks/raw evidence tetap di luar public |
-| Output awal | Statis untuk halaman marketing yang sudah diaudit |
-| Backend | Adapter/API sendiri ketika kontrak KOL/AI tersedia; output statis tidak menyediakan proses server secara otomatis |
+| Interaksi | TypeScript browser untuk menu, hero, marquee lifecycle, filter, lightbox, counter, form UI, dan **toggle show/hide (ikon mata) pada semua kolom password** |
+| Data tampilan | JSON lokal di `src/data/clone/id/` dan `src/data/clone/en/` untuk baseline clone awal, lalu data dinamis/transaksional memakai PostgreSQL lokal sesuai kebutuhan fitur |
+| Aset publik & Media | **Semua gambar dan video wajib melalui mekanisme upload** (disimpan di storage lokal/terkelola & metadatanya dicatat di PostgreSQL lokal, bukan bergantung pada URL eksternal referensi); `audit/`, `tasks/`, dan raw evidence tetap di luar public |
+| Mode rendering | Fullstack Astro (server / on-demand rendering dengan adapter Node untuk runtime lokal, halaman marketing statis dapat di-prerender per route bila diperlukan) |
+| Database | PostgreSQL lokal terlebih dahulu (`DATABASE_URL` lokal); driver/query builder/migrasi dikunci pada F00/T0004. Tidak menyalin kredensial atau langsung memakai DB `Velora-old` |
 | React | Bukan dependency wajib. Integration/island hanya ditambahkan bila ada kebutuhan fidelity yang konkret, bukan karena situs referensi memakai React |
+| Dashboard Admin | 1) **Sidebar admin wajib mengikuti struktur menu navbar landing** (menu utama & submenu); 2) **Setiap menu memiliki pengaturan per-section sedetail mungkin** (konten, teks, media upload gambar/video, urutan, status tampil, CTA, dan parameter section); tetap mematuhi aturan kolom password berikon mata dan media wajib upload |
 
 Pemetaan contoh:
 

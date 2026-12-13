@@ -1,0 +1,189 @@
+---
+---
+
+<div class="hero-scene-c" data-hero-scene-c aria-hidden="true">
+  <div class="hero-c-perspective" data-c-perspective>
+    <div class="hero-c-world" data-c-world>
+      <div class="hero-c-card" data-c-card="0" data-type="video" data-name="v1">
+        <img src="/uploads/media/hero/reels/v1.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="1" data-type="image" data-name="c1.webp">
+        <img src="/uploads/media/hero/content/c1.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="2" data-type="video" data-name="v2">
+        <img src="/uploads/media/hero/reels/v2.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="3" data-type="image" data-name="c2.webp">
+        <img src="/uploads/media/hero/content/c2.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="4" data-type="video" data-name="v3">
+        <img src="/uploads/media/hero/reels/v3.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="5" data-type="video" data-name="v4">
+        <img src="/uploads/media/hero/reels/v4.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="6" data-type="image" data-name="c3.webp">
+        <img src="/uploads/media/hero/content/c3.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="7" data-type="video" data-name="v5">
+        <img src="/uploads/media/hero/reels/v5.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="8" data-type="image" data-name="c4.webp">
+        <img src="/uploads/media/hero/content/c4.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="9" data-type="video" data-name="v6">
+        <img src="/uploads/media/hero/reels/v6.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="10" data-type="image" data-name="c5.webp">
+        <img src="/uploads/media/hero/content/c5.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="11" data-type="video" data-name="v7">
+        <img src="/uploads/media/hero/reels/v7.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="12" data-type="image" data-name="c6.webp">
+        <img src="/uploads/media/hero/content/c6.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="13" data-type="video" data-name="v8">
+        <img src="/uploads/media/hero/reels/v8.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="14" data-type="image" data-name="c7.webp">
+        <img src="/uploads/media/hero/content/c7.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="15" data-type="video" data-name="v9">
+        <img src="/uploads/media/hero/reels/v9.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="16" data-type="image" data-name="c10.webp">
+        <img src="/uploads/media/hero/content/c10.webp" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="17" data-type="video" data-name="v10">
+        <img src="/uploads/media/hero/reels/v10.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="18" data-type="image" data-name="c11.jpg">
+        <img src="/uploads/media/hero/content/c11.jpg" alt="" class="hero-c-media" />
+      </div>
+      <div class="hero-c-card" data-c-card="19" data-type="image" data-name="c12.jpg">
+        <img src="/uploads/media/hero/content/c12.jpg" alt="" class="hero-c-media" />
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-c-overlay">
+    <div class="hero-c-headline-box" data-c-headline>
+      <div>
+        Konten yang <span class="hero-b-accent">menghasilkan.</span>
+      </div>
+      <div class="hero-c-subtitle" data-c-subtitle>
+        Planning, Listing KOL, Shooting, Design, Editing, Iklan, sampai Posting.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const hero = document.querySelector<HTMLElement>('[data-hero-section]');
+  const sceneC = document.querySelector<HTMLElement>('[data-hero-scene-c]');
+
+  if (hero && sceneC && sceneC.dataset.bound !== 'true') {
+    sceneC.dataset.bound = 'true';
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const persp = sceneC.querySelector<HTMLElement>('[data-c-perspective]');
+    const cards = Array.from(sceneC.querySelectorAll<HTMLElement>('[data-c-card]'));
+    const headline = sceneC.querySelector<HTMLElement>('[data-c-headline]');
+    const subtitle = sceneC.querySelector<HTMLElement>('[data-c-subtitle]');
+
+    const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
+    const lerpRange = (t: number, a: number, b: number) => clamp01((t - a) / (b - a));
+    const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+    const easeInOut = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+
+    const getViewportScale = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const ratio = w / Math.max(1, h);
+      const kind: 'wide' | 'tall' | 'mobile' = ratio > 1.2 ? 'wide' : ratio > 0.62 ? 'tall' : 'mobile';
+      const factor = kind === 'wide' ? 0.78 : kind === 'tall' ? 0.82 : 0.86;
+      const u = (kind === 'wide' ? Math.min((w / 1920) * 1.13, h / 1080) : w / 1080) * factor;
+      return { u, isWide: kind === 'wide', w, h };
+    };
+
+    const renderSceneC = (globalFrame: number) => {
+      if (reducedMotion || globalFrame < 133 || globalFrame > 232) {
+        sceneC.style.display = 'none';
+        return;
+      }
+      sceneC.style.display = 'block';
+
+      const t = globalFrame - 135;
+      const { u, isWide, w, h } = getViewportScale();
+      const travel = easeInOut(lerpRange(t, 0, 95)) * 2600;
+      const fadeIn = easeOut(lerpRange(t, 2, 12));
+      const fadeOut = easeInOut(lerpRange(t, 80, 92));
+
+      sceneC.style.opacity = `${fadeIn * (1 - fadeOut)}`;
+      sceneC.style.filter = fadeOut > 0.01 ? `blur(${(fadeOut * 12).toFixed(2)}px)` : 'none';
+
+      if (persp) {
+        persp.style.perspective = `${1100 * u}px`;
+      }
+
+      const sqSize = (isWide ? 360 : 400) * u;
+      const vidW = (isWide ? 240 : 270) * u;
+      const ampX = (isWide ? 0.36 : 0.34) * w;
+      const ampY = (isWide ? 0.34 : 0.3) * h;
+
+      cards.forEach((card, idx) => {
+        const z = -300 - idx * 165 + travel;
+        const opacity = clamp01((z - -3600) / 1000) * clamp01((900 - z) / 400);
+        if (opacity <= 0.01) {
+          card.style.display = 'none';
+          return;
+        }
+        card.style.display = 'block';
+        const isVideo = card.dataset.type === 'video';
+        const cw = isVideo ? vidW : sqSize;
+        const ch = isVideo ? vidW * (16 / 9) : sqSize;
+        const angle = idx * 2.4 + 0.6;
+        const x = Math.cos(angle) * ampX;
+        const y = Math.sin(angle) * ampY;
+        const rotY = (-x / Math.max(1, w)) * 40;
+        const rotX = (y / Math.max(1, h)) * 30;
+        const rotZ = Math.sin(idx) * 6 + t * 0.04 * (idx % 2 ? 1 : -1);
+
+        card.style.width = `${cw}px`;
+        card.style.height = `${ch}px`;
+        card.style.marginLeft = `${-cw / 2}px`;
+        card.style.marginTop = `${-ch / 2}px`;
+        card.style.borderRadius = `${28 * u}px`;
+        card.style.borderWidth = `${4 * u}px`;
+        card.style.opacity = `${opacity}`;
+        card.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, ${(z * u).toFixed(1)}px) rotateY(${rotY.toFixed(2)}deg) rotateX(${rotX.toFixed(2)}deg) rotateZ(${rotZ.toFixed(2)}deg)`;
+      });
+
+      if (headline) {
+        const hScale = 0.9 + 0.1 * easeOut(lerpRange(t, 6, 24));
+        const hOp = easeOut(lerpRange(t, 6, 18));
+        headline.style.borderRadius = `${40 * u}px`;
+        headline.style.padding = `${36 * u}px ${56 * u}px`;
+        headline.style.maxWidth = `${(isWide ? 1180 : 940) * u}px`;
+        headline.style.fontSize = `${(isWide ? 88 : 92) * u}px`;
+        headline.style.transform = `scale(${hScale})`;
+        headline.style.opacity = `${hOp}`;
+      }
+      if (subtitle) {
+        subtitle.style.marginTop = `${20 * u}px`;
+        subtitle.style.fontSize = `${(isWide ? 28 : 34) * u}px`;
+        subtitle.style.opacity = `${easeOut(lerpRange(t, 22, 34))}`;
+      }
+    };
+
+    hero.addEventListener('hero:frame', (ev: Event) => {
+      renderSceneC((ev as CustomEvent<{ frame: number }>).detail.frame);
+    });
+    window.addEventListener('resize', () => {
+      renderSceneC(Number(hero.dataset.heroFrame ?? '0'));
+    });
+
+    renderSceneC(0);
+  }
+</script>

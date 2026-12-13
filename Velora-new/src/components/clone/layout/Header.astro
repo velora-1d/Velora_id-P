@@ -1,0 +1,261 @@
+---
+import { SHELL_DATA, type Lang } from '../../../data/clone/shell';
+import ServiceIcon from './ServiceIcon.astro';
+import './layout.css';
+
+interface Props {
+  lang?: Lang;
+  alternateHref?: string;
+}
+
+const { lang = 'id', alternateHref } = Astro.props;
+const copy = SHELL_DATA[lang];
+const langSwitchHref = alternateHref ?? copy.langSwitch.href;
+---
+
+<header class="site-header" data-clone-header>
+  <nav aria-label={copy.navAriaLabel} class="glass site-nav">
+    <div class="site-nav-row">
+      <a class="site-logo-link" aria-label="Kaff Agency" href={copy.homeHref}>
+        <img
+          src="/uploads/media/logo-kaff-agency.png"
+          alt="Kaff Agency"
+          width="480"
+          height="223"
+          class="site-logo-img"
+        />
+      </a>
+
+      <ul class="site-nav-list">
+        <li>
+          <a class="site-nav-item-link" href={copy.homeHref}>
+            {copy.homeLabel}
+          </a>
+        </li>
+        <li class="site-dropdown-parent">
+          <button type="button" class="site-nav-trigger" aria-haspopup="true">
+            {copy.servicesLabel}
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="site-dropdown-chevron"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="site-dropdown-wrap">
+            <div class="glass-strong site-dropdown-panel">
+              {copy.services.map((service) => (
+                <a class="site-dropdown-link" href={service.href}>
+                  <ServiceIcon id={service.id} size={40} />
+                  <span>
+                    <strong class="site-dropdown-title">{service.title}</strong>
+                    <small class="site-dropdown-sub">{service.subtitle}</small>
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </li>
+        {copy.navLinks.map((item) => (
+          <li>
+            <a class="site-nav-item-link" href={item.href}>
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <div class="site-nav-utils">
+        <div class="site-lang-desktop">
+          <a
+            hreflang={copy.langSwitch.hrefLang}
+            class="site-lang-btn"
+            aria-label={copy.langSwitch.ariaLabel}
+            title={copy.langSwitch.ariaLabel}
+            href={langSwitchHref}
+          >
+            <span>{copy.langSwitch.label}</span>
+          </a>
+        </div>
+
+        <a
+          href={copy.whatsapp.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm site-wa-btn"
+          aria-label={copy.whatsapp.ariaLabel}
+          data-external-policy="no-auto-dispatch"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="width: 1rem; height: 1rem;"
+            aria-hidden="true"
+          >
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+          </svg>
+          <span class="site-wa-label">{copy.whatsapp.label}</span>
+        </a>
+
+        <a
+          href={copy.login.href}
+          class="btn btn-glass btn-sm site-login-btn"
+          data-external-policy="out-of-scope-os"
+        >
+          {copy.login.label}
+        </a>
+
+        <button
+          type="button"
+          class="site-mobile-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label={copy.mobileMenu.openLabel}
+          data-open-label={copy.mobileMenu.openLabel}
+          data-close-label={copy.mobileMenu.closeLabel}
+          data-mobile-toggle
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="width: 1.25rem; height: 1.25rem;"
+            data-icon-open
+            aria-hidden="true"
+          >
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="width: 1.25rem; height: 1.25rem; display: none;"
+            data-icon-close
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="glass-strong site-mobile-panel" hidden data-mobile-panel>
+    <ul class="site-mobile-list">
+      <li>
+        <a class="site-mobile-link" href={copy.homeHref}>
+          {copy.homeLabel}
+        </a>
+      </li>
+      <li class="site-mobile-group-label">{copy.servicesLabel}</li>
+      {copy.services.map((service) => (
+        <li>
+          <a class="site-mobile-link" href={service.href}>
+            <ServiceIcon id={service.id} size={32} />
+            <span>{service.title}</span>
+          </a>
+        </li>
+      ))}
+      {copy.navLinks.map((item) => (
+        <li>
+          <a class="site-mobile-link" href={item.href}>
+            {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="site-mobile-actions">
+      <a
+        hreflang={copy.langSwitch.hrefLang}
+        class="site-lang-btn"
+        aria-label={copy.langSwitch.ariaLabel}
+        href={langSwitchHref}
+      >
+        <span>{copy.langSwitch.label}</span>
+      </a>
+      <a
+        href={copy.login.href}
+        class="btn btn-glass btn-sm"
+        data-external-policy="out-of-scope-os"
+      >
+        {copy.login.label}
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  const headers = document.querySelectorAll<HTMLElement>('[data-clone-header]');
+  for (const header of headers) {
+    if (header.dataset.bound === 'true') continue;
+    header.dataset.bound = 'true';
+
+    const toggle = header.querySelector<HTMLButtonElement>('[data-mobile-toggle]');
+    const panel = header.querySelector<HTMLElement>('[data-mobile-panel]');
+    const iconOpen = header.querySelector<SVGElement>('[data-icon-open]');
+    const iconClose = header.querySelector<SVGElement>('[data-icon-close]');
+
+    if (!toggle || !panel) continue;
+
+    const setExpanded = (expanded: boolean) => {
+      toggle.setAttribute('aria-expanded', String(expanded));
+      toggle.setAttribute(
+        'aria-label',
+        expanded
+          ? (toggle.dataset.closeLabel ?? 'Tutup menu')
+          : (toggle.dataset.openLabel ?? 'Buka menu'),
+      );
+      panel.hidden = !expanded;
+      if (iconOpen) iconOpen.style.display = expanded ? 'none' : 'block';
+      if (iconClose) iconClose.style.display = expanded ? 'block' : 'none';
+    };
+
+    toggle.addEventListener('click', () => {
+      const next = toggle.getAttribute('aria-expanded') !== 'true';
+      setExpanded(next);
+    });
+
+    panel.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => setExpanded(false));
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        setExpanded(false);
+        toggle.focus();
+      }
+    });
+  }
+</script>
