@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "source": "English editorial translation of old IT services scope. Keep original three EN first-line chunks and timing.",
+  "sectionId": 1,
+  "menuKey": "home",
+  "sectionKey": "S01-hero",
+  "lang": "en",
+  "unit": "sceneB",
+  "before": {
+    "en": {
+      "sceneA": {
+        "pill": "Website & Digital Systems Engineering",
+        "tagline": "Precision Website & Digital Systems Engineering",
+        "supportLabel": "Support",
+        "supportValue": "24/7",
+        "projectsLabel": "Completed Projects",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Satisfied Clients",
+        "satisfactionValue": "98%"
+      }
+    },
+    "id": {
+      "sceneA": {
+        "pill": "Rekayasa Website & Sistem Digital",
+        "tagline": "Rekayasa Website & Sistem Digital Presisi",
+        "supportLabel": "Dukungan",
+        "supportValue": "24/7",
+        "projectsLabel": "Proyek Selesai",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Klien Puas",
+        "satisfactionValue": "98%"
+      },
+      "sceneB": {
+        "word0": "Website,",
+        "word1": "aplikasi,",
+        "word2": "sistem",
+        "word3": "pendidikan.",
+        "result0": "Dibangun",
+        "result1": "presisi.",
+        "pillAfter": " ✓",
+        "pillAccent": "integrasikan",
+        "pillBefore": "Rancang, bangun, "
+      }
+    },
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder"
+  },
+  "after": {
+    "en": {
+      "sceneA": {
+        "pill": "Website & Digital Systems Engineering",
+        "tagline": "Precision Website & Digital Systems Engineering",
+        "supportLabel": "Support",
+        "supportValue": "24/7",
+        "projectsLabel": "Completed Projects",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Satisfied Clients",
+        "satisfactionValue": "98%"
+      },
+      "sceneB": {
+        "word0": "Websites,",
+        "word1": "apps,",
+        "word2": "education systems,",
+        "result0": "engineered with",
+        "result1": "precision.",
+        "pillBefore": "Plan, build, ",
+        "pillAccent": "integrate",
+        "pillAfter": " ✓"
+      }
+    },
+    "id": {
+      "sceneA": {
+        "pill": "Rekayasa Website & Sistem Digital",
+        "tagline": "Rekayasa Website & Sistem Digital Presisi",
+        "supportLabel": "Dukungan",
+        "supportValue": "24/7",
+        "projectsLabel": "Proyek Selesai",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Klien Puas",
+        "satisfactionValue": "98%"
+      },
+      "sceneB": {
+        "word0": "Website,",
+        "word1": "aplikasi,",
+        "word2": "sistem",
+        "word3": "pendidikan.",
+        "result0": "Dibangun",
+        "result1": "presisi.",
+        "pillAfter": " ✓",
+        "pillAccent": "integrasikan",
+        "pillBefore": "Rancang, bangun, "
+      }
+    },
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder"
+  }
+}

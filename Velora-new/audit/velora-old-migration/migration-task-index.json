@@ -1,0 +1,2447 @@
+{
+  "date": "2026-12-13",
+  "status": "planned_after_readonly_audit",
+  "canonical_checklist": "Velora-new/plan-migrasi.md",
+  "tasks": [
+    {
+      "id": "MG001",
+      "title": "Bekukan desain new yang akan dipertahankan",
+      "source": "Current new source+history/screenshot manual",
+      "target": "Snapshot UI/motion new dan source hash",
+      "acceptance": "Snapshot halaman ID/EN perwakilan, enam scene hero, navigasi, filter dan modal tersimpan beserta hash source. Catat halaman inline yang berbeda; jangan reset otomatis ke Kaff.",
+      "verification": "Capture dan hash read-only; tidak perlu submit form atau mengubah data. Belum dijalankan.",
+      "depends_on": null
+    },
+    {
+      "id": "MG002",
+      "title": "Rekonsiliasi identitas, kontak, dan klaim",
+      "source": "Old Contact / Footer / Legalitas / layout + brand seed + vault",
+      "target": "Branddecisionmanifest",
+      "acceptance": "Email, WA, domain, legalName/NIB, harga, KPI dan SLA mempunyai keputusan serta sumber per field. Field yang belum terverifikasi tidak dipublikasikan dengan nilai tebakan.",
+      "verification": "Review matriks fakta dan sumber otoritatif. Jangan mengirim email/WhatsApp untuk sekadar menguji alamat. Belum dijalankan.",
+      "depends_on": "MG001"
+    },
+    {
+      "id": "MG003",
+      "title": "Kunci taxonomy dan route menu baru",
+      "source": "16 service old,4 kategori,7 slot new, blog/project slug",
+      "target": "Route map ID/EN, alias, nav, sidebar",
+      "acceptance": "Seluruh 16 layanan mendapat kelompok/route; 17 slug proyek dan tiga slug teaser blog lama dipertahankan. Status KOL/AI, alias, ID/EN dan menu ditetapkan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG003/. Belum dijalankan.",
+      "depends_on": "MG002"
+    },
+    {
+      "id": "MG004",
+      "title": "Kunci penempatan semua section old",
+      "source": "12 section old + 13 slot Home new",
+      "target": "Section placement matrix",
+      "acceptance": "Produk/benefit, founder dan legalitas mempunyai slot Home yang jelas. Sepuluh demo hero dicatat sebagai contoh, bukan proyek klien; tidak ada paragraf atau subblok old yang hilang.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG004/. Belum dijalankan.",
+      "depends_on": "MG003"
+    },
+    {
+      "id": "MG005",
+      "title": "Manifest field-diff dan snapshot keselamatan",
+      "source": "Old fallback/SQL, data DB new + 38 file",
+      "target": "Provenance / delta / backup spec",
+      "acceptance": "Setiap entity mempunyai source key, target key, diff field, asal data dan hash media. Edit manual new tidak ditimpa; backup/rollback dipersiapkan sebelum mutasi, tanpa menjalankan seed lama.",
+      "verification": "Perbandingan source dan dump tersanitasi; uji restore pada database isolasi sebelum implementasi mutasi. Belum dijalankan.",
+      "depends_on": "MG004"
+    },
+    {
+      "id": "MG006",
+      "title": "Brand/settings adapter",
+      "source": "site_settings old + MG002",
+      "target": "Brandsettingsread/adminupdate",
+      "acceptance": "Satu read model dan editor existing mengelola nama, logo, WA, email, domain dan alamat. Bentuk data old ke JSON new dipetakan; hasil perubahan terbukti persist.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG006/. Belum dijalankan.",
+      "depends_on": "MG005"
+    },
+    {
+      "id": "MG007",
+      "title": "Header desktop",
+      "source": "Navbarold + Headernew",
+      "target": "Logo/label/linkdesktop",
+      "acceptance": "Nama/logo dan destination mengikuti mapping baru. Geometri, font, glass, scroll/pinned state dan interaksi header new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG007/. Belum dijalankan.",
+      "depends_on": "MG006"
+    },
+    {
+      "id": "MG008",
+      "title": "Dropdown layanan desktop",
+      "source": "Service group old + dropdownnew",
+      "target": "7 slotdropdownnew",
+      "acceptance": "Tujuh kelompok memuat akses seluruh 16 layanan. Link, label dan ikon benar; hover/focus/chevron tetap seperti new.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG008/. Belum dijalankan.",
+      "depends_on": "MG007"
+    },
+    {
+      "id": "MG009",
+      "title": "Menu mobile",
+      "source": "Nav semantik old + mobilenew",
+      "target": "Panelmobile",
+      "acceptance": "Konten dan destination baru benar; panel, scroll, ukuran sentuh dan close-on-navigation new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG009/. Belum dijalankan.",
+      "depends_on": "MG008"
+    },
+    {
+      "id": "MG010",
+      "title": "Footer brand dan sosial",
+      "source": "Footer old + Founder.social_links",
+      "target": "Footer brand/social",
+      "acceptance": "Empat social links yang terkonfirmasi mengganti href dan aria-label Kaff. Brand dan geometri footer konsisten.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG010/. Belum dijalankan.",
+      "depends_on": "MG009"
+    },
+    {
+      "id": "MG011",
+      "title": "Footer link dan kontak",
+      "source": "Footer old + MG002 route/fact",
+      "target": "Footer columns/CTA/copyright",
+      "acceptance": "Email, WA, alamat, domain, copyright dan tautan mengikuti keputusan faktual. Tidak membuat ekosistem atau badan usaha berdasarkan tebakan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG011/. Belum dijalankan.",
+      "depends_on": "MG010"
+    },
+    {
+      "id": "MG012",
+      "title": "Sidebar admin sinkron dengan navbar",
+      "source": "ADMIN_SIDEBAR_MENU+nav baru",
+      "target": "Sidebar/editor routing",
+      "acceptance": "Menu public yang aktif mempunyai editor yang tepat; label layanan tidak tersisa dalam istilah Kaff. Auth dan password eye-toggle existing dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG012/. Belum dijalankan.",
+      "depends_on": "MG011"
+    },
+    {
+      "id": "MG013",
+      "title": "Gate shell ID lalu EN",
+      "source": "M1 before/after",
+      "target": "Shell gate",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG013/. Belum dijalankan.",
+      "depends_on": "MG012"
+    },
+    {
+      "id": "MG014",
+      "title": "S01-A — ID",
+      "source": "Hero old title/stats+new A",
+      "target": "Logo/pill/7 tech icon/3 chip ID",
+      "acceptance": "Nama/logo, pill, tujuh tech icon dan tiga chip mengikuti fakta Velora. Pakai statistik terkonfirmasi; ukuran, posisi tile dan timing scene A new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG014/. Belum dijalankan.",
+      "depends_on": "MG013"
+    },
+    {
+      "id": "MG015",
+      "title": "S01-A — EN",
+      "source": "Hero old title/stats+new A",
+      "target": "Logo/pill/7 tech icon/3 chip EN",
+      "acceptance": "Nama/logo, pill, tujuh tech icon dan tiga chip mengikuti fakta Velora. Pakai statistik terkonfirmasi; ukuran, posisi tile dan timing scene A new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG015/. Belum dijalankan.",
+      "depends_on": "MG014"
+    },
+    {
+      "id": "MG016",
+      "title": "S01-B — ID",
+      "source": "Hero.title/subtitle+service intent",
+      "target": "Promise copy ID",
+      "acceptance": "Copy menyampaikan rekayasa IT, web dan sistem pendidikan. Line break, stagger kata, easing dan transisi scene B new tetap sesuai baseline.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG016/. Belum dijalankan.",
+      "depends_on": "MG015"
+    },
+    {
+      "id": "MG017",
+      "title": "S01-B — EN",
+      "source": "Hero.title/subtitle+service intent",
+      "target": "Promise copy EN",
+      "acceptance": "Copy menyampaikan rekayasa IT, web dan sistem pendidikan. Line break, stagger kata, easing dan transisi scene B new tetap sesuai baseline.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG017/. Belum dijalankan.",
+      "depends_on": "MG016"
+    },
+    {
+      "id": "MG018",
+      "title": "S01-C — ID",
+      "source": "10 demo old + 17 project cover",
+      "target": "Tunnel content media ID",
+      "acceptance": "Panel tunnel memakai screenshot/proyek/contoh Velora yang valid. Urutan, kedalaman, mask, rasio, poster dan lifecycle media mengikuti desain scene C new.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG018/. Belum dijalankan.",
+      "depends_on": "MG017"
+    },
+    {
+      "id": "MG019",
+      "title": "S01-C — EN",
+      "source": "10 demo old + 17 project cover",
+      "target": "Tunnel content media EN",
+      "acceptance": "Panel tunnel memakai screenshot/proyek/contoh Velora yang valid. Urutan, kedalaman, mask, rasio, poster dan lifecycle media mengikuti desain scene C new.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG019/. Belum dijalankan.",
+      "depends_on": "MG018"
+    },
+    {
+      "id": "MG020",
+      "title": "S01-D — ID",
+      "source": "Hero old application demos",
+      "target": "Dashboard contoh IT ID",
+      "acceptance": "Simulasi dashboard menjadi contoh SPP/ISP/sistem yang relevan; angka demo dilabeli sebagai contoh. Grafik, kursor, progress dan timing scene D tetap; tidak membangun OS nyata.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG020/. Belum dijalankan.",
+      "depends_on": "MG019"
+    },
+    {
+      "id": "MG021",
+      "title": "S01-D — EN",
+      "source": "Hero old application demos",
+      "target": "Dashboard contoh IT EN",
+      "acceptance": "Simulasi dashboard menjadi contoh SPP/ISP/sistem yang relevan; angka demo dilabeli sebagai contoh. Grafik, kursor, progress dan timing scene D tetap; tidak membangun OS nyata.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG021/. Belum dijalankan.",
+      "depends_on": "MG020"
+    },
+    {
+      "id": "MG022",
+      "title": "S01-E — ID",
+      "source": "Stats/proyek old",
+      "target": "Proof/results ID",
+      "acceptance": "Kartu hasil dan strip logo hanya memakai bukti yang terkonfirmasi. Jangan memakai metrik kampanye atau logo klien Kaff; motion kartu dan track new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG022/. Belum dijalankan.",
+      "depends_on": "MG021"
+    },
+    {
+      "id": "MG023",
+      "title": "S01-E — EN",
+      "source": "Stats/proyek old",
+      "target": "Proof/results EN",
+      "acceptance": "Kartu hasil dan strip logo hanya memakai bukti yang terkonfirmasi. Jangan memakai metrik kampanye atau logo klien Kaff; motion kartu dan track new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG023/. Belum dijalankan.",
+      "depends_on": "MG022"
+    },
+    {
+      "id": "MG024",
+      "title": "S01-F — ID",
+      "source": "Contact CTA old + brand new",
+      "target": "Ending/confetti CTA ID",
+      "acceptance": "Logo, heading, warna brand dan CTA sesuai keputusan identitas. Confetti, timing akhir, pointer gate, keyboard dan reduced motion new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG024/. Belum dijalankan.",
+      "depends_on": "MG023"
+    },
+    {
+      "id": "MG025",
+      "title": "S01-F — EN",
+      "source": "Contact CTA old + brand new",
+      "target": "Ending/confetti CTA EN",
+      "acceptance": "Logo, heading, warna brand dan CTA sesuai keputusan identitas. Confetti, timing akhir, pointer gate, keyboard dan reduced motion new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG025/. Belum dijalankan.",
+      "depends_on": "MG024"
+    },
+    {
+      "id": "MG026",
+      "title": "S01-accessibility-poster-audio — ID",
+      "source": "Hero Old+home.json+S01 shell/audio",
+      "target": "sr Title/description/poster/soundlabels ID",
+      "acceptance": "srTitle, description, poster semua rasio, alt dan label suara konsisten dengan konten visual. Scroll height, resize, audio init dan lifecycle new tidak regresi.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG026/. Belum dijalankan.",
+      "depends_on": "MG025"
+    },
+    {
+      "id": "MG027",
+      "title": "S01-accessibility-poster-audio — EN",
+      "source": "Hero Old+home.json+S01 shell/audio",
+      "target": "sr Title/description/poster/soundlabels EN",
+      "acceptance": "srTitle, description, poster semua rasio, alt dan label suara konsisten dengan konten visual. Scroll height, resize, audio init dan lifecycle new tidak regresi.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG027/. Belum dijalankan.",
+      "depends_on": "MG026"
+    },
+    {
+      "id": "MG028",
+      "title": "S02 — ID",
+      "source": "Masalah berdasarkan service old",
+      "target": "Problemcardsnew ID",
+      "acceptance": "Isi masalah bisnis disusun dari cakupan layanan old, diberi label sebagai adaptasi editorial. Lima kartu, komposisi dan visual new tetap; bukan mengaku copy tambahan sebagai ekspor old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG028/. Belum dijalankan.",
+      "depends_on": "MG027"
+    },
+    {
+      "id": "MG029",
+      "title": "S02 — EN",
+      "source": "Masalah berdasarkan service old",
+      "target": "Problemcardsnew EN",
+      "acceptance": "Isi masalah bisnis disusun dari cakupan layanan old, diberi label sebagai adaptasi editorial. Lima kartu, komposisi dan visual new tetap; bukan mengaku copy tambahan sebagai ekspor old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG029/. Belum dijalankan.",
+      "depends_on": "MG028"
+    },
+    {
+      "id": "MG030",
+      "title": "S03-logo — ID",
+      "source": "Project client old + logo asset valid",
+      "target": "Trusttracknew ID",
+      "acceptance": "Hanya memakai identitas pelanggan/produk dan aset yang sah. Bila tidak ada logo yang terkonfirmasi, gunakan showcase berlabel jelas; jangan menyatakan trust klien palsu.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG030/. Belum dijalankan.",
+      "depends_on": "MG029"
+    },
+    {
+      "id": "MG031",
+      "title": "S03-logo — EN",
+      "source": "Project client old + logo asset valid",
+      "target": "Trusttracknew EN",
+      "acceptance": "Hanya memakai identitas pelanggan/produk dan aset yang sah. Bila tidak ada logo yang terkonfirmasi, gunakan showcase berlabel jelas; jangan menyatakan trust klien palsu.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG031/. Belum dijalankan.",
+      "depends_on": "MG030"
+    },
+    {
+      "id": "MG032",
+      "title": "S03-case-1 — ID",
+      "source": "Project JBR atau approved record",
+      "target": "Casecard1 new ID",
+      "acceptance": "Satu proyek pilihan memiliki title, cover, deskripsi dan tujuan detail yang sesuai sumber. Hasil terukur tidak dikarang untuk mengganti views/ROAS.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG032/. Belum dijalankan.",
+      "depends_on": "MG031"
+    },
+    {
+      "id": "MG033",
+      "title": "S03-case-1 — EN",
+      "source": "Project JBR atau approved record",
+      "target": "Casecard1 new EN",
+      "acceptance": "Satu proyek pilihan memiliki title, cover, deskripsi dan tujuan detail yang sesuai sumber. Hasil terukur tidak dikarang untuk mengganti views/ROAS.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG033/. Belum dijalankan.",
+      "depends_on": "MG032"
+    },
+    {
+      "id": "MG034",
+      "title": "S03-case-2 — ID",
+      "source": "Project Santrix atau approved record",
+      "target": "Casecard2 new ID",
+      "acceptance": "Satu proyek kedua diverifikasi field dan medianya sebelum kartu berikutnya. Jangan menyatakan produk demo sebagai hasil klien tanpa label.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG034/. Belum dijalankan.",
+      "depends_on": "MG033"
+    },
+    {
+      "id": "MG035",
+      "title": "S03-case-2 — EN",
+      "source": "Project Santrix atau approved record",
+      "target": "Casecard2 new EN",
+      "acceptance": "Satu proyek kedua diverifikasi field dan medianya sebelum kartu berikutnya. Jangan menyatakan produk demo sebagai hasil klien tanpa label.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG035/. Belum dijalankan.",
+      "depends_on": "MG034"
+    },
+    {
+      "id": "MG036",
+      "title": "S03-case-3 — ID",
+      "source": "Project Eduvera/RH approved record",
+      "target": "Casecard3 new ID",
+      "acceptance": "Satu proyek ketiga memiliki field dan media yang benar; alt, label dan detail link sesuai. Ukuran serta hover kartu new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG036/. Belum dijalankan.",
+      "depends_on": "MG035"
+    },
+    {
+      "id": "MG037",
+      "title": "S03-case-3 — EN",
+      "source": "Project Eduvera/RH approved record",
+      "target": "Casecard3 new EN",
+      "acceptance": "Satu proyek ketiga memiliki field dan media yang benar; alt, label dan detail link sesuai. Ukuran serta hover kartu new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG037/. Belum dijalankan.",
+      "depends_on": "MG036"
+    },
+    {
+      "id": "MG038",
+      "title": "S04-track-image-1 — ID",
+      "source": "Portfolio 17 covers",
+      "target": "Marqueeimagebaris1 ID",
+      "acceptance": "Track pertama berisi cover Velora dengan tujuan detail yang benar. Duplikasi track tidak dihitung sebagai proyek unik; loop dan geometri new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG038/. Belum dijalankan.",
+      "depends_on": "MG037"
+    },
+    {
+      "id": "MG039",
+      "title": "S04-track-image-1 — EN",
+      "source": "Portfolio 17 covers",
+      "target": "Marqueeimagebaris1 EN",
+      "acceptance": "Track pertama berisi cover Velora dengan tujuan detail yang benar. Duplikasi track tidak dihitung sebagai proyek unik; loop dan geometri new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG039/. Belum dijalankan.",
+      "depends_on": "MG038"
+    },
+    {
+      "id": "MG040",
+      "title": "S04-track-image-2 — ID",
+      "source": "Portfolio secondary media",
+      "target": "Marqueeimagebaris2 ID",
+      "acceptance": "Track kedua memakai media Velora, termasuk secondary image yang relevan. Urutan, crop, arah dan timing new tetap; gambar JBR mobile tidak hilang.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG040/. Belum dijalankan.",
+      "depends_on": "MG039"
+    },
+    {
+      "id": "MG041",
+      "title": "S04-track-image-2 — EN",
+      "source": "Portfolio secondary media",
+      "target": "Marqueeimagebaris2 EN",
+      "acceptance": "Track kedua memakai media Velora, termasuk secondary image yang relevan. Urutan, crop, arah dan timing new tetap; gambar JBR mobile tidak hilang.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG041/. Belum dijalankan.",
+      "depends_on": "MG040"
+    },
+    {
+      "id": "MG042",
+      "title": "S04-track-video — ID",
+      "source": "Old media: 38 gambar, tanpa video",
+      "target": "Trackketiga/fallbackposters ID",
+      "acceptance": "Tidak ada video Velora pada inventaris gambar old. Pakai poster/screenshot berlabel jelas sebagai fallback; tidak menyatakan video Kaff milik Velora. Pertahankan tinggi dan gerak track.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG042/. Belum dijalankan.",
+      "depends_on": "MG041"
+    },
+    {
+      "id": "MG043",
+      "title": "S04-track-video — EN",
+      "source": "Old media: 38 gambar, tanpa video",
+      "target": "Trackketiga/fallbackposters EN",
+      "acceptance": "Tidak ada video Velora pada inventaris gambar old. Pakai poster/screenshot berlabel jelas sebagai fallback; tidak menyatakan video Kaff milik Velora. Pertahankan tinggi dan gerak track.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG043/. Belum dijalankan.",
+      "depends_on": "MG042"
+    },
+    {
+      "id": "MG044",
+      "title": "S05 — ID",
+      "source": "Services 16, group 4, fields badge/tagline",
+      "target": "Empatservicecardnew ID",
+      "acceptance": "Empat kartu kelompok mengarah ke seluruh 16 layanan, bukan hanya menampilkan empat layanan lalu membuang sisanya. Tagline, badge, icon, tag dan deskripsi berasal dari source atau perubahan yang dicatat.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG044/. Belum dijalankan.",
+      "depends_on": "MG043"
+    },
+    {
+      "id": "MG045",
+      "title": "S05 — EN",
+      "source": "Services 16, group 4, fields badge/tagline",
+      "target": "Empatservicecardnew EN",
+      "acceptance": "Empat kartu kelompok mengarah ke seluruh 16 layanan, bukan hanya menampilkan empat layanan lalu membuang sisanya. Tagline, badge, icon, tag dan deskripsi berasal dari source atau perubahan yang dicatat.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG045/. Belum dijalankan.",
+      "depends_on": "MG044"
+    },
+    {
+      "id": "MG046",
+      "title": "Featured-shell — ID",
+      "source": "Featured Product old",
+      "target": "Home produknewpattern ID",
+      "acceptance": "Produk unggulan mendapat slot Home sendiri dengan pola tab/card new. Kerangka dibuat dahulu; ketiga produk tidak diisi sekaligus.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG046/. Belum dijalankan.",
+      "depends_on": "MG045"
+    },
+    {
+      "id": "MG047",
+      "title": "Featured-shell — EN",
+      "source": "Featured Product old",
+      "target": "Home produknewpattern EN",
+      "acceptance": "Produk unggulan mendapat slot Home sendiri dengan pola tab/card new. Kerangka dibuat dahulu; ketiga produk tidak diisi sekaligus.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG047/. Belum dijalankan.",
+      "depends_on": "MG046"
+    },
+    {
+      "id": "MG048",
+      "title": "Featured-bendahara — ID",
+      "source": "fallback Features[0]",
+      "target": "Produk1 ID",
+      "acceptance": "Produk bendahara membawa title, subtitle, deskripsi, gambar, icon/badge dan seluruh empat highlight. Admin dapat mengubahnya dan perubahan terlihat di publik.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG048/. Belum dijalankan.",
+      "depends_on": "MG047"
+    },
+    {
+      "id": "MG049",
+      "title": "Featured-bendahara — EN",
+      "source": "fallback Features[0]",
+      "target": "Produk1 EN",
+      "acceptance": "Produk bendahara membawa title, subtitle, deskripsi, gambar, icon/badge dan seluruh empat highlight. Admin dapat mengubahnya dan perubahan terlihat di publik.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG049/. Belum dijalankan.",
+      "depends_on": "MG048"
+    },
+    {
+      "id": "MG050",
+      "title": "Featured-sekretariat — ID",
+      "source": "fallback Features[1]",
+      "target": "Produk2 ID",
+      "acceptance": "Produk sekretariat membawa seluruh data dan empat highlight. Gambar benar dan pergantian tab mengikuti pola new.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG050/. Belum dijalankan.",
+      "depends_on": "MG049"
+    },
+    {
+      "id": "MG051",
+      "title": "Featured-sekretariat — EN",
+      "source": "fallback Features[1]",
+      "target": "Produk2 EN",
+      "acceptance": "Produk sekretariat membawa seluruh data dan empat highlight. Gambar benar dan pergantian tab mengikuti pola new.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG051/. Belum dijalankan.",
+      "depends_on": "MG050"
+    },
+    {
+      "id": "MG052",
+      "title": "Featured-akademik — ID",
+      "source": "fallback Features[2]",
+      "target": "Produk3 ID",
+      "acceptance": "Produk akademik membawa seluruh data dan empat highlight. Nama produk, gambar, icon dan metadata tidak diganti tanpa catatan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG052/. Belum dijalankan.",
+      "depends_on": "MG051"
+    },
+    {
+      "id": "MG053",
+      "title": "Featured-akademik — EN",
+      "source": "fallback Features[2]",
+      "target": "Produk3 EN",
+      "acceptance": "Produk akademik membawa seluruh data dan empat highlight. Nama produk, gambar, icon dan metadata tidak diganti tanpa catatan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG053/. Belum dijalankan.",
+      "depends_on": "MG052"
+    },
+    {
+      "id": "MG054",
+      "title": "Benefits — ID",
+      "source": "fallback Benefits 6",
+      "target": "Benefitlistpatternnew ID",
+      "acceptance": "Keenam benefit mempunyai title, deskripsi dan icon yang benar serta consumer/editor nyata. Periksa setiap benefit secara berurutan; row database saja belum cukup.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG054/. Belum dijalankan.",
+      "depends_on": "MG053"
+    },
+    {
+      "id": "MG055",
+      "title": "Benefits — EN",
+      "source": "fallback Benefits 6",
+      "target": "Benefitlistpatternnew EN",
+      "acceptance": "Keenam benefit mempunyai title, deskripsi dan icon yang benar serta consumer/editor nyata. Periksa setiap benefit secara berurutan; row database saja belum cukup.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG055/. Belum dijalankan.",
+      "depends_on": "MG054"
+    },
+    {
+      "id": "MG056",
+      "title": "S06 — ID",
+      "source": "Contact/servicebriefold",
+      "target": "Empatstepbrief/AIintromodelnew ID",
+      "acceptance": "Empat langkah menjelaskan brief/kebutuhan proyek IT. Label kemampuan mengikuti implementasi sebenarnya; tidak mengklaim riset AI/KOL yang tidak tersedia.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG056/. Belum dijalankan.",
+      "depends_on": "MG055"
+    },
+    {
+      "id": "MG057",
+      "title": "S06 — EN",
+      "source": "Contact/servicebriefold",
+      "target": "Empatstepbrief/AIintromodelnew EN",
+      "acceptance": "Empat langkah menjelaskan brief/kebutuhan proyek IT. Label kemampuan mengikuti implementasi sebenarnya; tidak mengklaim riset AI/KOL yang tidak tersedia.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG057/. Belum dijalankan.",
+      "depends_on": "MG056"
+    },
+    {
+      "id": "MG058",
+      "title": "S07 — ID",
+      "source": "Hero3 stats+About/Founderstats",
+      "target": "Counternew ID",
+      "acceptance": "Statistik mengikuti sumber yang disetujui. Jangan menyalin 300 klien, 599 campaign atau tujuh tahun dari Kaff; counter dan reduced motion new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG058/. Belum dijalankan.",
+      "depends_on": "MG057"
+    },
+    {
+      "id": "MG059",
+      "title": "S07 — EN",
+      "source": "Hero3 stats+About/Founderstats",
+      "target": "Counternew EN",
+      "acceptance": "Statistik mengikuti sumber yang disetujui. Jangan menyalin 300 klien, 599 campaign atau tujuh tahun dari Kaff; counter dan reduced motion new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG059/. Belum dijalankan.",
+      "depends_on": "MG058"
+    },
+    {
+      "id": "MG060",
+      "title": "S08-text — ID",
+      "source": "6 oldtestimonials",
+      "target": "Verticaltexttracknew ID",
+      "acceptance": "Seluruh enam kutipan, nama, jabatan, perusahaan, rating dan avatar dipertahankan. Tidak memakai quote Kaff; vertical track dan hover pause new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG060/. Belum dijalankan.",
+      "depends_on": "MG059"
+    },
+    {
+      "id": "MG061",
+      "title": "S08-text — EN",
+      "source": "6 oldtestimonials",
+      "target": "Verticaltexttracknew EN",
+      "acceptance": "Seluruh enam kutipan, nama, jabatan, perusahaan, rating dan avatar dipertahankan. Tidak memakai quote Kaff; vertical track dan hover pause new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG061/. Belum dijalankan.",
+      "depends_on": "MG060"
+    },
+    {
+      "id": "MG062",
+      "title": "S08-media — ID",
+      "source": "6 avatarsold, tidakadavideo Velora",
+      "target": "Mediapanelfallbacknew ID",
+      "acceptance": "Tidak membuat testimonial video palsu. Panel dapat memakai foto/kutipan Velora dengan semantik benar; kontrol video hanya muncul bila ada file video terverifikasi.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG062/. Belum dijalankan.",
+      "depends_on": "MG061"
+    },
+    {
+      "id": "MG063",
+      "title": "S08-media — EN",
+      "source": "6 avatarsold, tidakadavideo Velora",
+      "target": "Mediapanelfallbacknew EN",
+      "acceptance": "Tidak membuat testimonial video palsu. Panel dapat memakai foto/kutipan Velora dengan semantik benar; kontrol video hanya muncul bila ada file video terverifikasi.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG063/. Belum dijalankan.",
+      "depends_on": "MG062"
+    },
+    {
+      "id": "MG064",
+      "title": "S09 — ID",
+      "source": "About paragraphs/values",
+      "target": "Why Velora/Profile teaser ID",
+      "acceptance": "Dua paragraf cerita, empat nilai dan identitas Bandung tetap tersedia melalui teaser/detail. Tidak menyisakan klaim kantor atau tim Kaff.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG064/. Belum dijalankan.",
+      "depends_on": "MG063"
+    },
+    {
+      "id": "MG065",
+      "title": "S09 — EN",
+      "source": "About paragraphs/values",
+      "target": "Why Velora/Profile teaser EN",
+      "acceptance": "Dua paragraf cerita, empat nilai dan identitas Bandung tetap tersedia melalui teaser/detail. Tidak menyisakan klaim kantor atau tim Kaff.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG065/. Belum dijalankan.",
+      "depends_on": "MG064"
+    },
+    {
+      "id": "MG066",
+      "title": "Founder-shell — ID",
+      "source": "Founder old",
+      "target": "Home founder pattern new ID",
+      "acceptance": "Founder tetap mempunyai blok Home, memakai pola visual new di posisi yang dikunci pada MG004.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG066/. Belum dijalankan.",
+      "depends_on": "MG065"
+    },
+    {
+      "id": "MG067",
+      "title": "Founder-shell — EN",
+      "source": "Founder old",
+      "target": "Home founder pattern new EN",
+      "acceptance": "Founder tetap mempunyai blok Home, memakai pola visual new di posisi yang dikunci pada MG004.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG067/. Belum dijalankan.",
+      "depends_on": "MG066"
+    },
+    {
+      "id": "MG068",
+      "title": "Founder-bio — ID",
+      "source": "fallback Founder 2 bio + 3 stat + 4 social",
+      "target": "Foundercontent ID",
+      "acceptance": "Nama, title, foto, kedua paragraf bio, tiga statistik dan empat social links tersedia. Path foto root dan keputusan identitas harus konsisten.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG068/. Belum dijalankan.",
+      "depends_on": "MG067"
+    },
+    {
+      "id": "MG069",
+      "title": "Founder-bio — EN",
+      "source": "fallback Founder 2 bio + 3 stat + 4 social",
+      "target": "Foundercontent EN",
+      "acceptance": "Nama, title, foto, kedua paragraf bio, tiga statistik dan empat social links tersedia. Path foto root dan keputusan identitas harus konsisten.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG069/. Belum dijalankan.",
+      "depends_on": "MG068"
+    },
+    {
+      "id": "MG070",
+      "title": "Founder-journey — ID",
+      "source": "journey 4 + expertise 10",
+      "target": "Riwayat/keahliannewpattern ID",
+      "acceptance": "Empat riwayat dan sepuluh keahlian tetap bisa diakses. Field yang belum ada pada schema/editor ditambahkan melalui delta terarah.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG070/. Belum dijalankan.",
+      "depends_on": "MG069"
+    },
+    {
+      "id": "MG071",
+      "title": "Founder-journey — EN",
+      "source": "journey 4 + expertise 10",
+      "target": "Riwayat/keahliannewpattern EN",
+      "acceptance": "Empat riwayat dan sepuluh keahlian tetap bisa diakses. Field yang belum ada pada schema/editor ditambahkan melalui delta terarah.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG071/. Belum dijalankan.",
+      "depends_on": "MG070"
+    },
+    {
+      "id": "MG072",
+      "title": "Legalitas — ID",
+      "source": "Legalitas fallback rinci+MG002",
+      "target": "Homelegalitaspatternnew ID",
+      "acceptance": "Seluruh detail legal yang terkonfirmasi tetap tersedia. Nama PT dan NIB tidak digabung berdasarkan asumsi; gunakan pola visual new.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG072/. Belum dijalankan.",
+      "depends_on": "MG071"
+    },
+    {
+      "id": "MG073",
+      "title": "Legalitas — EN",
+      "source": "Legalitas fallback rinci+MG002",
+      "target": "Homelegalitaspatternnew EN",
+      "acceptance": "Seluruh detail legal yang terkonfirmasi tetap tersedia. Nama PT dan NIB tidak digabung berdasarkan asumsi; gunakan pola visual new.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG073/. Belum dijalankan.",
+      "depends_on": "MG072"
+    },
+    {
+      "id": "MG074",
+      "title": "S10 — ID",
+      "source": "fallback Steps 4",
+      "target": "Processnew ID",
+      "acceptance": "Empat langkah beserta deskripsi, icon dan label berasal dari old. Jangan menyisipkan durasi kampanye yang tidak mempunyai sumber.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG074/. Belum dijalankan.",
+      "depends_on": "MG073"
+    },
+    {
+      "id": "MG075",
+      "title": "S10 — EN",
+      "source": "fallback Steps 4",
+      "target": "Processnew EN",
+      "acceptance": "Empat langkah beserta deskripsi, icon dan label berasal dari old. Jangan menyisipkan durasi kampanye yang tidak mempunyai sumber.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG075/. Belum dijalankan.",
+      "depends_on": "MG074"
+    },
+    {
+      "id": "MG076",
+      "title": "S11 — ID",
+      "source": "3 fallback blog slugs",
+      "target": "Blogteasernew ID",
+      "acceptance": "Tiga teaser memiliki judul, excerpt, cover, kategori, author, tanggal dan read time yang benar. Detail harus mempunyai body valid atau status draft yang jelas.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG076/. Belum dijalankan.",
+      "depends_on": "MG075"
+    },
+    {
+      "id": "MG077",
+      "title": "S11 — EN",
+      "source": "3 fallback blog slugs",
+      "target": "Blogteasernew EN",
+      "acceptance": "Tiga teaser memiliki judul, excerpt, cover, kategori, author, tanggal dan read time yang benar. Detail harus mempunyai body valid atau status draft yang jelas.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG077/. Belum dijalankan.",
+      "depends_on": "MG076"
+    },
+    {
+      "id": "MG078",
+      "title": "S12 — ID",
+      "source": "6 faq Items + highlight",
+      "target": "FAQ new ID",
+      "acceptance": "Enam pertanyaan/jawaban beserta icon dan highlight dipertahankan. Native details, chevron, keyboard dan default state new tidak diganti dengan animasi old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG078/. Belum dijalankan.",
+      "depends_on": "MG077"
+    },
+    {
+      "id": "MG079",
+      "title": "S12 — EN",
+      "source": "6 faq Items + highlight",
+      "target": "FAQ new EN",
+      "acceptance": "Enam pertanyaan/jawaban beserta icon dan highlight dipertahankan. Native details, chevron, keyboard dan default state new tidak diganti dengan animasi old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG079/. Belum dijalankan.",
+      "depends_on": "MG078"
+    },
+    {
+      "id": "MG080",
+      "title": "S13 — ID",
+      "source": "Contact CTA/settingsold",
+      "target": "Final CTAnew ID",
+      "acceptance": "Copy konsultasi, WA, email dan tujuan form mengikuti brand source yang disetujui. Card, glow, focus dan layout new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG080/. Belum dijalankan.",
+      "depends_on": "MG079"
+    },
+    {
+      "id": "MG081",
+      "title": "S13 — EN",
+      "source": "Contact CTA/settingsold",
+      "target": "Final CTAnew EN",
+      "acceptance": "Copy konsultasi, WA, email dan tujuan form mengikuti brand source yang disetujui. Card, glow, focus dan layout new tetap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG081/. Belum dijalankan.",
+      "depends_on": "MG080"
+    },
+    {
+      "id": "MG082",
+      "title": "S13-promo — ID",
+      "source": "Tidak ada promo akhir 2026 pada old",
+      "target": "Promonewstate ID",
+      "acceptance": "Old tidak memberikan promo akhir tahun, diskon atau slot tersisa yang sah. Jadikan draft/sembunyikan dari publik, tanpa mengarang promo untuk mengisi template.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG082/. Belum dijalankan.",
+      "depends_on": "MG081"
+    },
+    {
+      "id": "MG083",
+      "title": "S13-promo — EN",
+      "source": "Tidak ada promo akhir 2026 pada old",
+      "target": "Promonewstate EN",
+      "acceptance": "Old tidak memberikan promo akhir tahun, diskon atau slot tersisa yang sah. Jadikan draft/sembunyikan dari publik, tanpa mengarang promo untuk mengisi template.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG083/. Belum dijalankan.",
+      "depends_on": "MG082"
+    },
+    {
+      "id": "MG084",
+      "title": "Gate Home ID",
+      "source": "M2 sectiongates",
+      "target": "Home fullpage ID",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG084/. Belum dijalankan.",
+      "depends_on": "MG083"
+    },
+    {
+      "id": "MG085",
+      "title": "Gate Home EN",
+      "source": "M2 sectiongates",
+      "target": "Home fullpage EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG085/. Belum dijalankan.",
+      "depends_on": "MG084"
+    },
+    {
+      "id": "MG086",
+      "title": "Deploy, Domain & Server / hero / ID",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server hero ID",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG086/. Belum dijalankan.",
+      "depends_on": "MG085"
+    },
+    {
+      "id": "MG087",
+      "title": "Deploy, Domain & Server / hero / EN",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server hero EN",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG087/. Belum dijalankan.",
+      "depends_on": "MG086"
+    },
+    {
+      "id": "MG088",
+      "title": "Deploy, Domain & Server / uraian-proses-output / ID",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server uraian-proses-output ID",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG088/. Belum dijalankan.",
+      "depends_on": "MG087"
+    },
+    {
+      "id": "MG089",
+      "title": "Deploy, Domain & Server / uraian-proses-output / EN",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server uraian-proses-output EN",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG089/. Belum dijalankan.",
+      "depends_on": "MG088"
+    },
+    {
+      "id": "MG090",
+      "title": "Deploy, Domain & Server / tabs-card-per-item / ID",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server tabs-card-per-item ID",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG090/. Belum dijalankan.",
+      "depends_on": "MG089"
+    },
+    {
+      "id": "MG091",
+      "title": "Deploy, Domain & Server / tabs-card-per-item / EN",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server tabs-card-per-item EN",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG091/. Belum dijalankan.",
+      "depends_on": "MG090"
+    },
+    {
+      "id": "MG092",
+      "title": "Deploy, Domain & Server / bukti-media-KPI / ID",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server bukti-media-KPI ID",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG092/. Belum dijalankan.",
+      "depends_on": "MG091"
+    },
+    {
+      "id": "MG093",
+      "title": "Deploy, Domain & Server / bukti-media-KPI / EN",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server bukti-media-KPI EN",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG093/. Belum dijalankan.",
+      "depends_on": "MG092"
+    },
+    {
+      "id": "MG094",
+      "title": "Deploy, Domain & Server / FAQ-related-CTA / ID",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server FAQ-related-CTA ID",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG094/. Belum dijalankan.",
+      "depends_on": "MG093"
+    },
+    {
+      "id": "MG095",
+      "title": "Deploy, Domain & Server / FAQ-related-CTA / EN",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server FAQ-related-CTA EN",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG095/. Belum dijalankan.",
+      "depends_on": "MG094"
+    },
+    {
+      "id": "MG096",
+      "title": "Gate layanan Deploy, Domain & Server",
+      "source": "quick4",
+      "target": "/layanan/deploy-domain-server ID+EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG096/. Belum dijalankan.",
+      "depends_on": "MG095"
+    },
+    {
+      "id": "MG097",
+      "title": "Company Profile & Landing / hero / ID",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile hero ID",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG097/. Belum dijalankan.",
+      "depends_on": "MG096"
+    },
+    {
+      "id": "MG098",
+      "title": "Company Profile & Landing / hero / EN",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile hero EN",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG098/. Belum dijalankan.",
+      "depends_on": "MG097"
+    },
+    {
+      "id": "MG099",
+      "title": "Company Profile & Landing / uraian-proses-output / ID",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile uraian-proses-output ID",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG099/. Belum dijalankan.",
+      "depends_on": "MG098"
+    },
+    {
+      "id": "MG100",
+      "title": "Company Profile & Landing / uraian-proses-output / EN",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile uraian-proses-output EN",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG100/. Belum dijalankan.",
+      "depends_on": "MG099"
+    },
+    {
+      "id": "MG101",
+      "title": "Company Profile & Landing / tabs-card-per-item / ID",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile tabs-card-per-item ID",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG101/. Belum dijalankan.",
+      "depends_on": "MG100"
+    },
+    {
+      "id": "MG102",
+      "title": "Company Profile & Landing / tabs-card-per-item / EN",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile tabs-card-per-item EN",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG102/. Belum dijalankan.",
+      "depends_on": "MG101"
+    },
+    {
+      "id": "MG103",
+      "title": "Company Profile & Landing / bukti-media-KPI / ID",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile bukti-media-KPI ID",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG103/. Belum dijalankan.",
+      "depends_on": "MG102"
+    },
+    {
+      "id": "MG104",
+      "title": "Company Profile & Landing / bukti-media-KPI / EN",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile bukti-media-KPI EN",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG104/. Belum dijalankan.",
+      "depends_on": "MG103"
+    },
+    {
+      "id": "MG105",
+      "title": "Company Profile & Landing / FAQ-related-CTA / ID",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile FAQ-related-CTA ID",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG105/. Belum dijalankan.",
+      "depends_on": "MG104"
+    },
+    {
+      "id": "MG106",
+      "title": "Company Profile & Landing / FAQ-related-CTA / EN",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile FAQ-related-CTA EN",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG106/. Belum dijalankan.",
+      "depends_on": "MG105"
+    },
+    {
+      "id": "MG107",
+      "title": "Gate layanan Company Profile & Landing",
+      "source": "mid:companyprofile/landing",
+      "target": "/layanan/website-company-profile ID+EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG107/. Belum dijalankan.",
+      "depends_on": "MG106"
+    },
+    {
+      "id": "MG108",
+      "title": "Dashboard CMS & Integrasi / hero / ID",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi hero ID",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG108/. Belum dijalankan.",
+      "depends_on": "MG107"
+    },
+    {
+      "id": "MG109",
+      "title": "Dashboard CMS & Integrasi / hero / EN",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi hero EN",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG109/. Belum dijalankan.",
+      "depends_on": "MG108"
+    },
+    {
+      "id": "MG110",
+      "title": "Dashboard CMS & Integrasi / uraian-proses-output / ID",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi uraian-proses-output ID",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG110/. Belum dijalankan.",
+      "depends_on": "MG109"
+    },
+    {
+      "id": "MG111",
+      "title": "Dashboard CMS & Integrasi / uraian-proses-output / EN",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi uraian-proses-output EN",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG111/. Belum dijalankan.",
+      "depends_on": "MG110"
+    },
+    {
+      "id": "MG112",
+      "title": "Dashboard CMS & Integrasi / tabs-card-per-item / ID",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi tabs-card-per-item ID",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG112/. Belum dijalankan.",
+      "depends_on": "MG111"
+    },
+    {
+      "id": "MG113",
+      "title": "Dashboard CMS & Integrasi / tabs-card-per-item / EN",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi tabs-card-per-item EN",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG113/. Belum dijalankan.",
+      "depends_on": "MG112"
+    },
+    {
+      "id": "MG114",
+      "title": "Dashboard CMS & Integrasi / bukti-media-KPI / ID",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi bukti-media-KPI ID",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG114/. Belum dijalankan.",
+      "depends_on": "MG113"
+    },
+    {
+      "id": "MG115",
+      "title": "Dashboard CMS & Integrasi / bukti-media-KPI / EN",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi bukti-media-KPI EN",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG115/. Belum dijalankan.",
+      "depends_on": "MG114"
+    },
+    {
+      "id": "MG116",
+      "title": "Dashboard CMS & Integrasi / FAQ-related-CTA / ID",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi FAQ-related-CTA ID",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG116/. Belum dijalankan.",
+      "depends_on": "MG115"
+    },
+    {
+      "id": "MG117",
+      "title": "Dashboard CMS & Integrasi / FAQ-related-CTA / EN",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi FAQ-related-CTA EN",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG117/. Belum dijalankan.",
+      "depends_on": "MG116"
+    },
+    {
+      "id": "MG118",
+      "title": "Gate layanan Dashboard CMS & Integrasi",
+      "source": "mid:CMS+addon:formdata",
+      "target": "/layanan/dashboard-cms-integrasi ID+EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG118/. Belum dijalankan.",
+      "depends_on": "MG117"
+    },
+    {
+      "id": "MG119",
+      "title": "Bendahara SPP & Payment / hero / ID",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment hero ID",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG119/. Belum dijalankan.",
+      "depends_on": "MG118"
+    },
+    {
+      "id": "MG120",
+      "title": "Bendahara SPP & Payment / hero / EN",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment hero EN",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG120/. Belum dijalankan.",
+      "depends_on": "MG119"
+    },
+    {
+      "id": "MG121",
+      "title": "Bendahara SPP & Payment / uraian-proses-output / ID",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment uraian-proses-output ID",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG121/. Belum dijalankan.",
+      "depends_on": "MG120"
+    },
+    {
+      "id": "MG122",
+      "title": "Bendahara SPP & Payment / uraian-proses-output / EN",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment uraian-proses-output EN",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG122/. Belum dijalankan.",
+      "depends_on": "MG121"
+    },
+    {
+      "id": "MG123",
+      "title": "Bendahara SPP & Payment / tabs-card-per-item / ID",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment tabs-card-per-item ID",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG123/. Belum dijalankan.",
+      "depends_on": "MG122"
+    },
+    {
+      "id": "MG124",
+      "title": "Bendahara SPP & Payment / tabs-card-per-item / EN",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment tabs-card-per-item EN",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG124/. Belum dijalankan.",
+      "depends_on": "MG123"
+    },
+    {
+      "id": "MG125",
+      "title": "Bendahara SPP & Payment / bukti-media-KPI / ID",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment bukti-media-KPI ID",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG125/. Belum dijalankan.",
+      "depends_on": "MG124"
+    },
+    {
+      "id": "MG126",
+      "title": "Bendahara SPP & Payment / bukti-media-KPI / EN",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment bukti-media-KPI EN",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG126/. Belum dijalankan.",
+      "depends_on": "MG125"
+    },
+    {
+      "id": "MG127",
+      "title": "Bendahara SPP & Payment / FAQ-related-CTA / ID",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment FAQ-related-CTA ID",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG127/. Belum dijalankan.",
+      "depends_on": "MG126"
+    },
+    {
+      "id": "MG128",
+      "title": "Bendahara SPP & Payment / FAQ-related-CTA / EN",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment FAQ-related-CTA EN",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG128/. Belum dijalankan.",
+      "depends_on": "MG127"
+    },
+    {
+      "id": "MG129",
+      "title": "Gate layanan Bendahara SPP & Payment",
+      "source": "premium:SPP+mid:payment",
+      "target": "/layanan/bendahara-payment ID+EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG129/. Belum dijalankan.",
+      "depends_on": "MG128"
+    },
+    {
+      "id": "MG130",
+      "title": "Sekretariat & Santri / hero / ID",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri hero ID",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG130/. Belum dijalankan.",
+      "depends_on": "MG129"
+    },
+    {
+      "id": "MG131",
+      "title": "Sekretariat & Santri / hero / EN",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri hero EN",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG131/. Belum dijalankan.",
+      "depends_on": "MG130"
+    },
+    {
+      "id": "MG132",
+      "title": "Sekretariat & Santri / uraian-proses-output / ID",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri uraian-proses-output ID",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG132/. Belum dijalankan.",
+      "depends_on": "MG131"
+    },
+    {
+      "id": "MG133",
+      "title": "Sekretariat & Santri / uraian-proses-output / EN",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri uraian-proses-output EN",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG133/. Belum dijalankan.",
+      "depends_on": "MG132"
+    },
+    {
+      "id": "MG134",
+      "title": "Sekretariat & Santri / tabs-card-per-item / ID",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri tabs-card-per-item ID",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG134/. Belum dijalankan.",
+      "depends_on": "MG133"
+    },
+    {
+      "id": "MG135",
+      "title": "Sekretariat & Santri / tabs-card-per-item / EN",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri tabs-card-per-item EN",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG135/. Belum dijalankan.",
+      "depends_on": "MG134"
+    },
+    {
+      "id": "MG136",
+      "title": "Sekretariat & Santri / bukti-media-KPI / ID",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri bukti-media-KPI ID",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG136/. Belum dijalankan.",
+      "depends_on": "MG135"
+    },
+    {
+      "id": "MG137",
+      "title": "Sekretariat & Santri / bukti-media-KPI / EN",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri bukti-media-KPI EN",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG137/. Belum dijalankan.",
+      "depends_on": "MG136"
+    },
+    {
+      "id": "MG138",
+      "title": "Sekretariat & Santri / FAQ-related-CTA / ID",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri FAQ-related-CTA ID",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG138/. Belum dijalankan.",
+      "depends_on": "MG137"
+    },
+    {
+      "id": "MG139",
+      "title": "Sekretariat & Santri / FAQ-related-CTA / EN",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri FAQ-related-CTA EN",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG139/. Belum dijalankan.",
+      "depends_on": "MG138"
+    },
+    {
+      "id": "MG140",
+      "title": "Gate layanan Sekretariat & Santri",
+      "source": "premium:sekretariat",
+      "target": "/layanan/sekretariat-santri ID+EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG140/. Belum dijalankan.",
+      "depends_on": "MG139"
+    },
+    {
+      "id": "MG141",
+      "title": "Akademik & Terpadu / hero / ID",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu hero ID",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG141/. Belum dijalankan.",
+      "depends_on": "MG140"
+    },
+    {
+      "id": "MG142",
+      "title": "Akademik & Terpadu / hero / EN",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu hero EN",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG142/. Belum dijalankan.",
+      "depends_on": "MG141"
+    },
+    {
+      "id": "MG143",
+      "title": "Akademik & Terpadu / uraian-proses-output / ID",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu uraian-proses-output ID",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG143/. Belum dijalankan.",
+      "depends_on": "MG142"
+    },
+    {
+      "id": "MG144",
+      "title": "Akademik & Terpadu / uraian-proses-output / EN",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu uraian-proses-output EN",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG144/. Belum dijalankan.",
+      "depends_on": "MG143"
+    },
+    {
+      "id": "MG145",
+      "title": "Akademik & Terpadu / tabs-card-per-item / ID",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu tabs-card-per-item ID",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG145/. Belum dijalankan.",
+      "depends_on": "MG144"
+    },
+    {
+      "id": "MG146",
+      "title": "Akademik & Terpadu / tabs-card-per-item / EN",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu tabs-card-per-item EN",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG146/. Belum dijalankan.",
+      "depends_on": "MG145"
+    },
+    {
+      "id": "MG147",
+      "title": "Akademik & Terpadu / bukti-media-KPI / ID",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu bukti-media-KPI ID",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG147/. Belum dijalankan.",
+      "depends_on": "MG146"
+    },
+    {
+      "id": "MG148",
+      "title": "Akademik & Terpadu / bukti-media-KPI / EN",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu bukti-media-KPI EN",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG148/. Belum dijalankan.",
+      "depends_on": "MG147"
+    },
+    {
+      "id": "MG149",
+      "title": "Akademik & Terpadu / FAQ-related-CTA / ID",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu FAQ-related-CTA ID",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG149/. Belum dijalankan.",
+      "depends_on": "MG148"
+    },
+    {
+      "id": "MG150",
+      "title": "Akademik & Terpadu / FAQ-related-CTA / EN",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu FAQ-related-CTA EN",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG150/. Belum dijalankan.",
+      "depends_on": "MG149"
+    },
+    {
+      "id": "MG151",
+      "title": "Gate layanan Akademik & Terpadu",
+      "source": "premium:erapor/allinone",
+      "target": "/layanan/akademik-terpadu ID+EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG151/. Belum dijalankan.",
+      "depends_on": "MG150"
+    },
+    {
+      "id": "MG152",
+      "title": "Otomasi WA, SEO & Audit / hero / ID",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit hero ID",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG152/. Belum dijalankan.",
+      "depends_on": "MG151"
+    },
+    {
+      "id": "MG153",
+      "title": "Otomasi WA, SEO & Audit / hero / EN",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit hero EN",
+      "acceptance": "Breadcrumb, badge, judul, intro dan CTA mengikuti layanan pada kelompok ini; font, grid dan glow template new tetap. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG153/. Belum dijalankan.",
+      "depends_on": "MG152"
+    },
+    {
+      "id": "MG154",
+      "title": "Otomasi WA, SEO & Audit / uraian-proses-output / ID",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit uraian-proses-output ID",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG154/. Belum dijalankan.",
+      "depends_on": "MG153"
+    },
+    {
+      "id": "MG155",
+      "title": "Otomasi WA, SEO & Audit / uraian-proses-output / EN",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit uraian-proses-output EN",
+      "acceptance": "Semua layanan anggota kelompok terwakili dalam uraian, proses dan output. Jangan mengarang fitur/harga untuk mengisi panjang template. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG155/. Belum dijalankan.",
+      "depends_on": "MG154"
+    },
+    {
+      "id": "MG156",
+      "title": "Otomasi WA, SEO & Audit / tabs-card-per-item / ID",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit tabs-card-per-item ID",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG156/. Belum dijalankan.",
+      "depends_on": "MG155"
+    },
+    {
+      "id": "MG157",
+      "title": "Otomasi WA, SEO & Audit / tabs-card-per-item / EN",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit tabs-card-per-item EN",
+      "acceptance": "Setiap tab/card dikerjakan dan diuji satu per satu dengan field yang tepat. Selected/hidden state dan timing template new dipertahankan. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG157/. Belum dijalankan.",
+      "depends_on": "MG156"
+    },
+    {
+      "id": "MG158",
+      "title": "Otomasi WA, SEO & Audit / bukti-media-KPI / ID",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit bukti-media-KPI ID",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG158/. Belum dijalankan.",
+      "depends_on": "MG157"
+    },
+    {
+      "id": "MG159",
+      "title": "Otomasi WA, SEO & Audit / bukti-media-KPI / EN",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit bukti-media-KPI EN",
+      "acceptance": "Gunakan proyek dan media Velora yang relevan. Metrik dan logo klien harus mempunyai sumber; slot tanpa bukti tidak diisi angka palsu. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG159/. Belum dijalankan.",
+      "depends_on": "MG158"
+    },
+    {
+      "id": "MG160",
+      "title": "Otomasi WA, SEO & Audit / FAQ-related-CTA / ID",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit FAQ-related-CTA ID",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG160/. Belum dijalankan.",
+      "depends_on": "MG159"
+    },
+    {
+      "id": "MG161",
+      "title": "Otomasi WA, SEO & Audit / FAQ-related-CTA / EN",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit FAQ-related-CTA EN",
+      "acceptance": "FAQ sesuai konteks layanan, related link tidak kembali ke halaman pemasaran Kaff, dan CTA menuju kontak/brief yang benar. Editor modul menyimpan perubahan existing dan hasilnya terlihat setelah refresh.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG161/. Belum dijalankan.",
+      "depends_on": "MG160"
+    },
+    {
+      "id": "MG162",
+      "title": "Gate layanan Otomasi WA, SEO & Audit",
+      "source": "addon:WA/SEO/audit",
+      "target": "/layanan/otomasi-seo-audit ID+EN",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG162/. Belum dijalankan.",
+      "depends_on": "MG161"
+    },
+    {
+      "id": "MG163",
+      "title": "Portfolio hero ID",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio hero ID",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG163/. Belum dijalankan.",
+      "depends_on": "MG162"
+    },
+    {
+      "id": "MG164",
+      "title": "Portfolio hero EN",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio hero EN",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG164/. Belum dijalankan.",
+      "depends_on": "MG163"
+    },
+    {
+      "id": "MG165",
+      "title": "Portfolio taxonomy-filter ID",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio taxonomy-filter ID",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG165/. Belum dijalankan.",
+      "depends_on": "MG164"
+    },
+    {
+      "id": "MG166",
+      "title": "Portfolio taxonomy-filter EN",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio taxonomy-filter EN",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG166/. Belum dijalankan.",
+      "depends_on": "MG165"
+    },
+    {
+      "id": "MG167",
+      "title": "Portfolio masonry-cards ID",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio masonry-cards ID",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG167/. Belum dijalankan.",
+      "depends_on": "MG166"
+    },
+    {
+      "id": "MG168",
+      "title": "Portfolio masonry-cards EN",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio masonry-cards EN",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG168/. Belum dijalankan.",
+      "depends_on": "MG167"
+    },
+    {
+      "id": "MG169",
+      "title": "Portfolio load-more ID",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio load-more ID",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG169/. Belum dijalankan.",
+      "depends_on": "MG168"
+    },
+    {
+      "id": "MG170",
+      "title": "Portfolio load-more EN",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio load-more EN",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG170/. Belum dijalankan.",
+      "depends_on": "MG169"
+    },
+    {
+      "id": "MG171",
+      "title": "Portfolio lightbox-and-detail ID",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio lightbox-and-detail ID",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG171/. Belum dijalankan.",
+      "depends_on": "MG170"
+    },
+    {
+      "id": "MG172",
+      "title": "Portfolio lightbox-and-detail EN",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio lightbox-and-detail EN",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG172/. Belum dijalankan.",
+      "depends_on": "MG171"
+    },
+    {
+      "id": "MG173",
+      "title": "Portfolio secondary-media ID",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio secondary-media ID",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG173/. Belum dijalankan.",
+      "depends_on": "MG172"
+    },
+    {
+      "id": "MG174",
+      "title": "Portfolio secondary-media EN",
+      "source": "fallback Projects17+newgallery",
+      "target": "/portfolio secondary-media EN",
+      "acceptance": "Gunakan 17 proyek dan enam kategori yang benar; filter, masonry, muat lagi, modal dan link detail sesuai unit. Aset reference tidak menjadi karya Velora. Pola visual dan perilaku galeri new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG174/. Belum dijalankan.",
+      "depends_on": "MG173"
+    },
+    {
+      "id": "MG175",
+      "title": "Detail proyek jbr-minpo-isp",
+      "source": "Portfolio.jsx:jbr-minpo-isp",
+      "target": "/portfolio/jbr-minpo-isp +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG175/. Belum dijalankan.",
+      "depends_on": "MG174"
+    },
+    {
+      "id": "MG176",
+      "title": "Detail proyek santrix-platform",
+      "source": "Portfolio.jsx:santrix-platform",
+      "target": "/portfolio/santrix-platform +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG176/. Belum dijalankan.",
+      "depends_on": "MG175"
+    },
+    {
+      "id": "MG177",
+      "title": "Detail proyek santrix-suite",
+      "source": "Portfolio.jsx:santrix-suite",
+      "target": "/portfolio/santrix-suite +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG177/. Belum dijalankan.",
+      "depends_on": "MG176"
+    },
+    {
+      "id": "MG178",
+      "title": "Detail proyek isp-jabbar23-system",
+      "source": "Portfolio.jsx:isp-jabbar23-system",
+      "target": "/portfolio/isp-jabbar23-system +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG178/. Belum dijalankan.",
+      "depends_on": "MG177"
+    },
+    {
+      "id": "MG179",
+      "title": "Detail proyek eduvera-platform",
+      "source": "Portfolio.jsx:eduvera-platform",
+      "target": "/portfolio/eduvera-platform +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG179/. Belum dijalankan.",
+      "depends_on": "MG178"
+    },
+    {
+      "id": "MG180",
+      "title": "Detail proyek velorablast-crm",
+      "source": "Portfolio.jsx:velorablast-crm",
+      "target": "/portfolio/velorablast-crm +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG180/. Belum dijalankan.",
+      "depends_on": "MG179"
+    },
+    {
+      "id": "MG181",
+      "title": "Detail proyek verapay-wallet",
+      "source": "Portfolio.jsx:verapay-wallet",
+      "target": "/portfolio/verapay-wallet +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG181/. Belum dijalankan.",
+      "depends_on": "MG180"
+    },
+    {
+      "id": "MG182",
+      "title": "Detail proyek velora-jobs-ats",
+      "source": "Portfolio.jsx:velora-jobs-ats",
+      "target": "/portfolio/velora-jobs-ats +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG182/. Belum dijalankan.",
+      "depends_on": "MG181"
+    },
+    {
+      "id": "MG183",
+      "title": "Detail proyek dashboard-riyadlulhuda",
+      "source": "Portfolio.jsx:dashboard-riyadlulhuda",
+      "target": "/portfolio/dashboard-riyadlulhuda +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG183/. Belum dijalankan.",
+      "depends_on": "MG182"
+    },
+    {
+      "id": "MG184",
+      "title": "Detail proyek skillage-absn-profiling",
+      "source": "Portfolio.jsx:skillage-absn-profiling",
+      "target": "/portfolio/skillage-absn-profiling +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG184/. Belum dijalankan.",
+      "depends_on": "MG183"
+    },
+    {
+      "id": "MG185",
+      "title": "Detail proyek dimzzy-ecommerce",
+      "source": "Portfolio.jsx:dimzzy-ecommerce",
+      "target": "/portfolio/dimzzy-ecommerce +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG185/. Belum dijalankan.",
+      "depends_on": "MG184"
+    },
+    {
+      "id": "MG186",
+      "title": "Detail proyek one-subscribe-billing",
+      "source": "Portfolio.jsx:one-subscribe-billing",
+      "target": "/portfolio/one-subscribe-billing +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG186/. Belum dijalankan.",
+      "depends_on": "MG185"
+    },
+    {
+      "id": "MG187",
+      "title": "Detail proyek profil-lembaga-portal",
+      "source": "Portfolio.jsx:profil-lembaga-portal",
+      "target": "/portfolio/profil-lembaga-portal +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG187/. Belum dijalankan.",
+      "depends_on": "MG186"
+    },
+    {
+      "id": "MG188",
+      "title": "Detail proyek data-analyst-report",
+      "source": "Portfolio.jsx:data-analyst-report",
+      "target": "/portfolio/data-analyst-report +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG188/. Belum dijalankan.",
+      "depends_on": "MG187"
+    },
+    {
+      "id": "MG189",
+      "title": "Detail proyek rag-ai-automation",
+      "source": "Portfolio.jsx:rag-ai-automation",
+      "target": "/portfolio/rag-ai-automation +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG189/. Belum dijalankan.",
+      "depends_on": "MG188"
+    },
+    {
+      "id": "MG190",
+      "title": "Detail proyek pos-skillage-retail",
+      "source": "Portfolio.jsx:pos-skillage-retail",
+      "target": "/portfolio/pos-skillage-retail +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG190/. Belum dijalankan.",
+      "depends_on": "MG189"
+    },
+    {
+      "id": "MG191",
+      "title": "Detail proyek erp-sekolah-akademik",
+      "source": "Portfolio.jsx:erp-sekolah-akademik",
+      "target": "/portfolio/erp-sekolah-akademik +padanan EN",
+      "acceptance": "Proyek ini mempertahankan slug, title, client, deskripsi, challenge, solution, tech, cover dan secondary image bila ada. Published/sort/metadata terjaga; detail ID dan padanan EN menggunakan desain new, bukan layout old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG191/. Belum dijalankan.",
+      "depends_on": "MG190"
+    },
+    {
+      "id": "MG192",
+      "title": "Gate portfolio ID kemudian EN",
+      "source": "M4 recordandpagegates",
+      "target": "Portfolioallroutes",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG192/. Belum dijalankan.",
+      "depends_on": "MG191"
+    },
+    {
+      "id": "MG193",
+      "title": "Blog index hero-filter ID",
+      "source": "Blog.jsx fallback3 + DBcompare",
+      "target": "/blog hero-filter ID",
+      "acceptance": "Hanya konten dengan source dan publication state yang benar tampil pada index. Kategori, metadata, card, filter, related dan CTA disesuaikan per unit; tidak menganggap enam row sebagai enam artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG193/. Belum dijalankan.",
+      "depends_on": "MG192"
+    },
+    {
+      "id": "MG194",
+      "title": "Blog index hero-filter EN",
+      "source": "Blog.jsx fallback3 + DBcompare",
+      "target": "/blog hero-filter EN",
+      "acceptance": "Hanya konten dengan source dan publication state yang benar tampil pada index. Kategori, metadata, card, filter, related dan CTA disesuaikan per unit; tidak menganggap enam row sebagai enam artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG194/. Belum dijalankan.",
+      "depends_on": "MG193"
+    },
+    {
+      "id": "MG195",
+      "title": "Blog index card-metadata ID",
+      "source": "Blog.jsx fallback3 + DBcompare",
+      "target": "/blog card-metadata ID",
+      "acceptance": "Hanya konten dengan source dan publication state yang benar tampil pada index. Kategori, metadata, card, filter, related dan CTA disesuaikan per unit; tidak menganggap enam row sebagai enam artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG195/. Belum dijalankan.",
+      "depends_on": "MG194"
+    },
+    {
+      "id": "MG196",
+      "title": "Blog index card-metadata EN",
+      "source": "Blog.jsx fallback3 + DBcompare",
+      "target": "/blog card-metadata EN",
+      "acceptance": "Hanya konten dengan source dan publication state yang benar tampil pada index. Kategori, metadata, card, filter, related dan CTA disesuaikan per unit; tidak menganggap enam row sebagai enam artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG196/. Belum dijalankan.",
+      "depends_on": "MG195"
+    },
+    {
+      "id": "MG197",
+      "title": "Blog index related-CTA ID",
+      "source": "Blog.jsx fallback3 + DBcompare",
+      "target": "/blog related-CTA ID",
+      "acceptance": "Hanya konten dengan source dan publication state yang benar tampil pada index. Kategori, metadata, card, filter, related dan CTA disesuaikan per unit; tidak menganggap enam row sebagai enam artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG197/. Belum dijalankan.",
+      "depends_on": "MG196"
+    },
+    {
+      "id": "MG198",
+      "title": "Blog index related-CTA EN",
+      "source": "Blog.jsx fallback3 + DBcompare",
+      "target": "/blog related-CTA EN",
+      "acceptance": "Hanya konten dengan source dan publication state yang benar tampil pada index. Kategori, metadata, card, filter, related dan CTA disesuaikan per unit; tidak menganggap enam row sebagai enam artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG198/. Belum dijalankan.",
+      "depends_on": "MG197"
+    },
+    {
+      "id": "MG199",
+      "title": "Artikel arsitektur-flutter-aplikasi-pelanggan-isp / source-body-recovery",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-flutter-aplikasi-pelanggan-isp ID→EN source-body-recovery",
+      "acceptance": "Pulihkan body dan tanggal dari sumber old yang bisa dibuktikan. Bila belum tersedia, tandai draft/blocked; body seed satu paragraf tidak dianggap artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG199/. Belum dijalankan.",
+      "depends_on": "MG198"
+    },
+    {
+      "id": "MG200",
+      "title": "Artikel arsitektur-flutter-aplikasi-pelanggan-isp / hero-cover-meta",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-flutter-aplikasi-pelanggan-isp ID→EN hero-cover-meta",
+      "acceptance": "Hero, cover, author, kategori, tanggal dan read time sesuai sumber. Layout artikel new dan line break diperiksa.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG200/. Belum dijalankan.",
+      "depends_on": "MG199"
+    },
+    {
+      "id": "MG201",
+      "title": "Artikel arsitektur-flutter-aplikasi-pelanggan-isp / body-heading-list-table",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-flutter-aplikasi-pelanggan-isp ID→EN body-heading-list-table",
+      "acceptance": "Isi artikel lengkap diselesaikan per subheading, termasuk list, tabel, code dan FAQ editorial. HTML divalidasi/disanitasi; jangan menggantinya dengan teaser.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG201/. Belum dijalankan.",
+      "depends_on": "MG200"
+    },
+    {
+      "id": "MG202",
+      "title": "Artikel arsitektur-flutter-aplikasi-pelanggan-isp / TOC-related-CTA",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-flutter-aplikasi-pelanggan-isp ID→EN TOC-related-CTA",
+      "acceptance": "Anchor/daftar isi sesuai heading sebenarnya; related cards dan CTA memakai sumber Velora. Sticky dan hover desain new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG202/. Belum dijalankan.",
+      "depends_on": "MG201"
+    },
+    {
+      "id": "MG203",
+      "title": "Artikel arsitektur-flutter-aplikasi-pelanggan-isp / SEO-publish-gate",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-flutter-aplikasi-pelanggan-isp ID→EN SEO-publish-gate",
+      "acceptance": "Title, description, canonical, OG dan publication state sesuai konten aktual. ID/EN diperiksa; sumber body yang belum ada tetap mengunci publikasi.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG203/. Belum dijalankan.",
+      "depends_on": "MG202"
+    },
+    {
+      "id": "MG204",
+      "title": "Artikel arsitektur-backend-golang-billing-isp / source-body-recovery",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-backend-golang-billing-isp ID→EN source-body-recovery",
+      "acceptance": "Pulihkan body dan tanggal dari sumber old yang bisa dibuktikan. Bila belum tersedia, tandai draft/blocked; body seed satu paragraf tidak dianggap artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG204/. Belum dijalankan.",
+      "depends_on": "MG203"
+    },
+    {
+      "id": "MG205",
+      "title": "Artikel arsitektur-backend-golang-billing-isp / hero-cover-meta",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-backend-golang-billing-isp ID→EN hero-cover-meta",
+      "acceptance": "Hero, cover, author, kategori, tanggal dan read time sesuai sumber. Layout artikel new dan line break diperiksa.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG205/. Belum dijalankan.",
+      "depends_on": "MG204"
+    },
+    {
+      "id": "MG206",
+      "title": "Artikel arsitektur-backend-golang-billing-isp / body-heading-list-table",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-backend-golang-billing-isp ID→EN body-heading-list-table",
+      "acceptance": "Isi artikel lengkap diselesaikan per subheading, termasuk list, tabel, code dan FAQ editorial. HTML divalidasi/disanitasi; jangan menggantinya dengan teaser.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG206/. Belum dijalankan.",
+      "depends_on": "MG205"
+    },
+    {
+      "id": "MG207",
+      "title": "Artikel arsitektur-backend-golang-billing-isp / TOC-related-CTA",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-backend-golang-billing-isp ID→EN TOC-related-CTA",
+      "acceptance": "Anchor/daftar isi sesuai heading sebenarnya; related cards dan CTA memakai sumber Velora. Sticky dan hover desain new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG207/. Belum dijalankan.",
+      "depends_on": "MG206"
+    },
+    {
+      "id": "MG208",
+      "title": "Artikel arsitektur-backend-golang-billing-isp / SEO-publish-gate",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/arsitektur-backend-golang-billing-isp ID→EN SEO-publish-gate",
+      "acceptance": "Title, description, canonical, OG dan publication state sesuai konten aktual. ID/EN diperiksa; sumber body yang belum ada tetap mengunci publikasi.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG208/. Belum dijalankan.",
+      "depends_on": "MG207"
+    },
+    {
+      "id": "MG209",
+      "title": "Artikel otomasi-isolasi-pelanggan-isp-mikrotik-netpay / source-body-recovery",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/otomasi-isolasi-pelanggan-isp-mikrotik-netpay ID→EN source-body-recovery",
+      "acceptance": "Pulihkan body dan tanggal dari sumber old yang bisa dibuktikan. Bila belum tersedia, tandai draft/blocked; body seed satu paragraf tidak dianggap artikel lengkap.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG209/. Belum dijalankan.",
+      "depends_on": "MG208"
+    },
+    {
+      "id": "MG210",
+      "title": "Artikel otomasi-isolasi-pelanggan-isp-mikrotik-netpay / hero-cover-meta",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/otomasi-isolasi-pelanggan-isp-mikrotik-netpay ID→EN hero-cover-meta",
+      "acceptance": "Hero, cover, author, kategori, tanggal dan read time sesuai sumber. Layout artikel new dan line break diperiksa.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG210/. Belum dijalankan.",
+      "depends_on": "MG209"
+    },
+    {
+      "id": "MG211",
+      "title": "Artikel otomasi-isolasi-pelanggan-isp-mikrotik-netpay / body-heading-list-table",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/otomasi-isolasi-pelanggan-isp-mikrotik-netpay ID→EN body-heading-list-table",
+      "acceptance": "Isi artikel lengkap diselesaikan per subheading, termasuk list, tabel, code dan FAQ editorial. HTML divalidasi/disanitasi; jangan menggantinya dengan teaser.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG211/. Belum dijalankan.",
+      "depends_on": "MG210"
+    },
+    {
+      "id": "MG212",
+      "title": "Artikel otomasi-isolasi-pelanggan-isp-mikrotik-netpay / TOC-related-CTA",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/otomasi-isolasi-pelanggan-isp-mikrotik-netpay ID→EN TOC-related-CTA",
+      "acceptance": "Anchor/daftar isi sesuai heading sebenarnya; related cards dan CTA memakai sumber Velora. Sticky dan hover desain new dipertahankan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG212/. Belum dijalankan.",
+      "depends_on": "MG211"
+    },
+    {
+      "id": "MG213",
+      "title": "Artikel otomasi-isolasi-pelanggan-isp-mikrotik-netpay / SEO-publish-gate",
+      "source": "Old teaser + DB old/export bila tersedia",
+      "target": "/blog/otomasi-isolasi-pelanggan-isp-mikrotik-netpay ID→EN SEO-publish-gate",
+      "acceptance": "Title, description, canonical, OG dan publication state sesuai konten aktual. ID/EN diperiksa; sumber body yang belum ada tetap mengunci publikasi.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG213/. Belum dijalankan.",
+      "depends_on": "MG212"
+    },
+    {
+      "id": "MG214",
+      "title": "Tinjau tiga artikel tambahan seed",
+      "source": "3 extra DBblog+6 localimages",
+      "target": "Editorialdraftledger",
+      "acceptance": "Tiga artikel tambahan ditandai sebagai editorial baru sampai sumber lengkap tersedia. Data tidak dihapus; isi, tanggal dan publication state ditinjau sebelum publish.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG214/. Belum dijalankan.",
+      "depends_on": "MG213"
+    },
+    {
+      "id": "MG215",
+      "title": "Kelola 12+12 artikel referensi clone",
+      "source": "Audit Page Viewarticles+slugroute",
+      "target": "Routearchive/redirectmanifest",
+      "acceptance": "Jangan menciptakan 12 artikel Velora agar jumlah sama. Arsip audit tetap utuh; route publik lama diretir, dialihkan hanya ke padanan relevan, atau memakai status yang disetujui dalam route plan.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG215/. Belum dijalankan.",
+      "depends_on": "MG214"
+    },
+    {
+      "id": "MG216",
+      "title": "Gate blog ID kemudian EN",
+      "source": "M5 records/routes",
+      "target": "Blogallroutes",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG216/. Belum dijalankan.",
+      "depends_on": "MG215"
+    },
+    {
+      "id": "MG217",
+      "title": "About hero-story ID",
+      "source": "About2 paragraf",
+      "target": "/tentang-kami + /en/about-us hero-story",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG217/. Belum dijalankan.",
+      "depends_on": "MG216"
+    },
+    {
+      "id": "MG218",
+      "title": "About hero-story EN",
+      "source": "About2 paragraf",
+      "target": "/tentang-kami + /en/about-us hero-story",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG218/. Belum dijalankan.",
+      "depends_on": "MG217"
+    },
+    {
+      "id": "MG219",
+      "title": "About photo-stats-values ID",
+      "source": "Aboutimage,2 stats,4 values",
+      "target": "/tentang-kami + /en/about-us photo-stats-values",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG219/. Belum dijalankan.",
+      "depends_on": "MG218"
+    },
+    {
+      "id": "MG220",
+      "title": "About photo-stats-values EN",
+      "source": "Aboutimage,2 stats,4 values",
+      "target": "/tentang-kami + /en/about-us photo-stats-values",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG220/. Belum dijalankan.",
+      "depends_on": "MG219"
+    },
+    {
+      "id": "MG221",
+      "title": "About founder-profile ID",
+      "source": "Foundername/title,2 bio,3 stats,4 social",
+      "target": "/tentang-kami + /en/about-us founder-profile",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG221/. Belum dijalankan.",
+      "depends_on": "MG220"
+    },
+    {
+      "id": "MG222",
+      "title": "About founder-profile EN",
+      "source": "Foundername/title,2 bio,3 stats,4 social",
+      "target": "/tentang-kami + /en/about-us founder-profile",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG222/. Belum dijalankan.",
+      "depends_on": "MG221"
+    },
+    {
+      "id": "MG223",
+      "title": "About founder-journey ID",
+      "source": "4 journey",
+      "target": "/tentang-kami + /en/about-us founder-journey",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG223/. Belum dijalankan.",
+      "depends_on": "MG222"
+    },
+    {
+      "id": "MG224",
+      "title": "About founder-journey EN",
+      "source": "4 journey",
+      "target": "/tentang-kami + /en/about-us founder-journey",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG224/. Belum dijalankan.",
+      "depends_on": "MG223"
+    },
+    {
+      "id": "MG225",
+      "title": "About founder-expertise ID",
+      "source": "10 expertise",
+      "target": "/tentang-kami + /en/about-us founder-expertise",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG225/. Belum dijalankan.",
+      "depends_on": "MG224"
+    },
+    {
+      "id": "MG226",
+      "title": "About founder-expertise EN",
+      "source": "10 expertise",
+      "target": "/tentang-kami + /en/about-us founder-expertise",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG226/. Belum dijalankan.",
+      "depends_on": "MG225"
+    },
+    {
+      "id": "MG227",
+      "title": "About legalitas-identity ID",
+      "source": "Legalitas+MG002 facts",
+      "target": "/tentang-kami + /en/about-us legalitas-identity",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG227/. Belum dijalankan.",
+      "depends_on": "MG226"
+    },
+    {
+      "id": "MG228",
+      "title": "About legalitas-identity EN",
+      "source": "Legalitas+MG002 facts",
+      "target": "/tentang-kami + /en/about-us legalitas-identity",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG228/. Belum dijalankan.",
+      "depends_on": "MG227"
+    },
+    {
+      "id": "MG229",
+      "title": "About legalitas-details ID",
+      "source": "Status/tanggal/skala/wilayah/KBLI/disclaimer",
+      "target": "/tentang-kami + /en/about-us legalitas-details",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG229/. Belum dijalankan.",
+      "depends_on": "MG228"
+    },
+    {
+      "id": "MG230",
+      "title": "About legalitas-details EN",
+      "source": "Status/tanggal/skala/wilayah/KBLI/disclaimer",
+      "target": "/tentang-kami + /en/about-us legalitas-details",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG230/. Belum dijalankan.",
+      "depends_on": "MG229"
+    },
+    {
+      "id": "MG231",
+      "title": "About workflow ID",
+      "source": "4 steps",
+      "target": "/tentang-kami + /en/about-us workflow",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG231/. Belum dijalankan.",
+      "depends_on": "MG230"
+    },
+    {
+      "id": "MG232",
+      "title": "About workflow EN",
+      "source": "4 steps",
+      "target": "/tentang-kami + /en/about-us workflow",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG232/. Belum dijalankan.",
+      "depends_on": "MG231"
+    },
+    {
+      "id": "MG233",
+      "title": "About FAQ-CTA ID",
+      "source": "6FAQrelevan+Contact CTA",
+      "target": "/tentang-kami + /en/about-us FAQ-CTA",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG233/. Belum dijalankan.",
+      "depends_on": "MG232"
+    },
+    {
+      "id": "MG234",
+      "title": "About FAQ-CTA EN",
+      "source": "6FAQrelevan+Contact CTA",
+      "target": "/tentang-kami + /en/about-us FAQ-CTA",
+      "acceptance": "Subblok profil ini membawa seluruh field old yang relevan, termasuk paragraf, riwayat, skill, sosial atau legalitas sesuai unit. Data terkonfirmasi, dapat diedit di admin, dan tampil dengan pola About new; tidak menyalin CSS old.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG234/. Belum dijalankan.",
+      "depends_on": "MG233"
+    },
+    {
+      "id": "MG235",
+      "title": "Gate About ID kemudian EN",
+      "source": "M6 blockgates",
+      "target": "Aboutfullpage",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG235/. Belum dijalankan.",
+      "depends_on": "MG234"
+    },
+    {
+      "id": "MG236",
+      "title": "Contact hero ID",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact hero",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG236/. Belum dijalankan.",
+      "depends_on": "MG235"
+    },
+    {
+      "id": "MG237",
+      "title": "Contact hero EN",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact hero",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG237/. Belum dijalankan.",
+      "depends_on": "MG236"
+    },
+    {
+      "id": "MG238",
+      "title": "Contact alamat-WA-email-jamkerja ID",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact alamat-WA-email-jamkerja",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG238/. Belum dijalankan.",
+      "depends_on": "MG237"
+    },
+    {
+      "id": "MG239",
+      "title": "Contact alamat-WA-email-jamkerja EN",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact alamat-WA-email-jamkerja",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG239/. Belum dijalankan.",
+      "depends_on": "MG238"
+    },
+    {
+      "id": "MG240",
+      "title": "Contact persiapan-FAQ ID",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact persiapan-FAQ",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG240/. Belum dijalankan.",
+      "depends_on": "MG239"
+    },
+    {
+      "id": "MG241",
+      "title": "Contact persiapan-FAQ EN",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact persiapan-FAQ",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG241/. Belum dijalankan.",
+      "depends_on": "MG240"
+    },
+    {
+      "id": "MG242",
+      "title": "Contact form-fields ID",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact form-fields",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG242/. Belum dijalankan.",
+      "depends_on": "MG241"
+    },
+    {
+      "id": "MG243",
+      "title": "Contact form-fields EN",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact form-fields",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG243/. Belum dijalankan.",
+      "depends_on": "MG242"
+    },
+    {
+      "id": "MG244",
+      "title": "Contact submit-success-error ID",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact submit-success-error",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG244/. Belum dijalankan.",
+      "depends_on": "MG243"
+    },
+    {
+      "id": "MG245",
+      "title": "Contact submit-success-error EN",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact submit-success-error",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG245/. Belum dijalankan.",
+      "depends_on": "MG244"
+    },
+    {
+      "id": "MG246",
+      "title": "Contact CTA ID",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact CTA",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG246/. Belum dijalankan.",
+      "depends_on": "MG245"
+    },
+    {
+      "id": "MG247",
+      "title": "Contact CTA EN",
+      "source": "Contact.jsx+MG002",
+      "target": "/kontak /en/contact CTA",
+      "acceptance": "Unit kontak menggunakan email/WA/alamat yang telah ditetapkan. Field dan state mengikuti alur yang benar; gagal menyimpan tidak boleh dinyatakan sukses. Pertahankan layout/focus/touch new dan buktikan persistensi hanya pada pengujian sandbox.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG247/. Belum dijalankan.",
+      "depends_on": "MG246"
+    },
+    {
+      "id": "MG248",
+      "title": "Gate kontak ID kemudian EN",
+      "source": "M7 formandpagegates",
+      "target": "Contactworkflow",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG248/. Belum dijalankan.",
+      "depends_on": "MG247"
+    },
+    {
+      "id": "MG249",
+      "title": "Arsipkan akses publik KOL sesuai routemap",
+      "source": "KOLclone+existingregistrations",
+      "target": "Nav/routevisibility/status",
+      "acceptance": "Registrasi, tabel, media dan source historis tidak dihapus. Menu KOL tidak ditampilkan sebagai layanan Velora tanpa dasar; status route dan navigasi konsisten.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG249/. Belum dijalankan.",
+      "depends_on": "MG248"
+    },
+    {
+      "id": "MG250",
+      "title": "Brief helper intent-form ID",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper ID",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG250/. Belum dijalankan.",
+      "depends_on": "MG249"
+    },
+    {
+      "id": "MG251",
+      "title": "Brief helper intent-form EN",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper EN",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG251/. Belum dijalankan.",
+      "depends_on": "MG250"
+    },
+    {
+      "id": "MG252",
+      "title": "Brief helper loading-copy ID",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper ID",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG252/. Belum dijalankan.",
+      "depends_on": "MG251"
+    },
+    {
+      "id": "MG253",
+      "title": "Brief helper loading-copy EN",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper EN",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG253/. Belum dijalankan.",
+      "depends_on": "MG252"
+    },
+    {
+      "id": "MG254",
+      "title": "Brief helper recommendation-mapping ID",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper ID",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG254/. Belum dijalankan.",
+      "depends_on": "MG253"
+    },
+    {
+      "id": "MG255",
+      "title": "Brief helper recommendation-mapping EN",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper EN",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG255/. Belum dijalankan.",
+      "depends_on": "MG254"
+    },
+    {
+      "id": "MG256",
+      "title": "Brief helper result-and-error ID",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper ID",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG256/. Belum dijalankan.",
+      "depends_on": "MG255"
+    },
+    {
+      "id": "MG257",
+      "title": "Brief helper result-and-error EN",
+      "source": "Contact/service16+AIBuilder UInew",
+      "target": "AI/briefhelper EN",
+      "acceptance": "Form, loading, hasil dan error sesuai unit serta layanan IT yang benar. Mapping rule-based dinyatakan apa adanya; tidak mengklaim model AI/riset kompetitor. Kontrak API dan data existing tetap aman.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG257/. Belum dijalankan.",
+      "depends_on": "MG256"
+    },
+    {
+      "id": "MG258",
+      "title": "Gate utilitas",
+      "source": "KOLandhelpergates",
+      "target": "Nav/AIroutes",
+      "acceptance": "Semua unit halaman terkait lulus; data source, admin dan halaman publik konsisten. Tautan, bahasa dan state benar; desain serta motion new yang dibekukan tidak regresi. Gap yang belum terverifikasi tidak diberi status selesai.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG258/. Belum dijalankan.",
+      "depends_on": "MG257"
+    },
+    {
+      "id": "MG259",
+      "title": "SEO BaseLayout-title-description-OG",
+      "source": "Old layout / SEO doc / llms+MG002 routes",
+      "target": "Metadata/runtime Base Layout-title-description-OG",
+      "acceptance": "Metadata atau dokumen pada unit ini sesuai brand, domain, kontak dan konten publik yang telah terkonfirmasi. Preview tetap noindex sampai gate publikasi; tidak menyalin claim/domain Kaff atau field legal yang belum pasti.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG259/. Belum dijalankan.",
+      "depends_on": "MG258"
+    },
+    {
+      "id": "MG260",
+      "title": "SEO Organization-legal-contact",
+      "source": "Old layout / SEO doc / llms+MG002 routes",
+      "target": "Metadata/runtime Organization-legal-contact",
+      "acceptance": "Metadata atau dokumen pada unit ini sesuai brand, domain, kontak dan konten publik yang telah terkonfirmasi. Preview tetap noindex sampai gate publikasi; tidak menyalin claim/domain Kaff atau field legal yang belum pasti.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG260/. Belum dijalankan.",
+      "depends_on": "MG259"
+    },
+    {
+      "id": "MG261",
+      "title": "SEO blog-project-schema",
+      "source": "Old layout / SEO doc / llms+MG002 routes",
+      "target": "Metadata/runtime blog-project-schema",
+      "acceptance": "Metadata atau dokumen pada unit ini sesuai brand, domain, kontak dan konten publik yang telah terkonfirmasi. Preview tetap noindex sampai gate publikasi; tidak menyalin claim/domain Kaff atau field legal yang belum pasti.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG261/. Belum dijalankan.",
+      "depends_on": "MG260"
+    },
+    {
+      "id": "MG262",
+      "title": "SEO canonical-hreflang-redirect",
+      "source": "Old layout / SEO doc / llms+MG002 routes",
+      "target": "Metadata/runtime canonical-hreflang-redirect",
+      "acceptance": "Metadata atau dokumen pada unit ini sesuai brand, domain, kontak dan konten publik yang telah terkonfirmasi. Preview tetap noindex sampai gate publikasi; tidak menyalin claim/domain Kaff atau field legal yang belum pasti.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG262/. Belum dijalankan.",
+      "depends_on": "MG261"
+    },
+    {
+      "id": "MG263",
+      "title": "SEO robots-sitemap",
+      "source": "Old layout / SEO doc / llms+MG002 routes",
+      "target": "Metadata/runtime robots-sitemap",
+      "acceptance": "Metadata atau dokumen pada unit ini sesuai brand, domain, kontak dan konten publik yang telah terkonfirmasi. Preview tetap noindex sampai gate publikasi; tidak menyalin claim/domain Kaff atau field legal yang belum pasti.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG263/. Belum dijalankan.",
+      "depends_on": "MG262"
+    },
+    {
+      "id": "MG264",
+      "title": "SEO llms-and-verification-files",
+      "source": "Old layout / SEO doc / llms+MG002 routes",
+      "target": "Metadata/runtime llms-and-verification-files",
+      "acceptance": "Metadata atau dokumen pada unit ini sesuai brand, domain, kontak dan konten publik yang telah terkonfirmasi. Preview tetap noindex sampai gate publikasi; tidak menyalin claim/domain Kaff atau field legal yang belum pasti.",
+      "verification": "V1 untuk unit konten; simpan source/DB/render/admin comparison, screenshot sebelum-sesudah dan catatan motion di audit/velora-old-migration/verification/MG264/. Belum dijalankan.",
+      "depends_on": "MG263"
+    },
+    {
+      "id": "MG265",
+      "title": "Final source-field-reconciliation",
+      "source": "Semua MG gates + inventories",
+      "target": "Finalmigrationreport source-field-reconciliation",
+      "acceptance": "Rekonsiliasi satu halaman/temuan pada satu waktu. Semua section old mempunyai target, binding CMS bekerja, hasil manual new terjaga, dan data/asset/route tidak rusak. Laporan mencatat bukti aktual serta draft/unknown, bukan klaim selesai dari jumlah task.",
+      "verification": "Pemeriksaan sesuai unit: field reconciliation, browser, API, check/build atau sinkronisasi dokumen. Satu halaman/temuan setiap langkah; tidak deploy atau commit otomatis. Belum dijalankan.",
+      "depends_on": "MG264"
+    },
+    {
+      "id": "MG266",
+      "title": "Final admin-edit-to-public",
+      "source": "Semua MG gates + inventories",
+      "target": "Finalmigrationreport admin-edit-to-public",
+      "acceptance": "Rekonsiliasi satu halaman/temuan pada satu waktu. Semua section old mempunyai target, binding CMS bekerja, hasil manual new terjaga, dan data/asset/route tidak rusak. Laporan mencatat bukti aktual serta draft/unknown, bukan klaim selesai dari jumlah task.",
+      "verification": "Pemeriksaan sesuai unit: field reconciliation, browser, API, check/build atau sinkronisasi dokumen. Satu halaman/temuan setiap langkah; tidak deploy atau commit otomatis. Belum dijalankan.",
+      "depends_on": "MG265"
+    },
+    {
+      "id": "MG267",
+      "title": "Final ID-EN-route-audit",
+      "source": "Semua MG gates + inventories",
+      "target": "Finalmigrationreport ID-EN-route-audit",
+      "acceptance": "Rekonsiliasi satu halaman/temuan pada satu waktu. Semua section old mempunyai target, binding CMS bekerja, hasil manual new terjaga, dan data/asset/route tidak rusak. Laporan mencatat bukti aktual serta draft/unknown, bukan klaim selesai dari jumlah task.",
+      "verification": "Pemeriksaan sesuai unit: field reconciliation, browser, API, check/build atau sinkronisasi dokumen. Satu halaman/temuan setiap langkah; tidak deploy atau commit otomatis. Belum dijalankan.",
+      "depends_on": "MG266"
+    },
+    {
+      "id": "MG268",
+      "title": "Final new-design-motion-regression",
+      "source": "Semua MG gates + inventories",
+      "target": "Finalmigrationreport new-design-motion-regression",
+      "acceptance": "Rekonsiliasi satu halaman/temuan pada satu waktu. Semua section old mempunyai target, binding CMS bekerja, hasil manual new terjaga, dan data/asset/route tidak rusak. Laporan mencatat bukti aktual serta draft/unknown, bukan klaim selesai dari jumlah task.",
+      "verification": "Pemeriksaan sesuai unit: field reconciliation, browser, API, check/build atau sinkronisasi dokumen. Satu halaman/temuan setiap langkah; tidak deploy atau commit otomatis. Belum dijalankan.",
+      "depends_on": "MG267"
+    },
+    {
+      "id": "MG269",
+      "title": "Final database-media-integrity",
+      "source": "Semua MG gates + inventories",
+      "target": "Finalmigrationreport database-media-integrity",
+      "acceptance": "Rekonsiliasi satu halaman/temuan pada satu waktu. Semua section old mempunyai target, binding CMS bekerja, hasil manual new terjaga, dan data/asset/route tidak rusak. Laporan mencatat bukti aktual serta draft/unknown, bukan klaim selesai dari jumlah task.",
+      "verification": "Pemeriksaan sesuai unit: field reconciliation, browser, API, check/build atau sinkronisasi dokumen. Satu halaman/temuan setiap langkah; tidak deploy atau commit otomatis. Belum dijalankan.",
+      "depends_on": "MG268"
+    },
+    {
+      "id": "MG270",
+      "title": "Final check-build-and-API-tests",
+      "source": "Semua MG gates + inventories",
+      "target": "Finalmigrationreport check-build-and-API-tests",
+      "acceptance": "Rekonsiliasi satu halaman/temuan pada satu waktu. Semua section old mempunyai target, binding CMS bekerja, hasil manual new terjaga, dan data/asset/route tidak rusak. Laporan mencatat bukti aktual serta draft/unknown, bukan klaim selesai dari jumlah task.",
+      "verification": "Pemeriksaan sesuai unit: field reconciliation, browser, API, check/build atau sinkronisasi dokumen. Satu halaman/temuan setiap langkah; tidak deploy atau commit otomatis. Belum dijalankan.",
+      "depends_on": "MG269"
+    },
+    {
+      "id": "MG271",
+      "title": "Final status-and-document-sync",
+      "source": "Semua MG gates + inventories",
+      "target": "Finalmigrationreport status-and-document-sync",
+      "acceptance": "Rekonsiliasi satu halaman/temuan pada satu waktu. Semua section old mempunyai target, binding CMS bekerja, hasil manual new terjaga, dan data/asset/route tidak rusak. Laporan mencatat bukti aktual serta draft/unknown, bukan klaim selesai dari jumlah task.",
+      "verification": "Pemeriksaan sesuai unit: field reconciliation, browser, API, check/build atau sinkronisasi dokumen. Satu halaman/temuan setiap langkah; tidak deploy atau commit otomatis. Belum dijalankan.",
+      "depends_on": "MG270"
+    }
+  ],
+  "implementation_executed": false
+}

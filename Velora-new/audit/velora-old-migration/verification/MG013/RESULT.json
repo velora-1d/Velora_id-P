@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/portfolio",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/blog",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/blog",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/tentang-kami",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/about-us",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/kontak",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/contact",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/ai-campaign-builder",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/ai-campaign-builder",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/portfolio",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/blog",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/blog",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/tentang-kami",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/about-us",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/kontak",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/contact",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/ai-campaign-builder",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/en/ai-campaign-builder",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    }
+  ],
+  "scope": "Shared shell only; body migration still pending. Service bridges retain current new template pending M3.",
+  "detector": "Impeccable launcher permission denied; automatic detector not available."
+}

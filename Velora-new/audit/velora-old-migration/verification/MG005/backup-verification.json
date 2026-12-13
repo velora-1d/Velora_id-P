@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "backupLocation": "Private state directory outside repository, file 0600, directory 0700",
+  "backupSha256": "a8aeb9dd50ed59c923f643de8b5b2a098bc97e397d5c8a989b23f37fe4166014",
+  "isolatedRestoreDatabase": "velora_restore_mg005_20261213",
+  "restoreRowCountsMatch": true,
+  "counts": {
+    "about_content": 1,
+    "admin_sessions": 2,
+    "admin_users": 1,
+    "ai_campaign_leads": 2,
+    "blog_posts": 6,
+    "categories": 14,
+    "contact_messages": 2,
+    "faqs": 6,
+    "featured_products": 3,
+    "founder": 1,
+    "kol_registrations": 2,
+    "legalitas": 1,
+    "media_assets": 39,
+    "page_sections": 38,
+    "portfolio_projects": 17,
+    "product_benefits": 6,
+    "services": 16,
+    "site_settings": 1,
+    "testimonials": 6,
+    "workflow_steps": 4
+  },
+  "rollback": "Stop writes; restore backup into isolated database, verify, then switch connection. Never restore over live DB for testing.",
+  "secretsPolicy": "Never commit/publish backup.",
+  "localPermission": "Application role cannot create DB; isolated database created by local postgres role and removed after verification."
+}

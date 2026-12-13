@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "states": [
+        {
+          "frame": 240,
+          "actual": 239.92,
+          "values": [
+            "7,93",
+            "21",
+            "13,2%",
+            "0"
+          ],
+          "status": "Perlu verifikasi"
+        },
+        {
+          "frame": 270,
+          "actual": 269.9,
+          "values": [
+            "54,03",
+            "141",
+            "90,0%",
+            "0"
+          ],
+          "status": "Perlu verifikasi"
+        },
+        {
+          "frame": 290,
+          "actual": 289.95,
+          "values": [
+            "54,25",
+            "142",
+            "90,4%",
+            "0"
+          ],
+          "status": "Terverifikasi ✓"
+        },
+        {
+          "frame": 315,
+          "actual": 314.98,
+          "values": [
+            "54,25",
+            "142",
+            "90,4%",
+            "0"
+          ],
+          "status": "Terverifikasi ✓"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "states": [
+        {
+          "frame": 240,
+          "actual": 239.93,
+          "values": [
+            "7,93",
+            "21",
+            "13,2%",
+            "0"
+          ],
+          "status": "Perlu verifikasi"
+        },
+        {
+          "frame": 270,
+          "actual": 269.92,
+          "values": [
+            "54,03",
+            "141",
+            "90,0%",
+            "0"
+          ],
+          "status": "Perlu verifikasi"
+        },
+        {
+          "frame": 290,
+          "actual": 289.98,
+          "values": [
+            "54,25",
+            "142",
+            "90,4%",
+            "0"
+          ],
+          "status": "Terverifikasi ✓"
+        },
+        {
+          "frame": 315,
+          "actual": 314.94,
+          "values": [
+            "54,25",
+            "142",
+            "90,4%",
+            "0"
+          ],
+          "status": "Terverifikasi ✓"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        {
+          "frame": 240,
+          "actual": 239.87,
+          "values": [
+            "7,70",
+            "20",
+            "12,8%",
+            "0"
+          ],
+          "status": "Perlu verifikasi"
+        },
+        {
+          "frame": 270,
+          "actual": 270.1,
+          "values": [
+            "54,05",
+            "141",
+            "90,1%",
+            "0"
+          ],
+          "status": "Perlu verifikasi"
+        },
+        {
+          "frame": 290,
+          "actual": 290.02,
+          "values": [
+            "54,25",
+            "142",
+            "90,4%",
+            "0"
+          ],
+          "status": "Terverifikasi ✓"
+        },
+        {
+          "frame": 315,
+          "actual": 314.82,
+          "values": [
+            "54,25",
+            "142",
+            "90,4%",
+            "0"
+          ],
+          "status": "Terverifikasi ✓"
+        }
+      ]
+    }
+  ],
+  "animation": "Render timing/layout/cursor/chart/progress identical after normalizing two localized status expressions. Only KPI configuration and labels adapted.",
+  "claims": "Old SPP demo values, explicitly labelled as example; no real client revenue claims.",
+  "cms": "PASS admin edit -> DB -> SSR -> restored",
+  "validation": "8 invalid inputs rejected HTTP400, full row unchanged",
+  "visual": "Source mobile dashboard already clips vertically within sticky scene. Existing CSS/height behavior preserved; currency unit moved into label to avoid a new number wrap."
+}

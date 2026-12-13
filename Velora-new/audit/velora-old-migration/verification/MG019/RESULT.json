@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "states": [
+        {
+          "frame": 150,
+          "actual": 150,
+          "opacity": "1"
+        },
+        {
+          "frame": 175,
+          "actual": 174.92,
+          "opacity": "1"
+        },
+        {
+          "frame": 200,
+          "actual": 199.96,
+          "opacity": "1"
+        },
+        {
+          "frame": 225,
+          "actual": 225,
+          "opacity": "0.0185185"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "states": [
+        {
+          "frame": 150,
+          "actual": 149.93,
+          "opacity": "1"
+        },
+        {
+          "frame": 175,
+          "actual": 174.96,
+          "opacity": "1"
+        },
+        {
+          "frame": 200,
+          "actual": 199.93,
+          "opacity": "1"
+        },
+        {
+          "frame": 225,
+          "actual": 224.9,
+          "opacity": "0.0214375"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        {
+          "frame": 150,
+          "actual": 150.04,
+          "opacity": "1"
+        },
+        {
+          "frame": 175,
+          "actual": 174.9,
+          "opacity": "1"
+        },
+        {
+          "frame": 200,
+          "actual": 200.13,
+          "opacity": "1"
+        },
+        {
+          "frame": 225,
+          "actual": 224.93,
+          "opacity": "0.0205318"
+        }
+      ]
+    }
+  ],
+  "media": "20 panels; 18 original source images including secondary JBR. Source SHA256 matched.",
+  "animation": "Original script unchanged, retaining mixed portrait/square shapes and tunnel lifecycle.",
+  "cms": "PASS: admin JSON -> DB -> public SSR -> restored."
+}

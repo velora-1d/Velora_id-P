@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "source": "English translation of old Hero.jsx headline/fallbackStats; no new claims. Same seven technology tiles as manual new.",
+  "sectionId": 1,
+  "menuKey": "home",
+  "sectionKey": "S01-hero",
+  "lang": "en",
+  "unit": "sceneA",
+  "before": {
+    "id": {
+      "sceneA": {
+        "pill": "Rekayasa Website & Sistem Digital",
+        "tagline": "Rekayasa Website & Sistem Digital Presisi",
+        "supportLabel": "Dukungan",
+        "supportValue": "24/7",
+        "projectsLabel": "Proyek Selesai",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Klien Puas",
+        "satisfactionValue": "98%"
+      }
+    },
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder"
+  },
+  "after": {
+    "id": {
+      "sceneA": {
+        "pill": "Rekayasa Website & Sistem Digital",
+        "tagline": "Rekayasa Website & Sistem Digital Presisi",
+        "supportLabel": "Dukungan",
+        "supportValue": "24/7",
+        "projectsLabel": "Proyek Selesai",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Klien Puas",
+        "satisfactionValue": "98%"
+      }
+    },
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder",
+    "en": {
+      "sceneA": {
+        "pill": "Website & Digital Systems Engineering",
+        "tagline": "Precision Website & Digital Systems Engineering",
+        "supportValue": "24/7",
+        "supportLabel": "Support",
+        "projectsValue": "50+",
+        "projectsLabel": "Completed Projects",
+        "satisfactionValue": "98%",
+        "satisfactionLabel": "Satisfied Clients"
+      }
+    }
+  }
+}

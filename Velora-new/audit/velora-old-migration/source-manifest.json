@@ -1,0 +1,87 @@
+[
+  {
+    "path": "Velora-new/plan-migrasi.md",
+    "sha256": "fadb344d2ed1864c418ae6240938a5ef34bf033a8c4cbddfa62c9011516fea92",
+    "bytes": 171581
+  },
+  {
+    "path": "Velora-old/src/components/sections/Hero.jsx",
+    "sha256": "f3fbaa3e203b97da21da5fafe4e265d3049b6b959bc4817753d2b41617f756a4",
+    "bytes": 53105
+  },
+  {
+    "path": "Velora-old/src/components/sections/Services.jsx",
+    "sha256": "ddb31e277d0fe64c4f1f9eca491a0cac4e80654c11c8bcc991f5ce28899703bc",
+    "bytes": 17427
+  },
+  {
+    "path": "Velora-old/src/components/sections/FeaturedProduct.jsx",
+    "sha256": "4ae73951adff76af261773deb72975becd27ab64950ab0f075cf054fa1ee5f0f",
+    "bytes": 23673
+  },
+  {
+    "path": "Velora-old/src/components/sections/Portfolio.jsx",
+    "sha256": "ddbb44a74e8e2c45acdcfd42be6a652f51d62d068e5320a5dd45092cb06b3342",
+    "bytes": 39000
+  },
+  {
+    "path": "Velora-old/src/components/sections/Workflow.jsx",
+    "sha256": "4bba407a13f59cea30ddfbbf29e6822c8711a27ce6dff07235044374e85701eb",
+    "bytes": 7844
+  },
+  {
+    "path": "Velora-old/src/components/sections/Testimonials.jsx",
+    "sha256": "303d9b5f4f29d77a44ccb1a2ed07357bc4e0f05c77e0b1bf3a127242e204f101",
+    "bytes": 12128
+  },
+  {
+    "path": "Velora-old/src/components/sections/About.jsx",
+    "sha256": "009b978570d4a94f72f179e6302d96b055125d9b9aa56355bbba0459878d6b22",
+    "bytes": 14597
+  },
+  {
+    "path": "Velora-old/src/components/sections/Founder.jsx",
+    "sha256": "ad8e8d41b6d367718431f3a77f654ecab89e22ba3a3ec3cbed41f8b707aae76b",
+    "bytes": 20151
+  },
+  {
+    "path": "Velora-old/src/components/sections/Legalitas.jsx",
+    "sha256": "9de85d67e651eb89985b4be344b14ee18df47537ec0bc7628bbdfbd8246435ef",
+    "bytes": 15458
+  },
+  {
+    "path": "Velora-old/src/components/sections/Blog.jsx",
+    "sha256": "b75b45e7b94aa8ef213940f629eabcc964e9592e4ef828403bf6867c18387683",
+    "bytes": 15213
+  },
+  {
+    "path": "Velora-old/src/components/sections/FAQ.jsx",
+    "sha256": "434d741dd00e9c1235d409bd7c1623824d82ca46524e38fea60a05622961c402",
+    "bytes": 10753
+  },
+  {
+    "path": "Velora-old/src/components/sections/Contact.jsx",
+    "sha256": "740a31943397a8e6d38cca47d4e73fc8c6f753a269c00af04bd4a9465887de33",
+    "bytes": 20481
+  },
+  {
+    "path": "Velora-old/src/app/page.jsx",
+    "sha256": "31db8e807459493d6104f36b33715e23842ac756f88edf6a791620ba53da9dca",
+    "bytes": 4270
+  },
+  {
+    "path": "Velora-new/scripts/migrate-velora-old.mjs",
+    "sha256": "676fe8897d849cdd86d0b28dc2506979a0439be7de577f1cc820a318265caa1b",
+    "bytes": 42602
+  },
+  {
+    "path": "Velora-new/src/lib/db/schema.sql",
+    "sha256": "d61746b077ff78afefa4cc656c5711c90c53a00d4112617917415caff02c9e35",
+    "bytes": 8512
+  },
+  {
+    "path": "Velora-new/src/lib/velora/content.ts",
+    "sha256": "c4fe3fbc89cb8a725b2782e713e628c4bf52d84c29521ea2e129bbb95a0a5913",
+    "bytes": 3896
+  }
+]

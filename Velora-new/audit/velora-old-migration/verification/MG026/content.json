@@ -1,0 +1,16 @@
+{
+  "source": "Old Hero headline/subtitle; four standalone posters exported from current new Scene A with migrated Velora content. Export hides navigation/audio controls only for image asset creation; QA screenshots never hide them. All four registered through official uploader and SHA256 verified. Audio remains original synthesized nonverbal cues, no speech.",
+  "content": {
+    "srTitle": "Velora ID — Rekayasa Website & Sistem Digital Presisi",
+    "srDescription": "Kami merancang website kustom, sistem informasi pesantren/sekolah, dan aplikasi bisnis modern yang cepat, aman, serta terintegrasi payment gateway.",
+    "posterDesktop": "/uploads/media/user/1797159324341-17196cdd.png",
+    "posterTabletLandscape": "/uploads/media/user/1797159326228-05b6a0cc.png",
+    "posterTabletPortrait": "/uploads/media/user/1797159328127-1ab3d162.png",
+    "posterMobile": "/uploads/media/user/1797159329969-bc18ba15.png",
+    "posterAlt": "Velora ID, teknologi web dan sistem digital, serta ringkasan layanan.",
+    "labelMuted": "Aktifkan efek suara animasi Velora ID",
+    "labelActive": "Bisukan efek suara animasi Velora ID",
+    "textMuted": "Suara Mati",
+    "textActive": "Suara Aktif"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "states": [
+        {
+          "frame": 330,
+          "actual": 329.86,
+          "values": [
+            "13",
+            "8",
+            "0"
+          ],
+          "strip1": "translateX(-174.221px)",
+          "strip2": "translateX(-1015.63px)"
+        },
+        {
+          "frame": 350,
+          "actual": 350.05,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-216.93px)",
+          "strip2": "translateX(-972.96px)"
+        },
+        {
+          "frame": 370,
+          "actual": 370.07,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-259.301px)",
+          "strip2": "translateX(-930.589px)"
+        },
+        {
+          "frame": 385,
+          "actual": 384.93,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-290.714px)",
+          "strip2": "translateX(-899.176px)"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "states": [
+        {
+          "frame": 330,
+          "actual": 329.93,
+          "values": [
+            "14",
+            "8",
+            "0"
+          ],
+          "strip1": "translateX(-81.9171px)",
+          "strip2": "translateX(-477.063px)"
+        },
+        {
+          "frame": 350,
+          "actual": 349.95,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-101.813px)",
+          "strip2": "translateX(-457.187px)"
+        },
+        {
+          "frame": 370,
+          "actual": 370,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-121.738px)",
+          "strip2": "translateX(-437.262px)"
+        },
+        {
+          "frame": 385,
+          "actual": 384.94,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-136.585px)",
+          "strip2": "translateX(-422.415px)"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        {
+          "frame": 330,
+          "actual": 329.72,
+          "values": [
+            "13",
+            "8",
+            "0"
+          ],
+          "strip1": "translateX(-74.1257px)",
+          "strip2": "translateX(-432.874px)"
+        },
+        {
+          "frame": 350,
+          "actual": 349.81,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-92.2154px)",
+          "strip2": "translateX(-414.785px)"
+        },
+        {
+          "frame": 370,
+          "actual": 370.17,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-110.576px)",
+          "strip2": "translateX(-396.424px)"
+        },
+        {
+          "frame": 385,
+          "actual": 384.79,
+          "values": [
+            "17",
+            "16",
+            "3"
+          ],
+          "strip1": "translateX(-123.744px)",
+          "strip2": "translateX(-383.256px)"
+        }
+      ]
+    }
+  ],
+  "animation": "Original renderSceneE byte-identical; source counts replace ad performance metrics.",
+  "media": "Two duplicated 12-project tracks; covers presented as project showcase, not client logos or endorsements.",
+  "cms": "PASS admin JSON -> DB -> SSR -> restored"
+}

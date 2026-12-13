@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "cases": 8,
+  "invalidStatus": 400,
+  "dbUnchanged": true,
+  "validExistingHeroAccepted": true
+}

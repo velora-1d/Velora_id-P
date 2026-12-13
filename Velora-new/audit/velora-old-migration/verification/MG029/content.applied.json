@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "source": "English editorial translation of S02 IT needs grounded in 16 old services. Same new card layout and neutral decorative illustrations.",
+  "sectionId": 2,
+  "menuKey": "home",
+  "sectionKey": "S02-problem",
+  "lang": "en",
+  "unit": "problems",
+  "before": {
+    "en": {
+      "problems": {
+        "desc0": "VPS, domain and SSL configuration can hold up the launch of your business website.",
+        "desc1": "Your company profile and landing page need to explain your services and make it easy for prospective clients to reach you.",
+        "desc2": "Student records, documents and reports remain separate, making it hard for teams to work from the same information.",
+        "desc3": "Matching payments and reminding parents takes time when invoices, transactions and notifications are not connected.",
+        "desc4": "Grades, report cards and access permissions remain separate. An integrated system connects institutional workflows.",
+        "accent": "getting in the way?",
+        "image0": "/uploads/media/home/problem1-CexIj7yl.webp",
+        "image1": "/uploads/media/home/problem2-DRetHPNL.webp",
+        "image2": "/uploads/media/home/problem3-BoZW35FR.webp",
+        "image3": "/uploads/media/home/problem4-CeYnC4it.webp",
+        "image4": "/uploads/media/home/problem5-CkHi7c7P.webp",
+        "title0": "Your website launch is held up",
+        "title1": "Your website does not represent your business",
+        "title2": "Administrative data is scattered",
+        "title3": "School fees are still reconciled manually",
+        "title4": "Academic workflows are not integrated",
+        "eyebrow": "Business & institutional needs",
+        "heading": "Are your digital systems still "
+      }
+    },
+    "id": {
+      "problems": {
+        "desc0": "Konfigurasi VPS, domain, dan SSL menahan rencana peluncuran website bisnis Anda.",
+        "desc1": "Profil perusahaan dan landing page perlu menjelaskan layanan serta memudahkan calon klien menghubungi Anda.",
+        "desc2": "Data santri, berkas, dan laporan masih terpisah sehingga tim sulit memantau informasi yang sama.",
+        "desc3": "Pencocokan pembayaran dan pengingat ke wali memakan waktu ketika tagihan, mutasi, dan notifikasi belum terhubung.",
+        "desc4": "Penilaian, rapor, dan hak akses masih berdiri sendiri. Sistem terpadu membantu menghubungkan alur kerja lembaga.",
+        "accent": "menyulitkan operasional?",
+        "image0": "/uploads/media/user/1797160316197-6ab1b6da.webp",
+        "image1": "/uploads/media/user/1797160316216-75e90238.webp",
+        "image2": "/uploads/media/user/1797160316225-ecaf568f.webp",
+        "image3": "/uploads/media/user/1797160316234-e0d04e0d.webp",
+        "image4": "/uploads/media/user/1797160316241-d22b6130.webp",
+        "title0": "Website tertahan saat peluncuran",
+        "title1": "Website belum mewakili bisnis",
+        "title2": "Data administrasi tersebar",
+        "title3": "Tagihan SPP masih direkap manual",
+        "title4": "Akademik belum terintegrasi",
+        "eyebrow": "Kebutuhan bisnis & lembaga",
+        "heading": "Sistem digital Anda masih "
+      }
+    },
+    "title": "Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?",
+    "eyebrow": "Masalah yang sering kami temui",
+    "cardCount": 5
+  },
+  "after": {
+    "en": {
+      "problems": {
+        "eyebrow": "Business & institutional needs",
+        "heading": "Are your digital systems still ",
+        "accent": "getting in the way?",
+        "title0": "Your website launch is held up",
+        "desc0": "VPS, domain and SSL configuration can hold up the launch of your business website.",
+        "image0": "/uploads/media/user/1797160316197-6ab1b6da.webp",
+        "title1": "Your website does not represent your business",
+        "desc1": "Your company profile and landing page need to explain your services and make it easy for prospective clients to reach you.",
+        "image1": "/uploads/media/user/1797160316216-75e90238.webp",
+        "title2": "Administrative data is scattered",
+        "desc2": "Student records, documents and reports remain separate, making it hard for teams to work from the same information.",
+        "image2": "/uploads/media/user/1797160316225-ecaf568f.webp",
+        "title3": "School fees are still reconciled manually",
+        "desc3": "Matching payments and reminding parents takes time when invoices, transactions and notifications are not connected.",
+        "image3": "/uploads/media/user/1797160316234-e0d04e0d.webp",
+        "title4": "Academic workflows are not integrated",
+        "desc4": "Grades, report cards and access permissions remain separate. An integrated system connects institutional workflows.",
+        "image4": "/uploads/media/user/1797160316241-d22b6130.webp"
+      }
+    },
+    "id": {
+      "problems": {
+        "desc0": "Konfigurasi VPS, domain, dan SSL menahan rencana peluncuran website bisnis Anda.",
+        "desc1": "Profil perusahaan dan landing page perlu menjelaskan layanan serta memudahkan calon klien menghubungi Anda.",
+        "desc2": "Data santri, berkas, dan laporan masih terpisah sehingga tim sulit memantau informasi yang sama.",
+        "desc3": "Pencocokan pembayaran dan pengingat ke wali memakan waktu ketika tagihan, mutasi, dan notifikasi belum terhubung.",
+        "desc4": "Penilaian, rapor, dan hak akses masih berdiri sendiri. Sistem terpadu membantu menghubungkan alur kerja lembaga.",
+        "accent": "menyulitkan operasional?",
+        "image0": "/uploads/media/user/1797160316197-6ab1b6da.webp",
+        "image1": "/uploads/media/user/1797160316216-75e90238.webp",
+        "image2": "/uploads/media/user/1797160316225-ecaf568f.webp",
+        "image3": "/uploads/media/user/1797160316234-e0d04e0d.webp",
+        "image4": "/uploads/media/user/1797160316241-d22b6130.webp",
+        "title0": "Website tertahan saat peluncuran",
+        "title1": "Website belum mewakili bisnis",
+        "title2": "Data administrasi tersebar",
+        "title3": "Tagihan SPP masih direkap manual",
+        "title4": "Akademik belum terintegrasi",
+        "eyebrow": "Kebutuhan bisnis & lembaga",
+        "heading": "Sistem digital Anda masih "
+      }
+    },
+    "title": "Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?",
+    "eyebrow": "Masalah yang sering kami temui",
+    "cardCount": 5
+  }
+}

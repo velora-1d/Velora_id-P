@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "source": "Velora-old/src/components/sections/Hero.jsx fallbackStats and headline; MG002 source claims policy. Brand from approved settings.",
+  "sectionId": 1,
+  "menuKey": "home",
+  "sectionKey": "S01-hero",
+  "lang": "id",
+  "unit": "sceneA",
+  "before": {
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder"
+  },
+  "after": {
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder",
+    "id": {
+      "sceneA": {
+        "pill": "Rekayasa Website & Sistem Digital",
+        "tagline": "Rekayasa Website & Sistem Digital Presisi",
+        "supportValue": "24/7",
+        "supportLabel": "Dukungan",
+        "projectsValue": "50+",
+        "projectsLabel": "Proyek Selesai",
+        "satisfactionValue": "98%",
+        "satisfactionLabel": "Klien Puas"
+      }
+    }
+  }
+}

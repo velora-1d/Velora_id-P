@@ -1,0 +1,815 @@
+{
+  "database": "velora_new",
+  "method": "psql read-only, exact COUNT(*); no row data from admin/session/message/lead tables",
+  "counts": {
+    "admin_users": 1,
+    "admin_sessions": 2,
+    "media_assets": 39,
+    "page_sections": 38,
+    "kol_registrations": 2,
+    "ai_campaign_leads": 2,
+    "contact_messages": 2,
+    "categories": 14,
+    "services": 16,
+    "featured_products": 3,
+    "product_benefits": 6,
+    "portfolio_projects": 17,
+    "testimonials": 6,
+    "blog_posts": 6,
+    "faqs": 6,
+    "about_content": 1,
+    "founder": 1,
+    "workflow_steps": 4,
+    "legalitas": 1,
+    "site_settings": 1
+  },
+  "columns": {
+    "about_content": [
+      "id",
+      "key",
+      "badge",
+      "title",
+      "subtitle",
+      "description",
+      "image_url",
+      "stats_json",
+      "pillars_json",
+      "updated_at"
+    ],
+    "admin_sessions": [
+      "id",
+      "user_id",
+      "token_hash",
+      "expires_at",
+      "created_at"
+    ],
+    "admin_users": [
+      "id",
+      "email",
+      "password_hash",
+      "full_name",
+      "role",
+      "created_at"
+    ],
+    "ai_campaign_leads": [
+      "id",
+      "business_name",
+      "industry",
+      "budget_range",
+      "goal",
+      "social_url",
+      "recommendation_json",
+      "created_at"
+    ],
+    "blog_posts": [
+      "id",
+      "title",
+      "slug",
+      "content",
+      "excerpt",
+      "image_url",
+      "category",
+      "author",
+      "read_time",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "categories": [
+      "id",
+      "type",
+      "name",
+      "slug",
+      "description",
+      "icon_name",
+      "sort_order",
+      "published",
+      "created_at"
+    ],
+    "contact_messages": [
+      "id",
+      "name",
+      "email",
+      "phone",
+      "company",
+      "service_interest",
+      "message",
+      "created_at"
+    ],
+    "faqs": [
+      "id",
+      "question",
+      "answer",
+      "sort_order",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "featured_products": [
+      "id",
+      "slug",
+      "title",
+      "subtitle",
+      "description",
+      "image_url",
+      "highlights_json",
+      "sort_order",
+      "published",
+      "created_at"
+    ],
+    "founder": [
+      "id",
+      "key",
+      "name",
+      "title",
+      "quote",
+      "photo_url",
+      "bio_paragraphs_json",
+      "social_links_json",
+      "stats_json",
+      "updated_at"
+    ],
+    "kol_registrations": [
+      "id",
+      "full_name",
+      "email",
+      "whatsapp",
+      "platform",
+      "handle",
+      "followers_count",
+      "niche",
+      "status",
+      "created_at"
+    ],
+    "legalitas": [
+      "id",
+      "key",
+      "company_name",
+      "legal_form",
+      "nib",
+      "npwp",
+      "ahu_number",
+      "address",
+      "city",
+      "details_json",
+      "updated_at"
+    ],
+    "media_assets": [
+      "id",
+      "filename",
+      "original_name",
+      "mime_type",
+      "media_kind",
+      "size_bytes",
+      "storage_path",
+      "public_url",
+      "alt_text",
+      "created_at"
+    ],
+    "page_sections": [
+      "id",
+      "menu_key",
+      "page_path",
+      "section_key",
+      "section_title",
+      "sort_order",
+      "is_visible",
+      "content_json",
+      "media_asset_id",
+      "updated_at"
+    ],
+    "portfolio_projects": [
+      "id",
+      "slug",
+      "title",
+      "category",
+      "client",
+      "description",
+      "challenge",
+      "solution",
+      "tech",
+      "image_url",
+      "icon",
+      "sort_order",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "product_benefits": [
+      "id",
+      "title",
+      "description",
+      "icon_name",
+      "sort_order",
+      "published"
+    ],
+    "services": [
+      "id",
+      "category_id",
+      "category_name",
+      "category_description",
+      "category_gradient",
+      "icon_name",
+      "title",
+      "description",
+      "price_label",
+      "features_json",
+      "sort_order",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "site_settings": [
+      "id",
+      "setting_key",
+      "setting_value",
+      "updated_at"
+    ],
+    "testimonials": [
+      "id",
+      "name",
+      "role",
+      "company",
+      "content",
+      "rating",
+      "avatar_url",
+      "sort_order",
+      "published",
+      "created_at"
+    ],
+    "workflow_steps": [
+      "id",
+      "step_number",
+      "title",
+      "description",
+      "icon_name",
+      "sort_order",
+      "published"
+    ]
+  },
+  "public_content_inventory": {
+    "services": [
+      {
+        "category_id": "quick",
+        "title": "Deploy & Setup VPS",
+        "description": "Laravel, Next.js, Node.js langsung online di VPS/Cloud pilihan Anda.",
+        "price_label": "Mulai Rp 350rb"
+      },
+      {
+        "category_id": "quick",
+        "title": "Website Demo & Presentasi",
+        "description": "Domain custom aktif dan siap diakses publik untuk pitching atau tugas.",
+        "price_label": "Mulai Rp 250rb"
+      },
+      {
+        "category_id": "quick",
+        "title": "Domain Custom & SSL",
+        "description": "Konfigurasi DNS Cloudflare, HTTPS Grade A+, enkripsi end-to-end.",
+        "price_label": "Mulai Rp 200rb"
+      },
+      {
+        "category_id": "quick",
+        "title": "Maintenance & Troubleshooting",
+        "description": "Audit error log, optimasi performa server, dan backup berkala.",
+        "price_label": "Mulai Rp 450rb"
+      },
+      {
+        "category_id": "mid",
+        "title": "Company Profile Premium",
+        "description": "Desain bespoke modern, copy persuasif, dan terintegrasi WhatsApp direct.",
+        "price_label": "Mulai Rp 2,5jt"
+      },
+      {
+        "category_id": "mid",
+        "title": "Integrasi Payment Gateway",
+        "description": "Terima QRIS, Virtual Account, & e-wallet otomatis via Midtrans / Xendit.",
+        "price_label": "Mulai Rp 1,5jt"
+      },
+      {
+        "category_id": "mid",
+        "title": "Dashboard Admin & CMS",
+        "description": "Kelola banner, portfolio, harga, dan artikel blog secara mandiri.",
+        "price_label": "Mulai Rp 3,5jt"
+      },
+      {
+        "category_id": "mid",
+        "title": "High-Converting Landing Page",
+        "description": "Struktur halaman yang dirancang khusus untuk mengubah pengunjung menjadi pembeli.",
+        "price_label": "Mulai Rp 1,5jt"
+      },
+      {
+        "category_id": "premium",
+        "title": "Sistem Bendahara & SPP",
+        "description": "Tagihan otomatis, notifikasi WhatsApp ke wali santri, dan rekonsiliasi realtime.",
+        "price_label": "Enterprise"
+      },
+      {
+        "category_id": "premium",
+        "title": "Sistem Sekretariat & Santri",
+        "description": "Database master santri/siswa, cetak kartu, mutasi, dan rekam berkas digital.",
+        "price_label": "Enterprise"
+      },
+      {
+        "category_id": "premium",
+        "title": "Sistem Pendidikan & E-Rapor",
+        "description": "Penilaian Kurikulum Merdeka, cetak rapor instan, dan arsip nilai aman.",
+        "price_label": "Enterprise"
+      },
+      {
+        "category_id": "premium",
+        "title": "Sistem Terpadu (All-in-One)",
+        "description": "Integrasi penuh seluruh departemen lembaga dengan hak akses multi-role (RBAC).",
+        "price_label": "Custom Suite"
+      },
+      {
+        "category_id": "addon",
+        "title": "Teknis SEO & Schema.org",
+        "description": "Peningkatan peringkat pencarian Google dengan structured data JSON-LD.",
+        "price_label": "Mulai Rp 750rb"
+      },
+      {
+        "category_id": "addon",
+        "title": "WhatsApp Bot & Notifikasi",
+        "description": "Kirim notifikasi transaksi, reminder jatuh tempo, & auto-reply 24/7.",
+        "price_label": "Mulai Rp 1,2jt"
+      },
+      {
+        "category_id": "addon",
+        "title": "Integrasi Formulir & Data",
+        "description": "Hubungkan form pendaftaran ke Google Sheets, WhatsApp, & email seketika.",
+        "price_label": "Mulai Rp 600rb"
+      },
+      {
+        "category_id": "addon",
+        "title": "Audit Performa & Keamanan",
+        "description": "Analisis celah keamanan, sanitasi query database, dan kompresi aset web.",
+        "price_label": "Mulai Rp 1jt"
+      }
+    ],
+    "portfolio_projects": [
+      {
+        "slug": "jbr-minpo-isp",
+        "title": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+        "category": "Mobile & Desktop"
+      },
+      {
+        "slug": "santrix-platform",
+        "title": "Santrix Platform — SaaS Manajemen Pesantren Multi-Tenant",
+        "category": "SaaS & Web App"
+      },
+      {
+        "slug": "santrix-suite",
+        "title": "Santrix Suite — Mobile App & Desktop POS Loket",
+        "category": "Mobile & Desktop"
+      },
+      {
+        "slug": "isp-jabbar23-system",
+        "title": "ISP-Jabbar23 — Sistem Billing & Manajemen Pelanggan ISP",
+        "category": "Mobile & Desktop"
+      },
+      {
+        "slug": "eduvera-platform",
+        "title": "EduVera — Integrated Education & Learning Management Platform",
+        "category": "EdTech & Akademik"
+      },
+      {
+        "slug": "velorablast-crm",
+        "title": "VeloraBlast & CS-Velora — WhatsApp Marketing & Multi-Agent CRM",
+        "category": "Automasi & AI"
+      },
+      {
+        "slug": "verapay-wallet",
+        "title": "VeraPay & Ve-Wallet — Digital Payment & Wallet Reconciliation Gateway",
+        "category": "FinTech & Kasir"
+      },
+      {
+        "slug": "velora-jobs-ats",
+        "title": "Velora Jobs — Recruitment Portal & Applicant Tracking System (ATS)",
+        "category": "SaaS & Web App"
+      },
+      {
+        "slug": "dashboard-riyadlulhuda",
+        "title": "Dashboard Riyadlul Huda — Multi-Role Pesantren & Financial Accounting",
+        "category": "EdTech & Akademik"
+      },
+      {
+        "slug": "skillage-absn-profiling",
+        "title": "Skillage ABSN & Profiling — Smart Geofence Attendance & HR System",
+        "category": "Mobile & Desktop"
+      },
+      {
+        "slug": "dimzzy-ecommerce",
+        "title": "Dimzzy E-Commerce & Retail Inventory Suite",
+        "category": "E-Commerce & Profil"
+      },
+      {
+        "slug": "one-subscribe-billing",
+        "title": "One-Subscribe — SaaS Recurring Subscription & Billing Automation",
+        "category": "SaaS & Web App"
+      },
+      {
+        "slug": "profil-lembaga-portal",
+        "title": "Profil Riyadlul Huda & As-Saodah — Official Institutional Web Portal",
+        "category": "E-Commerce & Profil"
+      },
+      {
+        "slug": "data-analyst-report",
+        "title": "Data-Analyst & Ve-Report — Business Intelligence & Automated Reporting Hub",
+        "category": "SaaS & Web App"
+      },
+      {
+        "slug": "rag-ai-automation",
+        "title": "RAG-Template & YT-Warmup — AI Knowledge Engine & Browser Automation",
+        "category": "Automasi & AI"
+      },
+      {
+        "slug": "pos-skillage-retail",
+        "title": "POS-Skillage — Touchscreen Point of Sales & Thermal Print System",
+        "category": "FinTech & Kasir"
+      },
+      {
+        "slug": "erp-sekolah-akademik",
+        "title": "ERP-Sekolah — Sistem Informasi Manajemen Akademik & PPDB",
+        "category": "EdTech & Akademik"
+      }
+    ],
+    "blog_posts": [
+      {
+        "slug": "arsitektur-flutter-aplikasi-pelanggan-isp",
+        "title": "Arsitektur Flutter untuk Layanan Mandiri Pelanggan ISP: Clean Code & Offline-First Sync",
+        "content_chars": 439,
+        "published_date": "2026-12-13"
+      },
+      {
+        "slug": "arsitektur-backend-golang-billing-isp",
+        "title": "Mengapa Kami Memilih Golang Dibanding PHP/Laravel untuk Core Billing ISP Jutaan Transaksi",
+        "content_chars": 240,
+        "published_date": "2026-12-13"
+      },
+      {
+        "slug": "otomasi-isolasi-pelanggan-isp-mikrotik-netpay",
+        "title": "Otomasi Isolasi Pelanggan ISP: Arsitektur MikroTik API, Netpay Gateway, dan Aplikasi Flutter",
+        "content_chars": 214,
+        "published_date": "2026-12-13"
+      },
+      {
+        "slug": "strategi-migrasi-cloud-vps-lembaga-pendidikan",
+        "title": "Strategi Migrasi Cloud & Optimasi Server VPS untuk Sistem Sekolah dan Pesantren",
+        "content_chars": 223,
+        "published_date": "2026-12-13"
+      },
+      {
+        "slug": "implementasi-ai-otomasi-whatsapp-umkm",
+        "title": "Implementasi AI & Otomasi WhatsApp untuk Efisiensi Operasional UMKM",
+        "content_chars": 200,
+        "published_date": "2026-12-13"
+      },
+      {
+        "slug": "tren-arsitektur-web-modern-island-postgresql",
+        "title": "Tren Arsitektur Web Modern 2026: Island Architecture, PostgreSQL Lokal, dan Edge SEO",
+        "content_chars": 194,
+        "published_date": "2026-12-13"
+      }
+    ],
+    "categories": [
+      {
+        "type": "services",
+        "name": "Jasa Cepat & Deploy",
+        "slug": "quick"
+      },
+      {
+        "type": "services",
+        "name": "Company Profile & Web App",
+        "slug": "mid"
+      },
+      {
+        "type": "services",
+        "name": "Sistem Pesantren & Sekolah",
+        "slug": "premium"
+      },
+      {
+        "type": "services",
+        "name": "Otomasi & Layanan Lanjutan",
+        "slug": "addon"
+      },
+      {
+        "type": "blog",
+        "name": "Mobile Apps",
+        "slug": "mobile-apps"
+      },
+      {
+        "type": "blog",
+        "name": "Backend Engineering",
+        "slug": "backend-engineering"
+      },
+      {
+        "type": "blog",
+        "name": "Network Automation",
+        "slug": "network-automation"
+      },
+      {
+        "type": "blog",
+        "name": "Teknologi & Cloud",
+        "slug": "teknologi-cloud"
+      },
+      {
+        "type": "portfolio",
+        "name": "Mobile & Desktop",
+        "slug": "mobile-desktop"
+      },
+      {
+        "type": "portfolio",
+        "name": "SaaS & Web App",
+        "slug": "saas-web-app"
+      },
+      {
+        "type": "portfolio",
+        "name": "EdTech & Akademik",
+        "slug": "edtech-akademik"
+      },
+      {
+        "type": "portfolio",
+        "name": "Automasi & AI",
+        "slug": "automasi-ai"
+      },
+      {
+        "type": "portfolio",
+        "name": "FinTech & Kasir",
+        "slug": "fintech-kasir"
+      },
+      {
+        "type": "portfolio",
+        "name": "E-Commerce & Profil",
+        "slug": "ecommerce-profil"
+      }
+    ],
+    "page_sections": [
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S01-hero",
+        "section_title": "Hero Velora ID (6 Scene Scroll-Driven)",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S02-problem",
+        "section_title": "Masalah Social Media Marketing",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S03-clients-cases",
+        "section_title": "Logo Klien & 3 Studi Kasus",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S04-portfolio",
+        "section_title": "Galeri Karya & Dampak Nyata",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S05-services",
+        "section_title": "Layanan Kami (4 Kartu Utama)",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S06-ai-intro",
+        "section_title": "Pengantar AI Campaign Builder",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S07-stats",
+        "section_title": "Velora ID dalam Angka",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S08-testimonials",
+        "section_title": "Testimoni Klien & Video",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S09-why-kaff",
+        "section_title": "Kenapa Memilih Velora ID",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S10-process",
+        "section_title": "Alur Kerja (4 Langkah)",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S11-blog",
+        "section_title": "Terbaru dari Blog Engineering Velora",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S12-faq",
+        "section_title": "FAQ (8 Pertanyaan)",
+        "is_visible": true
+      },
+      {
+        "menu_key": "home",
+        "page_path": "/",
+        "section_key": "S13-final-cta",
+        "section_title": "Final CTA & Promo Akhir Tahun",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-social-media",
+        "page_path": "/jasa-kelola-sosial-media",
+        "section_key": "hero",
+        "section_title": "Hero & Ringkasan Layanan",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-social-media",
+        "page_path": "/jasa-kelola-sosial-media",
+        "section_key": "deliverables",
+        "section_title": "Ruang Lingkup & Paket",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-social-media",
+        "page_path": "/jasa-kelola-sosial-media",
+        "section_key": "faq",
+        "section_title": "FAQ Layanan",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-instagram",
+        "page_path": "/jasa-kelola-instagram",
+        "section_key": "hero",
+        "section_title": "Hero Jasa Kelola Instagram",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-instagram",
+        "page_path": "/jasa-kelola-instagram",
+        "section_key": "deliverables",
+        "section_title": "Feed, Reels, Story & Paket",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-digital-campaign",
+        "page_path": "/digital-campaign-agency",
+        "section_key": "hero",
+        "section_title": "Hero Digital Campaign",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-digital-campaign",
+        "page_path": "/digital-campaign-agency",
+        "section_key": "channels",
+        "section_title": "Channel Ads & Dashboard",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-tiktok-shop",
+        "page_path": "/jasa-tiktok-shop",
+        "section_key": "hero",
+        "section_title": "Hero TikTok Shop & Live",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-tiktok-shop",
+        "page_path": "/jasa-tiktok-shop",
+        "section_key": "live-ops",
+        "section_title": "Setup Toko, Affiliate & Live Host",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-kol",
+        "page_path": "/agency-konten-kreator",
+        "section_key": "hero",
+        "section_title": "Hero Agency Konten Kreator & KOL",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-kol",
+        "page_path": "/agency-konten-kreator",
+        "section_key": "ugc",
+        "section_title": "Jaringan Influencer & UGC",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-creative-agency",
+        "page_path": "/creative-agency-jakarta",
+        "section_key": "hero",
+        "section_title": "Hero Creative Agency Jakarta",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-creative-agency",
+        "page_path": "/creative-agency-jakarta",
+        "section_key": "studio",
+        "section_title": "Produksi Brand, Video & Desain",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-corporate-training",
+        "page_path": "/corporate-training-digital-marketing",
+        "section_key": "hero",
+        "section_title": "Hero Corporate Training",
+        "is_visible": true
+      },
+      {
+        "menu_key": "service-corporate-training",
+        "page_path": "/corporate-training-digital-marketing",
+        "section_key": "curriculum",
+        "section_title": "Workshop, Bootcamp & Pendampingan",
+        "is_visible": true
+      },
+      {
+        "menu_key": "portfolio",
+        "page_path": "/portfolio",
+        "section_key": "hero",
+        "section_title": "Hero Portfolio",
+        "is_visible": true
+      },
+      {
+        "menu_key": "portfolio",
+        "page_path": "/portfolio",
+        "section_key": "gallery",
+        "section_title": "Filter, Grid 146 Karya & Lightbox",
+        "is_visible": true
+      },
+      {
+        "menu_key": "kol-join",
+        "page_path": "/kol-join",
+        "section_key": "hero",
+        "section_title": "Hero Pendaftaran KOL",
+        "is_visible": true
+      },
+      {
+        "menu_key": "kol-join",
+        "page_path": "/kol-join",
+        "section_key": "form",
+        "section_title": "Form Pendaftaran & Syarat",
+        "is_visible": true
+      },
+      {
+        "menu_key": "ai-builder",
+        "page_path": "/ai-campaign-builder",
+        "section_key": "hero",
+        "section_title": "Hero AI Campaign Builder",
+        "is_visible": true
+      },
+      {
+        "menu_key": "ai-builder",
+        "page_path": "/ai-campaign-builder",
+        "section_key": "builder-form",
+        "section_title": "Form Input & Output Rekomendasi",
+        "is_visible": true
+      },
+      {
+        "menu_key": "blog",
+        "page_path": "/blog",
+        "section_key": "hero",
+        "section_title": "Hero Blog & Insight",
+        "is_visible": true
+      },
+      {
+        "menu_key": "blog",
+        "page_path": "/blog",
+        "section_key": "articles",
+        "section_title": "Daftar 12 Artikel & Kategori",
+        "is_visible": true
+      },
+      {
+        "menu_key": "about",
+        "page_path": "/tentang-kami",
+        "section_key": "hero",
+        "section_title": "Tentang Velora ID, Founder & Legalitas",
+        "is_visible": true
+      },
+      {
+        "menu_key": "contact",
+        "page_path": "/kontak",
+        "section_key": "hero",
+        "section_title": "Kontak Velora ID Bandung",
+        "is_visible": true
+      }
+    ]
+  }
+}

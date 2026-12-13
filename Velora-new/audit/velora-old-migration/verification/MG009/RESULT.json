@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "width": 390,
+      "route": "/",
+      "touchTargets": true,
+      "escapeFocus": true,
+      "closeOnNavigation": true
+    },
+    {
+      "width": 390,
+      "route": "/en",
+      "touchTargets": true,
+      "escapeFocus": true,
+      "closeOnNavigation": true
+    },
+    {
+      "width": 320,
+      "route": "/",
+      "touchTargets": true,
+      "escapeFocus": true,
+      "closeOnNavigation": true
+    },
+    {
+      "width": 320,
+      "route": "/en",
+      "touchTargets": true,
+      "escapeFocus": true,
+      "closeOnNavigation": true
+    }
+  ],
+  "motion": "Panel CSS, transition and event handlers preserved."
+}

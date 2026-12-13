@@ -1,0 +1,16 @@
+{
+  "source": "Old fallbackProjects slug jbr-minpo-isp. Short title derived from source title; features condensed from source description, category and cover retained. No performance metrics invented.",
+  "content": {
+    "eyebrow": "Karya pilihan",
+    "heading": "Proyek & produk yang kami bangun",
+    "intro": "Ringkasan sistem untuk kebutuhan bisnis dan lembaga pendidikan.",
+    "title": "JBR Minpo",
+    "tag": "Mobile & Desktop",
+    "metric": "Billing ISP",
+    "desc": "Engine billing Golang, jaringan POP, integrasi MikroTik dan Netpay, serta aplikasi pelanggan Flutter.",
+    "image0": "/uploads/velora/portfolio/jbr-minpo-dashboard.png",
+    "alt0": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+    "href": "/portfolio/jbr-minpo-isp",
+    "linkLabel": "Lihat detail proyek"
+  }
+}

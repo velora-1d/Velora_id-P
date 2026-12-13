@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "states": [
+        {
+          "frame": 80,
+          "actual": 79.92,
+          "opacity": "1"
+        },
+        {
+          "frame": 100,
+          "actual": 99.98,
+          "opacity": "1"
+        },
+        {
+          "frame": 125,
+          "actual": 125.02,
+          "opacity": "1"
+        },
+        {
+          "frame": 145,
+          "actual": 145.05,
+          "opacity": "0"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "states": [
+        {
+          "frame": 80,
+          "actual": 79.98,
+          "opacity": "1"
+        },
+        {
+          "frame": 100,
+          "actual": 100.07,
+          "opacity": "1"
+        },
+        {
+          "frame": 125,
+          "actual": 125.03,
+          "opacity": "1"
+        },
+        {
+          "frame": 145,
+          "actual": 145.1,
+          "opacity": "0"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        {
+          "frame": 80,
+          "actual": 80.11,
+          "opacity": "1"
+        },
+        {
+          "frame": 100,
+          "actual": 100.07,
+          "opacity": "1"
+        },
+        {
+          "frame": 125,
+          "actual": 124.86,
+          "opacity": "1"
+        },
+        {
+          "frame": 145,
+          "actual": 144.79,
+          "opacity": "0"
+        }
+      ]
+    }
+  ],
+  "animationScriptUnchanged": true,
+  "content": "Editorial adaptation of old IT scope, not verbatim export.",
+  "cms": "PASS: admin JSON -> DB -> public SSR -> restored."
+}

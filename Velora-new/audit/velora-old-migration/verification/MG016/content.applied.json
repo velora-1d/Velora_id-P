@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "source": "Adaptasi editorial dari Hero dan 16 layanan old: website, aplikasi, sistem pendidikan. Struktur dan stagger kata new dipertahankan.",
+  "sectionId": 1,
+  "menuKey": "home",
+  "sectionKey": "S01-hero",
+  "lang": "id",
+  "unit": "sceneB",
+  "before": {
+    "en": {
+      "sceneA": {
+        "pill": "Website & Digital Systems Engineering",
+        "tagline": "Precision Website & Digital Systems Engineering",
+        "supportLabel": "Support",
+        "supportValue": "24/7",
+        "projectsLabel": "Completed Projects",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Satisfied Clients",
+        "satisfactionValue": "98%"
+      }
+    },
+    "id": {
+      "sceneA": {
+        "pill": "Rekayasa Website & Sistem Digital",
+        "tagline": "Rekayasa Website & Sistem Digital Presisi",
+        "supportLabel": "Dukungan",
+        "supportValue": "24/7",
+        "projectsLabel": "Proyek Selesai",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Klien Puas",
+        "satisfactionValue": "98%"
+      }
+    },
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder"
+  },
+  "after": {
+    "en": {
+      "sceneA": {
+        "pill": "Website & Digital Systems Engineering",
+        "tagline": "Precision Website & Digital Systems Engineering",
+        "supportLabel": "Support",
+        "supportValue": "24/7",
+        "projectsLabel": "Completed Projects",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Satisfied Clients",
+        "satisfactionValue": "98%"
+      }
+    },
+    "id": {
+      "sceneA": {
+        "pill": "Rekayasa Website & Sistem Digital",
+        "tagline": "Rekayasa Website & Sistem Digital Presisi",
+        "supportLabel": "Dukungan",
+        "supportValue": "24/7",
+        "projectsLabel": "Proyek Selesai",
+        "projectsValue": "50+",
+        "satisfactionLabel": "Klien Puas",
+        "satisfactionValue": "98%"
+      },
+      "sceneB": {
+        "word0": "Website,",
+        "word1": "aplikasi,",
+        "word2": "sistem",
+        "word3": "pendidikan.",
+        "result0": "Dibangun",
+        "result1": "presisi.",
+        "pillBefore": "Rancang, bangun, ",
+        "pillAccent": "integrasikan",
+        "pillAfter": " ✓"
+      }
+    },
+    "pill": "Bespoke Software Engineering · Sejak 2023",
+    "headline": "Solusi Rekayasa Web & Sistem Enterprise Presisi",
+    "ctaPrimary": "Konsultasi Gratis",
+    "ctaSecondary": "Coba AI Campaign Builder"
+  }
+}

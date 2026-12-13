@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "motion": "no-preference",
+      "poster": "/uploads/media/user/1797159324341-17196cdd.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    },
+    {
+      "viewport": {
+        "width": 1180,
+        "height": 820
+      },
+      "motion": "no-preference",
+      "poster": "/uploads/media/user/1797159326228-05b6a0cc.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    },
+    {
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "motion": "no-preference",
+      "poster": "/uploads/media/user/1797159328127-1ab3d162.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "motion": "no-preference",
+      "poster": "/uploads/media/user/1797159329969-bc18ba15.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    },
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "motion": "reduce",
+      "poster": "/uploads/media/user/1797159324341-17196cdd.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    },
+    {
+      "viewport": {
+        "width": 1180,
+        "height": 820
+      },
+      "motion": "reduce",
+      "poster": "/uploads/media/user/1797159326228-05b6a0cc.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    },
+    {
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "motion": "reduce",
+      "poster": "/uploads/media/user/1797159328127-1ab3d162.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "motion": "reduce",
+      "poster": "/uploads/media/user/1797159329969-bc18ba15.png",
+      "correctResponsiveSource": true,
+      "noPageErrors": true
+    }
+  ],
+  "audio": "Original nonverbal synthesis/cues unchanged. Opt-in/mute UI tested; not audibly reviewed.",
+  "poster": "Four official uploads; responsive sources/static reduced-motion verified. Asset exports omit navigation/audio; QA screenshots include actual UI.",
+  "keyboard": "Pinned hidden header inert; visible header restored. CTA gate tested in MG024/25.",
+  "resize": "Four ratios and resize-event lifecycle checked; no physical window resize claimed.",
+  "cms": "PASS admin srTitle edit -> persisted DB -> public H1 -> restored"
+}

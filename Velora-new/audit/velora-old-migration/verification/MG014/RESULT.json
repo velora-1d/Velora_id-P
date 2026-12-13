@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "states": [
+        {
+          "frame": 0,
+          "actual": 0,
+          "transform": "translate(-502.398px, -165.262px) rotate(-10deg)"
+        },
+        {
+          "frame": 28,
+          "actual": 27.96,
+          "transform": "translate(-502.398px, -159.244px) rotate(-10deg)"
+        },
+        {
+          "frame": 56,
+          "actual": 55.94,
+          "transform": "translate(-1153.55px, -384.443px) rotate(-28.5157deg)"
+        },
+        {
+          "frame": 72,
+          "actual": 72.01,
+          "transform": "translate(-1205.76px, -402.635px) rotate(-30deg)"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "states": [
+        {
+          "frame": 0,
+          "actual": 0,
+          "transform": "translate(-111.8px, -186.333px) rotate(-10deg)"
+        },
+        {
+          "frame": 28,
+          "actual": 28.02,
+          "transform": "translate(-111.8px, -183.511px) rotate(-10deg)"
+        },
+        {
+          "frame": 56,
+          "actual": 56.06,
+          "transform": "translate(-257.114px, -430.883px) rotate(-28.5681deg)"
+        },
+        {
+          "frame": 72,
+          "actual": 72.04,
+          "transform": "translate(-268.32px, -450.019px) rotate(-30deg)"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        {
+          "frame": 0,
+          "actual": 0,
+          "transform": "translate(-214.067px, -70.4167px) rotate(-10deg)"
+        },
+        {
+          "frame": 28,
+          "actual": 27.88,
+          "transform": "translate(-214.067px, -67.8455px) rotate(-10deg)"
+        },
+        {
+          "frame": 56,
+          "actual": 55.78,
+          "transform": "translate(-490.439px, -163.431px) rotate(-28.4437deg)"
+        },
+        {
+          "frame": 72,
+          "actual": 72.18,
+          "transform": "translate(-513.76px, -171.544px) rotate(-30deg)"
+        }
+      ]
+    }
+  ],
+  "animationScriptUnchanged": true,
+  "sourceClaims": "Stats carried from old fallback, not independently verified; unsupported 99.9% SLA removed. CMS localized content persisted; EN untouched until MG015.",
+  "cms": "PASS: admin JSON edit tagline -> persisted DB -> SSR displayed marker -> original restored; owned test session deleted."
+}

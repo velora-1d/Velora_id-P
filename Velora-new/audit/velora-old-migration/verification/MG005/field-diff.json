@@ -1,0 +1,3818 @@
+[
+  {
+    "table": "services",
+    "sourceRecord": "Deploy & Setup VPS",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Rocket",
+        "targetValue": "Rocket",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Deploy & Setup VPS",
+        "targetValue": "Deploy & Setup VPS",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Laravel, Next.js, Node.js langsung online di VPS/Cloud pilihan Anda.",
+        "targetValue": "Laravel, Next.js, Node.js langsung online di VPS/Cloud pilihan Anda.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Instant Launch",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Website Demo & Presentasi",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Globe",
+        "targetValue": "Globe",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Website Demo & Presentasi",
+        "targetValue": "Website Demo & Presentasi",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Domain custom aktif dan siap diakses publik untuk pitching atau tugas.",
+        "targetValue": "Domain custom aktif dan siap diakses publik untuk pitching atau tugas.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Public Link",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Domain Custom & SSL",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Shield",
+        "targetValue": "Shield",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Domain Custom & SSL",
+        "targetValue": "Domain Custom & SSL",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Konfigurasi DNS Cloudflare, HTTPS Grade A+, enkripsi end-to-end.",
+        "targetValue": "Konfigurasi DNS Cloudflare, HTTPS Grade A+, enkripsi end-to-end.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Security A+",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Maintenance & Troubleshooting",
+    "targetId": 4,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Server",
+        "targetValue": "Server",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Maintenance & Troubleshooting",
+        "targetValue": "Maintenance & Troubleshooting",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Audit error log, optimasi performa server, dan backup berkala.",
+        "targetValue": "Audit error log, optimasi performa server, dan backup berkala.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Zero Downtime",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Company Profile Premium",
+    "targetId": 5,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Building2",
+        "targetValue": "Building2",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Company Profile Premium",
+        "targetValue": "Company Profile Premium",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Desain bespoke modern, copy persuasif, dan terintegrasi WhatsApp direct.",
+        "targetValue": "Desain bespoke modern, copy persuasif, dan terintegrasi WhatsApp direct.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "SEO Optimized",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Integrasi Payment Gateway",
+    "targetId": 6,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "CreditCard",
+        "targetValue": "CreditCard",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Integrasi Payment Gateway",
+        "targetValue": "Integrasi Payment Gateway",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Terima QRIS, Virtual Account, & e-wallet otomatis via Midtrans / Xendit.",
+        "targetValue": "Terima QRIS, Virtual Account, & e-wallet otomatis via Midtrans / Xendit.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Auto Verify",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Dashboard Admin & CMS",
+    "targetId": 7,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "LayoutDashboard",
+        "targetValue": "LayoutDashboard",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Dashboard Admin & CMS",
+        "targetValue": "Dashboard Admin & CMS",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Kelola banner, portfolio, harga, dan artikel blog secara mandiri.",
+        "targetValue": "Kelola banner, portfolio, harga, dan artikel blog secara mandiri.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Easy Control",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "High-Converting Landing Page",
+    "targetId": 8,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Globe",
+        "targetValue": "Globe",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "High-Converting Landing Page",
+        "targetValue": "High-Converting Landing Page",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Struktur halaman yang dirancang khusus untuk mengubah pengunjung menjadi pembeli.",
+        "targetValue": "Struktur halaman yang dirancang khusus untuk mengubah pengunjung menjadi pembeli.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Fast Load",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Sistem Bendahara & SPP",
+    "targetId": 9,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Database",
+        "targetValue": "Database",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Sistem Bendahara & SPP",
+        "targetValue": "Sistem Bendahara & SPP",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Tagihan otomatis, notifikasi WhatsApp ke wali santri, dan rekonsiliasi realtime.",
+        "targetValue": "Tagihan otomatis, notifikasi WhatsApp ke wali santri, dan rekonsiliasi realtime.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Multi-Channel VA",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Sistem Sekretariat & Santri",
+    "targetId": 10,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Users",
+        "targetValue": "Users",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Sistem Sekretariat & Santri",
+        "targetValue": "Sistem Sekretariat & Santri",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Database master santri/siswa, cetak kartu, mutasi, dan rekam berkas digital.",
+        "targetValue": "Database master santri/siswa, cetak kartu, mutasi, dan rekam berkas digital.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Master Database",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Sistem Pendidikan & E-Rapor",
+    "targetId": 11,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "GraduationCap",
+        "targetValue": "GraduationCap",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Sistem Pendidikan & E-Rapor",
+        "targetValue": "Sistem Pendidikan & E-Rapor",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Penilaian Kurikulum Merdeka, cetak rapor instan, dan arsip nilai aman.",
+        "targetValue": "Penilaian Kurikulum Merdeka, cetak rapor instan, dan arsip nilai aman.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Digital Report",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Sistem Terpadu (All-in-One)",
+    "targetId": 12,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Briefcase",
+        "targetValue": "Briefcase",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Sistem Terpadu (All-in-One)",
+        "targetValue": "Sistem Terpadu (All-in-One)",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Integrasi penuh seluruh departemen lembaga dengan hak akses multi-role (RBAC).",
+        "targetValue": "Integrasi penuh seluruh departemen lembaga dengan hak akses multi-role (RBAC).",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Full Suite",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Teknis SEO & Schema.org",
+    "targetId": 13,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Search",
+        "targetValue": "Search",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Teknis SEO & Schema.org",
+        "targetValue": "Teknis SEO & Schema.org",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Peningkatan peringkat pencarian Google dengan structured data JSON-LD.",
+        "targetValue": "Peningkatan peringkat pencarian Google dengan structured data JSON-LD.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Top Ranking",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "WhatsApp Bot & Notifikasi",
+    "targetId": 14,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "MessageSquare",
+        "targetValue": "MessageSquare",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "WhatsApp Bot & Notifikasi",
+        "targetValue": "WhatsApp Bot & Notifikasi",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Kirim notifikasi transaksi, reminder jatuh tempo, & auto-reply 24/7.",
+        "targetValue": "Kirim notifikasi transaksi, reminder jatuh tempo, & auto-reply 24/7.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "API Gateway",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Integrasi Formulir & Data",
+    "targetId": 15,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "FileText",
+        "targetValue": "FileText",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Integrasi Formulir & Data",
+        "targetValue": "Integrasi Formulir & Data",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Hubungkan form pendaftaran ke Google Sheets, WhatsApp, & email seketika.",
+        "targetValue": "Hubungkan form pendaftaran ke Google Sheets, WhatsApp, & email seketika.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Instant Sync",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "services",
+    "sourceRecord": "Audit Performa & Keamanan",
+    "targetId": 16,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Send",
+        "targetValue": "Send",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Audit Performa & Keamanan",
+        "targetValue": "Audit Performa & Keamanan",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Analisis celah keamanan, sanitasi query database, dan kompresi aset web.",
+        "targetValue": "Analisis celah keamanan, sanitasi query database, dan kompresi aset web.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tag",
+        "targetKey": "tag",
+        "sourceValue": "Hardened Code",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "categories",
+    "sourceRecord": "Jasa Cepat & Deploy",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "id",
+        "targetKey": "id",
+        "sourceValue": "quick",
+        "targetValue": 1,
+        "status": "different"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Jasa Cepat & Deploy",
+        "targetValue": "Jasa Cepat & Deploy",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tagline",
+        "targetKey": "tagline",
+        "sourceValue": "Online Dalam Hitungan Jam",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Solusi cepat untuk kebutuhan peluncuran website mendesak, migrasi server, pasang SSL, atau maintenance darurat.",
+        "targetValue": "Solusi instan untuk kebutuhan website dan server mendesak.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "badge",
+        "targetKey": "badge",
+        "sourceValue": "FAST_TRACK",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "services",
+        "targetKey": "services",
+        "sourceValue": [
+          {
+            "icon_name": "Rocket",
+            "title": "Deploy & Setup VPS",
+            "description": "Laravel, Next.js, Node.js langsung online di VPS/Cloud pilihan Anda.",
+            "tag": "Instant Launch"
+          },
+          {
+            "icon_name": "Globe",
+            "title": "Website Demo & Presentasi",
+            "description": "Domain custom aktif dan siap diakses publik untuk pitching atau tugas.",
+            "tag": "Public Link"
+          },
+          {
+            "icon_name": "Shield",
+            "title": "Domain Custom & SSL",
+            "description": "Konfigurasi DNS Cloudflare, HTTPS Grade A+, enkripsi end-to-end.",
+            "tag": "Security A+"
+          },
+          {
+            "icon_name": "Server",
+            "title": "Maintenance & Troubleshooting",
+            "description": "Audit error log, optimasi performa server, dan backup berkala.",
+            "tag": "Zero Downtime"
+          }
+        ],
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "categories",
+    "sourceRecord": "Company Profile & Web App",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "id",
+        "targetKey": "id",
+        "sourceValue": "mid",
+        "targetValue": 2,
+        "status": "different"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Company Profile & Web App",
+        "targetValue": "Company Profile & Web App",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tagline",
+        "targetKey": "tagline",
+        "sourceValue": "Kredibilitas Bisnis & UMKM",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Website representasi resmi yang berdesain premium, berkecepatan tinggi, dan teroptimasi untuk konversi klien.",
+        "targetValue": "Website representasi resmi berdesain premium dan konversi tinggi.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "badge",
+        "targetKey": "badge",
+        "sourceValue": "HIGH_CONVERSION",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "services",
+        "targetKey": "services",
+        "sourceValue": [
+          {
+            "icon_name": "Building2",
+            "title": "Company Profile Premium",
+            "description": "Desain bespoke modern, copy persuasif, dan terintegrasi WhatsApp direct.",
+            "tag": "SEO Optimized"
+          },
+          {
+            "icon_name": "CreditCard",
+            "title": "Integrasi Payment Gateway",
+            "description": "Terima QRIS, Virtual Account, & e-wallet otomatis via Midtrans / Xendit.",
+            "tag": "Auto Verify"
+          },
+          {
+            "icon_name": "LayoutDashboard",
+            "title": "Dashboard Admin & CMS",
+            "description": "Kelola banner, portfolio, harga, dan artikel blog secara mandiri.",
+            "tag": "Easy Control"
+          },
+          {
+            "icon_name": "Globe",
+            "title": "High-Converting Landing Page",
+            "description": "Struktur halaman yang dirancang khusus untuk mengubah pengunjung menjadi pembeli.",
+            "tag": "Fast Load"
+          }
+        ],
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "categories",
+    "sourceRecord": "Sistem Pesantren & Sekolah",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "id",
+        "targetKey": "id",
+        "sourceValue": "premium",
+        "targetValue": 3,
+        "status": "different"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Sistem Pesantren & Sekolah",
+        "targetValue": "Sistem Pesantren & Sekolah",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tagline",
+        "targetKey": "tagline",
+        "sourceValue": "Enterprise-Grade Management",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Sistem digital terintegrasi untuk pengelolaan administrasi, keuangan bendahara, dan akademik lembaga pendidikan modern.",
+        "targetValue": "Sistem manajemen terintegrasi untuk sekolah dan pesantren modern.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "badge",
+        "targetKey": "badge",
+        "sourceValue": "FLAGSHIP_SYSTEM",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "services",
+        "targetKey": "services",
+        "sourceValue": [
+          {
+            "icon_name": "Database",
+            "title": "Sistem Bendahara & SPP",
+            "description": "Tagihan otomatis, notifikasi WhatsApp ke wali santri, dan rekonsiliasi realtime.",
+            "tag": "Multi-Channel VA"
+          },
+          {
+            "icon_name": "Users",
+            "title": "Sistem Sekretariat & Santri",
+            "description": "Database master santri/siswa, cetak kartu, mutasi, dan rekam berkas digital.",
+            "tag": "Master Database"
+          },
+          {
+            "icon_name": "GraduationCap",
+            "title": "Sistem Pendidikan & E-Rapor",
+            "description": "Penilaian Kurikulum Merdeka, cetak rapor instan, dan arsip nilai aman.",
+            "tag": "Digital Report"
+          },
+          {
+            "icon_name": "Briefcase",
+            "title": "Sistem Terpadu (All-in-One)",
+            "description": "Integrasi penuh seluruh departemen lembaga dengan hak akses multi-role (RBAC).",
+            "tag": "Full Suite"
+          }
+        ],
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "categories",
+    "sourceRecord": "Otomasi & Layanan Lanjutan",
+    "targetId": 4,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "id",
+        "targetKey": "id",
+        "sourceValue": "addon",
+        "targetValue": 4,
+        "status": "different"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Otomasi & Layanan Lanjutan",
+        "targetValue": "Otomasi & Layanan Lanjutan",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "tagline",
+        "targetKey": "tagline",
+        "sourceValue": "Efisiensi Tanpa Batas",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Tingkatkan produktivitas bisnis Anda dengan integrasi bot WhatsApp, otomasi pesan, dan optimasi SEO mesin pencari.",
+        "targetValue": "Integrasi WhatsApp Bot, otomasi pesan, dan teknis SEO.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "badge",
+        "targetKey": "badge",
+        "sourceValue": "AUTOMATION_HUB",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "services",
+        "targetKey": "services",
+        "sourceValue": [
+          {
+            "icon_name": "Search",
+            "title": "Teknis SEO & Schema.org",
+            "description": "Peningkatan peringkat pencarian Google dengan structured data JSON-LD.",
+            "tag": "Top Ranking"
+          },
+          {
+            "icon_name": "MessageSquare",
+            "title": "WhatsApp Bot & Notifikasi",
+            "description": "Kirim notifikasi transaksi, reminder jatuh tempo, & auto-reply 24/7.",
+            "tag": "API Gateway"
+          },
+          {
+            "icon_name": "FileText",
+            "title": "Integrasi Formulir & Data",
+            "description": "Hubungkan form pendaftaran ke Google Sheets, WhatsApp, & email seketika.",
+            "tag": "Instant Sync"
+          },
+          {
+            "icon_name": "Send",
+            "title": "Audit Performa & Keamanan",
+            "description": "Analisis celah keamanan, sanitasi query database, dan kompresi aset web.",
+            "tag": "Hardened Code"
+          }
+        ],
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "featured_products",
+    "sourceRecord": "Sistem Bendahara & SPP",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Wallet",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Sistem Bendahara & SPP",
+        "targetValue": "Sistem Bendahara & SPP",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "subtitle",
+        "targetKey": "subtitle",
+        "sourceValue": "Otomasi Keuangan & Kas Lembaga",
+        "targetValue": "Otomasi Keuangan & Kas Lembaga",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Pembayaran digital multi-channel terintegrasi Midtrans/Xendit, tagihan SPP berkala, pencatatan kas masuk/keluar, dan notifikasi invoice WhatsApp otomatis langsung ke nomor orang tua/wali santri.",
+        "targetValue": "Pembayaran digital multi-channel terintegrasi Midtrans/Xendit, tagihan SPP berkala, pencatatan kas masuk/keluar, dan notifikasi invoice WhatsApp otomatis langsung ke nomor orang tua/wali santri.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "color_gradient",
+        "targetKey": "color_gradient",
+        "sourceValue": "from-blue-600 to-slate-900",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "badge",
+        "targetKey": "badge",
+        "sourceValue": "MODUL_KEUANGAN",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/products/featured-sistem-bendahara.jpg",
+        "targetValue": "/uploads/velora/products/featured-sistem-bendahara.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "highlights",
+        "targetKey": "highlights_json",
+        "sourceValue": [
+          "Payment Gateway QRIS & VA Bank (BCA, BRI, Mandiri)",
+          "Notifikasi Tagihan WhatsApp Otomatis",
+          "Rekonsiliasi Realtime Tanpa Cek Mutasi Manual",
+          "Laporan Arus Kas & Tunggakan Sekali Klik"
+        ],
+        "targetValue": [
+          "Payment Gateway QRIS & VA Bank (BCA, BRI, Mandiri)",
+          "Notifikasi Tagihan WhatsApp Otomatis",
+          "Rekonsiliasi Realtime Tanpa Cek Mutasi Manual",
+          "Laporan Arus Kas & Tunggakan Sekali Klik"
+        ],
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "featured_products",
+    "sourceRecord": "Sistem Sekretariat & Santri",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Users",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Sistem Sekretariat & Santri",
+        "targetValue": "Sistem Sekretariat & Santri",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "subtitle",
+        "targetKey": "subtitle",
+        "sourceValue": "Master Data & Administrasi Terpusat",
+        "targetValue": "Master Data & Administrasi Terpusat",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Kelola seluruh biodata santri/siswa, rekam medis internal, kelas, asrama/jurusan, mutasi santri, surat menyurat resmi, hingga direktori alumni dalam satu basis data terenkripsi.",
+        "targetValue": "Kelola seluruh biodata santri/siswa, rekam medis internal, kelas, asrama/jurusan, mutasi santri, surat menyurat resmi, hingga direktori alumni dalam satu basis data terenkripsi.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "color_gradient",
+        "targetKey": "color_gradient",
+        "sourceValue": "from-blue-600 to-slate-900",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "badge",
+        "targetKey": "badge",
+        "sourceValue": "MODUL_ADMINISTRASI",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/products/featured-sistem-sekretaris.jpg",
+        "targetValue": "/uploads/velora/products/featured-sistem-sekretaris.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "highlights",
+        "targetKey": "highlights_json",
+        "sourceValue": [
+          "Master Data Santri & Riwayat Akademik Terpadu",
+          "Manajemen Kamar, Asrama, & Kelas Dinamis",
+          "Generator Surat Resmi & Kartu Pelajar Otomatis",
+          "Pelacakan Mutasi & Arsip Dokumen Digital"
+        ],
+        "targetValue": [
+          "Master Data Santri & Riwayat Akademik Terpadu",
+          "Manajemen Kamar, Asrama, & Kelas Dinamis",
+          "Generator Surat Resmi & Kartu Pelajar Otomatis",
+          "Pelacakan Mutasi & Arsip Dokumen Digital"
+        ],
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "featured_products",
+    "sourceRecord": "Sistem Akademik & E-Rapor",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "GraduationCap",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Sistem Akademik & E-Rapor",
+        "targetValue": "Sistem Akademik & E-Rapor",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "subtitle",
+        "targetKey": "subtitle",
+        "sourceValue": "Penilaian & Kurikulum Terstandar",
+        "targetValue": "Penilaian & Kurikulum Terstandar",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Perhitungan nilai otomatis sesuai Kurikulum Merdeka dan standar kepesantrenan. Dilengkapi cetak rapor PDF legalitas, absensi harian per mapel, serta pencatatan hafalan/tahfidz.",
+        "targetValue": "Perhitungan nilai otomatis sesuai Kurikulum Merdeka dan standar kepesantrenan. Dilengkapi cetak rapor PDF legalitas, absensi harian per mapel, serta pencatatan hafalan/tahfidz.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "color_gradient",
+        "targetKey": "color_gradient",
+        "sourceValue": "from-blue-600 to-slate-900",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "badge",
+        "targetKey": "badge",
+        "sourceValue": "MODUL_AKADEMIK",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/products/featured-sistem-pendidikan.jpg",
+        "targetValue": "/uploads/velora/products/featured-sistem-pendidikan.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "highlights",
+        "targetKey": "highlights_json",
+        "sourceValue": [
+          "E-Rapor Digital Kurikulum Merdeka & Kemenag",
+          "Modul Setoran Hafalan / Tahfidz Realtime",
+          "Input Nilai Guru Berbasis Bobot & KKM",
+          "Akses Portal Nilai untuk Orang Tua"
+        ],
+        "targetValue": [
+          "E-Rapor Digital Kurikulum Merdeka & Kemenag",
+          "Modul Setoran Hafalan / Tahfidz Realtime",
+          "Input Nilai Guru Berbasis Bobot & KKM",
+          "Akses Portal Nilai untuk Orang Tua"
+        ],
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "product_benefits",
+    "sourceRecord": "Terintegrasi dalam Satu Platform",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Terintegrasi dalam Satu Platform",
+        "targetValue": "Terintegrasi dalam Satu Platform",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "desc",
+        "targetKey": "description",
+        "sourceValue": "Seluruh sistem bendahara, tata usaha, dan akademik sinkron tanpa duplikasi data.",
+        "targetValue": "Seluruh sistem bendahara, tata usaha, dan akademik sinkron tanpa duplikasi data.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Layers",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "product_benefits",
+    "sourceRecord": "Notifikasi Realtime via WhatsApp",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Notifikasi Realtime via WhatsApp",
+        "targetValue": "Notifikasi Realtime via WhatsApp",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "desc",
+        "targetKey": "description",
+        "sourceValue": "Kirim pengumuman penting dan rincian SPP langsung ke chat orang tua/wali.",
+        "targetValue": "Kirim pengumuman penting dan rincian SPP langsung ke chat orang tua/wali.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Bell",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "product_benefits",
+    "sourceRecord": "Panel Kontrol Intuitif",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Panel Kontrol Intuitif",
+        "targetValue": "Panel Kontrol Intuitif",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "desc",
+        "targetKey": "description",
+        "sourceValue": "Dirancang khusus agar staf TU dan bendahara dapat mengoperasikan tanpa keahlian IT.",
+        "targetValue": "Dirancang khusus agar staf TU dan bendahara dapat mengoperasikan tanpa keahlian IT.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "LayoutDashboard",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "product_benefits",
+    "sourceRecord": "Laporan Keuangan Eksekutif",
+    "targetId": 4,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Laporan Keuangan Eksekutif",
+        "targetValue": "Laporan Keuangan Eksekutif",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "desc",
+        "targetKey": "description",
+        "sourceValue": "Rekap harian, bulanan, dan tahunan siap cetak untuk pimpinan atau yayasan.",
+        "targetValue": "Rekap harian, bulanan, dan tahunan siap cetak untuk pimpinan atau yayasan.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "FileBarChart",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "product_benefits",
+    "sourceRecord": "Dukungan & Pemeliharaan 24/7",
+    "targetId": 5,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Dukungan & Pemeliharaan 24/7",
+        "targetValue": "Dukungan & Pemeliharaan 24/7",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "desc",
+        "targetKey": "description",
+        "sourceValue": "Tim teknis Velora standby untuk pembaruan fitur, backup database, & konsultasi.",
+        "targetValue": "Tim teknis Velora standby untuk pembaruan fitur, backup database, & konsultasi.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Headphones",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "product_benefits",
+    "sourceRecord": "Kustomisasi Alur Lembaga",
+    "targetId": 6,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Kustomisasi Alur Lembaga",
+        "targetValue": "Kustomisasi Alur Lembaga",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "desc",
+        "targetKey": "description",
+        "sourceValue": "Fitur dan modul dapat disesuaikan dengan AD/ART atau SOP institusi Anda.",
+        "targetValue": "Fitur dan modul dapat disesuaikan dengan AD/ART atau SOP institusi Anda.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Settings",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "jbr-minpo-isp",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+        "targetValue": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "jbr-minpo-isp",
+        "targetValue": "jbr-minpo-isp",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Mobile & Desktop",
+        "targetValue": "Mobile & Desktop",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "ISP Jabbar23 & PT Jaringan Berkah Raya",
+        "targetValue": "ISP Jabbar23 & PT Jaringan Berkah Raya",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Sistem komprehensif manajemen operasional ISP (Internet Service Provider) Jabbar23: engine billing berbasis Golang, dashboard monitoring Next.js, sinkronisasi area Point of Presence (POP) jaringan fiber optic, integrasi gateway pembayaran Netpay API, automasi isolasi pelanggan jatuh tempo melalui MikroTik API, penyimpanan aset RustFS (S3), notifikasi Firebase, dan aplikasi mobile Flutter pelanggan (Minpo Mobile) untuk cek tagihan, riwayat pemakaian, serta pelaporan gangguan.",
+        "targetValue": "Sistem komprehensif manajemen operasional ISP (Internet Service Provider) Jabbar23: engine billing berbasis Golang, dashboard monitoring Next.js, sinkronisasi area POP fiber optic, gateway Netpay API, automasi isolasi MikroTik API, dan aplikasi Flutter Minpo Mobile.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Sinkronisasi data pelanggan dan status koneksi real-time lintas Point of Presence (POP) area jaringan fiber, penanganan throughput transaksi tinggi billing engine, integrasi gateway Netpay API, notifikasi push Firebase berlatar belakang, penyimpanan dokumen bukti bayar di object storage RustFS (S3), serta pemenuhan standar arsitektur 16KB page size NDK dan obfuscation Proguard R8 pada aplikasi mobile Android.",
+        "targetValue": "Sinkronisasi data pelanggan lintas Point of Presence (POP) fiber, throughput transaksi tinggi billing engine, serta standar 16KB page size NDK.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Membangun backend service performa tinggi berbasis Golang dengan database PostgreSQL, web console responsif dengan Next.js, implementasi adapter Netpay payment callback, integrasi MikroTik RouterOS API untuk isolasi otomatis seketika, pipeline penyimpanan RustFS S3, automasi push notification via Firebase FCM, serta optimalisasi native toolchain NDK pada aplikasi Flutter Minpo Mobile.",
+        "targetValue": "Backend service Golang + PostgreSQL, web console Next.js, adapter Netpay, MikroTik RouterOS API, dan Flutter Minpo Mobile.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Golang, Next.js, Flutter, Dart, PostgreSQL, RustFS (S3), Firebase, Netpay Payment Gateway, MikroTik API, NDK",
+        "targetValue": "Golang, Next.js, Flutter, Dart, PostgreSQL, RustFS (S3), Firebase, Netpay, MikroTik API",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/jbr-minpo-dashboard.png",
+        "targetValue": "/uploads/velora/portfolio/jbr-minpo-dashboard.png",
+        "status": "different"
+      },
+      {
+        "sourceKey": "background_image_url",
+        "targetKey": "background_image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/jbr-minpo-mobile.jpg",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Radio",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "santrix-platform",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Santrix Platform — SaaS Manajemen Pesantren Multi-Tenant",
+        "targetValue": "Santrix Platform — SaaS Manajemen Pesantren Multi-Tenant",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "santrix-platform",
+        "targetValue": "santrix-platform",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "SaaS & Web App",
+        "targetValue": "SaaS & Web App",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Pondok Pesantren & Yayasan Pendidikan",
+        "targetValue": "Pondok Pesantren & Yayasan Pendidikan",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Ekosistem SaaS manajemen pondok pesantren berbasis cloud dengan arsitektur multi-tenant, mencakup pendaftaran santri baru, buku induk digital, pembayaran SPP otomatis, dan dashboard operasional real-time.",
+        "targetValue": "Ekosistem SaaS manajemen pondok pesantren berbasis cloud dengan arsitektur multi-tenant, mencakup pendaftaran santri baru, buku induk digital, pembayaran SPP otomatis, dan dashboard operasional real-time.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Mengelola isolasi data ratusan lembaga pesantren dalam satu sistem terpusat tanpa risiko kebocoran data antar-tenant serta query reporting yang tetap instan di bawah beban jutaan log transaksi.",
+        "targetValue": "Isolasi data ratusan lembaga pesantren tanpa risiko kebocoran antar-tenant dengan query reporting instan.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Mengimplementasikan database tenancy isolation dengan Laravel, scoped query otomatis, integrasi payment gateway virtual account, asynchronous job queue, dan cache multi-layer.",
+        "targetValue": "Database tenancy isolation Laravel 11, scoped query otomatis, payment gateway VA, queue, dan Redis cache.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Laravel 11, PostgreSQL, Multi-Tenant Architecture, Tailwind CSS, Redis, Docker",
+        "targetValue": "Laravel 11, PostgreSQL, Multi-Tenant, Tailwind CSS, Redis, Docker",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/santrix-platform.jpg",
+        "targetValue": "/uploads/velora/portfolio/santrix-platform.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Building2",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "santrix-suite",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Santrix Suite — Mobile App & Desktop POS Loket",
+        "targetValue": "Santrix Suite — Mobile App & Desktop POS Loket",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "santrix-suite",
+        "targetValue": "santrix-suite",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Mobile & Desktop",
+        "targetValue": "Mobile & Desktop",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Wali Santri & Tim Administrasi Pesantren",
+        "targetValue": "Wali Santri & Tim Administrasi Pesantren",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Aplikasi mobile wali santri berbasis Flutter untuk monitoring hafalan Qur'an dan riwayat pembayaran, dipadukan dengan aplikasi kasir desktop performa tinggi berbasis Tauri Rust untuk loket pembayaran santri offline.",
+        "targetValue": "Aplikasi mobile wali santri berbasis Flutter untuk monitoring hafalan Qur’an dan riwayat pembayaran, dipadukan dengan kasir desktop Tauri Rust untuk loket pembayaran offline.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menghadirkan aplikasi mobile yang responsif di ribuan perangkat wali santri serta aplikasi desktop loket pembayaran yang ringan tanpa membebani memori RAM komputer loket lama.",
+        "targetValue": "Mobile app responsif + aplikasi desktop loket yang sangat ringan di komputer lama.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Membangun mobile app dengan Flutter & Riverpod untuk caching offline, serta merakit desktop app dengan Tauri & Rust yang hanya mengonsumsi memori di bawah 50MB RAM.",
+        "targetValue": "Flutter & Riverpod offline cache, serta desktop app Tauri & Rust (< 50MB RAM).",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Flutter, Dart, Tauri, Rust, SQLite, REST API",
+        "targetValue": "Flutter, Dart, Tauri, Rust, SQLite, REST API",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/santrix-suite.jpg",
+        "targetValue": "/uploads/velora/portfolio/santrix-suite.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Smartphone",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "isp-jabbar23-system",
+    "targetId": 4,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "ISP-Jabbar23 — Sistem Billing & Manajemen Pelanggan ISP",
+        "targetValue": "ISP-Jabbar23 — Sistem Billing & Manajemen Pelanggan ISP",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "isp-jabbar23-system",
+        "targetValue": "isp-jabbar23-system",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Mobile & Desktop",
+        "targetValue": "Mobile & Desktop",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "ISP Jabbar23 & Mitra Jaringan",
+        "targetValue": "ISP Jabbar23 & Mitra Jaringan",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Solusi terpadu penyedia layanan internet (ISP): landing page pelanggan, portal registrasi paket, aplikasi mobile Flutter untuk cek tagihan & lapor gangguan, serta desktop billing app bagi staf teknisi lapangan.",
+        "targetValue": "Solusi terpadu ISP: landing page pelanggan, portal registrasi paket, aplikasi Flutter cek tagihan & lapor gangguan, serta desktop billing app teknisi.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Automasi isolasi jaringan bagi pelanggan yang jatuh tempo serta sinkronisasi data tagihan ribuan pelanggan secara instan ke perangkat router MikroTik.",
+        "targetValue": "Automasi isolasi jaringan pelanggan jatuh tempo dan sinkronisasi ke router MikroTik.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Integrasi API router MikroTik & Radius server, trigger auto-isolate melalui webhook pembayaran, serta notifikasi WhatsApp tagihan otomatis sebelum jatuh tempo.",
+        "targetValue": "Integrasi MikroTik API & Radius server, trigger auto-isolate webhook, serta notifikasi WA.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Flutter, Laravel, MikroTik API, Radius, MySQL, Tailwind CSS",
+        "targetValue": "Flutter, Laravel, MikroTik API, Radius, MySQL, Tailwind CSS",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/isp-jabbar23-system.jpg",
+        "targetValue": "/uploads/velora/portfolio/isp-jabbar23-system.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Radio",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "eduvera-platform",
+    "targetId": 5,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "EduVera — Integrated Education & Learning Management Platform",
+        "targetValue": "EduVera — Integrated Education & Learning Management Platform",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "eduvera-platform",
+        "targetValue": "eduvera-platform",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "EdTech & Akademik",
+        "targetValue": "EdTech & Akademik",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Sekolah Menengah & Lembaga Pelatihan Mandiri",
+        "targetValue": "Sekolah Menengah & Lembaga Pelatihan Mandiri",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Platform pembelajaran digital dan manajemen akademik interaktif dengan modul penugasan siswa, ujian online dengan perlindungan anti-cheat, bank soal terstruktur, dan analisis rapor Kurikulum Merdeka.",
+        "targetValue": "Platform pembelajaran digital dan manajemen akademik interaktif dengan modul penugasan, ujian online anti-cheat, bank soal, dan analisis rapor Kurikulum Merdeka.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menangani lonjakan koneksi serentak ratusan siswa saat ujian online tanpa terjadi kegagalan pengiriman jawaban akibat fluktuasi koneksi internet siswa.",
+        "targetValue": "Lonjakan koneksi serentak ratusan siswa saat ujian online dengan koneksi fluktuatif.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Arsitektur Next.js decoupled dengan backend Node.js teroptimasi, penyimpanan sementara jawaban di IndexedDB browser, dan sistem autosave berkala berlatar belakang.",
+        "targetValue": "Next.js decoupled + Node.js, IndexedDB autosave lokal dan sinkronisasi latar belakang.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Next.js 15, Node.js, Express, PostgreSQL, REST API, Tailwind CSS",
+        "targetValue": "Next.js 15, Node.js, Express, PostgreSQL, REST API, Tailwind CSS",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/eduvera-platform.jpg",
+        "targetValue": "/uploads/velora/portfolio/eduvera-platform.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "GraduationCap",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "velorablast-crm",
+    "targetId": 6,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "VeloraBlast & CS-Velora — WhatsApp Marketing & Multi-Agent CRM",
+        "targetValue": "VeloraBlast & CS-Velora — WhatsApp Marketing & Multi-Agent CRM",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "velorablast-crm",
+        "targetValue": "velorablast-crm",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Automasi & AI",
+        "targetValue": "Automasi & AI",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "UMKM & Korporasi Retail",
+        "targetValue": "UMKM & Korporasi Retail",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Engine automasi broadcast pesan WhatsApp massal berkecepatan tinggi dengan fitur anti-banned delay rotation, multi-device gateway, penandaan kontak (tagging), dan sistem customer service multi-agen terpusat.",
+        "targetValue": "Engine automasi broadcast pesan WhatsApp massal dengan anti-banned delay rotation, multi-device gateway, contact tagging, dan CRM customer service multi-agen.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menghindari risiko suspend/blokir nomor WhatsApp akibat lonjakan pengiriman pesan massal dan memastikan pesan promosi sampai tepat waktu ke ribuan prospek.",
+        "targetValue": "Menghindari risiko blokir nomor WA akibat lonjakan pengiriman pesan massal.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Algoritma humanized typing delay, random interval rotation, message queue berbasis Redis, serta sistem distribusi chat masuk ke agen CS aktif secara round-robin.",
+        "targetValue": "Humanized typing delay, random interval rotation, Redis queue, dan distribusi chat round-robin.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Next.js, Node.js, WebSocket, WhatsApp Multi-Device Protocol, Redis",
+        "targetValue": "Next.js, Node.js, WebSocket, WhatsApp Multi-Device, Redis",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/velorablast-crm.jpg",
+        "targetValue": "/uploads/velora/portfolio/velorablast-crm.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Bot",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "verapay-wallet",
+    "targetId": 7,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "VeraPay & Ve-Wallet — Digital Payment & Wallet Reconciliation Gateway",
+        "targetValue": "VeraPay & Ve-Wallet — Digital Payment & Wallet Reconciliation Gateway",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "verapay-wallet",
+        "targetValue": "verapay-wallet",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "FinTech & Kasir",
+        "targetValue": "FinTech & Kasir",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Platform Bisnis & Ekosistem Digital Velora",
+        "targetValue": "Platform Bisnis & Ekosistem Digital Velora",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Orkestrasi pembayaran digital dan dompet virtual internal yang memfasilitasi transaksi QRIS, Virtual Account, auto-split fee ke vendor/mitra, dan rekonsiliasi mutasi bank secara instan.",
+        "targetValue": "Orkestrasi pembayaran digital dan dompet virtual internal yang memfasilitasi QRIS, Virtual Account, auto-split fee mitra, dan rekonsiliasi mutasi bank instan.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menjamin integritas dan konsistensi transaksi finansial (ACID) serta mencegah double-spending atau selisih pencatatan mutasi saldo saat high concurrency.",
+        "targetValue": "Menjamin integritas transaksi finansial (ACID) serta mencegah double-spending pada high concurrency.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Implementasi transaksi berbasis atomic row-locking di PostgreSQL, idempotency key pada setiap request pembayaran, dan verifikasi webhook HMAC-SHA256.",
+        "targetValue": "Atomic row-locking PostgreSQL, idempotency key, dan verifikasi webhook HMAC-SHA256.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Go / Node.js, PostgreSQL, Redis, Payment Gateway API, Docker",
+        "targetValue": "Go, Node.js, PostgreSQL, Redis, Payment Gateway API, Docker",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/verapay-wallet.jpg",
+        "targetValue": "/uploads/velora/portfolio/verapay-wallet.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "CreditCard",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "velora-jobs-ats",
+    "targetId": 8,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Velora Jobs — Recruitment Portal & Applicant Tracking System (ATS)",
+        "targetValue": "Velora Jobs — Recruitment Portal & Applicant Tracking System (ATS)",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "velora-jobs-ats",
+        "targetValue": "velora-jobs-ats",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "SaaS & Web App",
+        "targetValue": "SaaS & Web App",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Perusahaan Rekrutmen & Job Seeker",
+        "targetValue": "Perusahaan Rekrutmen & Job Seeker",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Portal bursa kerja profesional terpadu dengan workflow Applicant Tracking System (ATS), filter kualifikasi pelamar otomatis, kanban board pelamar, dan jadwal wawancara terintegrasi.",
+        "targetValue": "Portal bursa kerja profesional terpadu dengan workflow ATS, filter kualifikasi pelamar otomatis, kanban board pelamar, dan jadwal wawancara.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menyaring ribuan berkas lamaran kerja yang masuk secara manual membutuhkan waktu berhari-hari bagi tim HR.",
+        "targetValue": "Penyaringan ribuan berkas lamaran manual memakan waktu berhari-hari bagi HR.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Sistem scoring kualifikasi kandidat otomatis, kanban board status pelamar (Screening, Interview, Offering), dan integrasi notifikasi WhatsApp/Email ke pelamar.",
+        "targetValue": "Scoring kandidat otomatis, kanban status pelamar, dan notifikasi WhatsApp/Email.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Next.js, Node.js, PostgreSQL, Tailwind CSS, REST API",
+        "targetValue": "Next.js, Node.js, PostgreSQL, Tailwind CSS, REST API",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/velora-jobs-ats.jpg",
+        "targetValue": "/uploads/velora/portfolio/velora-jobs-ats.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Users",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "dashboard-riyadlulhuda",
+    "targetId": 9,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Dashboard Riyadlul Huda — Multi-Role Pesantren & Financial Accounting",
+        "targetValue": "Dashboard Riyadlul Huda — Multi-Role Pesantren & Financial Accounting",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "dashboard-riyadlulhuda",
+        "targetValue": "dashboard-riyadlulhuda",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "EdTech & Akademik",
+        "targetValue": "EdTech & Akademik",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Pondok Pesantren Riyadlul Huda",
+        "targetValue": "Pondok Pesantren Riyadlul Huda",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Sistem tata kelola pondok pesantren terpadu: pembukuan kas bendahara (KAS-RH), pencatatan perizinan santri, inventaris sarana prasarana, serta pelaporan keuangan transparan.",
+        "targetValue": "Sistem tata kelola pondok pesantren terpadu: pembukuan kas bendahara (KAS-RH), pencatatan perizinan santri, inventaris sarana prasarana, serta pelaporan keuangan.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Pencatatan kas dan administrasi pondok yang tersebar di buku tulis fisik rentan selisih perhitungan dan sulit diaudit saat pelaporan tahunan.",
+        "targetValue": "Pencatatan kas di buku fisik rentan selisih dan sulit diaudit saat laporan tahunan.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Digitalisasi buku kas berpasangan (debit/kredit) otomatis dengan neraca saldo real-time, akses role bertingkat (Pimpinan, Bendahara, Pengurus), dan ekspor laporan PDF/Excel.",
+        "targetValue": "Buku kas berpasangan (debit/kredit) otomatis, neraca saldo real-time, dan ekspor PDF/Excel.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Laravel 11, Flutter, Tauri, MySQL, Tailwind CSS, Alpine.js",
+        "targetValue": "Laravel 11, Flutter, Tauri, MySQL, Tailwind CSS",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/dashboard-riyadlulhuda.jpg",
+        "targetValue": "/uploads/velora/portfolio/dashboard-riyadlulhuda.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Layers",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "skillage-absn-profiling",
+    "targetId": 10,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Skillage ABSN & Profiling — Smart Geofence Attendance & HR System",
+        "targetValue": "Skillage ABSN & Profiling — Smart Geofence Attendance & HR System",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "skillage-absn-profiling",
+        "targetValue": "skillage-absn-profiling",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Mobile & Desktop",
+        "targetValue": "Mobile & Desktop",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Manajemen Skillage & Korporat",
+        "targetValue": "Manajemen Skillage & Korporat",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Aplikasi presensi karyawan cerdas berbasis validasi radius geofencing GPS anti-fake GPS, deteksi biometrik wajah, dan sistem pemetaan profil kompetensi SDM.",
+        "targetValue": "Aplikasi presensi karyawan cerdas berbasis validasi radius geofencing GPS anti-fake GPS, deteksi biometrik wajah, dan pemetaan profil kompetensi SDM.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Kecurangan presensi karyawan menggunakan aplikasi Fake GPS atau titip absen yang merugikan perusahaan.",
+        "targetValue": "Kecurangan presensi karyawan menggunakan Fake GPS atau titip absen.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Algoritma deteksi mock provider OS Android/iOS, validasi lingkaran geofencing akurat hingga toleransi 5 meter, dan log kehadiran tamper-proof.",
+        "targetValue": "Deteksi mock provider Android/iOS, geofencing toleransi 5 meter, dan log tamper-proof.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Flutter, Cloud Database, Geolocation API, Biometric Auth, Node.js",
+        "targetValue": "Flutter, Cloud Database, Geolocation API, Biometric Auth, Node.js",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/skillage-absn-profiling.jpg",
+        "targetValue": "/uploads/velora/portfolio/skillage-absn-profiling.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "MapPin",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "dimzzy-ecommerce",
+    "targetId": 11,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Dimzzy E-Commerce & Retail Inventory Suite",
+        "targetValue": "Dimzzy E-Commerce & Retail Inventory Suite",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "dimzzy-ecommerce",
+        "targetValue": "dimzzy-ecommerce",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "E-Commerce & Profil",
+        "targetValue": "E-Commerce & Profil",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Brand Retail & Fashion Dimzzy",
+        "targetValue": "Brand Retail & Fashion Dimzzy",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Toko online e-commerce modern dengan katalog produk dinamis, keranjang belanja interaktif, kalkulator ongkir otomatis (RajaOngkir), dan sistem manajemen inventaris gudang.",
+        "targetValue": "Toko online e-commerce modern dengan katalog dinamis, keranjang belanja, kalkulator ongkir RajaOngkir, dan manajemen inventaris gudang.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Sinkronisasi stok barang antara etalase website dengan gudang fisik agar tidak terjadi overselling saat momen flash sale.",
+        "targetValue": "Sinkronisasi stok etalase website dengan gudang fisik saat flash sale.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Sistem reservasi stok sementara pada sesi checkout, auto-deduct saat pembayaran terkonfirmasi, dan notifikasi otomatis stok menipis ke admin gudang.",
+        "targetValue": "Reservasi stok sementara saat checkout, auto-deduct bayar, dan notifikasi stok menipis.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "React, Node.js, PostgreSQL, Midtrans, RajaOngkir API",
+        "targetValue": "React, Node.js, PostgreSQL, Midtrans, RajaOngkir API",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/dimzzy-ecommerce.jpg",
+        "targetValue": "/uploads/velora/portfolio/dimzzy-ecommerce.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "ShoppingCart",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "one-subscribe-billing",
+    "targetId": 12,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "One-Subscribe — SaaS Recurring Subscription & Billing Automation",
+        "targetValue": "One-Subscribe — SaaS Recurring Subscription & Billing Automation",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "one-subscribe-billing",
+        "targetValue": "one-subscribe-billing",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "SaaS & Web App",
+        "targetValue": "SaaS & Web App",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Penyedia Layanan Berlangganan & Digital Agency",
+        "targetValue": "Penyedia Layanan Berlangganan & Digital Agency",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Platform otomasi manajemen langganan berulang (recurring billing), invoice terjadwal otomatis, penanganan grace period, dan analitik metrik SaaS (MRR, Churn, ARR).",
+        "targetValue": "Platform otomasi manajemen langganan berulang, invoice terjadwal, grace period, dan analitik metrik SaaS (MRR, Churn, ARR).",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menghitung metrik pendapatan berulang secara akurat dan mengotomasi dunning management (penagihan kartu/VA gagal) tanpa membuat pelanggan frustrasi.",
+        "targetValue": "Menghitung metrik recurring revenue akurat dan otomasi dunning management.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Scheduler otomatis berbasis cron job dengan webhook payment gateway, auto-retry penagihan, dan reminder tagihan proaktif via WhatsApp & Email.",
+        "targetValue": "Scheduler cron job webhook payment gateway, auto-retry penagihan, dan reminder WA/Email.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Next.js, Node.js, PostgreSQL, Cron Worker, Tailwind CSS",
+        "targetValue": "Next.js, Node.js, PostgreSQL, Cron Worker, Tailwind CSS",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/one-subscribe-billing.jpg",
+        "targetValue": "/uploads/velora/portfolio/one-subscribe-billing.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Zap",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "profil-lembaga-portal",
+    "targetId": 13,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Profil Riyadlul Huda & As-Saodah — Official Institutional Web Portal",
+        "targetValue": "Profil Riyadlul Huda & As-Saodah — Official Institutional Web Portal",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "profil-lembaga-portal",
+        "targetValue": "profil-lembaga-portal",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "E-Commerce & Profil",
+        "targetValue": "E-Commerce & Profil",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Pondok Pesantren & Lembaga Madrasah",
+        "targetValue": "Pondok Pesantren & Lembaga Madrasah",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Portal profil kelembagaan resmi dengan desain modern, responsif mobile, dilengkapi galeri kegiatan interaktif, arsip warta, profil pengasuh, dan formulir pendaftaran santri baru terpadu.",
+        "targetValue": "Portal profil kelembagaan resmi dengan desain modern, galeri kegiatan, arsip warta, profil pengasuh, dan formulir pendaftaran santri baru.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menyajikan informasi kelembagaan yang padat dengan tampilan visual yang elegan, terpercaya, dan sangat cepat diakses dari ponsel berpita internet terbatas.",
+        "targetValue": "Menyajikan informasi kelembagaan padat dengan tampilan elegan dan cepat di koneksi terbatas.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Desain responsif mobile-first, optimasi Google PageSpeed 95+, integrasi CMS berita mandiri, dan integrasi WhatsApp pendaftaran one-click.",
+        "targetValue": "Desain mobile-first PageSpeed 95+, CMS berita mandiri, dan WhatsApp pendaftaran one-click.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Next.js, Tailwind CSS, Headless CMS, SEO Optimization, Cloudflare",
+        "targetValue": "Next.js, Tailwind CSS, Headless CMS, SEO, Cloudflare",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/profil-lembaga-portal.jpg",
+        "targetValue": "/uploads/velora/portfolio/profil-lembaga-portal.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Globe",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "data-analyst-report",
+    "targetId": 14,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Data-Analyst & Ve-Report — Business Intelligence & Automated Reporting Hub",
+        "targetValue": "Data-Analyst & Ve-Report — Business Intelligence & Automated Reporting Hub",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "data-analyst-report",
+        "targetValue": "data-analyst-report",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "SaaS & Web App",
+        "targetValue": "SaaS & Web App",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Manajemen Operasional & Eksekutif Perusahaan",
+        "targetValue": "Manajemen Operasional & Eksekutif Perusahaan",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Dashboard analitik intelijen bisnis interaktif dengan agregasi data multi-sumber, visualisasi tren transaksi, dan engine pencetakan laporan otomatis format PDF/Excel berkualitas tinggi.",
+        "targetValue": "Dashboard analitik intelijen bisnis interaktif dengan agregasi data multi-sumber, visualisasi tren transaksi, dan cetak laporan PDF/Excel.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Memproses ribuan baris log transaksi menjadi grafik insight visual dalam hitungan detik tanpa membebani browser pengguna.",
+        "targetValue": "Memproses ribuan baris log transaksi menjadi grafik insight dalam hitungan detik.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Pemrosesan data di sisi server (Server-Side Aggregation), indexing database teroptimasi, dan chart library berbasis Canvas performa tinggi.",
+        "targetValue": "Server-side aggregation, indexing database teroptimasi, dan Canvas chart performa tinggi.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "React, Next.js, Python, Chart.js, PostgreSQL, PDFKit",
+        "targetValue": "React, Next.js, Python, Chart.js, PostgreSQL, PDFKit",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/data-analyst-report.jpg",
+        "targetValue": "/uploads/velora/portfolio/data-analyst-report.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "BarChart3",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "rag-ai-automation",
+    "targetId": 15,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "RAG-Template & YT-Warmup — AI Knowledge Engine & Browser Automation",
+        "targetValue": "RAG-Template & YT-Warmup — AI Knowledge Engine & Browser Automation",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "rag-ai-automation",
+        "targetValue": "rag-ai-automation",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Automasi & AI",
+        "targetValue": "Automasi & AI",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Tim R&D Internal & Automasi Proses",
+        "targetValue": "Tim R&D Internal & Automasi Proses",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Implementasi kecerdasan buatan berbasis Retrieval-Augmented Generation (RAG) untuk query dokumen kontekstual serta daemon automasi browser tanpa kepala (headless) dengan Playwright.",
+        "targetValue": "Implementasi kecerdasan buatan berbasis Retrieval-Augmented Generation (RAG) untuk query dokumen kontekstual serta daemon automasi browser Playwright.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Menjaga performa vector similarity search tetap cepat dan daemon automasi browser berjalan stabil tanpa crash atau deteksi bot.",
+        "targetValue": "Menjaga performa vector similarity search tetap cepat dan daemon berjalan stabil.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Vector embedding pipeline dengan pgvector di PostgreSQL, chunking semantik cerdas, serta Playwright stealth profile emulation.",
+        "targetValue": "Vector embedding pgvector di PostgreSQL, chunking semantik, serta Playwright stealth profile.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Python, Playwright, Pgvector, Node.js, LangChain, OpenAI / Gemini",
+        "targetValue": "Python, Playwright, Pgvector, Node.js, LangChain, Gemini",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/rag-ai-automation.jpg",
+        "targetValue": "/uploads/velora/portfolio/rag-ai-automation.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Terminal",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "pos-skillage-retail",
+    "targetId": 16,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "POS-Skillage — Touchscreen Point of Sales & Thermal Print System",
+        "targetValue": "POS-Skillage — Touchscreen Point of Sales & Thermal Print System",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "pos-skillage-retail",
+        "targetValue": "pos-skillage-retail",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "FinTech & Kasir",
+        "targetValue": "FinTech & Kasir",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Merchant Retail & Toko Offline",
+        "targetValue": "Merchant Retail & Toko Offline",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Sistem Point of Sale (POS) kasir touchscreen dengan pencarian barcode instan, cetak struk printer thermal Bluetooth/USB, laci kas otomatis, dan sinkronisasi transaksi offline-first.",
+        "targetValue": "Sistem POS kasir touchscreen dengan barcode scanner, cetak struk thermal Bluetooth/USB, laci kas otomatis, dan sinkronisasi offline-first.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Operasional kasir tidak boleh terhenti sedikitpun ketika koneksi internet toko sedang tidak stabil atau padam.",
+        "targetValue": "Operasional kasir tidak boleh terhenti ketika koneksi internet toko padam.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Arsitektur offline-first menggunakan IndexedDB lokal, antrian transaksi offline otomatis, dan auto-sync ke server saat koneksi pulih.",
+        "targetValue": "Arsitektur offline-first IndexedDB, antrian transaksi lokal, dan auto-sync saat online.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "React, Electron / Tauri, IndexedDB, Web Bluetooth API, PostgreSQL",
+        "targetValue": "React, Electron, Tauri, IndexedDB, Web Bluetooth, PostgreSQL",
+        "status": "different"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/pos-skillage-retail.jpg",
+        "targetValue": "/uploads/velora/portfolio/pos-skillage-retail.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "CreditCard",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "portfolio_projects",
+    "sourceRecord": "erp-sekolah-akademik",
+    "targetId": 17,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "ERP-Sekolah — Sistem Informasi Manajemen Akademik & PPDB",
+        "targetValue": "ERP-Sekolah — Sistem Informasi Manajemen Akademik & PPDB",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "erp-sekolah-akademik",
+        "targetValue": "erp-sekolah-akademik",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "EdTech & Akademik",
+        "targetValue": "EdTech & Akademik",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "client",
+        "targetKey": "client",
+        "sourceValue": "Sekolah Menengah Kejuruan & Yayasan Pendidikan",
+        "targetValue": "Sekolah Menengah Kejuruan & Yayasan Pendidikan",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Sistem ERP sekolah komprehensif mengelola Penerimaan Peserta Didik Baru (PPDB), pembagian kelas, jadwal mengajar guru anti-bentrok, inventaris laboratorium, dan penilaian rapor digital.",
+        "targetValue": "Sistem ERP sekolah komprehensif mengelola PPDB, pembagian kelas, jadwal mengajar anti-bentrok, inventaris lab, dan penilaian rapor digital.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "challenge",
+        "targetKey": "challenge",
+        "sourceValue": "Kompleksitas penyusunan jam mengajar guru dan jadwal mata pelajaran yang seringkali terjadi bentrok jadwal penggunaan ruang kelas/lab.",
+        "targetValue": "Kompleksitas penyusunan jam mengajar guru dan penggunaan ruang kelas/lab.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "solution",
+        "targetKey": "solution",
+        "sourceValue": "Algoritma deteksi bentrok jadwal otomatis, visualisasi matriks jadwal kelas interaktif, dan portal mandiri guru & wali murid.",
+        "targetValue": "Algoritma deteksi bentrok jadwal otomatis, matriks interaktif, dan portal wali murid.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "tech",
+        "targetKey": "tech",
+        "sourceValue": "Laravel 11, Livewire, MySQL, Tailwind CSS, Alpine.js",
+        "targetValue": "Laravel 11, Livewire, MySQL, Tailwind CSS, Alpine.js",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/erp-sekolah-akademik.jpg",
+        "targetValue": "/uploads/velora/portfolio/erp-sekolah-akademik.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "GraduationCap",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "testimonials",
+    "sourceRecord": "Ustadz Ahmad Fauzi",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "content",
+        "targetKey": "content",
+        "sourceValue": "Velora sangat membantu digitalisasi administrasi pesantren kami. Sistem bendahara terintegrasi WA membuat pembayaran SPP santri jadi transparan dan auto-reconcile.",
+        "targetValue": "Velora sangat membantu digitalisasi administrasi pesantren kami. Sistem bendahara terintegrasi WA membuat pembayaran SPP santri jadi transparan dan auto-reconcile.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Ustadz Ahmad Fauzi",
+        "targetValue": "Ustadz Ahmad Fauzi",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "avatar_url",
+        "targetKey": "avatar_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-ustadz-ahmad-fauzi.jpg",
+        "targetValue": "/uploads/velora/testimonials/avatar-ustadz-ahmad-fauzi.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "role",
+        "targetKey": "role",
+        "sourceValue": "Pimpinan Lembaga",
+        "targetValue": "Pimpinan Lembaga",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "company",
+        "targetKey": "company",
+        "sourceValue": "Pesantren Al-Hikmah",
+        "targetValue": "Pesantren Al-Hikmah",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "rating",
+        "targetKey": "rating",
+        "sourceValue": 5,
+        "targetValue": 5,
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "testimonials",
+    "sourceRecord": "Rizky Pratama",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "content",
+        "targetKey": "content",
+        "sourceValue": "Deploy website company profile dan landing page selesai dalam hitungan hari. Loading super cepat, skor PageSpeed 99, dan langsung dapat klien dari Google.",
+        "targetValue": "Deploy website company profile dan landing page selesai dalam hitungan hari. Loading super cepat, skor PageSpeed 99, dan langsung dapat klien dari Google.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Rizky Pratama",
+        "targetValue": "Rizky Pratama",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "avatar_url",
+        "targetKey": "avatar_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-rizky-pratama.jpg",
+        "targetValue": "/uploads/velora/testimonials/avatar-rizky-pratama.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "role",
+        "targetKey": "role",
+        "sourceValue": "Founder & Director",
+        "targetValue": "Founder & Director",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "company",
+        "targetKey": "company",
+        "sourceValue": "CV Digital Kreasi",
+        "targetValue": "CV Digital Kreasi",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "rating",
+        "targetKey": "rating",
+        "sourceValue": 5,
+        "targetValue": 5,
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "testimonials",
+    "sourceRecord": "Siti Nurhaliza",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "content",
+        "targetKey": "content",
+        "sourceValue": "Integrasi payment gateway QRIS dan Virtual Account untuk platform kami berjalan lancar. Notifikasi WhatsApp instan sangat diapresiasi oleh pelanggan.",
+        "targetValue": "Integrasi payment gateway QRIS dan Virtual Account untuk platform kami berjalan lancar. Notifikasi WhatsApp instan sangat diapresiasi oleh pelanggan.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Siti Nurhaliza",
+        "targetValue": "Siti Nurhaliza",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "avatar_url",
+        "targetKey": "avatar_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-siti-nurhaliza.jpg",
+        "targetValue": "/uploads/velora/testimonials/avatar-siti-nurhaliza.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "role",
+        "targetKey": "role",
+        "sourceValue": "Operasional Bisnis",
+        "targetValue": "Operasional Bisnis",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "company",
+        "targetKey": "company",
+        "sourceValue": "Retail Prima Hub",
+        "targetValue": "Retail Prima Hub",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "rating",
+        "targetKey": "rating",
+        "sourceValue": 5,
+        "targetValue": 5,
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "testimonials",
+    "sourceRecord": "Naura Maulia",
+    "targetId": 4,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "content",
+        "targetKey": "content",
+        "sourceValue": "Website resmi kami jadi jauh lebih representatif dan terpercaya di mata klien korporat. Tim Velora sangat responsif dalam maintenance dan implementasi SLA sistem.",
+        "targetValue": "Website resmi kami jadi jauh lebih representatif dan terpercaya di mata klien korporat. Tim Velora sangat responsif dalam maintenance dan implementasi SLA sistem.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Naura Maulia",
+        "targetValue": "Naura Maulia",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "avatar_url",
+        "targetKey": "avatar_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-naura-maulia.jpg",
+        "targetValue": "/uploads/velora/testimonials/avatar-naura-maulia.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "role",
+        "targetKey": "role",
+        "sourceValue": "Direktur",
+        "targetValue": "Direktur",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "company",
+        "targetKey": "company",
+        "sourceValue": "CV Maju Jaya",
+        "targetValue": "CV Maju Jaya",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "rating",
+        "targetKey": "rating",
+        "sourceValue": 5,
+        "targetValue": 5,
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "testimonials",
+    "sourceRecord": "Ibu Dewi Kartika",
+    "targetId": 5,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "content",
+        "targetKey": "content",
+        "sourceValue": "Sistem e-rapor dan administrasi santri yang dibuatkan sangat intuitif. Guru dan staf tata usaha kami bisa langsung menggunakannya tanpa kendala.",
+        "targetValue": "Sistem e-rapor dan administrasi santri yang dibuatkan sangat intuitif. Guru dan staf tata usaha kami bisa langsung menggunakannya tanpa kendala.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Ibu Dewi Kartika",
+        "targetValue": "Ibu Dewi Kartika",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "avatar_url",
+        "targetKey": "avatar_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-ibu-dewi-kartika.jpg",
+        "targetValue": "/uploads/velora/testimonials/avatar-ibu-dewi-kartika.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "role",
+        "targetKey": "role",
+        "sourceValue": "Kepala Kurikulum",
+        "targetValue": "Kepala Kurikulum",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "company",
+        "targetKey": "company",
+        "sourceValue": "SMP & MA Terpadu",
+        "targetValue": "SMP & MA Terpadu",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "rating",
+        "targetKey": "rating",
+        "sourceValue": 5,
+        "targetValue": 5,
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "testimonials",
+    "sourceRecord": "Andi Wijaya",
+    "targetId": 6,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "content",
+        "targetKey": "content",
+        "sourceValue": "Server stabil tanpa downtime, penataan database rapi, dan keamanan data terjamin. Partner teknologi terbaik untuk jangka panjang.",
+        "targetValue": "Server stabil tanpa downtime, penataan database rapi, dan keamanan data terjamin. Partner teknologi terbaik untuk jangka panjang.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Andi Wijaya",
+        "targetValue": "Andi Wijaya",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "avatar_url",
+        "targetKey": "avatar_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-andi-wijaya.jpg",
+        "targetValue": "/uploads/velora/testimonials/avatar-andi-wijaya.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "role",
+        "targetKey": "role",
+        "sourceValue": "Head of Technology",
+        "targetValue": "Head of Technology",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "company",
+        "targetKey": "company",
+        "sourceValue": "Logistics Prima",
+        "targetValue": "Logistics Prima",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "rating",
+        "targetKey": "rating",
+        "sourceValue": 5,
+        "targetValue": 5,
+        "status": "identical"
+      }
+    ]
+  },
+  {
+    "table": "blog_posts",
+    "sourceRecord": "arsitektur-flutter-aplikasi-pelanggan-isp",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Arsitektur Flutter untuk Layanan Mandiri Pelanggan ISP: Clean Code & Offline-First Sync",
+        "targetValue": "Arsitektur Flutter untuk Layanan Mandiri Pelanggan ISP: Clean Code & Offline-First Sync",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Mobile Apps",
+        "targetValue": "Mobile Apps",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "arsitektur-flutter-aplikasi-pelanggan-isp",
+        "targetValue": "arsitektur-flutter-aplikasi-pelanggan-isp",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "excerpt",
+        "targetKey": "excerpt",
+        "sourceValue": "Desain arsitektur mobile Flutter offline-first dengan reactive state management dan sync queue untuk layanan mandiri ribuan pelanggan ISP.",
+        "targetValue": "Desain arsitektur mobile Flutter offline-first dengan reactive state management dan sync queue untuk layanan mandiri ribuan pelanggan ISP.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "author",
+        "targetKey": "author",
+        "sourceValue": "Tim Engineer Velora",
+        "targetValue": "Tim Engineer Velora",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "created_at",
+        "targetKey": "created_at",
+        "sourceValue": "2026-09-04",
+        "targetValue": "2026-12-13T16:54:06.035035+07:00",
+        "status": "different"
+      },
+      {
+        "sourceKey": "read_time",
+        "targetKey": "read_time",
+        "sourceValue": "6 menit",
+        "targetValue": "6 menit",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/blog/blog-flutter-isp-architecture.jpg",
+        "targetValue": "/uploads/velora/blog/blog-flutter-isp-architecture.jpg",
+        "status": "different"
+      }
+    ]
+  },
+  {
+    "table": "blog_posts",
+    "sourceRecord": "arsitektur-backend-golang-billing-isp",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Mengapa Kami Memilih Golang Dibanding PHP/Laravel untuk Core Billing ISP Jutaan Transaksi",
+        "targetValue": "Mengapa Kami Memilih Golang Dibanding PHP/Laravel untuk Core Billing ISP Jutaan Transaksi",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Backend Engineering",
+        "targetValue": "Backend Engineering",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "arsitektur-backend-golang-billing-isp",
+        "targetValue": "arsitektur-backend-golang-billing-isp",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "excerpt",
+        "targetKey": "excerpt",
+        "sourceValue": "Analisis teknis arsitektur high-concurrency billing ISP: perbandingan memory footprint goroutine vs worker process PHP, latency, dan throughput.",
+        "targetValue": "Analisis teknis arsitektur high-concurrency billing ISP: perbandingan memory footprint goroutine vs worker process PHP, latency, dan throughput.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "author",
+        "targetKey": "author",
+        "sourceValue": "Tim Engineer Velora",
+        "targetValue": "Tim Engineer Velora",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "created_at",
+        "targetKey": "created_at",
+        "sourceValue": "2026-09-04",
+        "targetValue": "2026-12-13T16:54:06.035707+07:00",
+        "status": "different"
+      },
+      {
+        "sourceKey": "read_time",
+        "targetKey": "read_time",
+        "sourceValue": "7 menit",
+        "targetValue": "7 menit",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/blog/blog-golang-billing-architecture.jpg",
+        "targetValue": "/uploads/velora/blog/blog-golang-billing-architecture.jpg",
+        "status": "different"
+      }
+    ]
+  },
+  {
+    "table": "blog_posts",
+    "sourceRecord": "otomasi-isolasi-pelanggan-isp-mikrotik-netpay",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Otomasi Isolasi Pelanggan ISP: Arsitektur MikroTik API, Netpay Gateway, dan Aplikasi Flutter",
+        "targetValue": "Otomasi Isolasi Pelanggan ISP: Arsitektur MikroTik API, Netpay Gateway, dan Aplikasi Flutter",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "category",
+        "targetKey": "category",
+        "sourceValue": "Network Automation",
+        "targetValue": "Network Automation",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "slug",
+        "targetKey": "slug",
+        "sourceValue": "otomasi-isolasi-pelanggan-isp-mikrotik-netpay",
+        "targetValue": "otomasi-isolasi-pelanggan-isp-mikrotik-netpay",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "excerpt",
+        "targetKey": "excerpt",
+        "sourceValue": "Bagaimana integrasi MikroTik RouterOS API, webhook payment gateway, dan app pelanggan memproses re-aktivasi jaringan internet di bawah 2 detik.",
+        "targetValue": "Bagaimana integrasi MikroTik RouterOS API, webhook payment gateway, dan app pelanggan memproses re-aktivasi jaringan internet di bawah 2 detik.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "author",
+        "targetKey": "author",
+        "sourceValue": "Tim Engineer Velora",
+        "targetValue": "Tim Engineer Velora",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "created_at",
+        "targetKey": "created_at",
+        "sourceValue": "2026-09-04",
+        "targetValue": "2026-12-13T16:54:06.036197+07:00",
+        "status": "different"
+      },
+      {
+        "sourceKey": "read_time",
+        "targetKey": "read_time",
+        "sourceValue": "8 menit",
+        "targetValue": "8 menit",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "image_url",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/blog/blog-mikrotik-netpay-isolation.jpg",
+        "targetValue": "/uploads/velora/blog/blog-mikrotik-netpay-isolation.jpg",
+        "status": "different"
+      }
+    ]
+  },
+  {
+    "table": "faqs",
+    "sourceRecord": "Apakah website saya butuh database?",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Database",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "question",
+        "targetKey": "question",
+        "sourceValue": "Apakah website saya butuh database?",
+        "targetValue": "Apakah website saya butuh database?",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "answer",
+        "targetKey": "answer",
+        "sourceValue": "Tidak selalu. Untuk website profil perusahaan sederhana, landing page promosi, atau katalog produk statis, tanpa database justru membuat website lebih cepat dan hemat biaya. Namun jika Anda membutuhkan autentikasi pengguna, sistem kasir/bendahara, atau dashboard CMS pengelola konten, kami akan pasangkan database PostgreSQL/Supabase terenkripsi.",
+        "targetValue": "Tidak selalu. Untuk website profil perusahaan sederhana, landing page promosi, atau katalog produk statis, tanpa database justru membuat website lebih cepat dan hemat biaya. Namun jika Anda membutuhkan autentikasi pengguna, sistem kasir/bendahara, atau dashboard CMS pengelola konten, kami akan pasangkan database PostgreSQL terenkripsi.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "highlight",
+        "targetKey": "highlight",
+        "sourceValue": "Profil statis = super cepat tanpa database • Sistem interaktif/CMS = database PostgreSQL aman.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "faqs",
+    "sourceRecord": "Di mana website dan sistem kami akan dihosting?",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Server",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "question",
+        "targetKey": "question",
+        "sourceValue": "Di mana website dan sistem kami akan dihosting?",
+        "targetValue": "Di mana website dan sistem kami akan dihosting?",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "answer",
+        "targetKey": "answer",
+        "sourceValue": "Kami mendeploy di infrastruktur cloud global performa tinggi (Vercel, Cloudflare, atau VPS dedicated seperti DigitalOcean/Biznet). Sudah termasuk sertifikasi keamanan HTTPS/SSL Grade A+ otomatis, proteksi DDoS, dan backup database otomatis harian.",
+        "targetValue": "Kami mendeploy di infrastruktur cloud global performa tinggi (Cloudflare, atau VPS dedicated seperti DigitalOcean/Biznet). Sudah termasuk sertifikasi keamanan HTTPS/SSL Grade A+ otomatis, proteksi DDoS, dan backup database otomatis harian.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "highlight",
+        "targetKey": "highlight",
+        "sourceValue": "Server cloud SSD cepat + HTTPS SSL Grade A+ + proteksi DDoS sudah termasuk.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "faqs",
+    "sourceRecord": "Bagaimana jika terjadi error atau butuh bantuan darurat?",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Wrench",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "question",
+        "targetKey": "question",
+        "sourceValue": "Bagaimana jika terjadi error atau butuh bantuan darurat?",
+        "targetValue": "Bagaimana jika terjadi error atau butuh bantuan darurat?",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "answer",
+        "targetKey": "answer",
+        "sourceValue": "Seluruh proyek di Velora mendapatkan garansi pemeliharaan aktif setelah serah terima. Anda dapat langsung menghubungi technical support kami melalui jalur khusus WhatsApp dengan SLA tanggapan cepat.",
+        "targetValue": "Seluruh proyek di Velora mendapatkan garansi pemeliharaan aktif setelah serah terima. Anda dapat langsung menghubungi technical support kami melalui jalur khusus WhatsApp dengan SLA tanggapan cepat.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "highlight",
+        "targetKey": "highlight",
+        "sourceValue": "Dedicated WhatsApp Support + Garansi bugfix aktif 30-90 hari.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "faqs",
+    "sourceRecord": "Berapa lama estimasi pengerjaan hingga website go-live?",
+    "targetId": 4,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "Clock",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "question",
+        "targetKey": "question",
+        "sourceValue": "Berapa lama estimasi pengerjaan hingga website go-live?",
+        "targetValue": "Berapa lama estimasi pengerjaan hingga website go-live?",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "answer",
+        "targetKey": "answer",
+        "sourceValue": "Jasa cepat (deploy server/domain) selesai dalam 1-3 hari kerja. Website Company Profile dan Landing Page profesional diselesaikan dalam 1-2 minggu. Sementara sistem manajemen sekolah/pesantren terintegrasi memerlukan sprint 2-4 minggu dengan sesi pelatihan staf.",
+        "targetValue": "Jasa cepat (deploy server/domain) selesai dalam 1-3 hari kerja. Website Company Profile dan Landing Page profesional diselesaikan dalam 1-2 minggu. Sementara sistem manajemen sekolah/pesantren terintegrasi memerlukan sprint 2-4 minggu dengan sesi pelatihan staf.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "highlight",
+        "targetKey": "highlight",
+        "sourceValue": "Jasa Cepat: 1-3 hari • Company Profile: 1-2 minggu • Sistem Terpadu: 2-4 minggu.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "faqs",
+    "sourceRecord": "Apakah ada batasan revisi selama proses pembuatan?",
+    "targetId": 5,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "RefreshCw",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "question",
+        "targetKey": "question",
+        "sourceValue": "Apakah ada batasan revisi selama proses pembuatan?",
+        "targetValue": "Apakah ada batasan revisi selama proses pembuatan?",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "answer",
+        "targetKey": "answer",
+        "sourceValue": "Kami menerapkan fase review bertahap (Wireframe -> Desain -> Integrasi Kode). Revisi tidak dibatasi selama masih dalam lingkup kesepakatan fitur awal, hingga Anda puas 100% sebelum peluncuran resmi.",
+        "targetValue": "Kami menerapkan fase review bertahap (Wireframe -> Desain -> Integrasi Kode). Revisi tidak dibatasi selama masih dalam lingkup kesepakatan fitur awal, hingga Anda puas 100% sebelum peluncuran resmi.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "highlight",
+        "targetKey": "highlight",
+        "sourceValue": "Review bertahap tanpa batas revisi selama dalam cakupan kesepakatan awal.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "faqs",
+    "sourceRecord": "Bagaimana skema pembayaran di Velora ID?",
+    "targetId": 6,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon",
+        "targetKey": "icon",
+        "sourceValue": {
+          "sourceExpression": "CreditCard",
+          "executed": false
+        },
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "question",
+        "targetKey": "question",
+        "sourceValue": "Bagaimana skema pembayaran di Velora ID?",
+        "targetValue": "Bagaimana skema pembayaran di Velora ID?",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "answer",
+        "targetKey": "answer",
+        "sourceValue": "Sangat transparan dan fleksibel. Untuk proyek pengembangan sistem, kami menggunakan skema termin (DP 50% di awal pengerjaan, dan sisa pelunasan setelah sistem selesai diuji dan siap diluncurkan). Pembayaran mendukung transfer bank dan Virtual Account.",
+        "targetValue": "Sangat transparan dan fleksibel. Untuk proyek pengembangan sistem, kami menggunakan skema termin (DP 50% di awal pengerjaan, dan sisa pelunasan setelah sistem selesai diuji dan siap diluncurkan). Pembayaran mendukung transfer bank dan Virtual Account.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "highlight",
+        "targetKey": "highlight",
+        "sourceValue": "Skema termin aman: DP 50% -> Pelunasan setelah verifikasi sistem selesai.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "about_content",
+    "sourceRecord": 0,
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "storyTitle",
+        "targetKey": "title",
+        "sourceValue": "Sejarah Velora",
+        "targetValue": "Mengenal Velora ID",
+        "status": "different"
+      },
+      {
+        "sourceKey": "paragraphs",
+        "targetKey": "description",
+        "sourceValue": [
+          "Velora didirikan pada tahun 2023 dengan visi sederhana: menjembatani kesenjangan antara teknologi canggih dan kebutuhan bisnis praktis. Bermula dari sebuah tim kecil pengembang yang passionate, kami berkembang menjadi konsultan transformasi digital yang melayani berbagai industri.",
+          "Nama \"Velora\" diambil dari kata \"Velocity\" (kecepatan) dan \"Aurora\" (cahaya baru), melambangkan komitmen kami untuk membawa percepatan dan perspektif baru bagi setiap klien kami. Kami percaya bahwa teknologi bukan hanya alat, tetapi katalis untuk perubahan positif."
+        ],
+        "targetValue": "Velora didirikan pada tahun 2023 di Bandung dengan visi menjembatani kesenjangan antara teknologi modern dan kebutuhan bisnis praktis—melayani lembaga pendidikan, pesantren, ISP, dan UMKM nasional.",
+        "status": "different"
+      },
+      {
+        "sourceKey": "imageUrl",
+        "targetKey": "image_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/about/studio-office-environment.jpg",
+        "targetValue": "/uploads/velora/about/studio-office-environment.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "stats",
+        "targetKey": "stats_json",
+        "sourceValue": [
+          {
+            "value": 50,
+            "label": "Proyek Selesai",
+            "suffix": "+"
+          },
+          {
+            "value": 98,
+            "label": "Klien Puas",
+            "suffix": "%"
+          }
+        ],
+        "targetValue": [
+          {
+            "label": "Proyek Selesai",
+            "value": "50+"
+          },
+          {
+            "label": "Klien Puas",
+            "value": "98%"
+          },
+          {
+            "label": "Uptime SLA",
+            "value": "99.9%"
+          }
+        ],
+        "status": "different"
+      }
+    ]
+  },
+  {
+    "table": "founder",
+    "sourceRecord": "Founder & Lead Architect",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "name",
+        "targetKey": "name",
+        "sourceValue": "Mahin Utsman Nawawi, S.H.",
+        "targetValue": "Mahin Utsman Nawawi, S.H.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Founder & Lead Architect",
+        "targetValue": "Founder & Lead Architect",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "photo_url",
+        "targetKey": "photo_url",
+        "sourceValue": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/founder/founder.jpg",
+        "targetValue": "/uploads/velora/founder.jpg",
+        "status": "different"
+      },
+      {
+        "sourceKey": "bio_paragraphs",
+        "targetKey": "bio_json",
+        "sourceValue": [
+          "Seorang Sarjana Hukum yang mendedikasikan diri pada arsitektur perangkat lunak modern dan rekayasa web berkinerja tinggi. Perpaduan latar belakang legalitas formal dan keahlian teknis menghadirkan cara pandang holistik: membangun infrastruktur digital yang tidak hanya responsif dan terukur, tetapi juga patuh terhadap tata kelola dan kepastian hukum.",
+          "Berbasis di Pasirjambu, Bandung, mendirikan Velora ID pada tahun 2023 dengan komitmen jelas: menghadirkan solusi teknologi berstandar korporasi yang dapat diakses oleh lembaga pendidikan, pesantren, dan UMKM nasional."
+        ],
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "stats",
+        "targetKey": "stats_json",
+        "sourceValue": [
+          {
+            "value": "50+",
+            "label": "Proyek Selesai"
+          },
+          {
+            "value": "2023",
+            "label": "Tahun Berdiri"
+          },
+          {
+            "value": "99.9%",
+            "label": "Uptime Standard"
+          }
+        ],
+        "targetValue": [
+          {
+            "label": "Proyek Selesai",
+            "value": "50+"
+          },
+          {
+            "label": "Tahun Berdiri",
+            "value": "2023"
+          },
+          {
+            "label": "Uptime Standard",
+            "value": "99.9%"
+          }
+        ],
+        "status": "identical"
+      },
+      {
+        "sourceKey": "social_links",
+        "targetKey": "social_links_json",
+        "sourceValue": [
+          {
+            "type": "whatsapp",
+            "href": "https://wa.me/6285117776596",
+            "label": "WhatsApp"
+          },
+          {
+            "type": "linkedin",
+            "href": "https://www.linkedin.com/in/mahin-utsman-nawawi-s-h-3b4758379/",
+            "label": "LinkedIn"
+          },
+          {
+            "type": "tiktok",
+            "href": "https://www.tiktok.com/@velora002",
+            "label": "TikTok"
+          },
+          {
+            "type": "github",
+            "href": "https://github.com/mahinutsmannawawi20-svg",
+            "label": "GitHub"
+          }
+        ],
+        "targetValue": {
+          "github": "https://github.com/mahinutsmannawawi20-svg",
+          "tiktok": "https://www.tiktok.com/@velora002",
+          "linkedin": "https://www.linkedin.com/in/mahin-utsman-nawawi-s-h-3b4758379/",
+          "whatsapp": "https://wa.me/6285117776596"
+        },
+        "status": "different"
+      }
+    ]
+  },
+  {
+    "table": "workflow_steps",
+    "sourceRecord": "Discovery & Briefing",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "MessageSquare",
+        "targetValue": "MessageSquare",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Discovery & Briefing",
+        "targetValue": "Discovery & Briefing",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Diskusi intensif untuk membedah problem proses bisnis, arsitektur data, dan target solusi digital yang ingin dicapai.",
+        "targetValue": "Diskusi intensif untuk membedah problem proses bisnis, arsitektur data, dan target solusi digital yang ingin dicapai.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "phase",
+        "targetKey": "phase",
+        "sourceValue": "TAHAP 01",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "sla",
+        "targetKey": "sla",
+        "sourceValue": "1-2 Hari",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "workflow_steps",
+    "sourceRecord": "Spesifikasi & Prototipe",
+    "targetId": 2,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "FileSearch",
+        "targetValue": "FileSearch",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Spesifikasi & Prototipe",
+        "targetValue": "Spesifikasi & Prototipe",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Penyusunan blueprint arsitektur sistem, wireframe alur pengguna, serta proposal biaya & timeline yang transparan.",
+        "targetValue": "Penyusunan blueprint arsitektur sistem, wireframe alur pengguna, serta proposal biaya & timeline yang transparan.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "phase",
+        "targetKey": "phase",
+        "sourceValue": "TAHAP 02",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "sla",
+        "targetKey": "sla",
+        "sourceValue": "2-4 Hari",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "workflow_steps",
+    "sourceRecord": "Development & Integrasi",
+    "targetId": 3,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Code2",
+        "targetValue": "Code2",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Development & Integrasi",
+        "targetValue": "Development & Integrasi",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Eksekusi coding dengan prinsip clean architecture, integrasi database, payment gateway, dan pengujian berkala.",
+        "targetValue": "Eksekusi coding dengan prinsip clean architecture, integrasi database, payment gateway, dan pengujian berkala.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "phase",
+        "targetKey": "phase",
+        "sourceValue": "TAHAP 03",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "sla",
+        "targetKey": "sla",
+        "sourceValue": "Sprint 1-3 Minggu",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "workflow_steps",
+    "sourceRecord": "Deploy, Pelatihan & Garansi",
+    "targetId": 4,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "icon_name",
+        "targetKey": "icon_name",
+        "sourceValue": "Rocket",
+        "targetValue": "Rocket",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "title",
+        "targetKey": "title",
+        "sourceValue": "Deploy, Pelatihan & Garansi",
+        "targetValue": "Deploy, Pelatihan & Garansi",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "description",
+        "targetKey": "description",
+        "sourceValue": "Peluncuran live ke server VPS, serah terima data, panduan staf lembaga, serta pendampingan garansi bugfix.",
+        "targetValue": "Peluncuran live ke server VPS, serah terima data, panduan staf lembaga, serta pendampingan garansi bugfix.",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "phase",
+        "targetKey": "phase",
+        "sourceValue": "TAHAP 04",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "sla",
+        "targetKey": "sla",
+        "sourceValue": "Garansi Aktif",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  },
+  {
+    "table": "legalitas",
+    "sourceRecord": "3110250097422",
+    "targetId": 1,
+    "matchPolicy": "exact stable slug/question/title/name/nib; unmatched never guessed by index",
+    "fields": [
+      {
+        "sourceKey": "nib",
+        "targetKey": "nib",
+        "sourceValue": "3110250097422",
+        "targetValue": "3110250097422",
+        "status": "identical"
+      },
+      {
+        "sourceKey": "status",
+        "targetKey": "status",
+        "sourceValue": "AKTIF / TERBIT",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "nama_usaha",
+        "targetKey": "nama_usaha",
+        "sourceValue": "Velora ID",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "nama_usaha_sub",
+        "targetKey": "nama_usaha_sub",
+        "sourceValue": "Digital Services",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "pemilik",
+        "targetKey": "pemilik",
+        "sourceValue": "Mahin Utsman Nawawi, S.H.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "pemilik_title",
+        "targetKey": "pemilik_title",
+        "sourceValue": "Founder & CEO",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "domisili",
+        "targetKey": "domisili",
+        "sourceValue": "Kabupaten Bandung",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "domisili_sub",
+        "targetKey": "domisili_sub",
+        "sourceValue": "Jawa Barat, Indonesia",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "tanggal_terbit",
+        "targetKey": "tanggal_terbit",
+        "sourceValue": "31 Oktober 2025",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "tanggal_terbit_sub",
+        "targetKey": "tanggal_terbit_sub",
+        "sourceValue": "via Sistem OSS",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "perizinan_text",
+        "targetKey": "perizinan_text",
+        "sourceValue": "Perizinan Berbasis Risiko",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "perizinan_sub",
+        "targetKey": "perizinan_sub",
+        "sourceValue": "Tingkat Risiko Rendah",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "skala_text",
+        "targetKey": "skala_text",
+        "sourceValue": "Skala Usaha Mikro",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "skala_sub",
+        "targetKey": "skala_sub",
+        "sourceValue": "Terverifikasi OSS",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "wilayah_desc",
+        "targetKey": "wilayah_desc",
+        "sourceValue": "Seluruh Wilayah Republik Indonesia. Kami melayani klien dari Sabang sampai Merauke dengan komitmen kualitas yang sama.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "kbli_desc",
+        "targetKey": "kbli_desc",
+        "sourceValue": "KBLI 46699 — Perdagangan Besar Produk Lainnya YTDL. Mencakup layanan digital, pengembangan web, dan solusi teknologi.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      },
+      {
+        "sourceKey": "footer_text",
+        "targetKey": "footer_text",
+        "sourceValue": "Legalitas ini diterbitkan dan dikelola secara resmi melalui sistem OSS, serta ditandatangani secara elektronik oleh instansi terkait sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.",
+        "targetValue": null,
+        "status": "requires_explicit_mapping"
+      }
+    ]
+  }
+]

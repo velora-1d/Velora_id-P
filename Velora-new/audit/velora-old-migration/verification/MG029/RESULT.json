@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "cards": [
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 104,
+            "y": 304,
+            "width": 397.328125,
+            "height": 301.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 521.328125,
+            "y": 304,
+            "width": 397.328125,
+            "height": 301.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 938.65625,
+            "y": 304,
+            "width": 397.34375,
+            "height": 301.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-4",
+          "box": {
+            "x": 104,
+            "y": 625.5625,
+            "width": 814.65625,
+            "height": 301.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2 s02-col-sm-2",
+          "box": {
+            "x": 938.65625,
+            "y": 625.5625,
+            "width": 397.34375,
+            "height": 301.5625
+          }
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "cards": [
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 16,
+            "y": 224.390625,
+            "width": 358,
+            "height": 259.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 16,
+            "y": 499.953125,
+            "width": 358,
+            "height": 285.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 16,
+            "y": 801.515625,
+            "width": 358,
+            "height": 285.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-4",
+          "box": {
+            "x": 16,
+            "y": 1103.078125,
+            "width": 358,
+            "height": 334.75
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2 s02-col-sm-2",
+          "box": {
+            "x": 16,
+            "y": 1453.828125,
+            "width": 358,
+            "height": 310.75
+          }
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "cards": [
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 24,
+            "y": 304,
+            "width": 388,
+            "height": 301.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 432,
+            "y": 304,
+            "width": 388,
+            "height": 301.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2",
+          "box": {
+            "x": 24,
+            "y": 625.5625,
+            "width": 388,
+            "height": 325.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-4",
+          "box": {
+            "x": 432,
+            "y": 625.5625,
+            "width": 388,
+            "height": 325.5625
+          }
+        },
+        {
+          "class": "glass s02-card s02-col-2 s02-col-sm-2",
+          "box": {
+            "x": 24,
+            "y": 971.125,
+            "width": 796,
+            "height": 250.375
+          }
+        }
+      ]
+    }
+  ],
+  "source": "Editorial adaptation of old service scope; no unsupported costs/performance claims.",
+  "design": "Five-card grid/spans, glass, imagery shapes and static bars retained. Existing illustrations shown neutrally to remove purple; original media files untouched. No new animation.",
+  "cms": "PASS admin title0 -> DB -> SSR -> restored",
+  "managedMedia": "Five illustrations registered through official uploader, SHA256 unchanged; ID and EN reverified."
+}

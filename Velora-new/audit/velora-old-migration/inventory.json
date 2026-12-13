@@ -1,0 +1,2683 @@
+{
+  "date": "2026-12-13",
+  "evidence_tier": "Tier 2; graph project velora-migration-audit generation2026-12-13T10:04:06Z plus direct source/config fallback; static code and read-only DB, not visual regression",
+  "old_section_components": [
+    {
+      "file": "Velora-old/src/components/sections/About.jsx",
+      "lines": 233,
+      "sha256": "009b978570d4a94f72f179e6302d96b055125d9b9aa56355bbba0459878d6b22",
+      "section_ids": [
+        "tentang"
+      ],
+      "declarations": [
+        {
+          "name": "fallbackAbout",
+          "line": 9,
+          "fields": {
+            "storyTitle": 1,
+            "paragraphs": 1,
+            "sederhana": 1,
+            "imageUrl": 1,
+            "https": 1,
+            "stats": 1,
+            "value": 2,
+            "label": 2,
+            "suffix": 2
+          },
+          "labels": {},
+          "chars": 893
+        },
+        {
+          "name": "values",
+          "line": 22,
+          "fields": {
+            "icon": 4,
+            "title": 4,
+            "desc": 4,
+            "color": 4
+          },
+          "labels": {
+            "title": [
+              "Inovasi",
+              "Kepercayaan",
+              "Kecepatan",
+              "Kolaborasi"
+            ]
+          },
+          "chars": 510
+        }
+      ],
+      "tables_read": [
+        "about_content"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Blog.jsx",
+      "lines": 239,
+      "sha256": "b75b45e7b94aa8ef213940f629eabcc964e9592e4ef828403bf6867c18387683",
+      "section_ids": [
+        "blog"
+      ],
+      "declarations": [
+        {
+          "name": "fallbackPosts",
+          "line": 9,
+          "fields": {
+            "title": 3,
+            "ISP": 3,
+            "category": 3,
+            "slug": 3,
+            "excerpt": 3,
+            "author": 3,
+            "created_at": 3,
+            "read_time": 3,
+            "image_url": 3,
+            "https": 3
+          },
+          "labels": {
+            "title": [
+              "Arsitektur Flutter untuk Layanan Mandiri Pelanggan ISP: Clean Code & Offline-First Sync",
+              "Mengapa Kami Memilih Golang Dibanding PHP/Laravel untuk Core Billing ISP Jutaan Transaksi",
+              "Otomasi Isolasi Pelanggan ISP: Arsitektur MikroTik API, Netpay Gateway, dan Aplikasi Flutter"
+            ],
+            "slug": [
+              "arsitektur-flutter-aplikasi-pelanggan-isp",
+              "arsitektur-backend-golang-billing-isp",
+              "otomasi-isolasi-pelanggan-isp-mikrotik-netpay"
+            ]
+          },
+          "chars": 1857
+        }
+      ],
+      "tables_read": [
+        "blog_posts"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Contact.jsx",
+      "lines": 279,
+      "sha256": "740a31943397a8e6d38cca47d4e73fc8c6f753a269c00af04bd4a9465887de33",
+      "section_ids": [
+        "contact"
+      ],
+      "declarations": [],
+      "tables_read": [
+        "site_settings"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/FAQ.jsx",
+      "lines": 175,
+      "sha256": "434d741dd00e9c1235d409bd7c1623824d82ca46524e38fea60a05622961c402",
+      "section_ids": [
+        "faq"
+      ],
+      "declarations": [
+        {
+          "name": "faqItems",
+          "line": 8,
+          "fields": {
+            "icon": 6,
+            "question": 6,
+            "answer": 6,
+            "highlight": 6,
+            "Cepat": 1,
+            "Profile": 1,
+            "Terpadu": 1,
+            "aman": 1
+          },
+          "labels": {
+            "question": [
+              "Apakah website saya butuh database?",
+              "Di mana website dan sistem kami akan dihosting?",
+              "Bagaimana jika terjadi error atau butuh bantuan darurat?",
+              "Berapa lama estimasi pengerjaan hingga website go-live?",
+              "Apakah ada batasan revisi selama proses pembuatan?",
+              "Bagaimana skema pembayaran di Velora ID?"
+            ]
+          },
+          "chars": 2845
+        }
+      ],
+      "tables_read": [
+        "faqs"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/FeaturedProduct.jsx",
+      "lines": 379,
+      "sha256": "4ae73951adff76af261773deb72975becd27ab64950ab0f075cf054fa1ee5f0f",
+      "section_ids": [
+        "featured"
+      ],
+      "declarations": [
+        {
+          "name": "fallbackFeatures",
+          "line": 16,
+          "fields": {
+            "icon_name": 3,
+            "title": 3,
+            "subtitle": 3,
+            "description": 3,
+            "color_gradient": 3,
+            "badge": 3,
+            "image_url": 3,
+            "https": 3,
+            "highlights": 3
+          },
+          "labels": {
+            "title": [
+              "Sistem Bendahara & SPP",
+              "Sistem Sekretariat & Santri",
+              "Sistem Akademik & E-Rapor"
+            ]
+          },
+          "chars": 2504
+        },
+        {
+          "name": "fallbackBenefits",
+          "line": 64,
+          "fields": {
+            "title": 6,
+            "desc": 6,
+            "icon": 6
+          },
+          "labels": {
+            "title": [
+              "Terintegrasi dalam Satu Platform",
+              "Notifikasi Realtime via WhatsApp",
+              "Panel Kontrol Intuitif",
+              "Laporan Keuangan Eksekutif",
+              "Dukungan & Pemeliharaan 24/7",
+              "Kustomisasi Alur Lembaga"
+            ]
+          },
+          "chars": 904
+        }
+      ],
+      "tables_read": [
+        "featured_products"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Founder.jsx",
+      "lines": 290,
+      "sha256": "ad8e8d41b6d367718431f3a77f654ecab89e22ba3a3ec3cbed41f8b707aae76b",
+      "section_ids": [
+        "founder"
+      ],
+      "declarations": [
+        {
+          "name": "socialConfig",
+          "line": 22,
+          "fields": {
+            "type": 4,
+            "icon": 4,
+            "label": 4,
+            "color": 4,
+            "hover": 8
+          },
+          "labels": {},
+          "chars": 519
+        },
+        {
+          "name": "journey",
+          "line": 29,
+          "fields": {
+            "year": 4,
+            "text": 4,
+            "icon": 4
+          },
+          "labels": {},
+          "chars": 354
+        },
+        {
+          "name": "expertise",
+          "line": 37,
+          "fields": {},
+          "labels": {},
+          "chars": 234
+        },
+        {
+          "name": "fallbackFounder",
+          "line": 43,
+          "fields": {
+            "name": 1,
+            "title": 1,
+            "photo_url": 1,
+            "https": 5,
+            "bio_paragraphs": 1,
+            "holistik": 1,
+            "jelas": 1,
+            "stats": 1,
+            "value": 3,
+            "label": 7,
+            "social_links": 1,
+            "type": 4,
+            "href": 4
+          },
+          "labels": {
+            "title": [
+              "Founder & Lead Architect"
+            ],
+            "name": [
+              "Mahin Utsman Nawawi, S.H."
+            ]
+          },
+          "chars": 1405
+        }
+      ],
+      "tables_read": [
+        "founder"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Hero.jsx",
+      "lines": 833,
+      "sha256": "f3fbaa3e203b97da21da5fafe4e265d3049b6b959bc4817753d2b41617f756a4",
+      "section_ids": [
+        "home"
+      ],
+      "declarations": [
+        {
+          "name": "applications",
+          "line": 18,
+          "fields": {
+            "id": 10,
+            "type": 10,
+            "category": 10,
+            "shortName": 10,
+            "title": 30,
+            "tagline": 10,
+            "domain": 10,
+            "metricTitle": 10,
+            "metricValue": 10,
+            "targetText": 10,
+            "badge": 30,
+            "subMetric": 10,
+            "statusLabel": 10,
+            "progressBlue": 10,
+            "progressOrange": 10,
+            "feature1": 10,
+            "desc": 20,
+            "feature2": 10,
+            "tags": 10
+          },
+          "labels": {
+            "title": [
+              "Sistem SPP & Keuangan",
+              "WhatsApp Billing Bot",
+              "Kanal VA & QRIS All Bank",
+              "Mobile Wali Murid",
+              "Presensi & Pelanggaran Kedisiplinan",
+              "Uang Saku Digital Smartcard",
+              "Aplikasi Kasir POS",
+              "Scan Barcode Kamera & Hardware",
+              "Mode Transaksi Tanpa Internet",
+              "Website Company Profile",
+              "SEO Schema & OpenGraph JSON-LD",
+              "Headless CMS Dashboard Kustom",
+              "Mobile Presensi GPS",
+              "Selfie Face Matching & Liveness",
+              "Geofencing Radius Koordinat Kantor",
+              "Toko Online & E-Commerce",
+              "Kalkulasi Ongkir Ekspedisi Instan",
+              "Tracking Resi Otomatis via WA",
+              "Sistem Klinik & EMR",
+              "Sinkronisasi API SATUSEHAT Kemenkes",
+              "Display Panggilan Antrean TV Poli",
+              "Mobile Driver & Kurir",
+              "Bukti Pengantaran Foto & E-Signature",
+              "Navigasi Peta Turn-by-Turn GPS",
+              "Manajemen Gudang (WMS)",
+              "Stok Opname Barcode Scanner",
+              "Alert Minimum Stok & Reorder PO",
+              "Mobile LMS & Ujian CBT",
+              "Kiosk Lock Layar & Anti-Contek",
+              "Koreksi Nilai & Pembahasan Instan"
+            ],
+            "id": [
+              "spp-pesantren",
+              "mobile-wali",
+              "pos-kasir",
+              "compro-seo",
+              "mobile-absensi",
+              "ecommerce-multivendor",
+              "klinik-emr",
+              "mobile-kurir",
+              "wms-gudang",
+              "mobile-lms"
+            ]
+          },
+          "chars": 11716
+        },
+        {
+          "name": "fallbackStats",
+          "line": 301,
+          "fields": {
+            "setting_value": 3,
+            "setting_label": 3,
+            "setting_suffix": 3
+          },
+          "labels": {},
+          "chars": 246
+        }
+      ],
+      "tables_read": [
+        "site_settings"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Legalitas.jsx",
+      "lines": 206,
+      "sha256": "9de85d67e651eb89985b4be344b14ee18df47537ec0bc7628bbdfbd8246435ef",
+      "section_ids": [
+        "legalitas"
+      ],
+      "declarations": [
+        {
+          "name": "fallback",
+          "line": 8,
+          "fields": {
+            "nib": 1,
+            "status": 1,
+            "nama_usaha": 1,
+            "nama_usaha_sub": 1,
+            "pemilik": 1,
+            "pemilik_title": 1,
+            "domisili": 1,
+            "domisili_sub": 1,
+            "tanggal_terbit": 1,
+            "tanggal_terbit_sub": 1,
+            "perizinan_text": 1,
+            "perizinan_sub": 1,
+            "skala_text": 1,
+            "skala_sub": 1,
+            "wilayah_desc": 1,
+            "kbli_desc": 1,
+            "footer_text": 1
+          },
+          "labels": {},
+          "chars": 998
+        }
+      ],
+      "tables_read": [
+        "legalitas"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Portfolio.jsx",
+      "lines": 500,
+      "sha256": "ddbb44a74e8e2c45acdcfd42be6a652f51d62d068e5320a5dd45092cb06b3342",
+      "section_ids": [
+        "portfolio"
+      ],
+      "declarations": [
+        {
+          "name": "fallbackProjects",
+          "line": 10,
+          "fields": {
+            "title": 17,
+            "slug": 17,
+            "category": 17,
+            "client": 17,
+            "description": 17,
+            "Jabbar23": 1,
+            "challenge": 17,
+            "solution": 17,
+            "tech": 17,
+            "image_url": 17,
+            "https": 18,
+            "background_image_url": 1,
+            "icon_name": 17,
+            "terpadu": 1
+          },
+          "labels": {
+            "title": [
+              "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+              "Santrix Platform — SaaS Manajemen Pesantren Multi-Tenant",
+              "Santrix Suite — Mobile App & Desktop POS Loket",
+              "ISP-Jabbar23 — Sistem Billing & Manajemen Pelanggan ISP",
+              "EduVera — Integrated Education & Learning Management Platform",
+              "VeloraBlast & CS-Velora — WhatsApp Marketing & Multi-Agent CRM",
+              "VeraPay & Ve-Wallet — Digital Payment & Wallet Reconciliation Gateway",
+              "Velora Jobs — Recruitment Portal & Applicant Tracking System (ATS)",
+              "Dashboard Riyadlul Huda — Multi-Role Pesantren & Financial Accounting",
+              "Skillage ABSN & Profiling — Smart Geofence Attendance & HR System",
+              "Dimzzy E-Commerce & Retail Inventory Suite",
+              "One-Subscribe — SaaS Recurring Subscription & Billing Automation",
+              "Profil Riyadlul Huda & As-Saodah — Official Institutional Web Portal",
+              "Data-Analyst & Ve-Report — Business Intelligence & Automated Reporting Hub",
+              "RAG-Template & YT-Warmup — AI Knowledge Engine & Browser Automation",
+              "POS-Skillage — Touchscreen Point of Sales & Thermal Print System",
+              "ERP-Sekolah — Sistem Informasi Manajemen Akademik & PPDB"
+            ],
+            "slug": [
+              "jbr-minpo-isp",
+              "santrix-platform",
+              "santrix-suite",
+              "isp-jabbar23-system",
+              "eduvera-platform",
+              "velorablast-crm",
+              "verapay-wallet",
+              "velora-jobs-ats",
+              "dashboard-riyadlulhuda",
+              "skillage-absn-profiling",
+              "dimzzy-ecommerce",
+              "one-subscribe-billing",
+              "profil-lembaga-portal",
+              "data-analyst-report",
+              "rag-ai-automation",
+              "pos-skillage-retail",
+              "erp-sekolah-akademik"
+            ]
+          },
+          "chars": 18050
+        }
+      ],
+      "tables_read": [
+        "portfolio_projects"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Services.jsx",
+      "lines": 266,
+      "sha256": "ddb31e277d0fe64c4f1f9eca491a0cac4e80654c11c8bcc991f5ce28899703bc",
+      "section_ids": [
+        "services"
+      ],
+      "declarations": [
+        {
+          "name": "fallbackCategories",
+          "line": 22,
+          "fields": {
+            "id": 4,
+            "name": 4,
+            "tagline": 4,
+            "description": 20,
+            "badge": 4,
+            "services": 4,
+            "icon_name": 16,
+            "title": 16,
+            "tag": 16
+          },
+          "labels": {
+            "title": [
+              "Deploy & Setup VPS",
+              "Website Demo & Presentasi",
+              "Domain Custom & SSL",
+              "Maintenance & Troubleshooting",
+              "Company Profile Premium",
+              "Integrasi Payment Gateway",
+              "Dashboard Admin & CMS",
+              "High-Converting Landing Page",
+              "Sistem Bendahara & SPP",
+              "Sistem Sekretariat & Santri",
+              "Sistem Pendidikan & E-Rapor",
+              "Sistem Terpadu (All-in-One)",
+              "Teknis SEO & Schema.org",
+              "WhatsApp Bot & Notifikasi",
+              "Integrasi Formulir & Data",
+              "Audit Performa & Keamanan"
+            ],
+            "name": [
+              "Jasa Cepat & Deploy",
+              "Company Profile & Web App",
+              "Sistem Pesantren & Sekolah",
+              "Otomasi & Layanan Lanjutan"
+            ],
+            "id": [
+              "quick",
+              "mid",
+              "premium",
+              "addon"
+            ]
+          },
+          "chars": 4169
+        }
+      ],
+      "tables_read": [
+        "services"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Testimonials.jsx",
+      "lines": 229,
+      "sha256": "303d9b5f4f29d77a44ccb1a2ed07357bc4e0f05c77e0b1bf3a127242e204f101",
+      "section_ids": [
+        "testimonials"
+      ],
+      "declarations": [
+        {
+          "name": "fallbackTestimonials",
+          "line": 8,
+          "fields": {
+            "content": 6,
+            "name": 6,
+            "avatar_url": 6,
+            "https": 6,
+            "role": 6,
+            "company": 6,
+            "rating": 6
+          },
+          "labels": {
+            "name": [
+              "Ustadz Ahmad Fauzi",
+              "Rizky Pratama",
+              "Siti Nurhaliza",
+              "Naura Maulia",
+              "Ibu Dewi Kartika",
+              "Andi Wijaya"
+            ]
+          },
+          "chars": 2640
+        }
+      ],
+      "tables_read": [
+        "testimonials"
+      ]
+    },
+    {
+      "file": "Velora-old/src/components/sections/Workflow.jsx",
+      "lines": 151,
+      "sha256": "4bba407a13f59cea30ddfbbf29e6822c8711a27ce6dff07235044374e85701eb",
+      "section_ids": [
+        "workflow"
+      ],
+      "declarations": [
+        {
+          "name": "fallbackSteps",
+          "line": 10,
+          "fields": {
+            "icon_name": 4,
+            "title": 4,
+            "description": 4,
+            "phase": 4,
+            "sla": 4
+          },
+          "labels": {
+            "title": [
+              "Discovery & Briefing",
+              "Spesifikasi & Prototipe",
+              "Development & Integrasi",
+              "Deploy, Pelatihan & Garansi"
+            ]
+          },
+          "chars": 1126
+        }
+      ],
+      "tables_read": [
+        "workflow_steps"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "source": "Velora-old/public/images/about/studio-office-environment.jpg",
+      "target": "Velora-new/public/uploads/velora/about/studio-office-environment.jpg",
+      "bytes": 249825,
+      "sha256": "d41e215c1ed6199354b95fecccc87def168bdc9d276a6a47c5b1a8967c287a13",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/blog/blog-ai-umkm.jpg",
+      "target": "Velora-new/public/uploads/velora/blog/blog-ai-umkm.jpg",
+      "bytes": 248627,
+      "sha256": "fadf79d813579e0ea39ea043a24a6658ee70879e4554a16872b25c317ef80185",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/blog/blog-cloud-migration.jpg",
+      "target": "Velora-new/public/uploads/velora/blog/blog-cloud-migration.jpg",
+      "bytes": 244985,
+      "sha256": "128fa0c5a7eced305a4967369b9229774b537450f6c16e705dd2a129f8261884",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/blog/blog-digital-trends.jpg",
+      "target": "Velora-new/public/uploads/velora/blog/blog-digital-trends.jpg",
+      "bytes": 248215,
+      "sha256": "83b1a8ba9f409fb36f693eca07c9c86af1a67a5c1850c073269a22b6cafcc8ec",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/blog/blog-flutter-isp-architecture.jpg",
+      "target": "Velora-new/public/uploads/velora/blog/blog-flutter-isp-architecture.jpg",
+      "bytes": 299885,
+      "sha256": "f47eddc552a89cbf66fb0d21b8870228b695929aa36508daf90b8afad5534b28",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/blog/blog-golang-billing-architecture.jpg",
+      "target": "Velora-new/public/uploads/velora/blog/blog-golang-billing-architecture.jpg",
+      "bytes": 281738,
+      "sha256": "3f6fa070876aba1cb6689f68cc25271bb82b4afd90efd61d1723fb1dd201cb61",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/blog/blog-mikrotik-netpay-isolation.jpg",
+      "target": "Velora-new/public/uploads/velora/blog/blog-mikrotik-netpay-isolation.jpg",
+      "bytes": 271278,
+      "sha256": "b13a15c6c11030c93f5612bf19702e8ccaf09ef9b401000a83ba5cc1f14462f9",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/founder.jpg",
+      "target": "Velora-new/public/uploads/velora/founder.jpg",
+      "bytes": 65547,
+      "sha256": "dd3bb913e1f0c168edccbc425e880597b9f5265d559af7c505e8223733c9c34f",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/hero-office.png",
+      "target": "Velora-new/public/uploads/velora/hero-office.png",
+      "bytes": 592159,
+      "sha256": "f629ec3489531bf143e86e4f2a37d6bd86aeed9dd96f42941e434748cd5431e6",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/logo.webp",
+      "target": "Velora-new/public/uploads/velora/logo.webp",
+      "bytes": 29572,
+      "sha256": "ce40a4198987f1f60abc6ac0c3fcee66e3d5aa41e59aeb23afaa8a74b2c66d17",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/og-preview.webp",
+      "target": "Velora-new/public/uploads/velora/og-preview.webp",
+      "bytes": 158652,
+      "sha256": "80b7de7bfcdefc5c2619a64a52bf8ffe1f5a2d06c079b4b307e405c191f0880a",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/dashboard-riyadlulhuda.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/dashboard-riyadlulhuda.jpg",
+      "bytes": 664495,
+      "sha256": "db9b235f2dfde28c29e287d48367ce0f06b49fe33d6ba7e1824f5f88af5501e1",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/data-analyst-report.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/data-analyst-report.jpg",
+      "bytes": 218366,
+      "sha256": "4a4fd780ed62f30f39c9b316fae4dfa6094a164366e274c8b4b173606097d3f8",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/dimzzy-ecommerce.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/dimzzy-ecommerce.jpg",
+      "bytes": 714104,
+      "sha256": "1f4d00a5d192b3d011d652cfd5128c2ea380897e9213e39410cde6321a275db4",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/eduvera-platform.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/eduvera-platform.jpg",
+      "bytes": 632994,
+      "sha256": "a538e365ec9452f16c6806af12a9de86e951d5f8b12438ea6e874672a7862b49",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/erp-sekolah-akademik.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/erp-sekolah-akademik.jpg",
+      "bytes": 645508,
+      "sha256": "04a72a1306d68dce1e1cfb033857f6bf4e79e22a31b872bf96f95437ac95754e",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/isp-jabbar23-system.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/isp-jabbar23-system.jpg",
+      "bytes": 698881,
+      "sha256": "386b84609016c24a04358bd1b016b00a4bf85d546ab7cf30fa830b12fdac0e79",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/jbr-minpo-dashboard.png",
+      "target": "Velora-new/public/uploads/velora/portfolio/jbr-minpo-dashboard.png",
+      "bytes": 534081,
+      "sha256": "24010cd69ea33a5424bee6e3275144ea9aa3b57a3bb7cec00bc046d2e97a9b92",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/jbr-minpo-mobile.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/jbr-minpo-mobile.jpg",
+      "bytes": 673579,
+      "sha256": "d11caf8525361b60c6047a9c1961fdc10aa0cf06cad2eac947eb57a56ab8a1b8",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/one-subscribe-billing.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/one-subscribe-billing.jpg",
+      "bytes": 644877,
+      "sha256": "ab7faf1ece697d4147c04ac0686985396e2140776bf30239126d86cf8e5ecfd8",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/pos-skillage-retail.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/pos-skillage-retail.jpg",
+      "bytes": 808032,
+      "sha256": "c17ef885f157285d7427c6bb70cd62d2a0d0be55ff1f8a813394b741e1ded04d",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/profil-lembaga-portal.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/profil-lembaga-portal.jpg",
+      "bytes": 760990,
+      "sha256": "a6406b5a37ce62340dbcd5cfffc3d9762d0d89d54136a2103abbe9b4f88ed3cc",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/rag-ai-automation.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/rag-ai-automation.jpg",
+      "bytes": 222267,
+      "sha256": "29234ebe15c72b66cf7d490f7fc04ddac2cfda6657498f2a95803ae0678f67da",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/santrix-platform.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/santrix-platform.jpg",
+      "bytes": 589482,
+      "sha256": "daea9eb8a72acf922908218571e91155a16a383aff8666e1eb876dcf96fcdd7f",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/santrix-suite.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/santrix-suite.jpg",
+      "bytes": 698115,
+      "sha256": "6c9cefc7681d469d5875661751f94ab1b83bdfd7f65d78fd731d2900a51aada1",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/skillage-absn-profiling.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/skillage-absn-profiling.jpg",
+      "bytes": 218585,
+      "sha256": "25898146747985eeae3a9e240910559648dc1c9b7a8facfd0330b62cee5b204a",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/velora-jobs-ats.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/velora-jobs-ats.jpg",
+      "bytes": 698630,
+      "sha256": "6d7f0aeca6427d28d74cba4e0694109dd48038dee3ca98529bb032fff31962d7",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/velorablast-crm.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/velorablast-crm.jpg",
+      "bytes": 630896,
+      "sha256": "29fb64abea200ea539b272e651c33cefd2e13244c6f5583b4fd869e790291ef3",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/portfolio/verapay-wallet.jpg",
+      "target": "Velora-new/public/uploads/velora/portfolio/verapay-wallet.jpg",
+      "bytes": 627615,
+      "sha256": "46aa6a8413ef9e3bb7d820fd2893d10cefdf98a8293dcf17465e94a791858718",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/products/featured-sistem-bendahara.jpg",
+      "target": "Velora-new/public/uploads/velora/products/featured-sistem-bendahara.jpg",
+      "bytes": 234630,
+      "sha256": "57d58f04f175c6c83a872ebe13e27ff3a300b61697d16977423ade0a8b817f2f",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/products/featured-sistem-pendidikan.jpg",
+      "target": "Velora-new/public/uploads/velora/products/featured-sistem-pendidikan.jpg",
+      "bytes": 227993,
+      "sha256": "0468d43f6e96d7e41c4950749b156f2990d5d65f725f1d4ed4a1b54a8723bea4",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/products/featured-sistem-sekretaris.jpg",
+      "target": "Velora-new/public/uploads/velora/products/featured-sistem-sekretaris.jpg",
+      "bytes": 208511,
+      "sha256": "548056505cfb7ef4d048859b29da74e9f2ba652223ec93673117de7dbb4b6ae2",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/testimonials/avatar-andi-wijaya.jpg",
+      "target": "Velora-new/public/uploads/velora/testimonials/avatar-andi-wijaya.jpg",
+      "bytes": 43833,
+      "sha256": "1f13f06d9acfdaf8984268669630d6fca31476d7f9c2e46b4d8a7ea6187896fd",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/testimonials/avatar-ibu-dewi-kartika.jpg",
+      "target": "Velora-new/public/uploads/velora/testimonials/avatar-ibu-dewi-kartika.jpg",
+      "bytes": 46591,
+      "sha256": "5f76b64b30186eb77dfef2ac4524b5a21549c34fe2916fbad1017738b22350af",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/testimonials/avatar-naura-maulia.jpg",
+      "target": "Velora-new/public/uploads/velora/testimonials/avatar-naura-maulia.jpg",
+      "bytes": 41455,
+      "sha256": "c4a7089aedf9f901eebef2fde262b7d0b483e6cb579d44163e98e08c01772510",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/testimonials/avatar-rizky-pratama.jpg",
+      "target": "Velora-new/public/uploads/velora/testimonials/avatar-rizky-pratama.jpg",
+      "bytes": 41671,
+      "sha256": "e9bf6bac79877cd338ee52314f12669d7b9b7d40172458d1748f9d0f3f1c197d",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/testimonials/avatar-siti-nurhaliza.jpg",
+      "target": "Velora-new/public/uploads/velora/testimonials/avatar-siti-nurhaliza.jpg",
+      "bytes": 48428,
+      "sha256": "b077448fd59ef61f877726bb51c884d7d0fa4888d6b32cced3dc9454851214d4",
+      "target_exists": true,
+      "identical": true
+    },
+    {
+      "source": "Velora-old/public/images/testimonials/avatar-ustadz-ahmad-fauzi.jpg",
+      "target": "Velora-new/public/uploads/velora/testimonials/avatar-ustadz-ahmad-fauzi.jpg",
+      "bytes": 47095,
+      "sha256": "74d960ac698c632811671885a74846708b8962ae03bee6309db68446f11d7884",
+      "target_exists": true,
+      "identical": true
+    }
+  ],
+  "database": {
+    "database": "velora_new",
+    "method": "psql read-only, exact COUNT(*); no row data from admin/session/message/lead tables",
+    "counts": {
+      "admin_users": 1,
+      "admin_sessions": 2,
+      "media_assets": 39,
+      "page_sections": 38,
+      "kol_registrations": 2,
+      "ai_campaign_leads": 2,
+      "contact_messages": 2,
+      "categories": 14,
+      "services": 16,
+      "featured_products": 3,
+      "product_benefits": 6,
+      "portfolio_projects": 17,
+      "testimonials": 6,
+      "blog_posts": 6,
+      "faqs": 6,
+      "about_content": 1,
+      "founder": 1,
+      "workflow_steps": 4,
+      "legalitas": 1,
+      "site_settings": 1
+    },
+    "columns": {
+      "about_content": [
+        "id",
+        "key",
+        "badge",
+        "title",
+        "subtitle",
+        "description",
+        "image_url",
+        "stats_json",
+        "pillars_json",
+        "updated_at"
+      ],
+      "admin_sessions": [
+        "id",
+        "user_id",
+        "token_hash",
+        "expires_at",
+        "created_at"
+      ],
+      "admin_users": [
+        "id",
+        "email",
+        "password_hash",
+        "full_name",
+        "role",
+        "created_at"
+      ],
+      "ai_campaign_leads": [
+        "id",
+        "business_name",
+        "industry",
+        "budget_range",
+        "goal",
+        "social_url",
+        "recommendation_json",
+        "created_at"
+      ],
+      "blog_posts": [
+        "id",
+        "title",
+        "slug",
+        "content",
+        "excerpt",
+        "image_url",
+        "category",
+        "author",
+        "read_time",
+        "published",
+        "created_at",
+        "updated_at"
+      ],
+      "categories": [
+        "id",
+        "type",
+        "name",
+        "slug",
+        "description",
+        "icon_name",
+        "sort_order",
+        "published",
+        "created_at"
+      ],
+      "contact_messages": [
+        "id",
+        "name",
+        "email",
+        "phone",
+        "company",
+        "service_interest",
+        "message",
+        "created_at"
+      ],
+      "faqs": [
+        "id",
+        "question",
+        "answer",
+        "sort_order",
+        "published",
+        "created_at",
+        "updated_at"
+      ],
+      "featured_products": [
+        "id",
+        "slug",
+        "title",
+        "subtitle",
+        "description",
+        "image_url",
+        "highlights_json",
+        "sort_order",
+        "published",
+        "created_at"
+      ],
+      "founder": [
+        "id",
+        "key",
+        "name",
+        "title",
+        "quote",
+        "photo_url",
+        "bio_paragraphs_json",
+        "social_links_json",
+        "stats_json",
+        "updated_at"
+      ],
+      "kol_registrations": [
+        "id",
+        "full_name",
+        "email",
+        "whatsapp",
+        "platform",
+        "handle",
+        "followers_count",
+        "niche",
+        "status",
+        "created_at"
+      ],
+      "legalitas": [
+        "id",
+        "key",
+        "company_name",
+        "legal_form",
+        "nib",
+        "npwp",
+        "ahu_number",
+        "address",
+        "city",
+        "details_json",
+        "updated_at"
+      ],
+      "media_assets": [
+        "id",
+        "filename",
+        "original_name",
+        "mime_type",
+        "media_kind",
+        "size_bytes",
+        "storage_path",
+        "public_url",
+        "alt_text",
+        "created_at"
+      ],
+      "page_sections": [
+        "id",
+        "menu_key",
+        "page_path",
+        "section_key",
+        "section_title",
+        "sort_order",
+        "is_visible",
+        "content_json",
+        "media_asset_id",
+        "updated_at"
+      ],
+      "portfolio_projects": [
+        "id",
+        "slug",
+        "title",
+        "category",
+        "client",
+        "description",
+        "challenge",
+        "solution",
+        "tech",
+        "image_url",
+        "icon",
+        "sort_order",
+        "published",
+        "created_at",
+        "updated_at"
+      ],
+      "product_benefits": [
+        "id",
+        "title",
+        "description",
+        "icon_name",
+        "sort_order",
+        "published"
+      ],
+      "services": [
+        "id",
+        "category_id",
+        "category_name",
+        "category_description",
+        "category_gradient",
+        "icon_name",
+        "title",
+        "description",
+        "price_label",
+        "features_json",
+        "sort_order",
+        "published",
+        "created_at",
+        "updated_at"
+      ],
+      "site_settings": [
+        "id",
+        "setting_key",
+        "setting_value",
+        "updated_at"
+      ],
+      "testimonials": [
+        "id",
+        "name",
+        "role",
+        "company",
+        "content",
+        "rating",
+        "avatar_url",
+        "sort_order",
+        "published",
+        "created_at"
+      ],
+      "workflow_steps": [
+        "id",
+        "step_number",
+        "title",
+        "description",
+        "icon_name",
+        "sort_order",
+        "published"
+      ]
+    },
+    "public_content_inventory": {
+      "services": [
+        {
+          "category_id": "quick",
+          "title": "Deploy & Setup VPS",
+          "description": "Laravel, Next.js, Node.js langsung online di VPS/Cloud pilihan Anda.",
+          "price_label": "Mulai Rp 350rb"
+        },
+        {
+          "category_id": "quick",
+          "title": "Website Demo & Presentasi",
+          "description": "Domain custom aktif dan siap diakses publik untuk pitching atau tugas.",
+          "price_label": "Mulai Rp 250rb"
+        },
+        {
+          "category_id": "quick",
+          "title": "Domain Custom & SSL",
+          "description": "Konfigurasi DNS Cloudflare, HTTPS Grade A+, enkripsi end-to-end.",
+          "price_label": "Mulai Rp 200rb"
+        },
+        {
+          "category_id": "quick",
+          "title": "Maintenance & Troubleshooting",
+          "description": "Audit error log, optimasi performa server, dan backup berkala.",
+          "price_label": "Mulai Rp 450rb"
+        },
+        {
+          "category_id": "mid",
+          "title": "Company Profile Premium",
+          "description": "Desain bespoke modern, copy persuasif, dan terintegrasi WhatsApp direct.",
+          "price_label": "Mulai Rp 2,5jt"
+        },
+        {
+          "category_id": "mid",
+          "title": "Integrasi Payment Gateway",
+          "description": "Terima QRIS, Virtual Account, & e-wallet otomatis via Midtrans / Xendit.",
+          "price_label": "Mulai Rp 1,5jt"
+        },
+        {
+          "category_id": "mid",
+          "title": "Dashboard Admin & CMS",
+          "description": "Kelola banner, portfolio, harga, dan artikel blog secara mandiri.",
+          "price_label": "Mulai Rp 3,5jt"
+        },
+        {
+          "category_id": "mid",
+          "title": "High-Converting Landing Page",
+          "description": "Struktur halaman yang dirancang khusus untuk mengubah pengunjung menjadi pembeli.",
+          "price_label": "Mulai Rp 1,5jt"
+        },
+        {
+          "category_id": "premium",
+          "title": "Sistem Bendahara & SPP",
+          "description": "Tagihan otomatis, notifikasi WhatsApp ke wali santri, dan rekonsiliasi realtime.",
+          "price_label": "Enterprise"
+        },
+        {
+          "category_id": "premium",
+          "title": "Sistem Sekretariat & Santri",
+          "description": "Database master santri/siswa, cetak kartu, mutasi, dan rekam berkas digital.",
+          "price_label": "Enterprise"
+        },
+        {
+          "category_id": "premium",
+          "title": "Sistem Pendidikan & E-Rapor",
+          "description": "Penilaian Kurikulum Merdeka, cetak rapor instan, dan arsip nilai aman.",
+          "price_label": "Enterprise"
+        },
+        {
+          "category_id": "premium",
+          "title": "Sistem Terpadu (All-in-One)",
+          "description": "Integrasi penuh seluruh departemen lembaga dengan hak akses multi-role (RBAC).",
+          "price_label": "Custom Suite"
+        },
+        {
+          "category_id": "addon",
+          "title": "Teknis SEO & Schema.org",
+          "description": "Peningkatan peringkat pencarian Google dengan structured data JSON-LD.",
+          "price_label": "Mulai Rp 750rb"
+        },
+        {
+          "category_id": "addon",
+          "title": "WhatsApp Bot & Notifikasi",
+          "description": "Kirim notifikasi transaksi, reminder jatuh tempo, & auto-reply 24/7.",
+          "price_label": "Mulai Rp 1,2jt"
+        },
+        {
+          "category_id": "addon",
+          "title": "Integrasi Formulir & Data",
+          "description": "Hubungkan form pendaftaran ke Google Sheets, WhatsApp, & email seketika.",
+          "price_label": "Mulai Rp 600rb"
+        },
+        {
+          "category_id": "addon",
+          "title": "Audit Performa & Keamanan",
+          "description": "Analisis celah keamanan, sanitasi query database, dan kompresi aset web.",
+          "price_label": "Mulai Rp 1jt"
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "slug": "jbr-minpo-isp",
+          "title": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+          "category": "Mobile & Desktop"
+        },
+        {
+          "slug": "santrix-platform",
+          "title": "Santrix Platform — SaaS Manajemen Pesantren Multi-Tenant",
+          "category": "SaaS & Web App"
+        },
+        {
+          "slug": "santrix-suite",
+          "title": "Santrix Suite — Mobile App & Desktop POS Loket",
+          "category": "Mobile & Desktop"
+        },
+        {
+          "slug": "isp-jabbar23-system",
+          "title": "ISP-Jabbar23 — Sistem Billing & Manajemen Pelanggan ISP",
+          "category": "Mobile & Desktop"
+        },
+        {
+          "slug": "eduvera-platform",
+          "title": "EduVera — Integrated Education & Learning Management Platform",
+          "category": "EdTech & Akademik"
+        },
+        {
+          "slug": "velorablast-crm",
+          "title": "VeloraBlast & CS-Velora — WhatsApp Marketing & Multi-Agent CRM",
+          "category": "Automasi & AI"
+        },
+        {
+          "slug": "verapay-wallet",
+          "title": "VeraPay & Ve-Wallet — Digital Payment & Wallet Reconciliation Gateway",
+          "category": "FinTech & Kasir"
+        },
+        {
+          "slug": "velora-jobs-ats",
+          "title": "Velora Jobs — Recruitment Portal & Applicant Tracking System (ATS)",
+          "category": "SaaS & Web App"
+        },
+        {
+          "slug": "dashboard-riyadlulhuda",
+          "title": "Dashboard Riyadlul Huda — Multi-Role Pesantren & Financial Accounting",
+          "category": "EdTech & Akademik"
+        },
+        {
+          "slug": "skillage-absn-profiling",
+          "title": "Skillage ABSN & Profiling — Smart Geofence Attendance & HR System",
+          "category": "Mobile & Desktop"
+        },
+        {
+          "slug": "dimzzy-ecommerce",
+          "title": "Dimzzy E-Commerce & Retail Inventory Suite",
+          "category": "E-Commerce & Profil"
+        },
+        {
+          "slug": "one-subscribe-billing",
+          "title": "One-Subscribe — SaaS Recurring Subscription & Billing Automation",
+          "category": "SaaS & Web App"
+        },
+        {
+          "slug": "profil-lembaga-portal",
+          "title": "Profil Riyadlul Huda & As-Saodah — Official Institutional Web Portal",
+          "category": "E-Commerce & Profil"
+        },
+        {
+          "slug": "data-analyst-report",
+          "title": "Data-Analyst & Ve-Report — Business Intelligence & Automated Reporting Hub",
+          "category": "SaaS & Web App"
+        },
+        {
+          "slug": "rag-ai-automation",
+          "title": "RAG-Template & YT-Warmup — AI Knowledge Engine & Browser Automation",
+          "category": "Automasi & AI"
+        },
+        {
+          "slug": "pos-skillage-retail",
+          "title": "POS-Skillage — Touchscreen Point of Sales & Thermal Print System",
+          "category": "FinTech & Kasir"
+        },
+        {
+          "slug": "erp-sekolah-akademik",
+          "title": "ERP-Sekolah — Sistem Informasi Manajemen Akademik & PPDB",
+          "category": "EdTech & Akademik"
+        }
+      ],
+      "blog_posts": [
+        {
+          "slug": "arsitektur-flutter-aplikasi-pelanggan-isp",
+          "title": "Arsitektur Flutter untuk Layanan Mandiri Pelanggan ISP: Clean Code & Offline-First Sync",
+          "content_chars": 439,
+          "published_date": "2026-12-13"
+        },
+        {
+          "slug": "arsitektur-backend-golang-billing-isp",
+          "title": "Mengapa Kami Memilih Golang Dibanding PHP/Laravel untuk Core Billing ISP Jutaan Transaksi",
+          "content_chars": 240,
+          "published_date": "2026-12-13"
+        },
+        {
+          "slug": "otomasi-isolasi-pelanggan-isp-mikrotik-netpay",
+          "title": "Otomasi Isolasi Pelanggan ISP: Arsitektur MikroTik API, Netpay Gateway, dan Aplikasi Flutter",
+          "content_chars": 214,
+          "published_date": "2026-12-13"
+        },
+        {
+          "slug": "strategi-migrasi-cloud-vps-lembaga-pendidikan",
+          "title": "Strategi Migrasi Cloud & Optimasi Server VPS untuk Sistem Sekolah dan Pesantren",
+          "content_chars": 223,
+          "published_date": "2026-12-13"
+        },
+        {
+          "slug": "implementasi-ai-otomasi-whatsapp-umkm",
+          "title": "Implementasi AI & Otomasi WhatsApp untuk Efisiensi Operasional UMKM",
+          "content_chars": 200,
+          "published_date": "2026-12-13"
+        },
+        {
+          "slug": "tren-arsitektur-web-modern-island-postgresql",
+          "title": "Tren Arsitektur Web Modern 2026: Island Architecture, PostgreSQL Lokal, dan Edge SEO",
+          "content_chars": 194,
+          "published_date": "2026-12-13"
+        }
+      ],
+      "categories": [
+        {
+          "type": "services",
+          "name": "Jasa Cepat & Deploy",
+          "slug": "quick"
+        },
+        {
+          "type": "services",
+          "name": "Company Profile & Web App",
+          "slug": "mid"
+        },
+        {
+          "type": "services",
+          "name": "Sistem Pesantren & Sekolah",
+          "slug": "premium"
+        },
+        {
+          "type": "services",
+          "name": "Otomasi & Layanan Lanjutan",
+          "slug": "addon"
+        },
+        {
+          "type": "blog",
+          "name": "Mobile Apps",
+          "slug": "mobile-apps"
+        },
+        {
+          "type": "blog",
+          "name": "Backend Engineering",
+          "slug": "backend-engineering"
+        },
+        {
+          "type": "blog",
+          "name": "Network Automation",
+          "slug": "network-automation"
+        },
+        {
+          "type": "blog",
+          "name": "Teknologi & Cloud",
+          "slug": "teknologi-cloud"
+        },
+        {
+          "type": "portfolio",
+          "name": "Mobile & Desktop",
+          "slug": "mobile-desktop"
+        },
+        {
+          "type": "portfolio",
+          "name": "SaaS & Web App",
+          "slug": "saas-web-app"
+        },
+        {
+          "type": "portfolio",
+          "name": "EdTech & Akademik",
+          "slug": "edtech-akademik"
+        },
+        {
+          "type": "portfolio",
+          "name": "Automasi & AI",
+          "slug": "automasi-ai"
+        },
+        {
+          "type": "portfolio",
+          "name": "FinTech & Kasir",
+          "slug": "fintech-kasir"
+        },
+        {
+          "type": "portfolio",
+          "name": "E-Commerce & Profil",
+          "slug": "ecommerce-profil"
+        }
+      ],
+      "page_sections": [
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S01-hero",
+          "section_title": "Hero Velora ID (6 Scene Scroll-Driven)",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S02-problem",
+          "section_title": "Masalah Social Media Marketing",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S03-clients-cases",
+          "section_title": "Logo Klien & 3 Studi Kasus",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S04-portfolio",
+          "section_title": "Galeri Karya & Dampak Nyata",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S05-services",
+          "section_title": "Layanan Kami (4 Kartu Utama)",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S06-ai-intro",
+          "section_title": "Pengantar AI Campaign Builder",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S07-stats",
+          "section_title": "Velora ID dalam Angka",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S08-testimonials",
+          "section_title": "Testimoni Klien & Video",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S09-why-kaff",
+          "section_title": "Kenapa Memilih Velora ID",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S10-process",
+          "section_title": "Alur Kerja (4 Langkah)",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S11-blog",
+          "section_title": "Terbaru dari Blog Engineering Velora",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S12-faq",
+          "section_title": "FAQ (8 Pertanyaan)",
+          "is_visible": true
+        },
+        {
+          "menu_key": "home",
+          "page_path": "/",
+          "section_key": "S13-final-cta",
+          "section_title": "Final CTA & Promo Akhir Tahun",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-social-media",
+          "page_path": "/jasa-kelola-sosial-media",
+          "section_key": "hero",
+          "section_title": "Hero & Ringkasan Layanan",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-social-media",
+          "page_path": "/jasa-kelola-sosial-media",
+          "section_key": "deliverables",
+          "section_title": "Ruang Lingkup & Paket",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-social-media",
+          "page_path": "/jasa-kelola-sosial-media",
+          "section_key": "faq",
+          "section_title": "FAQ Layanan",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-instagram",
+          "page_path": "/jasa-kelola-instagram",
+          "section_key": "hero",
+          "section_title": "Hero Jasa Kelola Instagram",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-instagram",
+          "page_path": "/jasa-kelola-instagram",
+          "section_key": "deliverables",
+          "section_title": "Feed, Reels, Story & Paket",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-digital-campaign",
+          "page_path": "/digital-campaign-agency",
+          "section_key": "hero",
+          "section_title": "Hero Digital Campaign",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-digital-campaign",
+          "page_path": "/digital-campaign-agency",
+          "section_key": "channels",
+          "section_title": "Channel Ads & Dashboard",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-tiktok-shop",
+          "page_path": "/jasa-tiktok-shop",
+          "section_key": "hero",
+          "section_title": "Hero TikTok Shop & Live",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-tiktok-shop",
+          "page_path": "/jasa-tiktok-shop",
+          "section_key": "live-ops",
+          "section_title": "Setup Toko, Affiliate & Live Host",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-kol",
+          "page_path": "/agency-konten-kreator",
+          "section_key": "hero",
+          "section_title": "Hero Agency Konten Kreator & KOL",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-kol",
+          "page_path": "/agency-konten-kreator",
+          "section_key": "ugc",
+          "section_title": "Jaringan Influencer & UGC",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-creative-agency",
+          "page_path": "/creative-agency-jakarta",
+          "section_key": "hero",
+          "section_title": "Hero Creative Agency Jakarta",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-creative-agency",
+          "page_path": "/creative-agency-jakarta",
+          "section_key": "studio",
+          "section_title": "Produksi Brand, Video & Desain",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-corporate-training",
+          "page_path": "/corporate-training-digital-marketing",
+          "section_key": "hero",
+          "section_title": "Hero Corporate Training",
+          "is_visible": true
+        },
+        {
+          "menu_key": "service-corporate-training",
+          "page_path": "/corporate-training-digital-marketing",
+          "section_key": "curriculum",
+          "section_title": "Workshop, Bootcamp & Pendampingan",
+          "is_visible": true
+        },
+        {
+          "menu_key": "portfolio",
+          "page_path": "/portfolio",
+          "section_key": "hero",
+          "section_title": "Hero Portfolio",
+          "is_visible": true
+        },
+        {
+          "menu_key": "portfolio",
+          "page_path": "/portfolio",
+          "section_key": "gallery",
+          "section_title": "Filter, Grid 146 Karya & Lightbox",
+          "is_visible": true
+        },
+        {
+          "menu_key": "kol-join",
+          "page_path": "/kol-join",
+          "section_key": "hero",
+          "section_title": "Hero Pendaftaran KOL",
+          "is_visible": true
+        },
+        {
+          "menu_key": "kol-join",
+          "page_path": "/kol-join",
+          "section_key": "form",
+          "section_title": "Form Pendaftaran & Syarat",
+          "is_visible": true
+        },
+        {
+          "menu_key": "ai-builder",
+          "page_path": "/ai-campaign-builder",
+          "section_key": "hero",
+          "section_title": "Hero AI Campaign Builder",
+          "is_visible": true
+        },
+        {
+          "menu_key": "ai-builder",
+          "page_path": "/ai-campaign-builder",
+          "section_key": "builder-form",
+          "section_title": "Form Input & Output Rekomendasi",
+          "is_visible": true
+        },
+        {
+          "menu_key": "blog",
+          "page_path": "/blog",
+          "section_key": "hero",
+          "section_title": "Hero Blog & Insight",
+          "is_visible": true
+        },
+        {
+          "menu_key": "blog",
+          "page_path": "/blog",
+          "section_key": "articles",
+          "section_title": "Daftar 12 Artikel & Kategori",
+          "is_visible": true
+        },
+        {
+          "menu_key": "about",
+          "page_path": "/tentang-kami",
+          "section_key": "hero",
+          "section_title": "Tentang Velora ID, Founder & Legalitas",
+          "is_visible": true
+        },
+        {
+          "menu_key": "contact",
+          "page_path": "/kontak",
+          "section_key": "hero",
+          "section_title": "Kontak Velora ID Bandung",
+          "is_visible": true
+        }
+      ]
+    }
+  },
+  "new_source_inventory": [
+    {
+      "file": "Velora-new/src/components/clone/layout/Footer.astro",
+      "lines": 206,
+      "sha256": "9e38d020756d74300e99abf8f2273c85129d6d99a6b2ba06db4b47cbe38388ef",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 6
+    },
+    {
+      "file": "Velora-new/src/components/clone/layout/Header.astro",
+      "lines": 265,
+      "sha256": "114806dc110a1ba8cf6c8f6e09a9bea34caff9e39bcf7edfc4e2a57288713510",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-A.astro",
+      "lines": 326,
+      "sha256": "8b7c15f2640f0483e730c96197eef4fd32324ea390e84f65a994d9609530ffaf",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-B.astro",
+      "lines": 154,
+      "sha256": "5f49ddf545a5a21d20969bb76bc3675e4b8ac3a6e7e2f32bbce57d1a316d7141",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-C.astro",
+      "lines": 198,
+      "sha256": "b683d651e021dea2fea3c6970a72544109e68d61edaf24d8fe2345748bfbac41",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-D.astro",
+      "lines": 294,
+      "sha256": "7ea633dc67e9fdf368a6fbf283728b8abe8f4186834f6a14a3dc4bfa414dd29b",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 1
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-E.astro",
+      "lines": 181,
+      "sha256": "0b6a295a48df8243096b065067b6cf9b1de56ae77f8823d7541e64f9da4aef6f",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-F.astro",
+      "lines": 227,
+      "sha256": "b6039deb0b8c30d93283daf66678edc39f285fc49a110b0c5c7c5b456b13aaf1",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 2
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-audio.astro",
+      "lines": 252,
+      "sha256": "53658a14ed52f197482e25932f9906446b453d04bac028b5bc0feb8c0f896ad0",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S01-shell.astro",
+      "lines": 129,
+      "sha256": "7a531638f696a32ca5eacba3e015f23ea05d1fd7c1334612eb0a97b9b597ba64",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S02-Problem.astro",
+      "lines": 141,
+      "sha256": "3372e4c850483e8a20a4b5562210e36945657a798f7a8dca9027ccefc74e42ef",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S03-ClientsAndCases.astro",
+      "lines": 220,
+      "sha256": "c8f9affae122e4b28f8e550e7e2687d5b94fa1ebe96a44218fa542d5fa83cfa8",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 2
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S04-Portfolio.astro",
+      "lines": 169,
+      "sha256": "05b9bbba0f468cb4e938dcdb48fa20c80523e37a9d389c0e729aec1885a26e8b",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 12
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S05-Services.astro",
+      "lines": 177,
+      "sha256": "c82681c9ac10fd0ac8480149470f332da44a19d0f517ed00810df72b80b709af",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S06-AIBuilderIntro.astro",
+      "lines": 112,
+      "sha256": "bbb6a3a322f5b4c485576e03366979db8292139c98d1b08534368f4202515bfc",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 2
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S07-Stats.astro",
+      "lines": 101,
+      "sha256": "05c9fc65ad8de6c57127bf62aa2a8a0032016e9134db09fc99689d551c6ee087",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 2
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S08-Testimonials.astro",
+      "lines": 107,
+      "sha256": "3c4dcadf578cf7d6bd727a8359ec53624569dbfba575febc2ec8011b24be801f",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 6
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S09-WhyKaff.astro",
+      "lines": 66,
+      "sha256": "2d7a33606a503ad711963ed1059e77159a687d1b839e2b6b417bcdb7f0bf68a9",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 4
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S10-Process.astro",
+      "lines": 83,
+      "sha256": "0b1d61f58b17f938033ccefbee86e2e0ff68102bcc7f0caba8fa69d29b2b014c",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S11-Blog.astro",
+      "lines": 125,
+      "sha256": "14ced9b1d5348ea6d59d01a0add46aeb2e013ff3b8a8263800708e1939a028b9",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 2
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S12-FAQ.astro",
+      "lines": 100,
+      "sha256": "064e62721acab307f77fd7e18cc589dc299f2c515404403db73e2891e15c5b0f",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 5
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/S13-FinalCTA.astro",
+      "lines": 146,
+      "sha256": "8b14a66a5cd0086bd4fc7aa439ffd93d4a43413d0b1221366173a871d3994151",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 2
+    },
+    {
+      "file": "Velora-new/src/components/clone/pages/home/page.css",
+      "lines": 1926,
+      "sha256": "d7f87c0fa4c7e81308d9f9d632626fd0dd19f0e0d1f2c2e68a771a90bf95afce",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 2
+    },
+    {
+      "file": "Velora-new/src/data/clone/shell.ts",
+      "lines": 277,
+      "sha256": "c6c6262baba59c6efa163cafe5844c9c6595f8a81051fd476c82fcd15b6eb521",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/layouts/BaseLayout.astro",
+      "lines": 51,
+      "sha256": "0942c157dac5147d15b3d1071ecc3837ccffa767d5d4e5bb8e2519d89ae19e13",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 1
+    },
+    {
+      "file": "Velora-new/src/lib/clone/auditMain.ts",
+      "lines": 50,
+      "sha256": "6d6086b2dd92407e2618bfa72e0c02d4065a7c2886be8bd0f6a6aca91d2587ca",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 4
+    },
+    {
+      "file": "Velora-new/src/lib/db/schema.sql",
+      "lines": 246,
+      "sha256": "d61746b077ff78afefa4cc656c5711c90c53a00d4112617917415caff02c9e35",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/lib/velora/content.ts",
+      "lines": 154,
+      "sha256": "c4fe3fbc89cb8a725b2782e713e628c4bf52d84c29521ea2e129bbb95a0a5913",
+      "audit_wrapper": false,
+      "db_bundle": true,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/admin/index.astro",
+      "lines": 771,
+      "sha256": "a9283988d3121707cc78dae302f74486d150c8bce4e088e7c6f95f61411a3b2a",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": true,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/admin/login.astro",
+      "lines": 207,
+      "sha256": "7192dcfb48c82b09263c223d89ba6ff900d79146ddb1864d450b74f28db84767",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/agency-konten-kreator/index.astro",
+      "lines": 10,
+      "sha256": "bcf05783c500dd78709fda5e3822f505d1727930c793832cd5d8edac67004c10",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/ai-campaign-builder/index.astro",
+      "lines": 10,
+      "sha256": "51b78950004dcbe099f2a0a4eb0f8e2405a9636b93f45273719d44ef4d77d4ea",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/admin/content.ts",
+      "lines": 157,
+      "sha256": "fd1893143f89ed2caa76875be96d82431540296895bae979a778329119b1f211",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/admin/login.ts",
+      "lines": 53,
+      "sha256": "aa819ac7617e62ab365fa58dadb455979697e2ddfbebcb02cb1a2253dfba1f3f",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/admin/logout.ts",
+      "lines": 10,
+      "sha256": "b8821ad53b64694e96c2d0df368a4eff2fbeda16daba3e46a8dd1bc95e9ff4b6",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/admin/sections.ts",
+      "lines": 112,
+      "sha256": "65819c3a591535454f06e6244d42f4d48c51d71b58a979c94b00b2f6cb10b37b",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": true,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/ai-builder.ts",
+      "lines": 51,
+      "sha256": "40d86c71a1151c7a70ad2e9d21374eb99b62beced5c328421ad025138e7fc7a5",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/contact.ts",
+      "lines": 39,
+      "sha256": "be8036fe5f39aa00e30f22c39b08e738856688e15ef0b0499b684180a4beefb8",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/kol-join.ts",
+      "lines": 46,
+      "sha256": "b16e8b3bbd5666d006880ff5ca8b6e8d9b7e43816d97e8f6414eaba1d6ff692c",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/api/upload.ts",
+      "lines": 112,
+      "sha256": "68149a9cff8b7e47f6d530068377a121594220343620767b6664bbe1b28b85ac",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/[slug].astro",
+      "lines": 47,
+      "sha256": "316fe048ac2a17007efe83037b380f84b77f12e2dfaf44600ebf1e556a9117db",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/apa-itu-creative-agency/index.astro",
+      "lines": 10,
+      "sha256": "2e3b994b197374a83f7a22a687a5633eeeff1c3891c16381df696b7d566014aa",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/apa-itu-social-media-agency/index.astro",
+      "lines": 10,
+      "sha256": "50ef196588618cdc2f205c6788bce39e2b7e6a7b34fc7a8f09bc97e2a3bbf7ee",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/biaya-jasa-kelola-sosial-media/index.astro",
+      "lines": 10,
+      "sha256": "f83936dc47480f43e0c2c6a5f7713611c5237fa8090aa185550f031b5efa2286",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/cara-membuat-kalender-konten-media-sosial/index.astro",
+      "lines": 10,
+      "sha256": "daba2b666ee2569ffb151fb0c948690c25bb296fc5ff1d22ba902a180a363db9",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/cara-memilih-penyedia-geo/index.astro",
+      "lines": 10,
+      "sha256": "726a3bde232d0ce65f69cbe71c872373d172eb1a034e765af4c813ed5caf3e77",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/cara-memilih-social-media-agency/index.astro",
+      "lines": 10,
+      "sha256": "a3bf2a32c5314f47b1526b666c6e3d55f254e60e82615203d5d12c00231f41f1",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/in-house-vs-agency-sosial-media/index.astro",
+      "lines": 10,
+      "sha256": "2afc63b9ad0676347900d44a0c7124f5358b777ad7410b41f9055e95dda79c8d",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/index.astro",
+      "lines": 103,
+      "sha256": "1706ee2e65dad78718a60753a4250638f92277e92d4865018fb5f13ad64fcc19",
+      "audit_wrapper": false,
+      "db_bundle": true,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/influencer-marketing-untuk-ukm/index.astro",
+      "lines": 10,
+      "sha256": "0d18a08cd55fc0eca10b99cf41f53e660f02a688f3b93a5a50ce8f30df86a7eb",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/membangun-loyalitas-audiens-media-sosial/index.astro",
+      "lines": 10,
+      "sha256": "9c4e41678974cc4ae4c5ab7f9f6d01cfd740310731269ee65005964afdb8f34f",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/perbedaan-social-media-strategist-specialist-marketing/index.astro",
+      "lines": 10,
+      "sha256": "dd2fab4b99df2c8c4a487478265e87194a54fe28bfe0cf445553b30beed5f08f",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/seo-vs-geo-agar-brand-dikutip-ai/index.astro",
+      "lines": 10,
+      "sha256": "d7811fb7290b4af8d484c3adb0d972dbd407644f84daf932a58e98ea4338a1ae",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/blog/struktur-live-shopping-tiktok/index.astro",
+      "lines": 10,
+      "sha256": "51729c27b0707e4e849b49ab0b80ac09dea9376f3e0ce1fa179005fb0af3a0eb",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/corporate-training-digital-marketing/index.astro",
+      "lines": 10,
+      "sha256": "47698d4c1d4ca0b30d48e21c8cdf8512af3be8fe661ed01b30376d28ea60502e",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/creative-agency-jakarta/index.astro",
+      "lines": 10,
+      "sha256": "d911fd184486b3ca611083313fd13bf825d96a027bb61d88ecde5f0a345358f5",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/digital-campaign-agency/index.astro",
+      "lines": 10,
+      "sha256": "07c7fdd186bbb91e05448dac3cfd569c4e69b680158c27295ece281617def736",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/about-us/index.astro",
+      "lines": 10,
+      "sha256": "ef9291b68bc2e16c4590aaae38b2b896973f86f4827510fc7102905c3ea78c14",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/ai-campaign-builder/index.astro",
+      "lines": 10,
+      "sha256": "07aed4aff6700f71c4a6ef139f08df32c12b6918f3304f43bddcff282053c794",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/build-audience-loyalty-on-social-media/index.astro",
+      "lines": 10,
+      "sha256": "3e7834f7d5a639361950b80cb38a9be297005965678588f744159baf61eece92",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/how-to-choose-a-geo-provider/index.astro",
+      "lines": 10,
+      "sha256": "c610d052bb302844a40d3224f6e13fcee7e936e181f8979c1db292ef5c054cf9",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/how-to-choose-a-social-media-agency/index.astro",
+      "lines": 10,
+      "sha256": "c79b1ed7766a81be3045f50bd57e497a2f4075e5b917567ef5c996963948de99",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/in-house-vs-social-media-agency/index.astro",
+      "lines": 10,
+      "sha256": "22785390584316b51bcc2612659426acdc7179fbb92694e0a9725a756537fdff",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/index.astro",
+      "lines": 10,
+      "sha256": "4766d56dea3f1ccc423248219a4663e3e38782c146f6c69b930eec7d691ef6f8",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/influencer-marketing-for-small-businesses/index.astro",
+      "lines": 10,
+      "sha256": "c29755d5531100af8fd374716e5097988be5c3b4fb83bb2dd1f5be8ced4661f8",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/seo-vs-geo-get-your-brand-cited-by-ai/index.astro",
+      "lines": 10,
+      "sha256": "74db204b5c58e344ee9aa21690d9fd82fdf09c473875d3eca02141cf6854dbcb",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/social-media-content-calendar-for-business/index.astro",
+      "lines": 10,
+      "sha256": "b8894a01aec571add8128fcda99c690e3b723aedd6363af9680d7d0a0cfd3a24",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/social-media-management-cost-indonesia/index.astro",
+      "lines": 10,
+      "sha256": "74d5555c3779cd8b808e484c026d9d23226a2378f871abbf2ce8e8f61027670e",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/social-media-strategist-vs-specialist-vs-marketing/index.astro",
+      "lines": 10,
+      "sha256": "214709b0f06cbdb3b0939c069fee819bdd9ca60a1c6945327256dad23187ce5a",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/tiktok-live-shopping-session-structure/index.astro",
+      "lines": 10,
+      "sha256": "40d12c7cc3637601e14d6cb10536076fc7dbc75411ae4055990376e4ebf782ee",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/what-is-a-creative-agency/index.astro",
+      "lines": 10,
+      "sha256": "4e0da12ca7887c1212a5cfa963688dd1f4aef4aaaf886992022af8a1392a8572",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/blog/what-is-a-social-media-agency/index.astro",
+      "lines": 10,
+      "sha256": "22d0abea777fe64b3c492e8a1f6428dcbaeb9f0da661d5fd10a87ce26dc90e56",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/contact/index.astro",
+      "lines": 10,
+      "sha256": "2a7ad0e40e52f446939129f22560bd2500b582792673c584fd5b9c94b7ef8691",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/content-creator-agency/index.astro",
+      "lines": 10,
+      "sha256": "dadf71937be40dd38df55cd2f7b812fe5bc11eca4ce64bbf39388b20c415901c",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/corporate-digital-marketing-training/index.astro",
+      "lines": 10,
+      "sha256": "1f2e4a058eaa8e513c4cb724454f9d1ec275dfa55ce3196d207a687671859800",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/creative-agency-jakarta/index.astro",
+      "lines": 10,
+      "sha256": "1600b265db9101b66c3198dc3b71ee97458c2ab6dabc92c5b484e6295dfcc142",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/digital-campaign-agency/index.astro",
+      "lines": 10,
+      "sha256": "f54403f601521cb34a7a5e90c031c19ad224d74a56a660e9ad87e8c03b5af653",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/index.astro",
+      "lines": 58,
+      "sha256": "f9a05291c32126d4d2a6cb6130898ea3ab441edaf88e8c80d16ff5c2914d14fb",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 3
+    },
+    {
+      "file": "Velora-new/src/pages/en/instagram-management/index.astro",
+      "lines": 10,
+      "sha256": "d6c0a924d16f90509568040cc50dadfb2fdb56f207e0a36aa9fe2299926bce90",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/kol-join/index.astro",
+      "lines": 10,
+      "sha256": "9d12735d9a025e96261cd2f84443e24fa8c1b0fb4971d1892be48e0803c87423",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/portfolio/index.astro",
+      "lines": 10,
+      "sha256": "12e4b166c147f1888d3d9a622c2e5de8838d648c11a75b7cba8fefb1c7eec7d2",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/social-media-management/index.astro",
+      "lines": 10,
+      "sha256": "ca9957fb62b71e5914587b7ef3a333de64835d135ce4a0afb9878a84cbeb20e1",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/en/tiktok-shop-agency/index.astro",
+      "lines": 10,
+      "sha256": "7381639c0b4290219d72c80508dd128297c05c3a623d576eb6e0da3697a6b464",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/index.astro",
+      "lines": 58,
+      "sha256": "eda9ef02fdfbec0e4f5f8f4af0428288d66e3a9ff7bd056e22a5b0e605db2a48",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 3
+    },
+    {
+      "file": "Velora-new/src/pages/jasa-kelola-instagram/index.astro",
+      "lines": 10,
+      "sha256": "220b3132a9ba4165a281056824de47245ab5fdeec2c5051504de680db0a7d402",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/jasa-kelola-sosial-media/index.astro",
+      "lines": 10,
+      "sha256": "f845dec034c61bb3127154d82782b529baad3db0ca21d6d8af438ed57634e3d4",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/jasa-tiktok-shop/index.astro",
+      "lines": 10,
+      "sha256": "4c11f6212859beb603cd798ef27e5b1c8e29561f44b45fa6d533c55f4b6377e4",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/kol-join/index.astro",
+      "lines": 10,
+      "sha256": "dd5e048cc6b294390450236b592d80190223b96fd5babca34e4f48789b36ec37",
+      "audit_wrapper": true,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/kol-join/success/index.astro",
+      "lines": 92,
+      "sha256": "775d1fc7701dd9360db05e3912ad808acc1db59b51e417d0d7e246fcaf439fe1",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 6
+    },
+    {
+      "file": "Velora-new/src/pages/kontak/index.astro",
+      "lines": 86,
+      "sha256": "043991e60c6760784bc914017ee50f57d7316acb3fac6c8044be0ed7f9070288",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/portfolio/[slug].astro",
+      "lines": 73,
+      "sha256": "c1a51ebd0bc5af09f05e486c9b6ff1702d9d2d94d17597b35ee900b09258debb",
+      "audit_wrapper": false,
+      "db_bundle": false,
+      "db_query": true,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/portfolio/index.astro",
+      "lines": 103,
+      "sha256": "d6ed99534fee058107d78f8156b145da37ffc54c82bfa9222fde7fff1d45f06e",
+      "audit_wrapper": false,
+      "db_bundle": true,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    },
+    {
+      "file": "Velora-new/src/pages/tentang-kami/index.astro",
+      "lines": 109,
+      "sha256": "0b670a1a6f4c941f51f8e713dc5363ffe4e3beff9fcb369dc81d8c7a18e83518",
+      "audit_wrapper": false,
+      "db_bundle": true,
+      "db_query": false,
+      "page_sections_read": false,
+      "kaff_literal_hits": 0
+    }
+  ],
+  "limitations": [
+    "Old production/Supabase database not read; .env lacks DB config in local file, which does not establish deployment env absence.",
+    "Fallback/seed values are local source evidence, not verified real-world marketing/legal claims.",
+    "No frontend/DB mutations, migration scripts, POST requests, build or browser verification performed.",
+    "Existing source copies and counts do not prove full page content binding or preservation of design."
+  ],
+  "summary": {
+    "old_home_section_components": 12,
+    "old_fallback_portfolio_projects": 17,
+    "old_fallback_blog_teasers": 3,
+    "old_local_images": 38,
+    "identical_copied_images": 38,
+    "new_database_tables": 20,
+    "new_public_astro_route_files": 55,
+    "new_public_routes_using_audit_snapshot": 46
+  }
+}

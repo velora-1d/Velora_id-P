@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "authority": "Jawaban eksplisit pengguna: pakai data old; nama publik Velora ID; PT ditunda sampai terverifikasi",
+  "approved": {
+    "name": "Velora ID",
+    "email": "velora20.id@gmail.com",
+    "whatsappNumber": "6285117776596",
+    "canonicalOrigin": "https://www.ve-lora.my.id",
+    "address": "Pasirjambu, Kabupaten Bandung, Jawa Barat",
+    "logoUrl": "/uploads/velora/logo.webp"
+  },
+  "withheld": {
+    "legalName": "PT belum terverifikasi, jangan dipublikasikan",
+    "prices": "Harga tambahan seed bukan sumber old",
+    "SLA": "Jangan membuat jaminan operasional baru",
+    "blogBody": "Tiga teaser old bukan artikel lengkap"
+  },
+  "sourceClaims": {
+    "metrics": [
+      "50+ proyek",
+      "98% klien puas",
+      "24/7 support"
+    ],
+    "policy": "Sumber fallback old, belum verifikasi independen. Jangan menaikkan angka atau menyebut audit independen.",
+    "NIB": "3110250097422, klaim dokumen old, tidak membuktikan status PT"
+  }
+}

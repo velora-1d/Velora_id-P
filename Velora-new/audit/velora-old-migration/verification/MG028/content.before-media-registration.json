@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "source": "Adaptasi editorial dari Services old: deploy/domain/SSL; company profile/landing; sekretariat/data; SPP/payment; akademik/rapor/all-in-one. Tidak mengaku sebagai ekspor kalimat old atau studi pelanggan. Lima ilustrasi generik new dipertahankan; presentasi grayscale meniadakan aksen ungu tanpa mengedit berkas aset.",
+  "sectionId": 2,
+  "menuKey": "home",
+  "sectionKey": "S02-problem",
+  "lang": "id",
+  "unit": "problems",
+  "before": {
+    "title": "Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?",
+    "eyebrow": "Masalah yang sering kami temui",
+    "cardCount": 5
+  },
+  "after": {
+    "title": "Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?",
+    "eyebrow": "Masalah yang sering kami temui",
+    "cardCount": 5,
+    "id": {
+      "problems": {
+        "eyebrow": "Kebutuhan bisnis & lembaga",
+        "heading": "Sistem digital Anda masih ",
+        "accent": "menyulitkan operasional?",
+        "title0": "Website tertahan saat peluncuran",
+        "desc0": "Konfigurasi VPS, domain, dan SSL menahan rencana peluncuran website bisnis Anda.",
+        "image0": "/uploads/media/home/problem1-CexIj7yl.webp",
+        "title1": "Website belum mewakili bisnis",
+        "desc1": "Profil perusahaan dan landing page perlu menjelaskan layanan serta memudahkan calon klien menghubungi Anda.",
+        "image1": "/uploads/media/home/problem2-DRetHPNL.webp",
+        "title2": "Data administrasi tersebar",
+        "desc2": "Data santri, berkas, dan laporan masih terpisah sehingga tim sulit memantau informasi yang sama.",
+        "image2": "/uploads/media/home/problem3-BoZW35FR.webp",
+        "title3": "Tagihan SPP masih direkap manual",
+        "desc3": "Pencocokan pembayaran dan pengingat ke wali memakan waktu ketika tagihan, mutasi, dan notifikasi belum terhubung.",
+        "image3": "/uploads/media/home/problem4-CeYnC4it.webp",
+        "title4": "Akademik belum terintegrasi",
+        "desc4": "Penilaian, rapor, dan hak akses masih berdiri sendiri. Sistem terpadu membantu menghubungkan alur kerja lembaga.",
+        "image4": "/uploads/media/home/problem5-CkHi7c7P.webp"
+      }
+    }
+  }
+}

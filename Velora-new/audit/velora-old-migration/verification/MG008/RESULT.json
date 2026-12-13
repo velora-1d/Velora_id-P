@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "route": "/",
+      "entries": [
+        {
+          "href": "/layanan/deploy-domain-server",
+          "label": "Deploy, Domain & ServerVPS, demo, SSL, maintenance",
+          "icons": 1
+        },
+        {
+          "href": "/layanan/website-company-profile",
+          "label": "Website Company ProfileCompany profile & landing page",
+          "icons": 1
+        },
+        {
+          "href": "/layanan/dashboard-cms-integrasi",
+          "label": "Dashboard CMS & IntegrasiAdmin, formulir & data",
+          "icons": 1
+        },
+        {
+          "href": "/layanan/bendahara-payment",
+          "label": "Bendahara SPP & PaymentTagihan & payment gateway",
+          "icons": 1
+        },
+        {
+          "href": "/layanan/sekretariat-santri",
+          "label": "Sekretariat & SantriData, kartu & berkas digital",
+          "icons": 1
+        },
+        {
+          "href": "/layanan/akademik-terpadu",
+          "label": "Akademik & Sistem TerpaduE-Rapor & sistem all-in-one",
+          "icons": 1
+        },
+        {
+          "href": "/layanan/otomasi-seo-audit",
+          "label": "Otomasi, SEO & AuditWhatsApp, SEO & performa",
+          "icons": 1
+        }
+      ]
+    },
+    {
+      "route": "/en",
+      "entries": [
+        {
+          "href": "/en/services/deploy-domain-server",
+          "label": "Deployment, Domains & ServersVPS, demos, SSL, maintenance",
+          "icons": 1
+        },
+        {
+          "href": "/en/services/company-profile-websites",
+          "label": "Company Profile WebsitesCompany profiles & landing pages",
+          "icons": 1
+        },
+        {
+          "href": "/en/services/dashboard-cms-integration",
+          "label": "Dashboards, CMS & IntegrationAdministration, forms & data",
+          "icons": 1
+        },
+        {
+          "href": "/en/services/school-fees-payments",
+          "label": "School Fees & PaymentsBilling & payment gateways",
+          "icons": 1
+        },
+        {
+          "href": "/en/services/student-administration",
+          "label": "Student AdministrationStudent records, cards & documents",
+          "icons": 1
+        },
+        {
+          "href": "/en/services/academic-management",
+          "label": "Academic ManagementReport cards & integrated systems",
+          "icons": 1
+        },
+        {
+          "href": "/en/services/automation-seo-audit",
+          "label": "Automation, SEO & AuditsWhatsApp, SEO & performance",
+          "icons": 1
+        }
+      ]
+    }
+  ],
+  "limitation": "Service destinations bridge current new template; body rebranding remains M3. Desktop/mobile content are verified separately. Header CSS/motion unchanged."
+}

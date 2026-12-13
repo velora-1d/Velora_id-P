@@ -1,0 +1,42 @@
+[
+  {
+    "key": "desktop",
+    "width": 1920,
+    "height": 1080,
+    "file": "posters/velora-hero-id-desktop.png",
+    "id": 40,
+    "publicUrl": "/uploads/media/user/1797159324341-17196cdd.png",
+    "bytes": 777447,
+    "sha256": "a2af416c877aeb2ebbecfe6610555e1f5300d7b613c600d2c06ceae23dcdc470"
+  },
+  {
+    "key": "tabletLandscape",
+    "width": 1180,
+    "height": 820,
+    "file": "posters/velora-hero-id-tabletLandscape.png",
+    "id": 41,
+    "publicUrl": "/uploads/media/user/1797159326228-05b6a0cc.png",
+    "bytes": 394348,
+    "sha256": "80e9331b5e1043042fa630c837bb2fc2e75988c49d254a2a401105c7620facff"
+  },
+  {
+    "key": "tabletPortrait",
+    "width": 820,
+    "height": 1180,
+    "file": "posters/velora-hero-id-tabletPortrait.png",
+    "id": 42,
+    "publicUrl": "/uploads/media/user/1797159328127-1ab3d162.png",
+    "bytes": 373007,
+    "sha256": "e6c9878d5123e52651bdb5cd594f7aee61c83c3852634d91ba6fd0f31e760be3"
+  },
+  {
+    "key": "mobile",
+    "width": 390,
+    "height": 844,
+    "file": "posters/velora-hero-id-mobile.png",
+    "id": 43,
+    "publicUrl": "/uploads/media/user/1797159329969-bc18ba15.png",
+    "bytes": 152954,
+    "sha256": "43835fc1f7a48be36d47a78e9806db42d4c66c51808e7464b2b11a288d3d3a79"
+  }
+]

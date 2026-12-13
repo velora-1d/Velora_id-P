@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "before": [
+        {
+          "transform": "matrix(1, 0, 0, 1, -99.5188, 0)",
+          "duration": "70s",
+          "direction": "normal"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, -3700.48, 0)",
+          "duration": "70s",
+          "direction": "reverse"
+        }
+      ],
+      "after": [
+        "matrix(1, 0, 0, 1, -118.517, 0)",
+        "matrix(1, 0, 0, 1, -3681.48, 0)"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": [
+        {
+          "transform": "matrix(1, 0, 0, 1, -72.886, 0)",
+          "duration": "70s",
+          "direction": "normal"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, -2815.11, 0)",
+          "duration": "70s",
+          "direction": "reverse"
+        }
+      ],
+      "after": [
+        "matrix(1, 0, 0, 1, -87.3245, 0)",
+        "matrix(1, 0, 0, 1, -2800.68, 0)"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": [
+        {
+          "transform": "matrix(1, 0, 0, 1, -96.8035, 0)",
+          "duration": "70s",
+          "direction": "normal"
+        },
+        {
+          "transform": "matrix(1, 0, 0, 1, -3703.2, 0)",
+          "duration": "70s",
+          "direction": "reverse"
+        }
+      ],
+      "after": [
+        "matrix(1, 0, 0, 1, -115.809, 0)",
+        "matrix(1, 0, 0, 1, -3684.19, 0)"
+      ]
+    }
+  ],
+  "media": {
+    "uniqueRegisteredImages": 18,
+    "slots": 76,
+    "source": "Old project covers, duplicate tracks retained; showcase labels replace endorsement claims."
+  },
+  "scope": "Logo/showcase track only; case cards remain subsequent tasks.",
+  "cms": "PASS admin heading -> DB -> SSR -> restored"
+}

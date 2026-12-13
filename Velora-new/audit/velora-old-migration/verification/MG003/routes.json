@@ -1,0 +1,125 @@
+{
+  "groups": [
+    {
+      "id": "deploy-domain-server",
+      "title": "Deploy, Domain & Server",
+      "members": [
+        "Deploy VPS",
+        "Demo Presentasi",
+        "Domain SSL",
+        "Maintenance"
+      ],
+      "idRoute": "/layanan/deploy-domain-server",
+      "enRoute": "/en/services/deploy-domain-server"
+    },
+    {
+      "id": "website-company-profile",
+      "title": "Website Company Profile & Landing",
+      "members": [
+        "Company Profile",
+        "Landing Page"
+      ],
+      "idRoute": "/layanan/website-company-profile",
+      "enRoute": "/en/services/company-profile-websites"
+    },
+    {
+      "id": "dashboard-cms-integrasi",
+      "title": "Dashboard CMS & Integrasi",
+      "members": [
+        "Dashboard/CMS",
+        "Formulir/Data"
+      ],
+      "idRoute": "/layanan/dashboard-cms-integrasi",
+      "enRoute": "/en/services/dashboard-cms-integration"
+    },
+    {
+      "id": "bendahara-payment",
+      "title": "Bendahara SPP & Payment",
+      "members": [
+        "Bendahara/SPP",
+        "Payment Gateway"
+      ],
+      "idRoute": "/layanan/bendahara-payment",
+      "enRoute": "/en/services/school-fees-payments"
+    },
+    {
+      "id": "sekretariat-santri",
+      "title": "Sekretariat & Santri",
+      "members": [
+        "Sekretariat/Santri"
+      ],
+      "idRoute": "/layanan/sekretariat-santri",
+      "enRoute": "/en/services/student-administration"
+    },
+    {
+      "id": "akademik-terpadu",
+      "title": "Akademik & Sistem Terpadu",
+      "members": [
+        "E-Rapor",
+        "All-in-One"
+      ],
+      "idRoute": "/layanan/akademik-terpadu",
+      "enRoute": "/en/services/academic-management"
+    },
+    {
+      "id": "otomasi-seo-audit",
+      "title": "Otomasi WhatsApp, SEO & Audit",
+      "members": [
+        "WhatsApp",
+        "SEO",
+        "Audit Performa/Keamanan"
+      ],
+      "idRoute": "/layanan/otomasi-seo-audit",
+      "enRoute": "/en/services/automation-seo-audit"
+    }
+  ],
+  "preserveSlugs": {
+    "Blog": [
+      "arsitektur-flutter-aplikasi-pelanggan-isp",
+      "arsitektur-backend-golang-billing-isp",
+      "otomasi-isolasi-pelanggan-isp-mikrotik-netpay"
+    ],
+    "Portfolio": [
+      "jbr-minpo-isp",
+      "santrix-platform",
+      "santrix-suite",
+      "isp-jabbar23-system",
+      "eduvera-platform",
+      "velorablast-crm",
+      "verapay-wallet",
+      "velora-jobs-ats",
+      "dashboard-riyadlulhuda",
+      "skillage-absn-profiling",
+      "dimzzy-ecommerce",
+      "one-subscribe-billing",
+      "profil-lembaga-portal",
+      "data-analyst-report",
+      "rag-ai-automation",
+      "pos-skillage-retail",
+      "erp-sekolah-akademik"
+    ]
+  },
+  "utilities": {
+    "KOL": "Hapus dari navigasi; arsipkan konten referensi, pertahankan tabel/registrasi. Public route ditangani pada fase M8.",
+    "AI": "Adaptasi asisten brief IT berbasis aturan; jangan menyatakan AI generatif."
+  },
+  "legacyAliases": "Setiap tujuh route layanan Kaff ID/EN diarahkan ke slot padanan dalam tabel plan saat halaman tujuan tersedia. Tidak ada redirect ke halaman yang belum dibuat.",
+  "otherRoutes": {
+    "about": [
+      "/tentang-kami",
+      "/en/about-us"
+    ],
+    "contact": [
+      "/kontak",
+      "/en/contact"
+    ],
+    "portfolio": [
+      "/portfolio",
+      "/en/portfolio"
+    ],
+    "blog": [
+      "/blog",
+      "/en/blog"
+    ]
+  }
+}

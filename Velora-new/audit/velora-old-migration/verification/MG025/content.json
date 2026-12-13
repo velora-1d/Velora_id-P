@@ -1,0 +1,11 @@
+{
+  "source": "English adaptation of old Contact consultation intent and new progress/confetti UI. Score explicitly demo.",
+  "content": {
+    "progressLabel": "Preparing your project brief · Demo",
+    "titlePrefix": "Ready to ",
+    "titleAccent": "build",
+    "titleSuffix": " your digital system?",
+    "primaryLabel": "Project Consultation →",
+    "secondaryLabel": "Write a Project Brief"
+  }
+}

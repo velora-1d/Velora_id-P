@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "menus": [
+    {
+      "href": "/admin?menu=service-social-media",
+      "label": "Deploy, Domain & Server"
+    },
+    {
+      "href": "/admin?menu=service-instagram",
+      "label": "Website Company Profile"
+    },
+    {
+      "href": "/admin?menu=service-digital-campaign",
+      "label": "Dashboard CMS & Integrasi"
+    },
+    {
+      "href": "/admin?menu=service-tiktok-shop",
+      "label": "Bendahara SPP & Payment"
+    },
+    {
+      "href": "/admin?menu=service-kol",
+      "label": "Sekretariat & Santri"
+    },
+    {
+      "href": "/admin?menu=service-creative-agency",
+      "label": "Akademik & Sistem Terpadu"
+    },
+    {
+      "href": "/admin?menu=service-corporate-training",
+      "label": "Otomasi, SEO & Audit"
+    }
+  ],
+  "counts": [
+    4,
+    2,
+    2,
+    2,
+    1,
+    2,
+    3
+  ],
+  "uniqueServices": 16,
+  "legacyKeysPreserved": true,
+  "auth": "Temporary test session cleaned; other sessions untouched."
+}

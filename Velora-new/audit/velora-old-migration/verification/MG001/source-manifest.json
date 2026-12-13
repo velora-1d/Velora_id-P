@@ -1,0 +1,438 @@
+[
+  {
+    "path": "src/layouts/BaseLayout.astro",
+    "sha256": "0942c157dac5147d15b3d1071ecc3837ccffa767d5d4e5bb8e2519d89ae19e13"
+  },
+  {
+    "path": "src/styles/reference.css",
+    "sha256": "043fc855b51a87366a42a2ebf9a90a44767745d24de1249416b2b6b44c33bd6b"
+  },
+  {
+    "path": "src/styles/global.css",
+    "sha256": "9cddf89057d7d5242ea7761a18cb9d90a555864a170774a316356184477b35fb"
+  },
+  {
+    "path": "src/pages/index.astro",
+    "sha256": "eda9ef02fdfbec0e4f5f8f4af0428288d66e3a9ff7bd056e22a5b0e605db2a48"
+  },
+  {
+    "path": "src/pages/tentang-kami/index.astro",
+    "sha256": "0b670a1a6f4c941f51f8e713dc5363ffe4e3beff9fcb369dc81d8c7a18e83518"
+  },
+  {
+    "path": "src/pages/jasa-kelola-sosial-media/index.astro",
+    "sha256": "f845dec034c61bb3127154d82782b529baad3db0ca21d6d8af438ed57634e3d4"
+  },
+  {
+    "path": "src/pages/api/upload.ts",
+    "sha256": "68149a9cff8b7e47f6d530068377a121594220343620767b6664bbe1b28b85ac"
+  },
+  {
+    "path": "src/pages/api/ai-builder.ts",
+    "sha256": "40d86c71a1151c7a70ad2e9d21374eb99b62beced5c328421ad025138e7fc7a5"
+  },
+  {
+    "path": "src/pages/api/kol-join.ts",
+    "sha256": "b16e8b3bbd5666d006880ff5ca8b6e8d9b7e43816d97e8f6414eaba1d6ff692c"
+  },
+  {
+    "path": "src/pages/api/contact.ts",
+    "sha256": "be8036fe5f39aa00e30f22c39b08e738856688e15ef0b0499b684180a4beefb8"
+  },
+  {
+    "path": "src/pages/kontak/index.astro",
+    "sha256": "043991e60c6760784bc914017ee50f57d7316acb3fac6c8044be0ed7f9070288"
+  },
+  {
+    "path": "src/pages/creative-agency-jakarta/index.astro",
+    "sha256": "d911fd184486b3ca611083313fd13bf825d96a027bb61d88ecde5f0a345358f5"
+  },
+  {
+    "path": "src/pages/admin/index.astro",
+    "sha256": "a9283988d3121707cc78dae302f74486d150c8bce4e088e7c6f95f61411a3b2a"
+  },
+  {
+    "path": "src/pages/admin/login.astro",
+    "sha256": "7192dcfb48c82b09263c223d89ba6ff900d79146ddb1864d450b74f28db84767"
+  },
+  {
+    "path": "src/pages/blog/index.astro",
+    "sha256": "1706ee2e65dad78718a60753a4250638f92277e92d4865018fb5f13ad64fcc19"
+  },
+  {
+    "path": "src/pages/blog/[slug].astro",
+    "sha256": "316fe048ac2a17007efe83037b380f84b77f12e2dfaf44600ebf1e556a9117db"
+  },
+  {
+    "path": "src/pages/ai-campaign-builder/index.astro",
+    "sha256": "51b78950004dcbe099f2a0a4eb0f8e2405a9636b93f45273719d44ef4d77d4ea"
+  },
+  {
+    "path": "src/pages/corporate-training-digital-marketing/index.astro",
+    "sha256": "47698d4c1d4ca0b30d48e21c8cdf8512af3be8fe661ed01b30376d28ea60502e"
+  },
+  {
+    "path": "src/pages/jasa-kelola-instagram/index.astro",
+    "sha256": "220b3132a9ba4165a281056824de47245ab5fdeec2c5051504de680db0a7d402"
+  },
+  {
+    "path": "src/pages/portfolio/index.astro",
+    "sha256": "d6ed99534fee058107d78f8156b145da37ffc54c82bfa9222fde7fff1d45f06e"
+  },
+  {
+    "path": "src/pages/portfolio/[slug].astro",
+    "sha256": "c1a51ebd0bc5af09f05e486c9b6ff1702d9d2d94d17597b35ee900b09258debb"
+  },
+  {
+    "path": "src/pages/en/index.astro",
+    "sha256": "f9a05291c32126d4d2a6cb6130898ea3ab441edaf88e8c80d16ff5c2914d14fb"
+  },
+  {
+    "path": "src/pages/jasa-tiktok-shop/index.astro",
+    "sha256": "4c11f6212859beb603cd798ef27e5b1c8e29561f44b45fa6d533c55f4b6377e4"
+  },
+  {
+    "path": "src/pages/agency-konten-kreator/index.astro",
+    "sha256": "bcf05783c500dd78709fda5e3822f505d1727930c793832cd5d8edac67004c10"
+  },
+  {
+    "path": "src/pages/kol-join/index.astro",
+    "sha256": "dd5e048cc6b294390450236b592d80190223b96fd5babca34e4f48789b36ec37"
+  },
+  {
+    "path": "src/pages/digital-campaign-agency/index.astro",
+    "sha256": "07c7fdd186bbb91e05448dac3cfd569c4e69b680158c27295ece281617def736"
+  },
+  {
+    "path": "src/pages/kol-join/success/index.astro",
+    "sha256": "775d1fc7701dd9360db05e3912ad808acc1db59b51e417d0d7e246fcaf439fe1"
+  },
+  {
+    "path": "src/pages/en/creative-agency-jakarta/index.astro",
+    "sha256": "1600b265db9101b66c3198dc3b71ee97458c2ab6dabc92c5b484e6295dfcc142"
+  },
+  {
+    "path": "src/pages/en/social-media-management/index.astro",
+    "sha256": "ca9957fb62b71e5914587b7ef3a333de64835d135ce4a0afb9878a84cbeb20e1"
+  },
+  {
+    "path": "src/pages/en/blog/index.astro",
+    "sha256": "4766d56dea3f1ccc423248219a4663e3e38782c146f6c69b930eec7d691ef6f8"
+  },
+  {
+    "path": "src/pages/en/ai-campaign-builder/index.astro",
+    "sha256": "07aed4aff6700f71c4a6ef139f08df32c12b6918f3304f43bddcff282053c794"
+  },
+  {
+    "path": "src/pages/en/about-us/index.astro",
+    "sha256": "ef9291b68bc2e16c4590aaae38b2b896973f86f4827510fc7102905c3ea78c14"
+  },
+  {
+    "path": "src/pages/en/instagram-management/index.astro",
+    "sha256": "d6c0a924d16f90509568040cc50dadfb2fdb56f207e0a36aa9fe2299926bce90"
+  },
+  {
+    "path": "src/pages/en/content-creator-agency/index.astro",
+    "sha256": "dadf71937be40dd38df55cd2f7b812fe5bc11eca4ce64bbf39388b20c415901c"
+  },
+  {
+    "path": "src/pages/en/contact/index.astro",
+    "sha256": "2a7ad0e40e52f446939129f22560bd2500b582792673c584fd5b9c94b7ef8691"
+  },
+  {
+    "path": "src/pages/en/portfolio/index.astro",
+    "sha256": "12e4b166c147f1888d3d9a622c2e5de8838d648c11a75b7cba8fefb1c7eec7d2"
+  },
+  {
+    "path": "src/pages/en/corporate-digital-marketing-training/index.astro",
+    "sha256": "1f2e4a058eaa8e513c4cb724454f9d1ec275dfa55ce3196d207a687671859800"
+  },
+  {
+    "path": "src/pages/en/tiktok-shop-agency/index.astro",
+    "sha256": "7381639c0b4290219d72c80508dd128297c05c3a623d576eb6e0da3697a6b464"
+  },
+  {
+    "path": "src/pages/en/kol-join/index.astro",
+    "sha256": "9d12735d9a025e96261cd2f84443e24fa8c1b0fb4971d1892be48e0803c87423"
+  },
+  {
+    "path": "src/pages/en/digital-campaign-agency/index.astro",
+    "sha256": "f54403f601521cb34a7a5e90c031c19ad224d74a56a660e9ad87e8c03b5af653"
+  },
+  {
+    "path": "src/pages/en/blog/build-audience-loyalty-on-social-media/index.astro",
+    "sha256": "3e7834f7d5a639361950b80cb38a9be297005965678588f744159baf61eece92"
+  },
+  {
+    "path": "src/pages/en/blog/how-to-choose-a-geo-provider/index.astro",
+    "sha256": "c610d052bb302844a40d3224f6e13fcee7e936e181f8979c1db292ef5c054cf9"
+  },
+  {
+    "path": "src/pages/en/blog/what-is-a-social-media-agency/index.astro",
+    "sha256": "22d0abea777fe64b3c492e8a1f6428dcbaeb9f0da661d5fd10a87ce26dc90e56"
+  },
+  {
+    "path": "src/pages/en/blog/social-media-management-cost-indonesia/index.astro",
+    "sha256": "74d5555c3779cd8b808e484c026d9d23226a2378f871abbf2ce8e8f61027670e"
+  },
+  {
+    "path": "src/pages/en/blog/what-is-a-creative-agency/index.astro",
+    "sha256": "4e0da12ca7887c1212a5cfa963688dd1f4aef4aaaf886992022af8a1392a8572"
+  },
+  {
+    "path": "src/pages/en/blog/how-to-choose-a-social-media-agency/index.astro",
+    "sha256": "c79b1ed7766a81be3045f50bd57e497a2f4075e5b917567ef5c996963948de99"
+  },
+  {
+    "path": "src/pages/en/blog/influencer-marketing-for-small-businesses/index.astro",
+    "sha256": "c29755d5531100af8fd374716e5097988be5c3b4fb83bb2dd1f5be8ced4661f8"
+  },
+  {
+    "path": "src/pages/en/blog/in-house-vs-social-media-agency/index.astro",
+    "sha256": "22785390584316b51bcc2612659426acdc7179fbb92694e0a9725a756537fdff"
+  },
+  {
+    "path": "src/pages/en/blog/social-media-strategist-vs-specialist-vs-marketing/index.astro",
+    "sha256": "214709b0f06cbdb3b0939c069fee819bdd9ca60a1c6945327256dad23187ce5a"
+  },
+  {
+    "path": "src/pages/en/blog/seo-vs-geo-get-your-brand-cited-by-ai/index.astro",
+    "sha256": "74db204b5c58e344ee9aa21690d9fd82fdf09c473875d3eca02141cf6854dbcb"
+  },
+  {
+    "path": "src/pages/en/blog/social-media-content-calendar-for-business/index.astro",
+    "sha256": "b8894a01aec571add8128fcda99c690e3b723aedd6363af9680d7d0a0cfd3a24"
+  },
+  {
+    "path": "src/pages/en/blog/tiktok-live-shopping-session-structure/index.astro",
+    "sha256": "40d12c7cc3637601e14d6cb10536076fc7dbc75411ae4055990376e4ebf782ee"
+  },
+  {
+    "path": "src/pages/blog/cara-memilih-social-media-agency/index.astro",
+    "sha256": "a3bf2a32c5314f47b1526b666c6e3d55f254e60e82615203d5d12c00231f41f1"
+  },
+  {
+    "path": "src/pages/blog/apa-itu-creative-agency/index.astro",
+    "sha256": "2e3b994b197374a83f7a22a687a5633eeeff1c3891c16381df696b7d566014aa"
+  },
+  {
+    "path": "src/pages/blog/apa-itu-social-media-agency/index.astro",
+    "sha256": "50ef196588618cdc2f205c6788bce39e2b7e6a7b34fc7a8f09bc97e2a3bbf7ee"
+  },
+  {
+    "path": "src/pages/blog/cara-membuat-kalender-konten-media-sosial/index.astro",
+    "sha256": "daba2b666ee2569ffb151fb0c948690c25bb296fc5ff1d22ba902a180a363db9"
+  },
+  {
+    "path": "src/pages/blog/influencer-marketing-untuk-ukm/index.astro",
+    "sha256": "0d18a08cd55fc0eca10b99cf41f53e660f02a688f3b93a5a50ce8f30df86a7eb"
+  },
+  {
+    "path": "src/pages/blog/membangun-loyalitas-audiens-media-sosial/index.astro",
+    "sha256": "9c4e41678974cc4ae4c5ab7f9f6d01cfd740310731269ee65005964afdb8f34f"
+  },
+  {
+    "path": "src/pages/blog/biaya-jasa-kelola-sosial-media/index.astro",
+    "sha256": "f83936dc47480f43e0c2c6a5f7713611c5237fa8090aa185550f031b5efa2286"
+  },
+  {
+    "path": "src/pages/blog/in-house-vs-agency-sosial-media/index.astro",
+    "sha256": "2afc63b9ad0676347900d44a0c7124f5358b777ad7410b41f9055e95dda79c8d"
+  },
+  {
+    "path": "src/pages/blog/perbedaan-social-media-strategist-specialist-marketing/index.astro",
+    "sha256": "dd2fab4b99df2c8c4a487478265e87194a54fe28bfe0cf445553b30beed5f08f"
+  },
+  {
+    "path": "src/pages/blog/seo-vs-geo-agar-brand-dikutip-ai/index.astro",
+    "sha256": "d7811fb7290b4af8d484c3adb0d972dbd407644f84daf932a58e98ea4338a1ae"
+  },
+  {
+    "path": "src/pages/blog/struktur-live-shopping-tiktok/index.astro",
+    "sha256": "51729c27b0707e4e849b49ab0b80ac09dea9376f3e0ce1fa179005fb0af3a0eb"
+  },
+  {
+    "path": "src/pages/blog/cara-memilih-penyedia-geo/index.astro",
+    "sha256": "726a3bde232d0ce65f69cbe71c872373d172eb1a034e765af4c813ed5caf3e77"
+  },
+  {
+    "path": "src/pages/api/admin/content.ts",
+    "sha256": "fd1893143f89ed2caa76875be96d82431540296895bae979a778329119b1f211"
+  },
+  {
+    "path": "src/pages/api/admin/logout.ts",
+    "sha256": "b8821ad53b64694e96c2d0df368a4eff2fbeda16daba3e46a8dd1bc95e9ff4b6"
+  },
+  {
+    "path": "src/pages/api/admin/sections.ts",
+    "sha256": "65819c3a591535454f06e6244d42f4d48c51d71b58a979c94b00b2f6cb10b37b"
+  },
+  {
+    "path": "src/pages/api/admin/login.ts",
+    "sha256": "aa819ac7617e62ab365fa58dadb455979697e2ddfbebcb02cb1a2253dfba1f3f"
+  },
+  {
+    "path": "src/components/clone/AuditPageView.astro",
+    "sha256": "f4a3b0331e1a10d452b0e8a61759aaf8a67b50890d5018c015db9ae8ad6465bf"
+  },
+  {
+    "path": "src/components/admin/PasswordInput.astro",
+    "sha256": "974ca8941ad6a4e64459cd7c21fbe54832c8646ec4f9217516b3d59a2f1c685b"
+  },
+  {
+    "path": "src/components/clone/layout/ServiceIcon.astro",
+    "sha256": "db656648aa71c5fa0b9d5d1e9de8bf31b4ad96e0ab045b30e5042d5e9fd316cc"
+  },
+  {
+    "path": "src/components/clone/layout/Footer.astro",
+    "sha256": "9e38d020756d74300e99abf8f2273c85129d6d99a6b2ba06db4b47cbe38388ef"
+  },
+  {
+    "path": "src/components/clone/layout/layout.css",
+    "sha256": "24526b97ea3e31eb6cbf3302de120dc4c0763a9bd79ce5c2fb9c5b24fb1a8fb9"
+  },
+  {
+    "path": "src/components/clone/layout/Header.astro",
+    "sha256": "114806dc110a1ba8cf6c8f6e09a9bea34caff9e39bcf7edfc4e2a57288713510"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-B.astro",
+    "sha256": "5f49ddf545a5a21d20969bb76bc3675e4b8ac3a6e7e2f32bbce57d1a316d7141"
+  },
+  {
+    "path": "src/components/clone/pages/home/S04-Portfolio.astro",
+    "sha256": "05b9bbba0f468cb4e938dcdb48fa20c80523e37a9d389c0e729aec1885a26e8b"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-C.astro",
+    "sha256": "b683d651e021dea2fea3c6970a72544109e68d61edaf24d8fe2345748bfbac41"
+  },
+  {
+    "path": "src/components/clone/pages/home/S13-FinalCTA.astro",
+    "sha256": "8b14a66a5cd0086bd4fc7aa439ffd93d4a43413d0b1221366173a871d3994151"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-audio.astro",
+    "sha256": "53658a14ed52f197482e25932f9906446b453d04bac028b5bc0feb8c0f896ad0"
+  },
+  {
+    "path": "src/components/clone/pages/home/S02-Problem.astro",
+    "sha256": "3372e4c850483e8a20a4b5562210e36945657a798f7a8dca9027ccefc74e42ef"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-F.astro",
+    "sha256": "b6039deb0b8c30d93283daf66678edc39f285fc49a110b0c5c7c5b456b13aaf1"
+  },
+  {
+    "path": "src/components/clone/pages/home/S10-Process.astro",
+    "sha256": "0b1d61f58b17f938033ccefbee86e2e0ff68102bcc7f0caba8fa69d29b2b014c"
+  },
+  {
+    "path": "src/components/clone/pages/home/page.css",
+    "sha256": "d7f87c0fa4c7e81308d9f9d632626fd0dd19f0e0d1f2c2e68a771a90bf95afce"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-D.astro",
+    "sha256": "7ea633dc67e9fdf368a6fbf283728b8abe8f4186834f6a14a3dc4bfa414dd29b"
+  },
+  {
+    "path": "src/components/clone/pages/home/S08-Testimonials.astro",
+    "sha256": "3c4dcadf578cf7d6bd727a8359ec53624569dbfba575febc2ec8011b24be801f"
+  },
+  {
+    "path": "src/components/clone/pages/home/S11-Blog.astro",
+    "sha256": "14ced9b1d5348ea6d59d01a0add46aeb2e013ff3b8a8263800708e1939a028b9"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-E.astro",
+    "sha256": "0b6a295a48df8243096b065067b6cf9b1de56ae77f8823d7541e64f9da4aef6f"
+  },
+  {
+    "path": "src/components/clone/pages/home/S05-Services.astro",
+    "sha256": "c82681c9ac10fd0ac8480149470f332da44a19d0f517ed00810df72b80b709af"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-A.astro",
+    "sha256": "8b7c15f2640f0483e730c96197eef4fd32324ea390e84f65a994d9609530ffaf"
+  },
+  {
+    "path": "src/components/clone/pages/home/S12-FAQ.astro",
+    "sha256": "064e62721acab307f77fd7e18cc589dc299f2c515404403db73e2891e15c5b0f"
+  },
+  {
+    "path": "src/components/clone/pages/home/S03-ClientsAndCases.astro",
+    "sha256": "c8f9affae122e4b28f8e550e7e2687d5b94fa1ebe96a44218fa542d5fa83cfa8"
+  },
+  {
+    "path": "src/components/clone/pages/home/S06-AIBuilderIntro.astro",
+    "sha256": "bbb6a3a322f5b4c485576e03366979db8292139c98d1b08534368f4202515bfc"
+  },
+  {
+    "path": "src/components/clone/pages/home/S07-Stats.astro",
+    "sha256": "05c9fc65ad8de6c57127bf62aa2a8a0032016e9134db09fc99689d551c6ee087"
+  },
+  {
+    "path": "src/components/clone/pages/home/S09-WhyKaff.astro",
+    "sha256": "2d7a33606a503ad711963ed1059e77159a687d1b839e2b6b417bcdb7f0bf68a9"
+  },
+  {
+    "path": "src/components/clone/pages/home/S01-shell.astro",
+    "sha256": "7a531638f696a32ca5eacba3e015f23ea05d1fd7c1334612eb0a97b9b597ba64"
+  },
+  {
+    "path": "src/lib/clone/auditMain.ts",
+    "sha256": "6d6086b2dd92407e2618bfa72e0c02d4065a7c2886be8bd0f6a6aca91d2587ca"
+  },
+  {
+    "path": "src/lib/clone/interactivePages.ts",
+    "sha256": "85556348fbfd3619e0f2135f8b4e9b0e5b1bbeb0868af5d974d2ea261ddd82b9"
+  },
+  {
+    "path": "src/lib/auth/password.ts",
+    "sha256": "2934533e464ad6619c9f77d442db39573308e34f3a2a3fd94af79e62083ae458"
+  },
+  {
+    "path": "src/lib/auth/session.ts",
+    "sha256": "f90070192027645b4795907ce29bda48506998227f41ec55602c69b29761e2ee"
+  },
+  {
+    "path": "src/lib/velora/content.ts",
+    "sha256": "c4fe3fbc89cb8a725b2782e713e628c4bf52d84c29521ea2e129bbb95a0a5913"
+  },
+  {
+    "path": "src/lib/db/schema.sql",
+    "sha256": "d61746b077ff78afefa4cc656c5711c90c53a00d4112617917415caff02c9e35"
+  },
+  {
+    "path": "src/lib/db/pool.ts",
+    "sha256": "d4134d1415941eceb6b437987bf7ab3b33bdc13c2cfe2618c26682fc582dd54b"
+  },
+  {
+    "path": "src/data/clone/shell.ts",
+    "sha256": "c6c6262baba59c6efa163cafe5844c9c6595f8a81051fd476c82fcd15b6eb521"
+  },
+  {
+    "path": "src/data/admin/sidebar.ts",
+    "sha256": "5ab8a6f7e0ea45d7e964e523965aab1d864ed8e36764595b25dfa3a474f0a067"
+  },
+  {
+    "path": "src/data/clone/id/home.json",
+    "sha256": "d76d4450e0d45d7ebfe9238109fadc589361f36de63b68a2aec4b5c956f1eec5"
+  },
+  {
+    "path": "src/data/clone/en/home.json",
+    "sha256": "9ec11773c772a33f5c5f1df54247d55fd852654394dc141954c7c0c75eb93c06"
+  },
+  {
+    "path": "package.json",
+    "sha256": "ed02819e327607dfd60023193bd82868d07b84a095945e1146af1c745db82cee"
+  },
+  {
+    "path": "pnpm-lock.yaml",
+    "sha256": "4d863c041967fe59df4c5edb83e078ef2ff63c446de3d756615ebff72f3245b0"
+  },
+  {
+    "path": "astro.config.mjs",
+    "sha256": "dfadeac687b87d14a10179d48d53f6d0740982060b10100b1d16579fc4e5432c"
+  }
+]

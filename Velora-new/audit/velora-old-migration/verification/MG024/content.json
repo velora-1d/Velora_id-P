@@ -1,0 +1,11 @@
+{
+  "source": "Adaptasi CTA konsultasi Contact old ke ending UI new. Score progress explicitly demo, not an actual AI assessment. Brand/contact from approved settings.",
+  "content": {
+    "progressLabel": "Menyiapkan brief proyek · Demo",
+    "titlePrefix": "Siap ",
+    "titleAccent": "membangun",
+    "titleSuffix": " sistem digital?",
+    "primaryLabel": "Konsultasi Proyek →",
+    "secondaryLabel": "Isi Brief Proyek"
+  }
+}

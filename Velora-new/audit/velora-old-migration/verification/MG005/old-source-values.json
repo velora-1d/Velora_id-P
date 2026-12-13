@@ -1,0 +1,1234 @@
+[
+  {
+    "source": "Velora-old/src/components/sections/About.jsx",
+    "sha256": "009b978570d4a94f72f179e6302d96b055125d9b9aa56355bbba0459878d6b22",
+    "declarations": {
+      "fallbackAbout": {
+        "storyTitle": "Sejarah Velora",
+        "paragraphs": [
+          "Velora didirikan pada tahun 2023 dengan visi sederhana: menjembatani kesenjangan antara teknologi canggih dan kebutuhan bisnis praktis. Bermula dari sebuah tim kecil pengembang yang passionate, kami berkembang menjadi konsultan transformasi digital yang melayani berbagai industri.",
+          "Nama \"Velora\" diambil dari kata \"Velocity\" (kecepatan) dan \"Aurora\" (cahaya baru), melambangkan komitmen kami untuk membawa percepatan dan perspektif baru bagi setiap klien kami. Kami percaya bahwa teknologi bukan hanya alat, tetapi katalis untuk perubahan positif."
+        ],
+        "imageUrl": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/about/studio-office-environment.jpg",
+        "stats": [
+          {
+            "value": 50,
+            "label": "Proyek Selesai",
+            "suffix": "+"
+          },
+          {
+            "value": 98,
+            "label": "Klien Puas",
+            "suffix": "%"
+          }
+        ]
+      },
+      "values": [
+        {
+          "icon": {
+            "sourceExpression": "Lightbulb",
+            "executed": false
+          },
+          "title": "Inovasi",
+          "desc": "Kami selalu mengadopsi teknologi terbaru untuk solusi terdepan.",
+          "color": "amber"
+        },
+        {
+          "icon": {
+            "sourceExpression": "Shield",
+            "executed": false
+          },
+          "title": "Kepercayaan",
+          "desc": "Transparansi & keamanan data adalah prioritas utama kami.",
+          "color": "blue"
+        },
+        {
+          "icon": {
+            "sourceExpression": "Rocket",
+            "executed": false
+          },
+          "title": "Kecepatan",
+          "desc": "Pengerjaan cepat tanpa mengorbankan kualitas hasil akhir.",
+          "color": "emerald"
+        },
+        {
+          "icon": {
+            "sourceExpression": "Users",
+            "executed": false
+          },
+          "title": "Kolaborasi",
+          "desc": "Kami bekerja bersama klien sebagai mitra, bukan vendor.",
+          "color": "rose"
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Blog.jsx",
+    "sha256": "b75b45e7b94aa8ef213940f629eabcc964e9592e4ef828403bf6867c18387683",
+    "declarations": {
+      "fallbackPosts": [
+        {
+          "title": "Arsitektur Flutter untuk Layanan Mandiri Pelanggan ISP: Clean Code & Offline-First Sync",
+          "category": "Mobile Apps",
+          "slug": "arsitektur-flutter-aplikasi-pelanggan-isp",
+          "excerpt": "Desain arsitektur mobile Flutter offline-first dengan reactive state management dan sync queue untuk layanan mandiri ribuan pelanggan ISP.",
+          "author": "Tim Engineer Velora",
+          "created_at": "2026-09-04",
+          "read_time": "6 menit",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/blog/blog-flutter-isp-architecture.jpg"
+        },
+        {
+          "title": "Mengapa Kami Memilih Golang Dibanding PHP/Laravel untuk Core Billing ISP Jutaan Transaksi",
+          "category": "Backend Engineering",
+          "slug": "arsitektur-backend-golang-billing-isp",
+          "excerpt": "Analisis teknis arsitektur high-concurrency billing ISP: perbandingan memory footprint goroutine vs worker process PHP, latency, dan throughput.",
+          "author": "Tim Engineer Velora",
+          "created_at": "2026-09-04",
+          "read_time": "7 menit",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/blog/blog-golang-billing-architecture.jpg"
+        },
+        {
+          "title": "Otomasi Isolasi Pelanggan ISP: Arsitektur MikroTik API, Netpay Gateway, dan Aplikasi Flutter",
+          "category": "Network Automation",
+          "slug": "otomasi-isolasi-pelanggan-isp-mikrotik-netpay",
+          "excerpt": "Bagaimana integrasi MikroTik RouterOS API, webhook payment gateway, dan app pelanggan memproses re-aktivasi jaringan internet di bawah 2 detik.",
+          "author": "Tim Engineer Velora",
+          "created_at": "2026-09-04",
+          "read_time": "8 menit",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/blog/blog-mikrotik-netpay-isolation.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Contact.jsx",
+    "sha256": "740a31943397a8e6d38cca47d4e73fc8c6f753a269c00af04bd4a9465887de33",
+    "declarations": {}
+  },
+  {
+    "source": "Velora-old/src/components/sections/FAQ.jsx",
+    "sha256": "434d741dd00e9c1235d409bd7c1623824d82ca46524e38fea60a05622961c402",
+    "declarations": {
+      "faqItems": [
+        {
+          "icon": {
+            "sourceExpression": "Database",
+            "executed": false
+          },
+          "question": "Apakah website saya butuh database?",
+          "answer": "Tidak selalu. Untuk website profil perusahaan sederhana, landing page promosi, atau katalog produk statis, tanpa database justru membuat website lebih cepat dan hemat biaya. Namun jika Anda membutuhkan autentikasi pengguna, sistem kasir/bendahara, atau dashboard CMS pengelola konten, kami akan pasangkan database PostgreSQL/Supabase terenkripsi.",
+          "highlight": "Profil statis = super cepat tanpa database • Sistem interaktif/CMS = database PostgreSQL aman."
+        },
+        {
+          "icon": {
+            "sourceExpression": "Server",
+            "executed": false
+          },
+          "question": "Di mana website dan sistem kami akan dihosting?",
+          "answer": "Kami mendeploy di infrastruktur cloud global performa tinggi (Vercel, Cloudflare, atau VPS dedicated seperti DigitalOcean/Biznet). Sudah termasuk sertifikasi keamanan HTTPS/SSL Grade A+ otomatis, proteksi DDoS, dan backup database otomatis harian.",
+          "highlight": "Server cloud SSD cepat + HTTPS SSL Grade A+ + proteksi DDoS sudah termasuk."
+        },
+        {
+          "icon": {
+            "sourceExpression": "Wrench",
+            "executed": false
+          },
+          "question": "Bagaimana jika terjadi error atau butuh bantuan darurat?",
+          "answer": "Seluruh proyek di Velora mendapatkan garansi pemeliharaan aktif setelah serah terima. Anda dapat langsung menghubungi technical support kami melalui jalur khusus WhatsApp dengan SLA tanggapan cepat.",
+          "highlight": "Dedicated WhatsApp Support + Garansi bugfix aktif 30-90 hari."
+        },
+        {
+          "icon": {
+            "sourceExpression": "Clock",
+            "executed": false
+          },
+          "question": "Berapa lama estimasi pengerjaan hingga website go-live?",
+          "answer": "Jasa cepat (deploy server/domain) selesai dalam 1-3 hari kerja. Website Company Profile dan Landing Page profesional diselesaikan dalam 1-2 minggu. Sementara sistem manajemen sekolah/pesantren terintegrasi memerlukan sprint 2-4 minggu dengan sesi pelatihan staf.",
+          "highlight": "Jasa Cepat: 1-3 hari • Company Profile: 1-2 minggu • Sistem Terpadu: 2-4 minggu."
+        },
+        {
+          "icon": {
+            "sourceExpression": "RefreshCw",
+            "executed": false
+          },
+          "question": "Apakah ada batasan revisi selama proses pembuatan?",
+          "answer": "Kami menerapkan fase review bertahap (Wireframe -> Desain -> Integrasi Kode). Revisi tidak dibatasi selama masih dalam lingkup kesepakatan fitur awal, hingga Anda puas 100% sebelum peluncuran resmi.",
+          "highlight": "Review bertahap tanpa batas revisi selama dalam cakupan kesepakatan awal."
+        },
+        {
+          "icon": {
+            "sourceExpression": "CreditCard",
+            "executed": false
+          },
+          "question": "Bagaimana skema pembayaran di Velora ID?",
+          "answer": "Sangat transparan dan fleksibel. Untuk proyek pengembangan sistem, kami menggunakan skema termin (DP 50% di awal pengerjaan, dan sisa pelunasan setelah sistem selesai diuji dan siap diluncurkan). Pembayaran mendukung transfer bank dan Virtual Account.",
+          "highlight": "Skema termin aman: DP 50% -> Pelunasan setelah verifikasi sistem selesai."
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/FeaturedProduct.jsx",
+    "sha256": "4ae73951adff76af261773deb72975becd27ab64950ab0f075cf054fa1ee5f0f",
+    "declarations": {
+      "fallbackFeatures": [
+        {
+          "icon_name": "Wallet",
+          "title": "Sistem Bendahara & SPP",
+          "subtitle": "Otomasi Keuangan & Kas Lembaga",
+          "description": "Pembayaran digital multi-channel terintegrasi Midtrans/Xendit, tagihan SPP berkala, pencatatan kas masuk/keluar, dan notifikasi invoice WhatsApp otomatis langsung ke nomor orang tua/wali santri.",
+          "color_gradient": "from-blue-600 to-slate-900",
+          "badge": "MODUL_KEUANGAN",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/products/featured-sistem-bendahara.jpg",
+          "highlights": [
+            "Payment Gateway QRIS & VA Bank (BCA, BRI, Mandiri)",
+            "Notifikasi Tagihan WhatsApp Otomatis",
+            "Rekonsiliasi Realtime Tanpa Cek Mutasi Manual",
+            "Laporan Arus Kas & Tunggakan Sekali Klik"
+          ]
+        },
+        {
+          "icon_name": "Users",
+          "title": "Sistem Sekretariat & Santri",
+          "subtitle": "Master Data & Administrasi Terpusat",
+          "description": "Kelola seluruh biodata santri/siswa, rekam medis internal, kelas, asrama/jurusan, mutasi santri, surat menyurat resmi, hingga direktori alumni dalam satu basis data terenkripsi.",
+          "color_gradient": "from-blue-600 to-slate-900",
+          "badge": "MODUL_ADMINISTRASI",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/products/featured-sistem-sekretaris.jpg",
+          "highlights": [
+            "Master Data Santri & Riwayat Akademik Terpadu",
+            "Manajemen Kamar, Asrama, & Kelas Dinamis",
+            "Generator Surat Resmi & Kartu Pelajar Otomatis",
+            "Pelacakan Mutasi & Arsip Dokumen Digital"
+          ]
+        },
+        {
+          "icon_name": "GraduationCap",
+          "title": "Sistem Akademik & E-Rapor",
+          "subtitle": "Penilaian & Kurikulum Terstandar",
+          "description": "Perhitungan nilai otomatis sesuai Kurikulum Merdeka dan standar kepesantrenan. Dilengkapi cetak rapor PDF legalitas, absensi harian per mapel, serta pencatatan hafalan/tahfidz.",
+          "color_gradient": "from-blue-600 to-slate-900",
+          "badge": "MODUL_AKADEMIK",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/products/featured-sistem-pendidikan.jpg",
+          "highlights": [
+            "E-Rapor Digital Kurikulum Merdeka & Kemenag",
+            "Modul Setoran Hafalan / Tahfidz Realtime",
+            "Input Nilai Guru Berbasis Bobot & KKM",
+            "Akses Portal Nilai untuk Orang Tua"
+          ]
+        }
+      ],
+      "fallbackBenefits": [
+        {
+          "title": "Terintegrasi dalam Satu Platform",
+          "desc": "Seluruh sistem bendahara, tata usaha, dan akademik sinkron tanpa duplikasi data.",
+          "icon": {
+            "sourceExpression": "Layers",
+            "executed": false
+          }
+        },
+        {
+          "title": "Notifikasi Realtime via WhatsApp",
+          "desc": "Kirim pengumuman penting dan rincian SPP langsung ke chat orang tua/wali.",
+          "icon": {
+            "sourceExpression": "Bell",
+            "executed": false
+          }
+        },
+        {
+          "title": "Panel Kontrol Intuitif",
+          "desc": "Dirancang khusus agar staf TU dan bendahara dapat mengoperasikan tanpa keahlian IT.",
+          "icon": {
+            "sourceExpression": "LayoutDashboard",
+            "executed": false
+          }
+        },
+        {
+          "title": "Laporan Keuangan Eksekutif",
+          "desc": "Rekap harian, bulanan, dan tahunan siap cetak untuk pimpinan atau yayasan.",
+          "icon": {
+            "sourceExpression": "FileBarChart",
+            "executed": false
+          }
+        },
+        {
+          "title": "Dukungan & Pemeliharaan 24/7",
+          "desc": "Tim teknis Velora standby untuk pembaruan fitur, backup database, & konsultasi.",
+          "icon": {
+            "sourceExpression": "Headphones",
+            "executed": false
+          }
+        },
+        {
+          "title": "Kustomisasi Alur Lembaga",
+          "desc": "Fitur dan modul dapat disesuaikan dengan AD/ART atau SOP institusi Anda.",
+          "icon": {
+            "sourceExpression": "Settings",
+            "executed": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Founder.jsx",
+    "sha256": "ad8e8d41b6d367718431f3a77f654ecab89e22ba3a3ec3cbed41f8b707aae76b",
+    "declarations": {
+      "socialConfig": [
+        {
+          "type": "whatsapp",
+          "icon": {
+            "sourceExpression": "<WhatsAppIcon />",
+            "executed": false
+          },
+          "label": "WhatsApp",
+          "color": "hover:text-emerald-400 hover:border-emerald-500/30"
+        },
+        {
+          "type": "linkedin",
+          "icon": {
+            "sourceExpression": "<Linkedin className=\"w-4 h-4\" />",
+            "executed": false
+          },
+          "label": "LinkedIn",
+          "color": "hover:text-blue-400 hover:border-blue-500/30"
+        },
+        {
+          "type": "tiktok",
+          "icon": {
+            "sourceExpression": "<TikTokIcon />",
+            "executed": false
+          },
+          "label": "TikTok",
+          "color": "hover:text-cyan-400 hover:border-cyan-500/30"
+        },
+        {
+          "type": "github",
+          "icon": {
+            "sourceExpression": "<Github className=\"w-4 h-4\" />",
+            "executed": false
+          },
+          "label": "GitHub",
+          "color": "hover:text-white hover:border-white/30"
+        }
+      ],
+      "journey": [
+        {
+          "year": "2020",
+          "text": "Lulus S.H. — Universitas Islam KH.Ruhiyat Cipasung",
+          "icon": {
+            "sourceExpression": "GraduationCap",
+            "executed": false
+          }
+        },
+        {
+          "year": "2021",
+          "text": "Riset & Rekayasa Web Architecture",
+          "icon": {
+            "sourceExpression": "Code2",
+            "executed": false
+          }
+        },
+        {
+          "year": "2022",
+          "text": "Senior Full-Stack & Systems Freelance",
+          "icon": {
+            "sourceExpression": "Briefcase",
+            "executed": false
+          }
+        },
+        {
+          "year": "2023",
+          "text": "Pendirian Velora ID Digital Technology",
+          "icon": {
+            "sourceExpression": "Scale",
+            "executed": false
+          }
+        }
+      ],
+      "expertise": [
+        "System Architecture",
+        "Next.js & React",
+        "Golang Microservices",
+        "PostgreSQL & Supabase",
+        "Payment Gateway API",
+        "Enterprise Security",
+        "Legal Compliance",
+        "Cloud Infrastructure",
+        "PWA & Mobile",
+        "Performance Tuning"
+      ],
+      "fallbackFounder": {
+        "name": "Mahin Utsman Nawawi, S.H.",
+        "title": "Founder & Lead Architect",
+        "photo_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/founder/founder.jpg",
+        "bio_paragraphs": [
+          "Seorang Sarjana Hukum yang mendedikasikan diri pada arsitektur perangkat lunak modern dan rekayasa web berkinerja tinggi. Perpaduan latar belakang legalitas formal dan keahlian teknis menghadirkan cara pandang holistik: membangun infrastruktur digital yang tidak hanya responsif dan terukur, tetapi juga patuh terhadap tata kelola dan kepastian hukum.",
+          "Berbasis di Pasirjambu, Bandung, mendirikan Velora ID pada tahun 2023 dengan komitmen jelas: menghadirkan solusi teknologi berstandar korporasi yang dapat diakses oleh lembaga pendidikan, pesantren, dan UMKM nasional."
+        ],
+        "stats": [
+          {
+            "value": "50+",
+            "label": "Proyek Selesai"
+          },
+          {
+            "value": "2023",
+            "label": "Tahun Berdiri"
+          },
+          {
+            "value": "99.9%",
+            "label": "Uptime Standard"
+          }
+        ],
+        "social_links": [
+          {
+            "type": "whatsapp",
+            "href": "https://wa.me/6285117776596",
+            "label": "WhatsApp"
+          },
+          {
+            "type": "linkedin",
+            "href": "https://www.linkedin.com/in/mahin-utsman-nawawi-s-h-3b4758379/",
+            "label": "LinkedIn"
+          },
+          {
+            "type": "tiktok",
+            "href": "https://www.tiktok.com/@velora002",
+            "label": "TikTok"
+          },
+          {
+            "type": "github",
+            "href": "https://github.com/mahinutsmannawawi20-svg",
+            "label": "GitHub"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Hero.jsx",
+    "sha256": "f3fbaa3e203b97da21da5fafe4e265d3049b6b959bc4817753d2b41617f756a4",
+    "declarations": {
+      "applications": [
+        {
+          "id": "spp-pesantren",
+          "type": "web",
+          "category": "Web SaaS & ERP",
+          "shortName": "01 SPP",
+          "title": "Sistem SPP & Keuangan",
+          "tagline": "ERP Keuangan Pesantren & Sekolah",
+          "domain": "spp.velora.id/keuangan",
+          "metricTitle": "Realisasi SPP Bulan Berjalan",
+          "metricValue": "Rp 54.250.000",
+          "targetText": "90.4% Target",
+          "badge": "+18.4% YoY",
+          "subMetric": "142 Santri Lunas",
+          "statusLabel": "Auto-Reconciled",
+          "progressBlue": "70%",
+          "progressOrange": "20%",
+          "feature1": {
+            "title": "WhatsApp Billing Bot",
+            "badge": "0 Antrean",
+            "desc": "Invoice PDF resmi otomatis terkirim langsung ke nomor WhatsApp wali murid saat invoice terbit tanpa rekap manual."
+          },
+          "feature2": {
+            "title": "Kanal VA & QRIS All Bank",
+            "badge": "Settlement T+0",
+            "desc": "Integrasi payment gateway multi-bank (BCA, BRI, Mandiri, BSI, QRIS) dengan verifikasi mutasi instan 24/7."
+          },
+          "tags": [
+            "Next.js 16",
+            "PostgreSQL",
+            "Midtrans API",
+            "WA Gateway"
+          ]
+        },
+        {
+          "id": "mobile-wali",
+          "type": "mobile",
+          "category": "Mobile App (iOS & Android)",
+          "shortName": "02 Wali (App)",
+          "title": "Mobile Wali Murid",
+          "tagline": "Portal Monitoring Siswa & Santri",
+          "domain": "app.velora.id/wali-murid",
+          "metricTitle": "Tagihan & Saku Santri Realtime",
+          "metricValue": "1-Tap Bayar QRIS",
+          "targetText": "Instant Topup",
+          "badge": "Play Store & App Store",
+          "subMetric": "Hafalan & Nilai Rapor",
+          "statusLabel": "Cloud Synced",
+          "progressBlue": "60%",
+          "progressOrange": "35%",
+          "feature1": {
+            "title": "Presensi & Pelanggaran Kedisiplinan",
+            "badge": "Push Notification",
+            "desc": "Orang tua menerima notifikasi instan saat siswa clock-in asrama, izin kepulangan, maupun capaian setoran hafalan."
+          },
+          "feature2": {
+            "title": "Uang Saku Digital Smartcard",
+            "badge": "RFID Terintegrasi",
+            "desc": "Wali dapat membatasi limit jajan harian santri di kantin dan memantau riwayat transaksi jajan secara transparan."
+          },
+          "tags": [
+            "React Native / Flutter",
+            "Push FCM",
+            "Biometrik",
+            "Offline Cache"
+          ]
+        },
+        {
+          "id": "pos-kasir",
+          "type": "mobile",
+          "category": "Mobile & Tablet POS",
+          "shortName": "03 Kasir (App)",
+          "title": "Aplikasi Kasir POS",
+          "tagline": "Kasir Retail Mart & Toko Cepat",
+          "domain": "pos.velora.id/terminal-01",
+          "metricTitle": "Total Omzet Kasir Shift Berjalan",
+          "metricValue": "Rp 18.640.000",
+          "targetText": "312 Transaksi",
+          "badge": "Offline-First",
+          "subMetric": "Thermal Struk 58/80mm",
+          "statusLabel": "Bluetooth Connected",
+          "progressBlue": "80%",
+          "progressOrange": "15%",
+          "feature1": {
+            "title": "Scan Barcode Kamera & Hardware",
+            "badge": "0.2s Input",
+            "desc": "Mendukung barcode scanner wireless, kamera HP, dan pencarian kilat nama barang dengan puluhan ribu SKU katalog."
+          },
+          "feature2": {
+            "title": "Mode Transaksi Tanpa Internet",
+            "badge": "Auto-Sync Online",
+            "desc": "Tetap bisa melayani antrean kasir saat jaringan mati, data otomatis tersinkronisasi ke server pusat saat online."
+          },
+          "tags": [
+            "Flutter / Android",
+            "SQLite Local",
+            "ESC/POS Printer",
+            "Multi-Shift"
+          ]
+        },
+        {
+          "id": "compro-seo",
+          "type": "web",
+          "category": "Web Portal & CMS",
+          "shortName": "04 Compro Web",
+          "title": "Website Company Profile",
+          "tagline": "Corporate High-Speed SEO Web",
+          "domain": "velora.id/corporate",
+          "metricTitle": "Google PageSpeed Insights",
+          "metricValue": "99 / 100 Score",
+          "targetText": "Speed Index 0.8s",
+          "badge": "Core Web Vitals Pass",
+          "subMetric": "LCP 0.9s • CLS 0.00",
+          "statusLabel": "Google Rank #1",
+          "progressBlue": "85%",
+          "progressOrange": "15%",
+          "feature1": {
+            "title": "SEO Schema & OpenGraph JSON-LD",
+            "badge": "JSON-LD Active",
+            "desc": "Struktur data mikro untuk Organization, FAQ, dan LocalBusiness agar profil bisnis muncul di pencarian Google teratas."
+          },
+          "feature2": {
+            "title": "Headless CMS Dashboard Kustom",
+            "badge": "Zero Coding",
+            "desc": "Admin dapat memperbarui portfolio, pricing paket, dan artikel blog secara mandiri tanpa menyentuh source code."
+          },
+          "tags": [
+            "Next.js 16",
+            "Tailwind CSS",
+            "Schema.org",
+            "Edge Caching"
+          ]
+        },
+        {
+          "id": "mobile-absensi",
+          "type": "mobile",
+          "category": "Mobile App (iOS & Android)",
+          "shortName": "05 Presensi (App)",
+          "title": "Mobile Presensi GPS",
+          "tagline": "Absensi Karyawan & Guru Anti-Fake GPS",
+          "domain": "hr.velora.id/mobile-attendance",
+          "metricTitle": "Tingkat Kehadiran Karyawan Hari Ini",
+          "metricValue": "98.5% Hadir",
+          "targetText": "84 Staf Tepat Waktu",
+          "badge": "Anti-Mock Location",
+          "subMetric": "Geofence Radius 25m",
+          "statusLabel": "GPS Verified",
+          "progressBlue": "75%",
+          "progressOrange": "20%",
+          "feature1": {
+            "title": "Selfie Face Matching & Liveness",
+            "badge": "Biometric AI",
+            "desc": "Pendeteksian wajah asli dengan verifikasi kedipan mata untuk mencegah kecurangan foto atau titip absen sesama staf."
+          },
+          "feature2": {
+            "title": "Geofencing Radius Koordinat Kantor",
+            "badge": "Radius Terkunci",
+            "desc": "Tombol clock-in otomatis nonaktif jika posisi perangkat berada di luar batas koordinat kantor yang ditentukan."
+          },
+          "tags": [
+            "Flutter",
+            "Google Maps API",
+            "Face Recognition",
+            "Payroll Export"
+          ]
+        },
+        {
+          "id": "ecommerce-multivendor",
+          "type": "web",
+          "category": "E-Commerce Platform",
+          "shortName": "06 E-Commerce",
+          "title": "Toko Online & E-Commerce",
+          "tagline": "Katalog Produk & Checkout Otomatis",
+          "domain": "store.velora.id/checkout",
+          "metricTitle": "Gross Merchandise Value (GMV)",
+          "metricValue": "Rp 128.900.000",
+          "targetText": "Conversion 4.2%",
+          "badge": "+24.6% MoM",
+          "subMetric": "418 Pesanan Terbayar",
+          "statusLabel": "Payment Settled",
+          "progressBlue": "65%",
+          "progressOrange": "30%",
+          "feature1": {
+            "title": "Kalkulasi Ongkir Ekspedisi Instan",
+            "badge": "Multi-Kurir API",
+            "desc": "Cek tarif ongkos kirim otomatis hingga level kecamatan untuk JNE, J&T, SiCepat, Anteraja, dan ekspedisi kargo."
+          },
+          "feature2": {
+            "title": "Tracking Resi Otomatis via WA",
+            "badge": "Webhook Active",
+            "desc": "Pelanggan mendapatkan pesan WhatsApp otomatis berisi nomor resi dan tautan pelacakan langsung saat barang dikirim."
+          },
+          "tags": [
+            "Next.js",
+            "Supabase DB",
+            "RajaOngkir API",
+            "Midtrans Snap"
+          ]
+        },
+        {
+          "id": "klinik-emr",
+          "type": "web",
+          "category": "Healthtech EMR",
+          "shortName": "07 Klinik EMR",
+          "title": "Sistem Klinik & EMR",
+          "tagline": "Rekam Medis Terintegrasi SATUSEHAT",
+          "domain": "klinik.velora.id/satusehat",
+          "metricTitle": "Pasien Terlayani Hari Ini",
+          "metricValue": "64 Pasien",
+          "targetText": "Antrean Cepat 3 Mnt",
+          "badge": "SATUSEHAT Ready",
+          "subMetric": "Rekam Medis Digital ICD-10",
+          "statusLabel": "FHIR Compliant",
+          "progressBlue": "70%",
+          "progressOrange": "25%",
+          "feature1": {
+            "title": "Sinkronisasi API SATUSEHAT Kemenkes",
+            "badge": "HL7 / FHIR",
+            "desc": "Pengiriman data rekam medis terenkripsi langsung ke server Kemenkes RI sesuai mandat Permenkes No. 24 Tahun 2022."
+          },
+          "feature2": {
+            "title": "Display Panggilan Antrean TV Poli",
+            "badge": "Voice Call Auto",
+            "desc": "Panggilan suara nomor antrean otomatis pada layar TV poli umum, poli gigi, dan loket penyerahan obat farmasi."
+          },
+          "tags": [
+            "Next.js",
+            "PostgreSQL",
+            "HL7 FHIR API",
+            "E-Klaim BPJS"
+          ]
+        },
+        {
+          "id": "mobile-kurir",
+          "type": "mobile",
+          "category": "Mobile Delivery App",
+          "shortName": "08 Kurir (App)",
+          "title": "Mobile Driver & Kurir",
+          "tagline": "Aplikasi Pengantaran & Pelacakan Armada",
+          "domain": "delivery.velora.id/driver",
+          "metricTitle": "Drop Point Pengantaran Hari Ini",
+          "metricValue": "48 / 50 Paket",
+          "targetText": "96% Selesai",
+          "badge": "Live GPS Fleet",
+          "subMetric": "Optimasi Rute Cepat",
+          "statusLabel": "On-Schedule",
+          "progressBlue": "85%",
+          "progressOrange": "12%",
+          "feature1": {
+            "title": "Bukti Pengantaran Foto & E-Signature",
+            "badge": "Digital POD",
+            "desc": "Kurir mengambil foto penerima paket ber-watermark waktu dan meminta tanda tangan digital langsung di layar HP."
+          },
+          "feature2": {
+            "title": "Navigasi Peta Turn-by-Turn GPS",
+            "badge": "Peta Realtime",
+            "desc": "Integrasi rute navigasi efisien menghindari jalan macet untuk menghemat waktu pengiriman dan konsumsi bahan bakar."
+          },
+          "tags": [
+            "Android / iOS",
+            "WebSockets",
+            "OpenStreetMap",
+            "Digital Signature"
+          ]
+        },
+        {
+          "id": "wms-gudang",
+          "type": "web",
+          "category": "Enterprise ERP",
+          "shortName": "09 WMS Gudang",
+          "title": "Manajemen Gudang (WMS)",
+          "tagline": "Warehouse & Inventory Control Realtime",
+          "domain": "wms.velora.id/inventory",
+          "metricTitle": "Akurasi Stok Pergudangan",
+          "metricValue": "99.8% Accurate",
+          "targetText": "Zero Discrepancy",
+          "badge": "FIFO / FEFO",
+          "subMetric": "24.120 SKU Aktif",
+          "statusLabel": "Multi-Warehouse",
+          "progressBlue": "75%",
+          "progressOrange": "20%",
+          "feature1": {
+            "title": "Stok Opname Barcode Scanner",
+            "badge": "Cepat & Akurat",
+            "desc": "Audit fisik barang di rak gudang secara cepat tanpa kertas manual, menghindari selisih antara fisik dan sistem."
+          },
+          "feature2": {
+            "title": "Alert Minimum Stok & Reorder PO",
+            "badge": "Auto Purchase Draft",
+            "desc": "Pemberitahuan otomatis saat stok menyentuh titik batas aman agar proses pemesanan ke supplier tidak terlambat."
+          },
+          "tags": [
+            "Go / Node.js",
+            "PostgreSQL",
+            "Barcode Handheld",
+            "Multi-Warehouse"
+          ]
+        },
+        {
+          "id": "mobile-lms",
+          "type": "mobile",
+          "category": "Mobile EdTech App",
+          "shortName": "10 CBT (App)",
+          "title": "Mobile LMS & Ujian CBT",
+          "tagline": "Aplikasi Belajar & Tryout Anti-Curang",
+          "domain": "cbt.velora.id/student-app",
+          "metricTitle": "Siswa Ujian Simultan Realtime",
+          "metricValue": "1.250 Peserta",
+          "targetText": "0 Server Lag",
+          "badge": "Anti-Screen Capture",
+          "subMetric": "Timer CBT Terenkripsi",
+          "statusLabel": "Kiosk Protected",
+          "progressBlue": "90%",
+          "progressOrange": "10%",
+          "feature1": {
+            "title": "Kiosk Lock Layar & Anti-Contek",
+            "badge": "Layar Terkunci",
+            "desc": "Aplikasi mengunci HP siswa sehingga tidak dapat beralih aplikasi, split screen, atau browsing jawaban di Google."
+          },
+          "feature2": {
+            "title": "Koreksi Nilai & Pembahasan Instan",
+            "badge": "Hasil Realtime",
+            "desc": "Hasil ujian dan statistik pemahaman materi per topik langsung dihitung otomatis begitu tombol submit diklik."
+          },
+          "tags": [
+            "React Native",
+            "Secure Enclave",
+            "Socket.io",
+            "CBT Engine"
+          ]
+        }
+      ],
+      "fallbackStats": [
+        {
+          "setting_value": "50",
+          "setting_label": "Proyek Selesai",
+          "setting_suffix": "+"
+        },
+        {
+          "setting_value": "98",
+          "setting_label": "Klien Puas",
+          "setting_suffix": "%"
+        },
+        {
+          "setting_value": "24",
+          "setting_label": "SLA Support",
+          "setting_suffix": "/7"
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Legalitas.jsx",
+    "sha256": "9de85d67e651eb89985b4be344b14ee18df47537ec0bc7628bbdfbd8246435ef",
+    "declarations": {
+      "fallback": {
+        "nib": "3110250097422",
+        "status": "AKTIF / TERBIT",
+        "nama_usaha": "Velora ID",
+        "nama_usaha_sub": "Digital Services",
+        "pemilik": "Mahin Utsman Nawawi, S.H.",
+        "pemilik_title": "Founder & CEO",
+        "domisili": "Kabupaten Bandung",
+        "domisili_sub": "Jawa Barat, Indonesia",
+        "tanggal_terbit": "31 Oktober 2025",
+        "tanggal_terbit_sub": "via Sistem OSS",
+        "perizinan_text": "Perizinan Berbasis Risiko",
+        "perizinan_sub": "Tingkat Risiko Rendah",
+        "skala_text": "Skala Usaha Mikro",
+        "skala_sub": "Terverifikasi OSS",
+        "wilayah_desc": "Seluruh Wilayah Republik Indonesia. Kami melayani klien dari Sabang sampai Merauke dengan komitmen kualitas yang sama.",
+        "kbli_desc": "KBLI 46699 — Perdagangan Besar Produk Lainnya YTDL. Mencakup layanan digital, pengembangan web, dan solusi teknologi.",
+        "footer_text": "Legalitas ini diterbitkan dan dikelola secara resmi melalui sistem OSS, serta ditandatangani secara elektronik oleh instansi terkait sesuai dengan ketentuan peraturan perundang-undangan yang berlaku."
+      }
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Portfolio.jsx",
+    "sha256": "ddbb44a74e8e2c45acdcfd42be6a652f51d62d068e5320a5dd45092cb06b3342",
+    "declarations": {
+      "fallbackProjects": [
+        {
+          "title": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+          "slug": "jbr-minpo-isp",
+          "category": "Mobile & Desktop",
+          "client": "ISP Jabbar23 & PT Jaringan Berkah Raya",
+          "description": "Sistem komprehensif manajemen operasional ISP (Internet Service Provider) Jabbar23: engine billing berbasis Golang, dashboard monitoring Next.js, sinkronisasi area Point of Presence (POP) jaringan fiber optic, integrasi gateway pembayaran Netpay API, automasi isolasi pelanggan jatuh tempo melalui MikroTik API, penyimpanan aset RustFS (S3), notifikasi Firebase, dan aplikasi mobile Flutter pelanggan (Minpo Mobile) untuk cek tagihan, riwayat pemakaian, serta pelaporan gangguan.",
+          "challenge": "Sinkronisasi data pelanggan dan status koneksi real-time lintas Point of Presence (POP) area jaringan fiber, penanganan throughput transaksi tinggi billing engine, integrasi gateway Netpay API, notifikasi push Firebase berlatar belakang, penyimpanan dokumen bukti bayar di object storage RustFS (S3), serta pemenuhan standar arsitektur 16KB page size NDK dan obfuscation Proguard R8 pada aplikasi mobile Android.",
+          "solution": "Membangun backend service performa tinggi berbasis Golang dengan database PostgreSQL, web console responsif dengan Next.js, implementasi adapter Netpay payment callback, integrasi MikroTik RouterOS API untuk isolasi otomatis seketika, pipeline penyimpanan RustFS S3, automasi push notification via Firebase FCM, serta optimalisasi native toolchain NDK pada aplikasi Flutter Minpo Mobile.",
+          "tech": "Golang, Next.js, Flutter, Dart, PostgreSQL, RustFS (S3), Firebase, Netpay Payment Gateway, MikroTik API, NDK",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/jbr-minpo-dashboard.png",
+          "background_image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/jbr-minpo-mobile.jpg",
+          "icon_name": "Radio"
+        },
+        {
+          "title": "Santrix Platform — SaaS Manajemen Pesantren Multi-Tenant",
+          "slug": "santrix-platform",
+          "category": "SaaS & Web App",
+          "client": "Pondok Pesantren & Yayasan Pendidikan",
+          "description": "Ekosistem SaaS manajemen pondok pesantren berbasis cloud dengan arsitektur multi-tenant, mencakup pendaftaran santri baru, buku induk digital, pembayaran SPP otomatis, dan dashboard operasional real-time.",
+          "challenge": "Mengelola isolasi data ratusan lembaga pesantren dalam satu sistem terpusat tanpa risiko kebocoran data antar-tenant serta query reporting yang tetap instan di bawah beban jutaan log transaksi.",
+          "solution": "Mengimplementasikan database tenancy isolation dengan Laravel, scoped query otomatis, integrasi payment gateway virtual account, asynchronous job queue, dan cache multi-layer.",
+          "tech": "Laravel 11, PostgreSQL, Multi-Tenant Architecture, Tailwind CSS, Redis, Docker",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/santrix-platform.jpg",
+          "icon_name": "Building2"
+        },
+        {
+          "title": "Santrix Suite — Mobile App & Desktop POS Loket",
+          "slug": "santrix-suite",
+          "category": "Mobile & Desktop",
+          "client": "Wali Santri & Tim Administrasi Pesantren",
+          "description": "Aplikasi mobile wali santri berbasis Flutter untuk monitoring hafalan Qur'an dan riwayat pembayaran, dipadukan dengan aplikasi kasir desktop performa tinggi berbasis Tauri Rust untuk loket pembayaran santri offline.",
+          "challenge": "Menghadirkan aplikasi mobile yang responsif di ribuan perangkat wali santri serta aplikasi desktop loket pembayaran yang ringan tanpa membebani memori RAM komputer loket lama.",
+          "solution": "Membangun mobile app dengan Flutter & Riverpod untuk caching offline, serta merakit desktop app dengan Tauri & Rust yang hanya mengonsumsi memori di bawah 50MB RAM.",
+          "tech": "Flutter, Dart, Tauri, Rust, SQLite, REST API",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/santrix-suite.jpg",
+          "icon_name": "Smartphone"
+        },
+        {
+          "title": "ISP-Jabbar23 — Sistem Billing & Manajemen Pelanggan ISP",
+          "slug": "isp-jabbar23-system",
+          "category": "Mobile & Desktop",
+          "client": "ISP Jabbar23 & Mitra Jaringan",
+          "description": "Solusi terpadu penyedia layanan internet (ISP): landing page pelanggan, portal registrasi paket, aplikasi mobile Flutter untuk cek tagihan & lapor gangguan, serta desktop billing app bagi staf teknisi lapangan.",
+          "challenge": "Automasi isolasi jaringan bagi pelanggan yang jatuh tempo serta sinkronisasi data tagihan ribuan pelanggan secara instan ke perangkat router MikroTik.",
+          "solution": "Integrasi API router MikroTik & Radius server, trigger auto-isolate melalui webhook pembayaran, serta notifikasi WhatsApp tagihan otomatis sebelum jatuh tempo.",
+          "tech": "Flutter, Laravel, MikroTik API, Radius, MySQL, Tailwind CSS",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/isp-jabbar23-system.jpg",
+          "icon_name": "Radio"
+        },
+        {
+          "title": "EduVera — Integrated Education & Learning Management Platform",
+          "slug": "eduvera-platform",
+          "category": "EdTech & Akademik",
+          "client": "Sekolah Menengah & Lembaga Pelatihan Mandiri",
+          "description": "Platform pembelajaran digital dan manajemen akademik interaktif dengan modul penugasan siswa, ujian online dengan perlindungan anti-cheat, bank soal terstruktur, dan analisis rapor Kurikulum Merdeka.",
+          "challenge": "Menangani lonjakan koneksi serentak ratusan siswa saat ujian online tanpa terjadi kegagalan pengiriman jawaban akibat fluktuasi koneksi internet siswa.",
+          "solution": "Arsitektur Next.js decoupled dengan backend Node.js teroptimasi, penyimpanan sementara jawaban di IndexedDB browser, dan sistem autosave berkala berlatar belakang.",
+          "tech": "Next.js 15, Node.js, Express, PostgreSQL, REST API, Tailwind CSS",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/eduvera-platform.jpg",
+          "icon_name": "GraduationCap"
+        },
+        {
+          "title": "VeloraBlast & CS-Velora — WhatsApp Marketing & Multi-Agent CRM",
+          "slug": "velorablast-crm",
+          "category": "Automasi & AI",
+          "client": "UMKM & Korporasi Retail",
+          "description": "Engine automasi broadcast pesan WhatsApp massal berkecepatan tinggi dengan fitur anti-banned delay rotation, multi-device gateway, penandaan kontak (tagging), dan sistem customer service multi-agen terpusat.",
+          "challenge": "Menghindari risiko suspend/blokir nomor WhatsApp akibat lonjakan pengiriman pesan massal dan memastikan pesan promosi sampai tepat waktu ke ribuan prospek.",
+          "solution": "Algoritma humanized typing delay, random interval rotation, message queue berbasis Redis, serta sistem distribusi chat masuk ke agen CS aktif secara round-robin.",
+          "tech": "Next.js, Node.js, WebSocket, WhatsApp Multi-Device Protocol, Redis",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/velorablast-crm.jpg",
+          "icon_name": "Bot"
+        },
+        {
+          "title": "VeraPay & Ve-Wallet — Digital Payment & Wallet Reconciliation Gateway",
+          "slug": "verapay-wallet",
+          "category": "FinTech & Kasir",
+          "client": "Platform Bisnis & Ekosistem Digital Velora",
+          "description": "Orkestrasi pembayaran digital dan dompet virtual internal yang memfasilitasi transaksi QRIS, Virtual Account, auto-split fee ke vendor/mitra, dan rekonsiliasi mutasi bank secara instan.",
+          "challenge": "Menjamin integritas dan konsistensi transaksi finansial (ACID) serta mencegah double-spending atau selisih pencatatan mutasi saldo saat high concurrency.",
+          "solution": "Implementasi transaksi berbasis atomic row-locking di PostgreSQL, idempotency key pada setiap request pembayaran, dan verifikasi webhook HMAC-SHA256.",
+          "tech": "Go / Node.js, PostgreSQL, Redis, Payment Gateway API, Docker",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/verapay-wallet.jpg",
+          "icon_name": "CreditCard"
+        },
+        {
+          "title": "Velora Jobs — Recruitment Portal & Applicant Tracking System (ATS)",
+          "slug": "velora-jobs-ats",
+          "category": "SaaS & Web App",
+          "client": "Perusahaan Rekrutmen & Job Seeker",
+          "description": "Portal bursa kerja profesional terpadu dengan workflow Applicant Tracking System (ATS), filter kualifikasi pelamar otomatis, kanban board pelamar, dan jadwal wawancara terintegrasi.",
+          "challenge": "Menyaring ribuan berkas lamaran kerja yang masuk secara manual membutuhkan waktu berhari-hari bagi tim HR.",
+          "solution": "Sistem scoring kualifikasi kandidat otomatis, kanban board status pelamar (Screening, Interview, Offering), dan integrasi notifikasi WhatsApp/Email ke pelamar.",
+          "tech": "Next.js, Node.js, PostgreSQL, Tailwind CSS, REST API",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/velora-jobs-ats.jpg",
+          "icon_name": "Users"
+        },
+        {
+          "title": "Dashboard Riyadlul Huda — Multi-Role Pesantren & Financial Accounting",
+          "slug": "dashboard-riyadlulhuda",
+          "category": "EdTech & Akademik",
+          "client": "Pondok Pesantren Riyadlul Huda",
+          "description": "Sistem tata kelola pondok pesantren terpadu: pembukuan kas bendahara (KAS-RH), pencatatan perizinan santri, inventaris sarana prasarana, serta pelaporan keuangan transparan.",
+          "challenge": "Pencatatan kas dan administrasi pondok yang tersebar di buku tulis fisik rentan selisih perhitungan dan sulit diaudit saat pelaporan tahunan.",
+          "solution": "Digitalisasi buku kas berpasangan (debit/kredit) otomatis dengan neraca saldo real-time, akses role bertingkat (Pimpinan, Bendahara, Pengurus), dan ekspor laporan PDF/Excel.",
+          "tech": "Laravel 11, Flutter, Tauri, MySQL, Tailwind CSS, Alpine.js",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/dashboard-riyadlulhuda.jpg",
+          "icon_name": "Layers"
+        },
+        {
+          "title": "Skillage ABSN & Profiling — Smart Geofence Attendance & HR System",
+          "slug": "skillage-absn-profiling",
+          "category": "Mobile & Desktop",
+          "client": "Manajemen Skillage & Korporat",
+          "description": "Aplikasi presensi karyawan cerdas berbasis validasi radius geofencing GPS anti-fake GPS, deteksi biometrik wajah, dan sistem pemetaan profil kompetensi SDM.",
+          "challenge": "Kecurangan presensi karyawan menggunakan aplikasi Fake GPS atau titip absen yang merugikan perusahaan.",
+          "solution": "Algoritma deteksi mock provider OS Android/iOS, validasi lingkaran geofencing akurat hingga toleransi 5 meter, dan log kehadiran tamper-proof.",
+          "tech": "Flutter, Cloud Database, Geolocation API, Biometric Auth, Node.js",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/skillage-absn-profiling.jpg",
+          "icon_name": "MapPin"
+        },
+        {
+          "title": "Dimzzy E-Commerce & Retail Inventory Suite",
+          "slug": "dimzzy-ecommerce",
+          "category": "E-Commerce & Profil",
+          "client": "Brand Retail & Fashion Dimzzy",
+          "description": "Toko online e-commerce modern dengan katalog produk dinamis, keranjang belanja interaktif, kalkulator ongkir otomatis (RajaOngkir), dan sistem manajemen inventaris gudang.",
+          "challenge": "Sinkronisasi stok barang antara etalase website dengan gudang fisik agar tidak terjadi overselling saat momen flash sale.",
+          "solution": "Sistem reservasi stok sementara pada sesi checkout, auto-deduct saat pembayaran terkonfirmasi, dan notifikasi otomatis stok menipis ke admin gudang.",
+          "tech": "React, Node.js, PostgreSQL, Midtrans, RajaOngkir API",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/dimzzy-ecommerce.jpg",
+          "icon_name": "ShoppingCart"
+        },
+        {
+          "title": "One-Subscribe — SaaS Recurring Subscription & Billing Automation",
+          "slug": "one-subscribe-billing",
+          "category": "SaaS & Web App",
+          "client": "Penyedia Layanan Berlangganan & Digital Agency",
+          "description": "Platform otomasi manajemen langganan berulang (recurring billing), invoice terjadwal otomatis, penanganan grace period, dan analitik metrik SaaS (MRR, Churn, ARR).",
+          "challenge": "Menghitung metrik pendapatan berulang secara akurat dan mengotomasi dunning management (penagihan kartu/VA gagal) tanpa membuat pelanggan frustrasi.",
+          "solution": "Scheduler otomatis berbasis cron job dengan webhook payment gateway, auto-retry penagihan, dan reminder tagihan proaktif via WhatsApp & Email.",
+          "tech": "Next.js, Node.js, PostgreSQL, Cron Worker, Tailwind CSS",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/one-subscribe-billing.jpg",
+          "icon_name": "Zap"
+        },
+        {
+          "title": "Profil Riyadlul Huda & As-Saodah — Official Institutional Web Portal",
+          "slug": "profil-lembaga-portal",
+          "category": "E-Commerce & Profil",
+          "client": "Pondok Pesantren & Lembaga Madrasah",
+          "description": "Portal profil kelembagaan resmi dengan desain modern, responsif mobile, dilengkapi galeri kegiatan interaktif, arsip warta, profil pengasuh, dan formulir pendaftaran santri baru terpadu.",
+          "challenge": "Menyajikan informasi kelembagaan yang padat dengan tampilan visual yang elegan, terpercaya, dan sangat cepat diakses dari ponsel berpita internet terbatas.",
+          "solution": "Desain responsif mobile-first, optimasi Google PageSpeed 95+, integrasi CMS berita mandiri, dan integrasi WhatsApp pendaftaran one-click.",
+          "tech": "Next.js, Tailwind CSS, Headless CMS, SEO Optimization, Cloudflare",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/profil-lembaga-portal.jpg",
+          "icon_name": "Globe"
+        },
+        {
+          "title": "Data-Analyst & Ve-Report — Business Intelligence & Automated Reporting Hub",
+          "slug": "data-analyst-report",
+          "category": "SaaS & Web App",
+          "client": "Manajemen Operasional & Eksekutif Perusahaan",
+          "description": "Dashboard analitik intelijen bisnis interaktif dengan agregasi data multi-sumber, visualisasi tren transaksi, dan engine pencetakan laporan otomatis format PDF/Excel berkualitas tinggi.",
+          "challenge": "Memproses ribuan baris log transaksi menjadi grafik insight visual dalam hitungan detik tanpa membebani browser pengguna.",
+          "solution": "Pemrosesan data di sisi server (Server-Side Aggregation), indexing database teroptimasi, dan chart library berbasis Canvas performa tinggi.",
+          "tech": "React, Next.js, Python, Chart.js, PostgreSQL, PDFKit",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/data-analyst-report.jpg",
+          "icon_name": "BarChart3"
+        },
+        {
+          "title": "RAG-Template & YT-Warmup — AI Knowledge Engine & Browser Automation",
+          "slug": "rag-ai-automation",
+          "category": "Automasi & AI",
+          "client": "Tim R&D Internal & Automasi Proses",
+          "description": "Implementasi kecerdasan buatan berbasis Retrieval-Augmented Generation (RAG) untuk query dokumen kontekstual serta daemon automasi browser tanpa kepala (headless) dengan Playwright.",
+          "challenge": "Menjaga performa vector similarity search tetap cepat dan daemon automasi browser berjalan stabil tanpa crash atau deteksi bot.",
+          "solution": "Vector embedding pipeline dengan pgvector di PostgreSQL, chunking semantik cerdas, serta Playwright stealth profile emulation.",
+          "tech": "Python, Playwright, Pgvector, Node.js, LangChain, OpenAI / Gemini",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/rag-ai-automation.jpg",
+          "icon_name": "Terminal"
+        },
+        {
+          "title": "POS-Skillage — Touchscreen Point of Sales & Thermal Print System",
+          "slug": "pos-skillage-retail",
+          "category": "FinTech & Kasir",
+          "client": "Merchant Retail & Toko Offline",
+          "description": "Sistem Point of Sale (POS) kasir touchscreen dengan pencarian barcode instan, cetak struk printer thermal Bluetooth/USB, laci kas otomatis, dan sinkronisasi transaksi offline-first.",
+          "challenge": "Operasional kasir tidak boleh terhenti sedikitpun ketika koneksi internet toko sedang tidak stabil atau padam.",
+          "solution": "Arsitektur offline-first menggunakan IndexedDB lokal, antrian transaksi offline otomatis, dan auto-sync ke server saat koneksi pulih.",
+          "tech": "React, Electron / Tauri, IndexedDB, Web Bluetooth API, PostgreSQL",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/pos-skillage-retail.jpg",
+          "icon_name": "CreditCard"
+        },
+        {
+          "title": "ERP-Sekolah — Sistem Informasi Manajemen Akademik & PPDB",
+          "slug": "erp-sekolah-akademik",
+          "category": "EdTech & Akademik",
+          "client": "Sekolah Menengah Kejuruan & Yayasan Pendidikan",
+          "description": "Sistem ERP sekolah komprehensif mengelola Penerimaan Peserta Didik Baru (PPDB), pembagian kelas, jadwal mengajar guru anti-bentrok, inventaris laboratorium, dan penilaian rapor digital.",
+          "challenge": "Kompleksitas penyusunan jam mengajar guru dan jadwal mata pelajaran yang seringkali terjadi bentrok jadwal penggunaan ruang kelas/lab.",
+          "solution": "Algoritma deteksi bentrok jadwal otomatis, visualisasi matriks jadwal kelas interaktif, dan portal mandiri guru & wali murid.",
+          "tech": "Laravel 11, Livewire, MySQL, Tailwind CSS, Alpine.js",
+          "image_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/portfolio/erp-sekolah-akademik.jpg",
+          "icon_name": "GraduationCap"
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Services.jsx",
+    "sha256": "ddb31e277d0fe64c4f1f9eca491a0cac4e80654c11c8bcc991f5ce28899703bc",
+    "declarations": {
+      "fallbackCategories": [
+        {
+          "id": "quick",
+          "name": "Jasa Cepat & Deploy",
+          "tagline": "Online Dalam Hitungan Jam",
+          "description": "Solusi cepat untuk kebutuhan peluncuran website mendesak, migrasi server, pasang SSL, atau maintenance darurat.",
+          "badge": "FAST_TRACK",
+          "services": [
+            {
+              "icon_name": "Rocket",
+              "title": "Deploy & Setup VPS",
+              "description": "Laravel, Next.js, Node.js langsung online di VPS/Cloud pilihan Anda.",
+              "tag": "Instant Launch"
+            },
+            {
+              "icon_name": "Globe",
+              "title": "Website Demo & Presentasi",
+              "description": "Domain custom aktif dan siap diakses publik untuk pitching atau tugas.",
+              "tag": "Public Link"
+            },
+            {
+              "icon_name": "Shield",
+              "title": "Domain Custom & SSL",
+              "description": "Konfigurasi DNS Cloudflare, HTTPS Grade A+, enkripsi end-to-end.",
+              "tag": "Security A+"
+            },
+            {
+              "icon_name": "Server",
+              "title": "Maintenance & Troubleshooting",
+              "description": "Audit error log, optimasi performa server, dan backup berkala.",
+              "tag": "Zero Downtime"
+            }
+          ]
+        },
+        {
+          "id": "mid",
+          "name": "Company Profile & Web App",
+          "tagline": "Kredibilitas Bisnis & UMKM",
+          "description": "Website representasi resmi yang berdesain premium, berkecepatan tinggi, dan teroptimasi untuk konversi klien.",
+          "badge": "HIGH_CONVERSION",
+          "services": [
+            {
+              "icon_name": "Building2",
+              "title": "Company Profile Premium",
+              "description": "Desain bespoke modern, copy persuasif, dan terintegrasi WhatsApp direct.",
+              "tag": "SEO Optimized"
+            },
+            {
+              "icon_name": "CreditCard",
+              "title": "Integrasi Payment Gateway",
+              "description": "Terima QRIS, Virtual Account, & e-wallet otomatis via Midtrans / Xendit.",
+              "tag": "Auto Verify"
+            },
+            {
+              "icon_name": "LayoutDashboard",
+              "title": "Dashboard Admin & CMS",
+              "description": "Kelola banner, portfolio, harga, dan artikel blog secara mandiri.",
+              "tag": "Easy Control"
+            },
+            {
+              "icon_name": "Globe",
+              "title": "High-Converting Landing Page",
+              "description": "Struktur halaman yang dirancang khusus untuk mengubah pengunjung menjadi pembeli.",
+              "tag": "Fast Load"
+            }
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Sistem Pesantren & Sekolah",
+          "tagline": "Enterprise-Grade Management",
+          "description": "Sistem digital terintegrasi untuk pengelolaan administrasi, keuangan bendahara, dan akademik lembaga pendidikan modern.",
+          "badge": "FLAGSHIP_SYSTEM",
+          "services": [
+            {
+              "icon_name": "Database",
+              "title": "Sistem Bendahara & SPP",
+              "description": "Tagihan otomatis, notifikasi WhatsApp ke wali santri, dan rekonsiliasi realtime.",
+              "tag": "Multi-Channel VA"
+            },
+            {
+              "icon_name": "Users",
+              "title": "Sistem Sekretariat & Santri",
+              "description": "Database master santri/siswa, cetak kartu, mutasi, dan rekam berkas digital.",
+              "tag": "Master Database"
+            },
+            {
+              "icon_name": "GraduationCap",
+              "title": "Sistem Pendidikan & E-Rapor",
+              "description": "Penilaian Kurikulum Merdeka, cetak rapor instan, dan arsip nilai aman.",
+              "tag": "Digital Report"
+            },
+            {
+              "icon_name": "Briefcase",
+              "title": "Sistem Terpadu (All-in-One)",
+              "description": "Integrasi penuh seluruh departemen lembaga dengan hak akses multi-role (RBAC).",
+              "tag": "Full Suite"
+            }
+          ]
+        },
+        {
+          "id": "addon",
+          "name": "Otomasi & Layanan Lanjutan",
+          "tagline": "Efisiensi Tanpa Batas",
+          "description": "Tingkatkan produktivitas bisnis Anda dengan integrasi bot WhatsApp, otomasi pesan, dan optimasi SEO mesin pencari.",
+          "badge": "AUTOMATION_HUB",
+          "services": [
+            {
+              "icon_name": "Search",
+              "title": "Teknis SEO & Schema.org",
+              "description": "Peningkatan peringkat pencarian Google dengan structured data JSON-LD.",
+              "tag": "Top Ranking"
+            },
+            {
+              "icon_name": "MessageSquare",
+              "title": "WhatsApp Bot & Notifikasi",
+              "description": "Kirim notifikasi transaksi, reminder jatuh tempo, & auto-reply 24/7.",
+              "tag": "API Gateway"
+            },
+            {
+              "icon_name": "FileText",
+              "title": "Integrasi Formulir & Data",
+              "description": "Hubungkan form pendaftaran ke Google Sheets, WhatsApp, & email seketika.",
+              "tag": "Instant Sync"
+            },
+            {
+              "icon_name": "Send",
+              "title": "Audit Performa & Keamanan",
+              "description": "Analisis celah keamanan, sanitasi query database, dan kompresi aset web.",
+              "tag": "Hardened Code"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Testimonials.jsx",
+    "sha256": "303d9b5f4f29d77a44ccb1a2ed07357bc4e0f05c77e0b1bf3a127242e204f101",
+    "declarations": {
+      "fallbackTestimonials": [
+        {
+          "content": "Velora sangat membantu digitalisasi administrasi pesantren kami. Sistem bendahara terintegrasi WA membuat pembayaran SPP santri jadi transparan dan auto-reconcile.",
+          "name": "Ustadz Ahmad Fauzi",
+          "avatar_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-ustadz-ahmad-fauzi.jpg",
+          "role": "Pimpinan Lembaga",
+          "company": "Pesantren Al-Hikmah",
+          "rating": 5
+        },
+        {
+          "content": "Deploy website company profile dan landing page selesai dalam hitungan hari. Loading super cepat, skor PageSpeed 99, dan langsung dapat klien dari Google.",
+          "name": "Rizky Pratama",
+          "avatar_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-rizky-pratama.jpg",
+          "role": "Founder & Director",
+          "company": "CV Digital Kreasi",
+          "rating": 5
+        },
+        {
+          "content": "Integrasi payment gateway QRIS dan Virtual Account untuk platform kami berjalan lancar. Notifikasi WhatsApp instan sangat diapresiasi oleh pelanggan.",
+          "name": "Siti Nurhaliza",
+          "avatar_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-siti-nurhaliza.jpg",
+          "role": "Operasional Bisnis",
+          "company": "Retail Prima Hub",
+          "rating": 5
+        },
+        {
+          "content": "Website resmi kami jadi jauh lebih representatif dan terpercaya di mata klien korporat. Tim Velora sangat responsif dalam maintenance dan implementasi SLA sistem.",
+          "name": "Naura Maulia",
+          "avatar_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-naura-maulia.jpg",
+          "role": "Direktur",
+          "company": "CV Maju Jaya",
+          "rating": 5
+        },
+        {
+          "content": "Sistem e-rapor dan administrasi santri yang dibuatkan sangat intuitif. Guru dan staf tata usaha kami bisa langsung menggunakannya tanpa kendala.",
+          "name": "Ibu Dewi Kartika",
+          "avatar_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-ibu-dewi-kartika.jpg",
+          "role": "Kepala Kurikulum",
+          "company": "SMP & MA Terpadu",
+          "rating": 5
+        },
+        {
+          "content": "Server stabil tanpa downtime, penataan database rapi, dan keamanan data terjamin. Partner teknologi terbaik untuk jangka panjang.",
+          "name": "Andi Wijaya",
+          "avatar_url": "https://aenvcxkxbvwrcwsffdbb.supabase.co/storage/v1/object/public/Velora/testimonials/avatar-andi-wijaya.jpg",
+          "role": "Head of Technology",
+          "company": "Logistics Prima",
+          "rating": 5
+        }
+      ]
+    }
+  },
+  {
+    "source": "Velora-old/src/components/sections/Workflow.jsx",
+    "sha256": "4bba407a13f59cea30ddfbbf29e6822c8711a27ce6dff07235044374e85701eb",
+    "declarations": {
+      "fallbackSteps": [
+        {
+          "icon_name": "MessageSquare",
+          "title": "Discovery & Briefing",
+          "description": "Diskusi intensif untuk membedah problem proses bisnis, arsitektur data, dan target solusi digital yang ingin dicapai.",
+          "phase": "TAHAP 01",
+          "sla": "1-2 Hari"
+        },
+        {
+          "icon_name": "FileSearch",
+          "title": "Spesifikasi & Prototipe",
+          "description": "Penyusunan blueprint arsitektur sistem, wireframe alur pengguna, serta proposal biaya & timeline yang transparan.",
+          "phase": "TAHAP 02",
+          "sla": "2-4 Hari"
+        },
+        {
+          "icon_name": "Code2",
+          "title": "Development & Integrasi",
+          "description": "Eksekusi coding dengan prinsip clean architecture, integrasi database, payment gateway, dan pengujian berkala.",
+          "phase": "TAHAP 03",
+          "sla": "Sprint 1-3 Minggu"
+        },
+        {
+          "icon_name": "Rocket",
+          "title": "Deploy, Pelatihan & Garansi",
+          "description": "Peluncuran live ke server VPS, serah terima data, panduan staf lembaga, serta pendampingan garansi bugfix.",
+          "phase": "TAHAP 04",
+          "sla": "Garansi Aktif"
+        }
+      ]
+    }
+  }
+]

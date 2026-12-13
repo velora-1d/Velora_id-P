@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Unauthenticated 401",
+    "Invalid input 400 and DB unchanged",
+    "Cross-origin 403",
+    "Admin form saves persisted address",
+    "Reload reads updated value",
+    "Original address restored",
+    "Only whitelisted fields returned"
+  ],
+  "limitations": [
+    "Public shell integration is MG007 onward."
+  ]
+}

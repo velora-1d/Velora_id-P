@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "states": [
+        {
+          "frame": 390,
+          "actual": 389.66,
+          "inert": true,
+          "score": "0"
+        },
+        {
+          "frame": 410,
+          "actual": 409.97,
+          "inert": true,
+          "score": "100"
+        },
+        {
+          "frame": 430,
+          "actual": 429.99,
+          "inert": true,
+          "score": "100"
+        },
+        {
+          "frame": 449,
+          "actual": 449,
+          "inert": false,
+          "score": "100"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "states": [
+        {
+          "frame": 390,
+          "actual": 389.89,
+          "inert": true,
+          "score": "0"
+        },
+        {
+          "frame": 410,
+          "actual": 409.91,
+          "inert": true,
+          "score": "100"
+        },
+        {
+          "frame": 430,
+          "actual": 429.96,
+          "inert": true,
+          "score": "100"
+        },
+        {
+          "frame": 449,
+          "actual": 449,
+          "inert": false,
+          "score": "100"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        {
+          "frame": 390,
+          "actual": 389.91,
+          "inert": true,
+          "score": "1"
+        },
+        {
+          "frame": 410,
+          "actual": 410.03,
+          "inert": true,
+          "score": "100"
+        },
+        {
+          "frame": 430,
+          "actual": 429.96,
+          "inert": true,
+          "score": "100"
+        },
+        {
+          "frame": 449,
+          "actual": 449,
+          "inert": false,
+          "score": "100"
+        }
+      ]
+    }
+  ],
+  "animation": "Original progress, check, 46-particle physics, CTA timing unchanged. Only native inert gate added for keyboard parity with pointer gate.",
+  "brand": "Approved WhatsApp/logo, blue-orange palette, old IT consultation intent. No external dispatch.",
+  "cms": "PASS admin JSON -> DB -> SSR -> restored"
+}

@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "width": 1440,
+      "route": "/",
+      "links": [
+        {
+          "href": "https://wa.me/6285117776596",
+          "label": "WhatsApp Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.linkedin.com/in/mahin-utsman-nawawi-s-h-3b4758379/",
+          "label": "LinkedIn Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@velora002",
+          "label": "TikTok Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://github.com/mahinutsmannawawi20-svg",
+          "label": "GitHub Velora ID",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/en",
+      "links": [
+        {
+          "href": "https://wa.me/6285117776596",
+          "label": "WhatsApp Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.linkedin.com/in/mahin-utsman-nawawi-s-h-3b4758379/",
+          "label": "LinkedIn Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@velora002",
+          "label": "TikTok Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://github.com/mahinutsmannawawi20-svg",
+          "label": "GitHub Velora ID",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "links": [
+        {
+          "href": "https://wa.me/6285117776596",
+          "label": "WhatsApp Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.linkedin.com/in/mahin-utsman-nawawi-s-h-3b4758379/",
+          "label": "LinkedIn Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@velora002",
+          "label": "TikTok Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://github.com/mahinutsmannawawi20-svg",
+          "label": "GitHub Velora ID",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/en",
+      "links": [
+        {
+          "href": "https://wa.me/6285117776596",
+          "label": "WhatsApp Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.linkedin.com/in/mahin-utsman-nawawi-s-h-3b4758379/",
+          "label": "LinkedIn Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://www.tiktok.com/@velora002",
+          "label": "TikTok Velora ID",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://github.com/mahinutsmannawawi20-svg",
+          "label": "GitHub Velora ID",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    }
+  ],
+  "motion": "Footer grid, classes and styles unchanged; four source social links replace three reference links."
+}

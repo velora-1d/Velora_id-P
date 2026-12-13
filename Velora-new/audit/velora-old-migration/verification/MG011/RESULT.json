@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "width": 1440,
+      "route": "/",
+      "links": 12,
+      "correctFacts": true
+    },
+    {
+      "width": 1440,
+      "route": "/en",
+      "links": 12,
+      "correctFacts": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "links": 12,
+      "correctFacts": true
+    },
+    {
+      "width": 390,
+      "route": "/en",
+      "links": 12,
+      "correctFacts": true
+    }
+  ],
+  "motion": "Footer CSS untouched. 7 service entries replace 6; 5 company links replace 7. Text wrapping follows existing responsive grid."
+}

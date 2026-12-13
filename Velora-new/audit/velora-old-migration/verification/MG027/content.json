@@ -1,0 +1,16 @@
+{
+  "source": "English translation of old Hero headline/subtitle. Four standalone posters exported from migrated EN Scene A and registered via official uploader; hashes match. Normal audio remains unchanged nonverbal cues.",
+  "content": {
+    "srTitle": "Velora ID — Precision Website & Digital Systems Engineering",
+    "srDescription": "We build custom websites, school and boarding school information systems, and modern business applications that are fast, secure and integrated with payment gateways.",
+    "posterDesktop": "/uploads/media/user/1797159525850-5078adf6.png",
+    "posterTabletLandscape": "/uploads/media/user/1797159527867-80f96386.png",
+    "posterTabletPortrait": "/uploads/media/user/1797159530330-53018e9b.png",
+    "posterMobile": "/uploads/media/user/1797159532443-f338fb6b.png",
+    "posterAlt": "Velora ID, web and digital systems technologies, and a summary of services.",
+    "labelMuted": "Enable Velora ID hero sound effects",
+    "labelActive": "Mute Velora ID hero sound effects",
+    "textMuted": "Sound Off",
+    "textActive": "Sound On"
+  }
+}

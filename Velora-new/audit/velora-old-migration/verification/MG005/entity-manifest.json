@@ -1,0 +1,743 @@
+[
+  {
+    "table": "categories",
+    "source": "Services",
+    "targetFields": [
+      "id",
+      "type",
+      "name",
+      "slug",
+      "description",
+      "icon_name",
+      "sort_order",
+      "published",
+      "created_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "slug": "quick"
+      },
+      {
+        "id": 2,
+        "slug": "mid"
+      },
+      {
+        "id": 3,
+        "slug": "premium"
+      },
+      {
+        "id": 4,
+        "slug": "addon"
+      },
+      {
+        "id": 5,
+        "slug": "mobile-apps"
+      },
+      {
+        "id": 6,
+        "slug": "backend-engineering"
+      },
+      {
+        "id": 7,
+        "slug": "network-automation"
+      },
+      {
+        "id": 8,
+        "slug": "teknologi-cloud"
+      },
+      {
+        "id": 9,
+        "slug": "mobile-desktop"
+      },
+      {
+        "id": 10,
+        "slug": "saas-web-app"
+      },
+      {
+        "id": 11,
+        "slug": "edtech-akademik"
+      },
+      {
+        "id": 12,
+        "slug": "automasi-ai"
+      },
+      {
+        "id": 13,
+        "slug": "fintech-kasir"
+      },
+      {
+        "id": 14,
+        "slug": "ecommerce-profil"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "services",
+    "source": "Services",
+    "targetFields": [
+      "id",
+      "category_id",
+      "category_name",
+      "category_description",
+      "category_gradient",
+      "icon_name",
+      "title",
+      "description",
+      "price_label",
+      "features_json",
+      "sort_order",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1
+      },
+      {
+        "id": 2
+      },
+      {
+        "id": 3
+      },
+      {
+        "id": 4
+      },
+      {
+        "id": 5
+      },
+      {
+        "id": 6
+      },
+      {
+        "id": 7
+      },
+      {
+        "id": 8
+      },
+      {
+        "id": 9
+      },
+      {
+        "id": 10
+      },
+      {
+        "id": 11
+      },
+      {
+        "id": 12
+      },
+      {
+        "id": 13
+      },
+      {
+        "id": 14
+      },
+      {
+        "id": 15
+      },
+      {
+        "id": 16
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "featured_products",
+    "source": "FeaturedProduct",
+    "targetFields": [
+      "id",
+      "slug",
+      "title",
+      "subtitle",
+      "description",
+      "image_url",
+      "highlights_json",
+      "sort_order",
+      "published",
+      "created_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "slug": "sistem-bendahara-spp"
+      },
+      {
+        "id": 2,
+        "slug": "sistem-sekretariat-santri"
+      },
+      {
+        "id": 3,
+        "slug": "sistem-akademik-erapor"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "product_benefits",
+    "source": "FeaturedProduct",
+    "targetFields": [
+      "id",
+      "title",
+      "description",
+      "icon_name",
+      "sort_order",
+      "published"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1
+      },
+      {
+        "id": 2
+      },
+      {
+        "id": 3
+      },
+      {
+        "id": 4
+      },
+      {
+        "id": 5
+      },
+      {
+        "id": 6
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "portfolio_projects",
+    "source": "Portfolio",
+    "targetFields": [
+      "id",
+      "slug",
+      "title",
+      "category",
+      "client",
+      "description",
+      "challenge",
+      "solution",
+      "tech",
+      "image_url",
+      "icon",
+      "sort_order",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "slug": "jbr-minpo-isp"
+      },
+      {
+        "id": 2,
+        "slug": "santrix-platform"
+      },
+      {
+        "id": 3,
+        "slug": "santrix-suite"
+      },
+      {
+        "id": 4,
+        "slug": "isp-jabbar23-system"
+      },
+      {
+        "id": 5,
+        "slug": "eduvera-platform"
+      },
+      {
+        "id": 6,
+        "slug": "velorablast-crm"
+      },
+      {
+        "id": 7,
+        "slug": "verapay-wallet"
+      },
+      {
+        "id": 8,
+        "slug": "velora-jobs-ats"
+      },
+      {
+        "id": 9,
+        "slug": "dashboard-riyadlulhuda"
+      },
+      {
+        "id": 10,
+        "slug": "skillage-absn-profiling"
+      },
+      {
+        "id": 11,
+        "slug": "dimzzy-ecommerce"
+      },
+      {
+        "id": 12,
+        "slug": "one-subscribe-billing"
+      },
+      {
+        "id": 13,
+        "slug": "profil-lembaga-portal"
+      },
+      {
+        "id": 14,
+        "slug": "data-analyst-report"
+      },
+      {
+        "id": 15,
+        "slug": "rag-ai-automation"
+      },
+      {
+        "id": 16,
+        "slug": "pos-skillage-retail"
+      },
+      {
+        "id": 17,
+        "slug": "erp-sekolah-akademik"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "testimonials",
+    "source": "Testimonials",
+    "targetFields": [
+      "id",
+      "name",
+      "role",
+      "company",
+      "content",
+      "rating",
+      "avatar_url",
+      "sort_order",
+      "published",
+      "created_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1
+      },
+      {
+        "id": 2
+      },
+      {
+        "id": 3
+      },
+      {
+        "id": 4
+      },
+      {
+        "id": 5
+      },
+      {
+        "id": 6
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "blog_posts",
+    "source": "Blog",
+    "targetFields": [
+      "id",
+      "title",
+      "slug",
+      "content",
+      "excerpt",
+      "image_url",
+      "category",
+      "author",
+      "read_time",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "slug": "arsitektur-flutter-aplikasi-pelanggan-isp"
+      },
+      {
+        "id": 2,
+        "slug": "arsitektur-backend-golang-billing-isp"
+      },
+      {
+        "id": 3,
+        "slug": "otomasi-isolasi-pelanggan-isp-mikrotik-netpay"
+      },
+      {
+        "id": 4,
+        "slug": "strategi-migrasi-cloud-vps-lembaga-pendidikan"
+      },
+      {
+        "id": 5,
+        "slug": "implementasi-ai-otomasi-whatsapp-umkm"
+      },
+      {
+        "id": 6,
+        "slug": "tren-arsitektur-web-modern-island-postgresql"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "faqs",
+    "source": "FAQ",
+    "targetFields": [
+      "id",
+      "question",
+      "answer",
+      "sort_order",
+      "published",
+      "created_at",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1
+      },
+      {
+        "id": 2
+      },
+      {
+        "id": 3
+      },
+      {
+        "id": 4
+      },
+      {
+        "id": 5
+      },
+      {
+        "id": 6
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "about_content",
+    "source": "About",
+    "targetFields": [
+      "id",
+      "key",
+      "badge",
+      "title",
+      "subtitle",
+      "description",
+      "image_url",
+      "stats_json",
+      "pillars_json",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "key": "main"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "founder",
+    "source": "Founder",
+    "targetFields": [
+      "id",
+      "key",
+      "name",
+      "title",
+      "quote",
+      "photo_url",
+      "bio_paragraphs_json",
+      "social_links_json",
+      "stats_json",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "key": "main"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "workflow_steps",
+    "source": "Workflow",
+    "targetFields": [
+      "id",
+      "step_number",
+      "title",
+      "description",
+      "icon_name",
+      "sort_order",
+      "published"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1
+      },
+      {
+        "id": 2
+      },
+      {
+        "id": 3
+      },
+      {
+        "id": 4
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "legalitas",
+    "source": "Legalitas",
+    "targetFields": [
+      "id",
+      "key",
+      "company_name",
+      "legal_form",
+      "nib",
+      "npwp",
+      "ahu_number",
+      "address",
+      "city",
+      "details_json",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "key": "main"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "site_settings",
+    "source": "MG002",
+    "targetFields": [
+      "id",
+      "setting_key",
+      "setting_value",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "setting_key": "brand"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  },
+  {
+    "table": "page_sections",
+    "source": "manual new",
+    "targetFields": [
+      "id",
+      "menu_key",
+      "page_path",
+      "section_key",
+      "section_title",
+      "sort_order",
+      "is_visible",
+      "content_json",
+      "media_asset_id",
+      "updated_at"
+    ],
+    "preservedKeys": [
+      {
+        "id": 1,
+        "menu_key": "home",
+        "section_key": "S01-hero"
+      },
+      {
+        "id": 2,
+        "menu_key": "home",
+        "section_key": "S02-problem"
+      },
+      {
+        "id": 3,
+        "menu_key": "home",
+        "section_key": "S03-clients-cases"
+      },
+      {
+        "id": 4,
+        "menu_key": "home",
+        "section_key": "S04-portfolio"
+      },
+      {
+        "id": 5,
+        "menu_key": "home",
+        "section_key": "S05-services"
+      },
+      {
+        "id": 6,
+        "menu_key": "home",
+        "section_key": "S06-ai-intro"
+      },
+      {
+        "id": 7,
+        "menu_key": "home",
+        "section_key": "S07-stats"
+      },
+      {
+        "id": 8,
+        "menu_key": "home",
+        "section_key": "S08-testimonials"
+      },
+      {
+        "id": 9,
+        "menu_key": "home",
+        "section_key": "S09-why-kaff"
+      },
+      {
+        "id": 10,
+        "menu_key": "home",
+        "section_key": "S10-process"
+      },
+      {
+        "id": 11,
+        "menu_key": "home",
+        "section_key": "S11-blog"
+      },
+      {
+        "id": 12,
+        "menu_key": "home",
+        "section_key": "S12-faq"
+      },
+      {
+        "id": 13,
+        "menu_key": "home",
+        "section_key": "S13-final-cta"
+      },
+      {
+        "id": 14,
+        "menu_key": "service-social-media",
+        "section_key": "hero"
+      },
+      {
+        "id": 15,
+        "menu_key": "service-social-media",
+        "section_key": "deliverables"
+      },
+      {
+        "id": 16,
+        "menu_key": "service-social-media",
+        "section_key": "faq"
+      },
+      {
+        "id": 17,
+        "menu_key": "service-instagram",
+        "section_key": "hero"
+      },
+      {
+        "id": 18,
+        "menu_key": "service-instagram",
+        "section_key": "deliverables"
+      },
+      {
+        "id": 19,
+        "menu_key": "service-digital-campaign",
+        "section_key": "hero"
+      },
+      {
+        "id": 20,
+        "menu_key": "service-digital-campaign",
+        "section_key": "channels"
+      },
+      {
+        "id": 21,
+        "menu_key": "service-tiktok-shop",
+        "section_key": "hero"
+      },
+      {
+        "id": 22,
+        "menu_key": "service-tiktok-shop",
+        "section_key": "live-ops"
+      },
+      {
+        "id": 23,
+        "menu_key": "service-kol",
+        "section_key": "hero"
+      },
+      {
+        "id": 24,
+        "menu_key": "service-kol",
+        "section_key": "ugc"
+      },
+      {
+        "id": 25,
+        "menu_key": "service-creative-agency",
+        "section_key": "hero"
+      },
+      {
+        "id": 26,
+        "menu_key": "service-creative-agency",
+        "section_key": "studio"
+      },
+      {
+        "id": 27,
+        "menu_key": "service-corporate-training",
+        "section_key": "hero"
+      },
+      {
+        "id": 28,
+        "menu_key": "service-corporate-training",
+        "section_key": "curriculum"
+      },
+      {
+        "id": 29,
+        "menu_key": "portfolio",
+        "section_key": "hero"
+      },
+      {
+        "id": 30,
+        "menu_key": "portfolio",
+        "section_key": "gallery"
+      },
+      {
+        "id": 31,
+        "menu_key": "kol-join",
+        "section_key": "hero"
+      },
+      {
+        "id": 32,
+        "menu_key": "kol-join",
+        "section_key": "form"
+      },
+      {
+        "id": 33,
+        "menu_key": "ai-builder",
+        "section_key": "hero"
+      },
+      {
+        "id": 34,
+        "menu_key": "ai-builder",
+        "section_key": "builder-form"
+      },
+      {
+        "id": 35,
+        "menu_key": "blog",
+        "section_key": "hero"
+      },
+      {
+        "id": 36,
+        "menu_key": "blog",
+        "section_key": "articles"
+      },
+      {
+        "id": 37,
+        "menu_key": "about",
+        "section_key": "hero"
+      },
+      {
+        "id": 38,
+        "menu_key": "contact",
+        "section_key": "hero"
+      }
+    ],
+    "policy": "Per active task compare source field values against new-public-content-before.json and current DB; preserve unrelated/manual values. Do not run seed. Source expressions are marked, never evaluated."
+  }
+]

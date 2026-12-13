@@ -1,0 +1,306 @@
+[
+  {
+    "source": "Velora-old/public/images/about/studio-office-environment.jpg",
+    "target": "Velora-new/public/uploads/velora/about/studio-office-environment.jpg",
+    "bytes": 249825,
+    "sha256": "d41e215c1ed6199354b95fecccc87def168bdc9d276a6a47c5b1a8967c287a13",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/blog/blog-ai-umkm.jpg",
+    "target": "Velora-new/public/uploads/velora/blog/blog-ai-umkm.jpg",
+    "bytes": 248627,
+    "sha256": "fadf79d813579e0ea39ea043a24a6658ee70879e4554a16872b25c317ef80185",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/blog/blog-cloud-migration.jpg",
+    "target": "Velora-new/public/uploads/velora/blog/blog-cloud-migration.jpg",
+    "bytes": 244985,
+    "sha256": "128fa0c5a7eced305a4967369b9229774b537450f6c16e705dd2a129f8261884",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/blog/blog-digital-trends.jpg",
+    "target": "Velora-new/public/uploads/velora/blog/blog-digital-trends.jpg",
+    "bytes": 248215,
+    "sha256": "83b1a8ba9f409fb36f693eca07c9c86af1a67a5c1850c073269a22b6cafcc8ec",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/blog/blog-flutter-isp-architecture.jpg",
+    "target": "Velora-new/public/uploads/velora/blog/blog-flutter-isp-architecture.jpg",
+    "bytes": 299885,
+    "sha256": "f47eddc552a89cbf66fb0d21b8870228b695929aa36508daf90b8afad5534b28",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/blog/blog-golang-billing-architecture.jpg",
+    "target": "Velora-new/public/uploads/velora/blog/blog-golang-billing-architecture.jpg",
+    "bytes": 281738,
+    "sha256": "3f6fa070876aba1cb6689f68cc25271bb82b4afd90efd61d1723fb1dd201cb61",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/blog/blog-mikrotik-netpay-isolation.jpg",
+    "target": "Velora-new/public/uploads/velora/blog/blog-mikrotik-netpay-isolation.jpg",
+    "bytes": 271278,
+    "sha256": "b13a15c6c11030c93f5612bf19702e8ccaf09ef9b401000a83ba5cc1f14462f9",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/founder.jpg",
+    "target": "Velora-new/public/uploads/velora/founder.jpg",
+    "bytes": 65547,
+    "sha256": "dd3bb913e1f0c168edccbc425e880597b9f5265d559af7c505e8223733c9c34f",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/hero-office.png",
+    "target": "Velora-new/public/uploads/velora/hero-office.png",
+    "bytes": 592159,
+    "sha256": "f629ec3489531bf143e86e4f2a37d6bd86aeed9dd96f42941e434748cd5431e6",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/logo.webp",
+    "target": "Velora-new/public/uploads/velora/logo.webp",
+    "bytes": 29572,
+    "sha256": "ce40a4198987f1f60abc6ac0c3fcee66e3d5aa41e59aeb23afaa8a74b2c66d17",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/og-preview.webp",
+    "target": "Velora-new/public/uploads/velora/og-preview.webp",
+    "bytes": 158652,
+    "sha256": "80b7de7bfcdefc5c2619a64a52bf8ffe1f5a2d06c079b4b307e405c191f0880a",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/dashboard-riyadlulhuda.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/dashboard-riyadlulhuda.jpg",
+    "bytes": 664495,
+    "sha256": "db9b235f2dfde28c29e287d48367ce0f06b49fe33d6ba7e1824f5f88af5501e1",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/data-analyst-report.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/data-analyst-report.jpg",
+    "bytes": 218366,
+    "sha256": "4a4fd780ed62f30f39c9b316fae4dfa6094a164366e274c8b4b173606097d3f8",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/dimzzy-ecommerce.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/dimzzy-ecommerce.jpg",
+    "bytes": 714104,
+    "sha256": "1f4d00a5d192b3d011d652cfd5128c2ea380897e9213e39410cde6321a275db4",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/eduvera-platform.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/eduvera-platform.jpg",
+    "bytes": 632994,
+    "sha256": "a538e365ec9452f16c6806af12a9de86e951d5f8b12438ea6e874672a7862b49",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/erp-sekolah-akademik.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/erp-sekolah-akademik.jpg",
+    "bytes": 645508,
+    "sha256": "04a72a1306d68dce1e1cfb033857f6bf4e79e22a31b872bf96f95437ac95754e",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/isp-jabbar23-system.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/isp-jabbar23-system.jpg",
+    "bytes": 698881,
+    "sha256": "386b84609016c24a04358bd1b016b00a4bf85d546ab7cf30fa830b12fdac0e79",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/jbr-minpo-dashboard.png",
+    "target": "Velora-new/public/uploads/velora/portfolio/jbr-minpo-dashboard.png",
+    "bytes": 534081,
+    "sha256": "24010cd69ea33a5424bee6e3275144ea9aa3b57a3bb7cec00bc046d2e97a9b92",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/jbr-minpo-mobile.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/jbr-minpo-mobile.jpg",
+    "bytes": 673579,
+    "sha256": "d11caf8525361b60c6047a9c1961fdc10aa0cf06cad2eac947eb57a56ab8a1b8",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/one-subscribe-billing.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/one-subscribe-billing.jpg",
+    "bytes": 644877,
+    "sha256": "ab7faf1ece697d4147c04ac0686985396e2140776bf30239126d86cf8e5ecfd8",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/pos-skillage-retail.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/pos-skillage-retail.jpg",
+    "bytes": 808032,
+    "sha256": "c17ef885f157285d7427c6bb70cd62d2a0d0be55ff1f8a813394b741e1ded04d",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/profil-lembaga-portal.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/profil-lembaga-portal.jpg",
+    "bytes": 760990,
+    "sha256": "a6406b5a37ce62340dbcd5cfffc3d9762d0d89d54136a2103abbe9b4f88ed3cc",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/rag-ai-automation.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/rag-ai-automation.jpg",
+    "bytes": 222267,
+    "sha256": "29234ebe15c72b66cf7d490f7fc04ddac2cfda6657498f2a95803ae0678f67da",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/santrix-platform.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/santrix-platform.jpg",
+    "bytes": 589482,
+    "sha256": "daea9eb8a72acf922908218571e91155a16a383aff8666e1eb876dcf96fcdd7f",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/santrix-suite.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/santrix-suite.jpg",
+    "bytes": 698115,
+    "sha256": "6c9cefc7681d469d5875661751f94ab1b83bdfd7f65d78fd731d2900a51aada1",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/skillage-absn-profiling.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/skillage-absn-profiling.jpg",
+    "bytes": 218585,
+    "sha256": "25898146747985eeae3a9e240910559648dc1c9b7a8facfd0330b62cee5b204a",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/velora-jobs-ats.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/velora-jobs-ats.jpg",
+    "bytes": 698630,
+    "sha256": "6d7f0aeca6427d28d74cba4e0694109dd48038dee3ca98529bb032fff31962d7",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/velorablast-crm.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/velorablast-crm.jpg",
+    "bytes": 630896,
+    "sha256": "29fb64abea200ea539b272e651c33cefd2e13244c6f5583b4fd869e790291ef3",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/portfolio/verapay-wallet.jpg",
+    "target": "Velora-new/public/uploads/velora/portfolio/verapay-wallet.jpg",
+    "bytes": 627615,
+    "sha256": "46aa6a8413ef9e3bb7d820fd2893d10cefdf98a8293dcf17465e94a791858718",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/products/featured-sistem-bendahara.jpg",
+    "target": "Velora-new/public/uploads/velora/products/featured-sistem-bendahara.jpg",
+    "bytes": 234630,
+    "sha256": "57d58f04f175c6c83a872ebe13e27ff3a300b61697d16977423ade0a8b817f2f",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/products/featured-sistem-pendidikan.jpg",
+    "target": "Velora-new/public/uploads/velora/products/featured-sistem-pendidikan.jpg",
+    "bytes": 227993,
+    "sha256": "0468d43f6e96d7e41c4950749b156f2990d5d65f725f1d4ed4a1b54a8723bea4",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/products/featured-sistem-sekretaris.jpg",
+    "target": "Velora-new/public/uploads/velora/products/featured-sistem-sekretaris.jpg",
+    "bytes": 208511,
+    "sha256": "548056505cfb7ef4d048859b29da74e9f2ba652223ec93673117de7dbb4b6ae2",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/testimonials/avatar-andi-wijaya.jpg",
+    "target": "Velora-new/public/uploads/velora/testimonials/avatar-andi-wijaya.jpg",
+    "bytes": 43833,
+    "sha256": "1f13f06d9acfdaf8984268669630d6fca31476d7f9c2e46b4d8a7ea6187896fd",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/testimonials/avatar-ibu-dewi-kartika.jpg",
+    "target": "Velora-new/public/uploads/velora/testimonials/avatar-ibu-dewi-kartika.jpg",
+    "bytes": 46591,
+    "sha256": "5f76b64b30186eb77dfef2ac4524b5a21549c34fe2916fbad1017738b22350af",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/testimonials/avatar-naura-maulia.jpg",
+    "target": "Velora-new/public/uploads/velora/testimonials/avatar-naura-maulia.jpg",
+    "bytes": 41455,
+    "sha256": "c4a7089aedf9f901eebef2fde262b7d0b483e6cb579d44163e98e08c01772510",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/testimonials/avatar-rizky-pratama.jpg",
+    "target": "Velora-new/public/uploads/velora/testimonials/avatar-rizky-pratama.jpg",
+    "bytes": 41671,
+    "sha256": "e9bf6bac79877cd338ee52314f12669d7b9b7d40172458d1748f9d0f3f1c197d",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/testimonials/avatar-siti-nurhaliza.jpg",
+    "target": "Velora-new/public/uploads/velora/testimonials/avatar-siti-nurhaliza.jpg",
+    "bytes": 48428,
+    "sha256": "b077448fd59ef61f877726bb51c884d7d0fa4888d6b32cced3dc9454851214d4",
+    "target_exists": true,
+    "identical": true
+  },
+  {
+    "source": "Velora-old/public/images/testimonials/avatar-ustadz-ahmad-fauzi.jpg",
+    "target": "Velora-new/public/uploads/velora/testimonials/avatar-ustadz-ahmad-fauzi.jpg",
+    "bytes": 47095,
+    "sha256": "74d960ac698c632811671885a74846708b8962ae03bee6309db68446f11d7884",
+    "target_exists": true,
+    "identical": true
+  }
+]

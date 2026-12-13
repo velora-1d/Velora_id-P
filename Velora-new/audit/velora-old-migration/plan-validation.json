@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-13",
+  "result": "PASS",
+  "scope": "documentation and readonly content audit; no application changes or migration execution",
+  "serial_tasks": 271,
+  "phases": 11,
+  "all_new_tasks_unchecked": true,
+  "dependencies_linear": true,
+  "local_links_validated": 10,
+  "source_summary": {
+    "old_home_section_components": 12,
+    "old_fallback_portfolio_projects": 17,
+    "old_fallback_blog_teasers": 3,
+    "old_local_images": 38,
+    "identical_copied_images": 38,
+    "new_database_tables": 20,
+    "new_public_astro_route_files": 55,
+    "new_public_routes_using_audit_snapshot": 46
+  },
+  "preserved_old_plan": true,
+  "database_mutations": false,
+  "ui_changes": false
+}
