@@ -7,7 +7,7 @@
 - Active page: none (Baseline Clone F00–F11 selesai & terverifikasi).
 - Active task: none.
 - Next task: T1567 — Rencana redesign Velora (F12).
-- Completed tasks: 294 checked directly in `todo.md` (`F00`, `F01`, `P01`–`P03`, `P51`–`P53`, `F11` `T1510`–`T1566`); seluruh 53/53 halaman telah melewati verifikasi `errors=0` & `clone-compare` / REA.
+- Completed tasks: 1566/1567 (`F00`–`F11` seluruh 53/53 halaman terverifikasi; tersisa `T1567` F12 Redesign Velora).
 - Last verified: `pnpm check` (`100 files`: `0 errors`), `pnpm build` Complete, 53/53 routes HTTP `200`, `P03`–`P12` & `P14`–`P16` PASS `clone-compare`, `P07`/`P08`/`P24`/`P25` PASS pasca-refresh snapshot (`0.10%`–`2.66%`, `errors=0`), `P19`/`P23` PASS, `P17`/`P18`/`P20`/`P21`/`P22` REA + local `errors=0`, `P26`–`P49` semua `errors=0` + sampel `P26`/`P48`m/`P49` PASS, `P50`–`P53` semua PASS (`0.32%`–`1.60%`). Catatan kecil: `P13` desktop selisih tinggi 2px (`7398` vs `7396`, `2.2683%`).
 - Changed files: `audit/kaffagency/static/{digital-campaign-agency,en__digital-campaign-agency,blog,en__blog}.html`, `public/blog/images/*`, `public/uploads/media/home/*`, `tasks/todo.md`, `tasks/progress.md`.
 - Source of truth checkbox: tasks/todo.md.
