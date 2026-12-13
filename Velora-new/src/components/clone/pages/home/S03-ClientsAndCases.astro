@@ -1,113 +1,38 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import showcaseData from '../../../../data/velora/home-showcase.json';
+import caseOneData from '../../../../data/velora/home-case-one.json';
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const localeData = caseOneData[lang];
+const casesHead = await getSectionText('home', 'S03-clients-cases', 'casesHead', lang, localeData.head);
+const case1 = await getSectionText('home', 'S03-clients-cases', 'case1', lang, localeData.case1);
+const case2 = await getSectionText('home', 'S03-clients-cases', 'case2', lang, localeData.case2);
+const case3 = await getSectionText('home', 'S03-clients-cases', 'case3', lang, localeData.case3);
+const trackCopy = await getSectionText('home', 'S03-clients-cases', 'trustTrack', lang, showcaseData[lang]);
 
-const row1Logos = [
-  '1(1)-DWy1B5Wf.webp',
-  '1(2)-ec4DsMs6.webp',
-  '1-B3-bqNjA.webp',
-  '2(1)-Ch8C6mge.webp',
-  '2(2)-yRxU2Sfg.webp',
-  '2-CxGQqr_A.webp',
-  '3(1)-7KQDlqWv.webp',
-  '3.png-DH9nPlLj.webp',
-  '3-CX_6mjEZ.webp',
-  '4(1)-DCy19QGC.webp',
-  '4-CFy69kMF.webp',
-  '5(1)-C5i8HGaU.webp',
-  '5-WsN5vCd4.webp',
-  'Asset-32-dm8L2jHE.webp',
-  'Asset-33-e8ppOBz2.webp',
-  'Asset-34-BQPfxjcL.webp',
-  'Asset-35-CqpiTeG9.webp',
-  'Asset-36-DxHAX3tA.webp',
-  'Asset-37-va_SL7V1.webp',
-];
+const row1Media = Array.from({ length: 19 }, (_, index) => ({
+  src: trackCopy[`image${index}` as keyof typeof trackCopy],
+  alt: trackCopy[`alt${index}` as keyof typeof trackCopy],
+}));
+const row2Media = Array.from({ length: 19 }, (_, index) => ({
+  src: trackCopy[`image${index + 19}` as keyof typeof trackCopy],
+  alt: trackCopy[`alt${index + 19}` as keyof typeof trackCopy],
+}));
 
-const row2Logos = [
-  'Asset-38-21I78dt6.webp',
-  'Asset-39-tysbyO8L.webp',
-  'Asset-40-DROj3qH1.webp',
-  'Asset-41-zyBQPZ_P.webp',
-  'Asset-42-ZnT6PXgR.webp',
-  'Asset-43-D-x0cjij.webp',
-  'Asset-44-BROO2td9.webp',
-  'Asset-45-CNTmPRBB.webp',
-  'Asset-46-Co9lL19G.webp',
-  'Asset-47-UcGDkr7w.webp',
-  'Asset-48-150x150-CR1EXGih.webp',
-  'Asset-50-150x150-BiBdaSXh.webp',
-  'Asset-51-By1FJeD4.webp',
-  'Asset-52-DhEahhX3.webp',
-  'Asset-53-Dx0VzDt5.webp',
-  'Asset-54-BtJLIBLg.webp',
-  'Asset-55-b9lbjHns.webp',
-  'Asset-56-CLpPA_6h.webp',
-  'Asset-57-Dezm9rxn.webp',
-];
-
-const cases = isEn
-  ? [
-      {
-        img: '/uploads/media/home/case1-DaqLIVaD.webp',
-        alt: 'Healthcare educational video content for RS Priscilla Medical Center',
-        tag: 'Healthcare & medical',
-        title: 'RS Priscilla Medical Center',
-        metric: '10M+ views',
-        desc: 'A viral educational content strategy, with engagement up more than 500%.',
-        href: '/en/social-media-management',
-      },
-      {
-        img: '/uploads/media/home/case2-DvmoGtD8.webp',
-        alt: 'Parfumlaundry website traffic and conversion growth after ad optimisation',
-        tag: 'Retail & e-commerce',
-        title: 'Parfumlaundry',
-        metric: '800+ conversions',
-        desc: 'Website and ad optimisation brought in 8,000+ qualified visits.',
-        href: '/en/digital-campaign-agency',
-      },
-      {
-        img: '/uploads/media/home/case3-CaDLrMH2.webp',
-        alt: 'Wings Group TikTok Shop GMV dashboard',
-        tag: 'FMCG & enterprise',
-        title: 'Wings Group',
-        metric: 'IDR 892M+',
-        desc: 'TikTok Commerce revenue in one month, at 225% ROI.',
-        href: '/en/tiktok-shop-agency',
-      },
-    ]
-  : [
-  {
-    img: '/uploads/media/home/case1-DaqLIVaD.webp',
-    alt: 'Konten video edukasi kesehatan untuk RS Priscilla Medical Center',
-    tag: 'Healthcare & medical',
-    title: 'RS Priscilla Medical Center',
-    metric: '10M+ views',
-    desc: 'Strategi konten edukasi yang viral, dengan engagement naik lebih dari 500%.',
-    href: '/jasa-kelola-sosial-media',
-  },
-  {
-    img: '/uploads/media/home/case2-DvmoGtD8.webp',
-    alt: 'Grafik traffic dan konversi website Parfumlaundry setelah optimasi iklan',
-    tag: 'Retail & e-commerce',
-    title: 'Parfumlaundry',
-    metric: '800+ konversi',
-    desc: 'Optimasi website dan iklan membawa 8.000+ kunjungan berkualitas.',
-    href: '/digital-campaign-agency',
-  },
-  {
-    img: '/uploads/media/home/case3-CaDLrMH2.webp',
-    alt: 'Dashboard GMV TikTok Shop Wings Group',
-    tag: 'FMCG & enterprise',
-    title: 'Wings Group',
-    metric: 'Rp 892 jt+',
-    desc: 'Revenue TikTok Commerce dalam satu bulan, dengan ROI 225%.',
-    href: '/jasa-tiktok-shop',
-  },
-];
+const cases = [case1, case2, case3].map((item) => ({
+  img: item.image0,
+  alt: item.alt0,
+  tag: item.tag,
+  title: item.title,
+  metric: item.metric,
+  desc: item.desc,
+  href: item.href,
+  linkLabel: item.linkLabel,
+  branded: true,
+}));
 ---
 
 <section class="s03-section" aria-labelledby="clients-title">
@@ -115,24 +40,22 @@ const cases = isEn
     <div class="glass s03-marquee-box">
       <div class="s03-marquee-head">
         <h2 id="clients-title" class="font-heading s03-marquee-title">
-          {isEn ? 'Trusted by brands across industries' : 'Dipercaya brand di berbagai industri'}
+          {trackCopy.heading}
         </h2>
         <p class="s03-marquee-sub">
-          {isEn
-            ? 'From healthcare and state-owned companies to banking and FMCG.'
-            : 'Dari layanan kesehatan, BUMN, perbankan, sampai FMCG.'}
+          {trackCopy.subtitle}
         </p>
       </div>
 
       <div class="s03-marquee-tracks">
         <div class="marquee marquee-x">
           <div class="marquee-track" style="--marquee-duration: 70s;">
-            {[...row1Logos, ...row1Logos].map((file, idx) => (
-              <div class="marquee-item" aria-hidden={idx >= row1Logos.length ? 'true' : undefined}>
+            {[...row1Media, ...row1Media].map((file, idx) => (
+              <div class="marquee-item" aria-hidden={idx >= row1Media.length ? 'true' : undefined}>
                 <div class="s03-logo-slot">
                   <img
-                    src={`/uploads/media/home/${file}`}
-                    alt={idx < row1Logos.length ? 'Logo klien Kaff Agency' : ''}
+                    src={file.src}
+                    alt={idx < row1Media.length ? file.alt : ''}
                     loading="lazy"
                     decoding="async"
                     class="s03-logo-img"
@@ -145,12 +68,12 @@ const cases = isEn
 
         <div class="marquee marquee-x">
           <div class="marquee-track reverse" style="--marquee-duration: 70s;">
-            {[...row2Logos, ...row2Logos].map((file, idx) => (
-              <div class="marquee-item" aria-hidden={idx >= row2Logos.length ? 'true' : undefined}>
+            {[...row2Media, ...row2Media].map((file, idx) => (
+              <div class="marquee-item" aria-hidden={idx >= row2Media.length ? 'true' : undefined}>
                 <div class="s03-logo-slot">
                   <img
-                    src={`/uploads/media/home/${file}`}
-                    alt={idx < row2Logos.length ? 'Logo klien Kaff Agency' : ''}
+                    src={file.src}
+                    alt={idx < row2Media.length ? file.alt : ''}
                     loading="lazy"
                     decoding="async"
                     class="s03-logo-img"
@@ -165,12 +88,10 @@ const cases = isEn
 
     <div class="s03-cases-wrap">
       <div class="s03-cases-head">
-        <span class="eyebrow">{isEn ? 'Case studies' : 'Studi kasus singkat'}</span>
-        <h2 class="font-heading s02-title">{isEn ? 'Results you can measure' : 'Hasil yang bisa dihitung'}</h2>
+        <span class="eyebrow">{casesHead.eyebrow}</span>
+        <h2 class="font-heading s02-title">{casesHead.heading}</h2>
         <p class="s03-cases-sub">
-          {isEn
-            ? 'Three examples from clients in different industries.'
-            : 'Tiga contoh dari klien di industri yang berbeda.'}
+          {casesHead.intro}
         </p>
       </div>
 
@@ -191,10 +112,10 @@ const cases = isEn
             <div class="s03-case-body">
               <span class="s03-case-tag">{c.tag}</span>
               <h3 class="font-heading s03-case-title">{c.title}</h3>
-              <p class="text-grad font-heading s03-case-metric">{c.metric}</p>
+              <p class="text-grad font-heading s03-case-metric" style={c.branded ? "background-image:linear-gradient(90deg,#2563EB,#0EA5E9);" : undefined}>{c.metric}</p>
               <p class="s03-case-desc">{c.desc}</p>
               <a class="s03-case-link" href={c.href}>
-                {isEn ? 'See the related service' : 'Lihat layanan terkait'}
+                {c.linkLabel}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="16"

@@ -1,0 +1,76 @@
+{
+  "id": {
+    "head": {
+      "eyebrow": "Karya pilihan",
+      "heading": "Proyek & produk yang kami bangun",
+      "intro": "Tiga studi kasus sistem untuk operasional ISP, pesantren multi-tenant, dan platform pendidikan."
+    },
+    "case1": {
+      "title": "JBR Minpo",
+      "tag": "Mobile & Desktop",
+      "metric": "Billing ISP",
+      "desc": "Engine billing Golang, jaringan POP fiber, integrasi MikroTik & Netpay, serta aplikasi pelanggan Flutter.",
+      "image0": "/uploads/velora/portfolio/jbr-minpo-dashboard.png",
+      "alt0": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+      "href": "/portfolio/jbr-minpo-isp",
+      "linkLabel": "Lihat detail proyek"
+    },
+    "case2": {
+      "title": "Santrix Platform",
+      "tag": "SaaS & Web App",
+      "metric": "Multi-Tenant SaaS",
+      "desc": "Ekosistem SaaS manajemen pondok pesantren multi-tenant dengan pendaftaran santri, buku induk digital, dan SPP otomatis.",
+      "image0": "/uploads/velora/portfolio/santrix-platform.jpg",
+      "alt0": "Santrix Platform — SaaS Manajemen Pesantren Multi-Tenant",
+      "href": "/portfolio/santrix-platform",
+      "linkLabel": "Lihat detail proyek"
+    },
+    "case3": {
+      "title": "EduVera",
+      "tag": "EdTech & Akademik",
+      "metric": "LMS & Ujian Online",
+      "desc": "Platform pembelajaran digital dan manajemen akademik interaktif dengan ujian anti-cheat, bank soal, dan rapor Kurikulum Merdeka.",
+      "image0": "/uploads/velora/portfolio/eduvera-platform.jpg",
+      "alt0": "EduVera — Integrated Education & Learning Management Platform",
+      "href": "/portfolio/eduvera-platform",
+      "linkLabel": "Lihat detail proyek"
+    }
+  },
+  "en": {
+    "head": {
+      "eyebrow": "Featured work",
+      "heading": "Projects & products we build",
+      "intro": "Three real system case studies across ISP operations, multi-tenant boarding schools, and digital education."
+    },
+    "case1": {
+      "title": "JBR Minpo",
+      "tag": "Mobile & Desktop",
+      "metric": "ISP Billing",
+      "desc": "Golang billing engine, fiber POP network sync, MikroTik & Netpay integration, and Flutter customer mobile app.",
+      "image0": "/uploads/velora/portfolio/jbr-minpo-dashboard.png",
+      "alt0": "JBR Minpo — ISP Billing Engine, POP Network & Mobile App",
+      "href": "/portfolio/jbr-minpo-isp",
+      "linkLabel": "View project details"
+    },
+    "case2": {
+      "title": "Santrix Platform",
+      "tag": "SaaS & Web App",
+      "metric": "Multi-Tenant SaaS",
+      "desc": "Cloud multi-tenant Islamic boarding school SaaS covering student registration, digital records, and automated tuition billing.",
+      "image0": "/uploads/velora/portfolio/santrix-platform.jpg",
+      "alt0": "Santrix Platform — Multi-Tenant Islamic Boarding School SaaS",
+      "href": "/portfolio/santrix-platform",
+      "linkLabel": "View project details"
+    },
+    "case3": {
+      "title": "EduVera",
+      "tag": "EdTech & Academic",
+      "metric": "LMS & Online Exam",
+      "desc": "Interactive digital learning and academic management platform with anti-cheat exams, question banks, and curriculum reporting.",
+      "image0": "/uploads/velora/portfolio/eduvera-platform.jpg",
+      "alt0": "EduVera — Integrated Education & Learning Management Platform",
+      "href": "/portfolio/eduvera-platform",
+      "linkLabel": "View project details"
+    }
+  }
+}

@@ -1,85 +1,23 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-problems.json';
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
-
-const problems = isEn
-  ? [
-      {
-        img: '/uploads/media/home/problem1-CexIj7yl.webp',
-        title: 'Posting is on and off',
-        desc: 'You want Instagram and TikTok active every week, but nobody owns it full time.',
-        spanClass: 's02-col-2',
-        bars: false,
-      },
-      {
-        img: '/uploads/media/home/problem2-DRetHPNL.webp',
-        title: 'Content gets lost in the feed',
-        desc: 'Basic design and weak hooks. People keep scrolling past your posts.',
-        spanClass: 's02-col-2',
-        bars: false,
-      },
-      {
-        img: '/uploads/media/home/problem3-BoZW35FR.webp',
-        title: 'In-house is expensive, freelancers are inconsistent',
-        desc: 'A full in-house team can cost around IDR 15 million a month. Freelancers cost less, but deadlines slip and quality varies.',
-        spanClass: 's02-col-2',
-        bars: false,
-      },
-      {
-        img: '/uploads/media/home/problem4-CeYnC4it.webp',
-        title: 'Ads are running, results are unclear',
-        desc: 'The ad budget is spent, but reports only show likes and reach. Nobody knows which ad actually brought in sales.',
-        spanClass: 's02-col-4',
-        bars: true,
-      },
-      {
-        img: '/uploads/media/home/problem5-CkHi7c7P.webp',
-        title: 'Ready to scale, no clear direction',
-        desc: 'No content pillars and no audience research, so every month starts from zero again.',
-        spanClass: 's02-col-2 s02-col-sm-2',
-        bars: false,
-      },
-    ]
-  : [
-  {
-    img: '/uploads/media/home/problem1-CexIj7yl.webp',
-    title: 'Posting naik turun',
-    desc: 'Ingin akun Instagram dan TikTok aktif setiap minggu, tapi belum ada orang yang pegang khusus.',
-    spanClass: 's02-col-2',
-    bars: false,
-  },
-  {
-    img: '/uploads/media/home/problem2-DRetHPNL.webp',
-    title: 'Konten tenggelam di feed',
-    desc: 'Desainnya seadanya dan hook-nya lemah. Orang terus scroll tanpa berhenti di konten kamu.',
-    spanClass: 's02-col-2',
-    bars: false,
-  },
-  {
-    img: '/uploads/media/home/problem3-BoZW35FR.webp',
-    title: 'Tim internal mahal, freelancer tidak konsisten',
-    desc: 'Rekrut tim lengkap bisa sekitar 15 juta per bulan. Freelancer lebih murah, tapi sering telat dan kualitasnya berubah-ubah.',
-    spanClass: 's02-col-2',
-    bars: false,
-  },
-  {
-    img: '/uploads/media/home/problem4-CeYnC4it.webp',
-    title: 'Iklan jalan, hasilnya tidak jelas',
-    desc: 'Budget ads sudah keluar, tapi laporannya hanya berisi likes dan reach. Penjualan datang dari iklan yang mana, tidak ada yang tahu.',
-    spanClass: 's02-col-4',
-    bars: true,
-  },
-  {
-    img: '/uploads/media/home/problem5-CkHi7c7P.webp',
-    title: 'Mau scale, belum ada arah',
-    desc: 'Belum ada content pillar dan riset audiens, jadi tiap bulan mulai lagi dari nol.',
-    spanClass: 's02-col-2 s02-col-sm-2',
-    bars: false,
-  },
-];
+const copy = await getSectionText('home', 'S02-problem', 'problems', lang, sectionData[lang]);
+const problems = [
+  { spanClass: 's02-col-2', bars: false },
+  { spanClass: 's02-col-2', bars: false },
+  { spanClass: 's02-col-2', bars: false },
+  { spanClass: 's02-col-4', bars: true },
+  { spanClass: 's02-col-2 s02-col-sm-2', bars: false },
+].map((item, index) => ({
+  ...item,
+  img: copy[`image${index}` as keyof typeof copy],
+  title: copy[`title${index}` as keyof typeof copy],
+  desc: copy[`desc${index}` as keyof typeof copy],
+}));
 ---
 
 <section class="s02-section" aria-labelledby="problem-title">
@@ -102,11 +40,11 @@ const problems = isEn
             <path d="m21 21-4.3-4.3" />
           </svg>
         </span>
-        {isEn ? 'Problems we see every week' : 'Masalah yang sering kami temui'}
+        {copy.eyebrow}
       </span>
       <h2 id="problem-title" class="font-heading s02-title">
-        {isEn ? 'Why isn’t your social media marketing ' : 'Kenapa social media marketing bisnis kamu '}
-        <span class="text-grad">{isEn ? 'turning into sales yet?' : 'belum menghasilkan penjualan?'}</span>
+        {copy.heading}
+        <span class="text-grad" style="background-image:linear-gradient(90deg,#2563EB,#0EA5E9);">{copy.accent}</span>
       </h2>
     </div>
 
@@ -115,6 +53,7 @@ const problems = isEn
         <article class={`glass s02-card ${item.spanClass}`}>
           <img
             src={item.img}
+            style="filter:grayscale(1);"
             alt=""
             width="96"
             height="96"
