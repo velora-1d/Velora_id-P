@@ -1,11 +1,15 @@
 export function initInteractivePages(): void {
   const path = window.location.pathname.replace(/\/+$/, '') || '/';
 
+  wireTablists();
+  wireVideoMuteButtons();
+
   if (path === '/kol-join' || path === '/en/kol-join') {
     wireKolJoinForm(path.startsWith('/en') ? 'en' : 'id');
   }
 
   if (path === '/ai-campaign-builder' || path === '/en/ai-campaign-builder') {
+    wireAiPresetButtons();
     wireAiBuilderForm(path.startsWith('/en') ? 'en' : 'id');
   }
 
@@ -15,6 +19,90 @@ export function initInteractivePages(): void {
 
   if (path === '/blog' || path === '/en/blog') {
     wireBlogPage();
+  }
+}
+
+function wireTablists(): void {
+  const tablists = Array.from(document.querySelectorAll<HTMLElement>('main [role="tablist"]'));
+  for (const tablist of tablists) {
+    if (tablist.dataset.bound === 'true') continue;
+    tablist.dataset.bound = 'true';
+
+    const tabs = Array.from(tablist.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+    if (tabs.length === 0) continue;
+
+    const initialActive = tabs.find((t) => t.getAttribute('aria-selected') === 'true') || tabs[0];
+    const initialInactive = tabs.find((t) => t !== initialActive);
+    const activeClass = initialActive.className;
+    const inactiveClass = initialInactive?.className || activeClass;
+
+    const activate = (target: HTMLButtonElement) => {
+      const targetPanelId = target.getAttribute('aria-controls');
+      tabs.forEach((tab) => {
+        const isActive = tab === target;
+        tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        tab.className = isActive ? activeClass : inactiveClass;
+        const panelId = tab.getAttribute('aria-controls');
+        if (panelId) {
+          const panel = document.getElementById(panelId);
+          if (panel) panel.hidden = panelId !== targetPanelId;
+        }
+      });
+    };
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activate(tab));
+      tab.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          const next = tabs[(idx + 1) % tabs.length];
+          next.focus();
+          activate(next);
+        } else if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          const prev = tabs[(idx - 1 + tabs.length) % tabs.length];
+          prev.focus();
+          activate(prev);
+        }
+      });
+    });
+  }
+}
+
+function wireVideoMuteButtons(): void {
+  const buttons = Array.from(
+    document.querySelectorAll<HTMLButtonElement>('main button[aria-label*="suara" i], main button[aria-label*="sound" i], main button[aria-label*="mute" i]'),
+  );
+  for (const btn of buttons) {
+    if (btn.dataset.bound === 'true') continue;
+    const video = btn.closest('div, figure, article, section')?.querySelector<HTMLVideoElement>('video');
+    if (!video) continue;
+    btn.dataset.bound = 'true';
+    btn.setAttribute('aria-pressed', video.muted ? 'false' : 'true');
+    btn.addEventListener('click', () => {
+      video.muted = !video.muted;
+      if (!video.muted && video.paused) {
+        void video.play().catch(() => undefined);
+      }
+      btn.setAttribute('aria-pressed', video.muted ? 'false' : 'true');
+    });
+  }
+}
+
+function wireAiPresetButtons(): void {
+  const form = document.querySelector<HTMLFormElement>('main form');
+  const needs = form?.querySelector<HTMLTextAreaElement>('textarea[name="needs"]');
+  if (!form || !needs) return;
+  const pills = Array.from(form.querySelectorAll<HTMLButtonElement>('button[type="button"]'));
+  for (const pill of pills) {
+    if (pill.dataset.bound === 'true') continue;
+    pill.dataset.bound = 'true';
+    pill.addEventListener('click', () => {
+      const text = (pill.textContent || '').trim();
+      if (!text) return;
+      needs.value = needs.value.trim() ? `${needs.value.trim()}, ${text}` : text;
+      needs.focus();
+    });
   }
 }
 

@@ -167,55 +167,55 @@ Aturan: WIP=1; satu halaman aktif; satu section/subblok/state aktif. Urutan stru
 - [x] [T0153](pages/P02-en.md#t0153) `GATE` — Gate halaman /en
 ## F03 — Services: tujuh pasangan halaman satu per satu / P03 /jasa-kelola-sosial-media
 
-- [ ] [T0154](pages/P03-jasa-kelola-sosial-media.md#t0154) `prepare` — Persiapan halaman /jasa-kelola-sosial-media
-- [ ] [T0155](pages/P03-jasa-kelola-sosial-media.md#t0155) `S01` — Jasa Kelola Sosial Media untuk Perusahaan
-- [ ] [T0156](pages/P03-jasa-kelola-sosial-media.md#t0156) `S02` — Ringkasnya
-- [ ] [T0157](pages/P03-jasa-kelola-sosial-media.md#t0157) `S02-B01` — Mengapa Social Media Management Penting?
-- [ ] [T0158](pages/P03-jasa-kelola-sosial-media.md#t0158) `S03` — Untuk siapa jasa kelola sosial media ini?
-- [ ] [T0159](pages/P03-jasa-kelola-sosial-media.md#t0159) `S03-B01` — Layanan Ini Cocok Untuk
-- [ ] [T0160](pages/P03-jasa-kelola-sosial-media.md#t0160) `S03-B02` — Proses kerja kami
-- [ ] [T0161](pages/P03-jasa-kelola-sosial-media.md#t0161) `S03-B03` — Audit & riset
-- [ ] [T0162](pages/P03-jasa-kelola-sosial-media.md#t0162) `S03-B04` — Strategi & content pillar
-- [ ] [T0163](pages/P03-jasa-kelola-sosial-media.md#t0163) `S03-B05` — Kalender konten
-- [ ] [T0164](pages/P03-jasa-kelola-sosial-media.md#t0164) `S03-B06` — Produksi
-- [ ] [T0165](pages/P03-jasa-kelola-sosial-media.md#t0165) `S03-B07` — Publikasi & community management
-- [ ] [T0166](pages/P03-jasa-kelola-sosial-media.md#t0166) `S03-B08` — Laporan & optimasi
-- [ ] [T0167](pages/P03-jasa-kelola-sosial-media.md#t0167) `S03-B09` — Apa saja yang Anda dapatkan
-- [ ] [T0168](pages/P03-jasa-kelola-sosial-media.md#t0168) `S03-B10` — Pengalaman kami
-- [ ] [T0169](pages/P03-jasa-kelola-sosial-media.md#t0169) `S04` — Apa yang Termasuk dalam Layanan Kami
-- [ ] [T0170](pages/P03-jasa-kelola-sosial-media.md#t0170) `S04-TAB01` — Strategi & Perencanaan
-- [ ] [T0171](pages/P03-jasa-kelola-sosial-media.md#t0171) `S04-TAB02` — Produksi Konten
-- [ ] [T0172](pages/P03-jasa-kelola-sosial-media.md#t0172) `S04-TAB03` — Manajemen Akun
-- [ ] [T0173](pages/P03-jasa-kelola-sosial-media.md#t0173) `S04-TAB04` — Manajemen Komunitas
-- [ ] [T0174](pages/P03-jasa-kelola-sosial-media.md#t0174) `S04-TAB05` — Koordinasi UGC & KOL
-- [ ] [T0175](pages/P03-jasa-kelola-sosial-media.md#t0175) `S04-TAB06` — Analitik & Laporan
-- [ ] [T0176](pages/P03-jasa-kelola-sosial-media.md#t0176) `S05` — Metrik Sukses yang Kami Ukur
-- [ ] [T0177](pages/P03-jasa-kelola-sosial-media.md#t0177) `S05-B01` — Pertumbuhan Followers
-- [ ] [T0178](pages/P03-jasa-kelola-sosial-media.md#t0178) `S05-B02` — Engagement Rate
-- [ ] [T0179](pages/P03-jasa-kelola-sosial-media.md#t0179) `S05-B03` — Jangkauan & Impresi
-- [ ] [T0180](pages/P03-jasa-kelola-sosial-media.md#t0180) `S05-B04` — Kunjungan Profil & Klik Website
-- [ ] [T0181](pages/P03-jasa-kelola-sosial-media.md#t0181) `S06` — Dipercaya brand di berbagai industri
-- [ ] [T0182](pages/P03-jasa-kelola-sosial-media.md#t0182) `S07` — Hasil kelola sosial media yang bisa dihitung
-- [ ] [T0183](pages/P03-jasa-kelola-sosial-media.md#t0183) `S07-B01` — RS Priscilla Medical Center
-- [ ] [T0184](pages/P03-jasa-kelola-sosial-media.md#t0184) `S08` — Paket social media management
-- [ ] [T0185](pages/P03-jasa-kelola-sosial-media.md#t0185) `S08-B01` — Yang termasuk dalam paket
-- [ ] [T0186](pages/P03-jasa-kelola-sosial-media.md#t0186) `S08-B02` — Pilihan durasi
-- [ ] [T0187](pages/P03-jasa-kelola-sosial-media.md#t0187) `S08-B03` — Add-on untuk kebutuhan lebih kecil
-- [ ] [T0188](pages/P03-jasa-kelola-sosial-media.md#t0188) `S08-B04` — Perlu diketahui
-- [ ] [T0189](pages/P03-jasa-kelola-sosial-media.md#t0189) `S09` — Pertanyaan yang sering ditanyakan
-- [ ] [T0190](pages/P03-jasa-kelola-sosial-media.md#t0190) `S09-FAQ01` — Platform sosial media apa saja yang dikelola?
-- [ ] [T0191](pages/P03-jasa-kelola-sosial-media.md#t0191) `S09-FAQ02` — Apa saja yang termasuk dalam paket, dan berapa harganya?
-- [ ] [T0192](pages/P03-jasa-kelola-sosial-media.md#t0192) `S09-FAQ03` — Apakah budget iklan sudah termasuk dalam harga paket?
-- [ ] [T0193](pages/P03-jasa-kelola-sosial-media.md#t0193) `S09-FAQ04` — Berapa lama durasi kontraknya?
-- [ ] [T0194](pages/P03-jasa-kelola-sosial-media.md#t0194) `S09-FAQ05` — Bagaimana dengan akses ke akun sosial media kami?
-- [ ] [T0195](pages/P03-jasa-kelola-sosial-media.md#t0195) `S09-FAQ06` — Apakah saya tetap bisa menyetujui konten sebelum diposting?
-- [ ] [T0196](pages/P03-jasa-kelola-sosial-media.md#t0196) `S09-FAQ07` — Bagaimana jika konten perlu direvisi?
-- [ ] [T0197](pages/P03-jasa-kelola-sosial-media.md#t0197) `S09-FAQ08` — Apa isi laporan bulanan?
-- [ ] [T0198](pages/P03-jasa-kelola-sosial-media.md#t0198) `S09-FAQ09` — Kapan hasilnya mulai terlihat?
-- [ ] [T0199](pages/P03-jasa-kelola-sosial-media.md#t0199) `S09-FAQ10` — Apakah konten dibuat dari nol atau memakai aset yang sudah ada?
-- [ ] [T0200](pages/P03-jasa-kelola-sosial-media.md#t0200) `S10` — Layanan lainnya
-- [ ] [T0201](pages/P03-jasa-kelola-sosial-media.md#t0201) `S11` — Siap Membangun Brand Presence di Social Media?
-- [ ] [T0202](pages/P03-jasa-kelola-sosial-media.md#t0202) `GATE` — Gate halaman /jasa-kelola-sosial-media
+- [x] [T0154](pages/P03-jasa-kelola-sosial-media.md#t0154) `prepare` — Persiapan halaman /jasa-kelola-sosial-media
+- [x] [T0155](pages/P03-jasa-kelola-sosial-media.md#t0155) `S01` — Jasa Kelola Sosial Media untuk Perusahaan
+- [x] [T0156](pages/P03-jasa-kelola-sosial-media.md#t0156) `S02` — Ringkasnya
+- [x] [T0157](pages/P03-jasa-kelola-sosial-media.md#t0157) `S02-B01` — Mengapa Social Media Management Penting?
+- [x] [T0158](pages/P03-jasa-kelola-sosial-media.md#t0158) `S03` — Untuk siapa jasa kelola sosial media ini?
+- [x] [T0159](pages/P03-jasa-kelola-sosial-media.md#t0159) `S03-B01` — Layanan Ini Cocok Untuk
+- [x] [T0160](pages/P03-jasa-kelola-sosial-media.md#t0160) `S03-B02` — Proses kerja kami
+- [x] [T0161](pages/P03-jasa-kelola-sosial-media.md#t0161) `S03-B03` — Audit & riset
+- [x] [T0162](pages/P03-jasa-kelola-sosial-media.md#t0162) `S03-B04` — Strategi & content pillar
+- [x] [T0163](pages/P03-jasa-kelola-sosial-media.md#t0163) `S03-B05` — Kalender konten
+- [x] [T0164](pages/P03-jasa-kelola-sosial-media.md#t0164) `S03-B06` — Produksi
+- [x] [T0165](pages/P03-jasa-kelola-sosial-media.md#t0165) `S03-B07` — Publikasi & community management
+- [x] [T0166](pages/P03-jasa-kelola-sosial-media.md#t0166) `S03-B08` — Laporan & optimasi
+- [x] [T0167](pages/P03-jasa-kelola-sosial-media.md#t0167) `S03-B09` — Apa saja yang Anda dapatkan
+- [x] [T0168](pages/P03-jasa-kelola-sosial-media.md#t0168) `S03-B10` — Pengalaman kami
+- [x] [T0169](pages/P03-jasa-kelola-sosial-media.md#t0169) `S04` — Apa yang Termasuk dalam Layanan Kami
+- [x] [T0170](pages/P03-jasa-kelola-sosial-media.md#t0170) `S04-TAB01` — Strategi & Perencanaan
+- [x] [T0171](pages/P03-jasa-kelola-sosial-media.md#t0171) `S04-TAB02` — Produksi Konten
+- [x] [T0172](pages/P03-jasa-kelola-sosial-media.md#t0172) `S04-TAB03` — Manajemen Akun
+- [x] [T0173](pages/P03-jasa-kelola-sosial-media.md#t0173) `S04-TAB04` — Manajemen Komunitas
+- [x] [T0174](pages/P03-jasa-kelola-sosial-media.md#t0174) `S04-TAB05` — Koordinasi UGC & KOL
+- [x] [T0175](pages/P03-jasa-kelola-sosial-media.md#t0175) `S04-TAB06` — Analitik & Laporan
+- [x] [T0176](pages/P03-jasa-kelola-sosial-media.md#t0176) `S05` — Metrik Sukses yang Kami Ukur
+- [x] [T0177](pages/P03-jasa-kelola-sosial-media.md#t0177) `S05-B01` — Pertumbuhan Followers
+- [x] [T0178](pages/P03-jasa-kelola-sosial-media.md#t0178) `S05-B02` — Engagement Rate
+- [x] [T0179](pages/P03-jasa-kelola-sosial-media.md#t0179) `S05-B03` — Jangkauan & Impresi
+- [x] [T0180](pages/P03-jasa-kelola-sosial-media.md#t0180) `S05-B04` — Kunjungan Profil & Klik Website
+- [x] [T0181](pages/P03-jasa-kelola-sosial-media.md#t0181) `S06` — Dipercaya brand di berbagai industri
+- [x] [T0182](pages/P03-jasa-kelola-sosial-media.md#t0182) `S07` — Hasil kelola sosial media yang bisa dihitung
+- [x] [T0183](pages/P03-jasa-kelola-sosial-media.md#t0183) `S07-B01` — RS Priscilla Medical Center
+- [x] [T0184](pages/P03-jasa-kelola-sosial-media.md#t0184) `S08` — Paket social media management
+- [x] [T0185](pages/P03-jasa-kelola-sosial-media.md#t0185) `S08-B01` — Yang termasuk dalam paket
+- [x] [T0186](pages/P03-jasa-kelola-sosial-media.md#t0186) `S08-B02` — Pilihan durasi
+- [x] [T0187](pages/P03-jasa-kelola-sosial-media.md#t0187) `S08-B03` — Add-on untuk kebutuhan lebih kecil
+- [x] [T0188](pages/P03-jasa-kelola-sosial-media.md#t0188) `S08-B04` — Perlu diketahui
+- [x] [T0189](pages/P03-jasa-kelola-sosial-media.md#t0189) `S09` — Pertanyaan yang sering ditanyakan
+- [x] [T0190](pages/P03-jasa-kelola-sosial-media.md#t0190) `S09-FAQ01` — Platform sosial media apa saja yang dikelola?
+- [x] [T0191](pages/P03-jasa-kelola-sosial-media.md#t0191) `S09-FAQ02` — Apa saja yang termasuk dalam paket, dan berapa harganya?
+- [x] [T0192](pages/P03-jasa-kelola-sosial-media.md#t0192) `S09-FAQ03` — Apakah budget iklan sudah termasuk dalam harga paket?
+- [x] [T0193](pages/P03-jasa-kelola-sosial-media.md#t0193) `S09-FAQ04` — Berapa lama durasi kontraknya?
+- [x] [T0194](pages/P03-jasa-kelola-sosial-media.md#t0194) `S09-FAQ05` — Bagaimana dengan akses ke akun sosial media kami?
+- [x] [T0195](pages/P03-jasa-kelola-sosial-media.md#t0195) `S09-FAQ06` — Apakah saya tetap bisa menyetujui konten sebelum diposting?
+- [x] [T0196](pages/P03-jasa-kelola-sosial-media.md#t0196) `S09-FAQ07` — Bagaimana jika konten perlu direvisi?
+- [x] [T0197](pages/P03-jasa-kelola-sosial-media.md#t0197) `S09-FAQ08` — Apa isi laporan bulanan?
+- [x] [T0198](pages/P03-jasa-kelola-sosial-media.md#t0198) `S09-FAQ09` — Kapan hasilnya mulai terlihat?
+- [x] [T0199](pages/P03-jasa-kelola-sosial-media.md#t0199) `S09-FAQ10` — Apakah konten dibuat dari nol atau memakai aset yang sudah ada?
+- [x] [T0200](pages/P03-jasa-kelola-sosial-media.md#t0200) `S10` — Layanan lainnya
+- [x] [T0201](pages/P03-jasa-kelola-sosial-media.md#t0201) `S11` — Siap Membangun Brand Presence di Social Media?
+- [x] [T0202](pages/P03-jasa-kelola-sosial-media.md#t0202) `GATE` — Gate halaman /jasa-kelola-sosial-media
 ## F03 — Services: tujuh pasangan halaman satu per satu / P04 /en/social-media-management
 
 - [ ] [T0203](pages/P04-en__social-media-management.md#t0203) `prepare` — Persiapan halaman /en/social-media-management
