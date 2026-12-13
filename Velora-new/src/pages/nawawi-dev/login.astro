@@ -4,7 +4,7 @@ import { getAdminFromCookies } from '../../lib/auth/session';
 
 const existingAdmin = await getAdminFromCookies(Astro.cookies);
 if (existingAdmin) {
-  return Astro.redirect('/admin');
+  return Astro.redirect('/nawawi-dev');
 }
 ---
 
@@ -192,7 +192,7 @@ if (existingAdmin) {
             }
             return;
           }
-          window.location.href = '/admin';
+          window.location.href = '/nawawi-dev';
         } catch {
           if (errEl) {
             errEl.textContent = 'Gagal terhubung ke server.';

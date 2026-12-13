@@ -3,6 +3,13 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getVeloraPublicBundle } from '../../../lib/velora/content';
 
 const { portfolio } = await getVeloraPublicBundle();
+const categoryLabels: Record<string, string> = {
+  'Pendidikan & Pesantren': 'Education & Boarding School',
+  'ISP & Infrastruktur': 'ISP & Infrastructure',
+  'Bisnis, Retail & POS': 'Business, Retail & POS',
+  'Otomasi, WhatsApp & AI': 'Automation, WhatsApp & AI',
+  'Fintech, Kantor & Profil Perusahaan': 'Fintech, Office & Corporate',
+};
 const categories = ['All', ...Array.from(new Set(portfolio.map((p) => p.category)))];
 ---
 
@@ -36,7 +43,7 @@ const categories = ['All', ...Array.from(new Set(portfolio.map((p) => p.category
             ? 'padding:0.5rem 1rem;border-radius:9999px;border:1px solid #2563EB;background:#2563EB;color:#FFFFFF;font-size:0.85rem;font-weight:600;cursor:pointer;'
             : 'padding:0.5rem 1rem;border-radius:9999px;border:1px solid #CBD5E1;background:#FFFFFF;color:#334155;font-size:0.85rem;font-weight:600;cursor:pointer;'}
         >
-          {cat}
+          {cat === 'All' ? 'All' : (categoryLabels[cat] ?? cat)}
         </button>
       ))}
     </div>
@@ -59,7 +66,7 @@ const categories = ['All', ...Array.from(new Set(portfolio.map((p) => p.category
           <div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.6rem;flex:1;">
             <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;">
               <span style="padding:0.2rem 0.65rem;border-radius:9999px;background:#EFF6FF;color:#1D4ED8;font-size:0.72rem;font-weight:700;">
-                {item.category}
+                {categoryLabels[item.category] ?? item.category}
               </span>
               <span style="color:#64748B;font-size:0.75rem;">{item.client}</span>
             </div>
@@ -67,8 +74,17 @@ const categories = ['All', ...Array.from(new Set(portfolio.map((p) => p.category
               <a href={`/en/portfolio/${item.slug}`} style="color:inherit;text-decoration:none;">{item.title}</a>
             </h2>
             <p style="font-size:0.88rem;color:#475569;line-height:1.6;margin:0;flex:1;">
-              {item.description.slice(0, 140)}...
+              {item.description.length > 140 ? `${item.description.slice(0, 140)}...` : item.description}
             </p>
+            {item.tech && (
+              <div style="display:flex;flex-wrap:wrap;gap:0.35rem;margin-top:0.25rem;">
+                {item.tech.split(',').map((t) => t.trim()).filter(Boolean).slice(0, 4).map((techName) => (
+                  <span style="padding:0.18rem 0.5rem;border-radius:6px;background:#F8FAFC;border:1px solid #E2E8F0;color:#334155;font-size:0.7rem;font-family:var(--font-mono,monospace);font-weight:600;">
+                    {techName}
+                  </span>
+                ))}
+              </div>
+            )}
             <a
               href={`/en/portfolio/${item.slug}`}
               style="display:inline-flex;align-items:center;gap:0.35rem;color:#2563EB;font-size:0.85rem;font-weight:700;text-decoration:none;margin-top:0.25rem;"

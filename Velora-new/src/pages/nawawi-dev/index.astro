@@ -1,0 +1,1524 @@
+---
+import { ADMIN_SIDEBAR_MENU, findSidebarItem } from '../../data/admin/sidebar';
+import { getAdminFromCookies } from '../../lib/auth/session';
+import { dbQuery } from '../../lib/db/pool';
+import { getBrandSettings } from '../../lib/velora/brand';
+import { SERVICE_GROUPS } from '../../data/velora/services';
+
+const admin = await getAdminFromCookies(Astro.cookies);
+if (!admin) {
+  return Astro.redirect('/nawawi-dev/login');
+}
+
+const activeMenu = Astro.url.searchParams.get('menu') || 'home';
+const brand = activeMenu === 'home' ? await getBrandSettings() : null;
+const activeItem = findSidebarItem(activeMenu) ?? ADMIN_SIDEBAR_MENU[0];
+const activeServiceGroup = SERVICE_GROUPS.find(group => `service-${group.legacyKey}` === activeMenu);
+
+const MENU_ICONS: Record<string, string> = {
+  home: 'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M9 22V12h6v10',
+  'services-group': 'M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z M2 12h20 M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z',
+  portfolio: 'M20 7h-4V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z M10 5h4v2h-4z',
+  'ai-builder': 'M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z',
+  blog: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M16 13H8 M16 17H8 M10 9H8',
+  about: 'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 16v-4 M12 8h.01',
+  contact: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z',
+  media: 'M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4 M17 8l-5-5-5 5 M12 3v12',
+};
+
+const FIELD_LABELS: Record<string, string> = {
+  heading: 'Judul Bagian',
+  title: 'Judul',
+  subtitle: 'Subjudul',
+  intro: 'Pengantar',
+  desc: 'Deskripsi',
+  description: 'Deskripsi',
+  eyebrow: 'Label Atas',
+  ctaLabel: 'Teks Tombol Utama',
+  ctaHref: 'Tujuan Tombol Utama',
+  secondaryLabel: 'Teks Tombol Kedua',
+  secondaryHref: 'Tujuan Tombol Kedua',
+  linkLabel: 'Teks Tautan',
+  href: 'Tautan Tujuan',
+  tag: 'Kategori / Tag',
+  metric: 'Highlight / Metrik',
+  srTitle: 'Judul Aksesibilitas',
+  srDescription: 'Deskripsi Aksesibilitas',
+  posterAlt: 'Keterangan Gambar Poster',
+  soundOn: 'Label Suara Aktif',
+  soundOff: 'Label Suara Mati',
+  founder: 'Nama Founder',
+  nib: 'Nomor NIB',
+  count: 'Jumlah Item',
+  products: 'Jumlah Produk Unggulan',
+  benefits: 'Jumlah Keunggulan',
+  members: 'Daftar Layanan Termasuk',
+};
+
+function humanizeFieldKey(rawKey: string): string {
+  if (FIELD_LABELS[rawKey]) return FIELD_LABELS[rawKey];
+  return rawKey
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/[_-]+/g, ' ')
+    .replace(/\b\w/g, (ch) => ch.toUpperCase());
+}
+
+interface EditableField {
+  path: string;
+  label: string;
+  value: string;
+  multiline: boolean;
+  isArray: boolean;
+  group?: string;
+}
+
+function extractEditableFields(obj: Record<string, unknown>): EditableField[] {
+  const fields: EditableField[] = [];
+  const pushEntry = (key: string, val: unknown, path: string, group?: string) => {
+    if (typeof val === 'string') {
+      fields.push({
+        path,
+        label: humanizeFieldKey(key),
+        value: val,
+        multiline: val.length > 90 || val.includes('\n'),
+        isArray: false,
+        group,
+      });
+    } else if (typeof val === 'number') {
+      fields.push({
+        path,
+        label: humanizeFieldKey(key),
+        value: String(val),
+        multiline: false,
+        isArray: false,
+        group,
+      });
+    } else if (Array.isArray(val) && val.every((x) => typeof x === 'string')) {
+      fields.push({
+        path,
+        label: humanizeFieldKey(key),
+        value: val.join(', '),
+        multiline: false,
+        isArray: true,
+        group,
+      });
+    }
+  };
+
+  for (const [k, v] of Object.entries(obj || {})) {
+    if (v && typeof v === 'object' && !Array.isArray(v)) {
+      const groupLabel = k === 'id' ? 'Bahasa Indonesia' : k === 'en' ? 'English' : humanizeFieldKey(k);
+      for (const [subK, subV] of Object.entries(v as Record<string, unknown>)) {
+        pushEntry(subK, subV, `${k}.${subK}`, groupLabel);
+      }
+    } else {
+      pushEntry(k, v, k);
+    }
+  }
+  return fields;
+}
+
+interface SectionRow {
+  id: number;
+  menu_key: string;
+  page_path: string;
+  section_key: string;
+  section_title: string;
+  sort_order: number;
+  is_visible: boolean;
+  content_json: Record<string, unknown>;
+  media_asset_id: number | null;
+  media_url: string | null;
+  media_kind: string | null;
+  media_name: string | null;
+}
+
+interface MediaRow {
+  id: number;
+  original_name: string;
+  media_kind: string;
+  public_url: string;
+  mime_type: string;
+  size_bytes: number;
+}
+
+const sectionsRes =
+  activeMenu === 'media'
+    ? { rows: [] as SectionRow[] }
+    : await dbQuery<SectionRow>(
+        `SELECT ps.*, ma.public_url AS media_url, ma.media_kind, ma.original_name AS media_name
+         FROM page_sections ps
+         LEFT JOIN media_assets ma ON ma.id = ps.media_asset_id
+         WHERE ps.menu_key = $1
+         ORDER BY ps.sort_order ASC, ps.id ASC`,
+        [activeMenu],
+      );
+
+const mediaRes = await dbQuery<MediaRow>(
+  `SELECT id, original_name, media_kind, public_url, mime_type, size_bytes
+   FROM media_assets
+   ORDER BY created_at DESC`,
+);
+
+const cmsModule =
+  activeMenu === 'portfolio'
+    ? 'portfolio'
+    : activeMenu === 'blog'
+      ? 'blog'
+      : activeMenu.startsWith('service-')
+        ? 'services'
+        : null;
+
+interface CmsItem {
+  id: number;
+  title: string;
+  subtitle: string;
+  meta: string;
+  image_url?: string;
+}
+
+let cmsItems: CmsItem[] = [];
+if (cmsModule === 'portfolio') {
+  const r = await dbQuery<{ id: number; title: string; category: string; client: string; image_url: string }>(
+    'SELECT id, title, category, client, image_url FROM portfolio_projects ORDER BY sort_order ASC, id ASC',
+  );
+  cmsItems = r.rows.map((x) => ({ id: x.id, title: x.title, subtitle: `${x.category} · ${x.client}`, meta: x.image_url, image_url: x.image_url }));
+} else if (cmsModule === 'blog') {
+  const r = await dbQuery<{ id: number; title: string; category: string; slug: string; image_url: string }>(
+    'SELECT id, title, category, slug, image_url FROM blog_posts ORDER BY created_at DESC, id DESC',
+  );
+  cmsItems = r.rows.map((x) => ({ id: x.id, title: x.title, subtitle: `${x.category} · /blog/${x.slug}`, meta: x.image_url, image_url: x.image_url }));
+} else if (cmsModule === 'services') {
+  const r = await dbQuery<{ id: number; title: string; category_name: string; price_label: string }>(
+    'SELECT id, title, category_name, price_label FROM services WHERE title = ANY($1::text[]) ORDER BY sort_order ASC, id ASC',
+    [activeServiceGroup?.members ?? []],
+  );
+  cmsItems = r.rows.map((x) => ({ id: x.id, title: x.title, subtitle: x.category_name, meta: x.price_label }));
+}
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard — {activeItem.label} | Velora-new</title>
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+  <body class="adm-body">
+    <div class="adm-shell">
+      <div class="adm-backdrop" data-adm-backdrop hidden></div>
+      <aside class="adm-sidebar" data-adm-sidebar aria-label="Sidebar Admin Sesuai Menu Landing">
+        <div class="adm-brand">
+          <img src="/uploads/velora/logo.webp" alt="Velora ID" width="38" height="38" class="adm-brand-logo" />
+          <div>
+            <strong>Velora ID</strong>
+            <small>Admin Panel</small>
+          </div>
+          <button type="button" class="adm-close-btn" data-adm-close aria-label="Tutup sidebar">×</button>
+        </div>
+
+        <nav class="adm-nav">
+          <div class="adm-divider">Menu Utama</div>
+          {ADMIN_SIDEBAR_MENU.map((item) =>
+            item.children ? (
+              <div class="adm-group">
+                <div class="adm-group-title">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d={MENU_ICONS[item.key] ?? MENU_ICONS.home} />
+                  </svg>
+                  <span>{item.label}</span>
+                </div>
+                <div class="adm-sublist">
+                  {item.children.map((sub) => (
+                    <a
+                      href={`/nawawi-dev?menu=${sub.key}`}
+                      class={`adm-link adm-sublink ${activeMenu === sub.key ? 'is-active' : ''}`}
+                    >
+                      <span>{sub.label}</span>
+                      {activeMenu === sub.key && (
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="adm-chevron" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                      )}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <a
+                href={`/nawawi-dev?menu=${item.key}`}
+                class={`adm-link ${activeMenu === item.key ? 'is-active' : ''}`}
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d={MENU_ICONS[item.key] ?? MENU_ICONS.home} />
+                </svg>
+                <span>{item.label}</span>
+                {activeMenu === item.key && (
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="adm-chevron" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                )}
+              </a>
+            ),
+          )}
+        </nav>
+
+        <div class="adm-user-box">
+          <div class="adm-user-meta">
+            <div class="adm-user-name">{admin.full_name}</div>
+            <div class="adm-user-email">{admin.email}</div>
+          </div>
+          <a href="/" target="_blank" rel="noopener noreferrer" class="adm-site-link">
+            <span>Lihat Website</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </a>
+          <button type="button" id="admin-logout-btn" class="adm-logout-btn">Keluar</button>
+        </div>
+      </aside>
+
+      <main class="adm-main">
+        <header class="adm-topbar">
+          <div class="adm-topbar-left">
+            <button type="button" class="adm-menu-btn" data-adm-open aria-label="Buka menu sidebar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+            <div>
+              <h1 class="adm-title">{activeItem.label}</h1>
+              <p class="adm-subtitle">
+                {activeMenu === 'media'
+                  ? 'Semua gambar dan video wajib diunggah melalui uploader resmi ke PostgreSQL lokal.'
+                  : `Pengaturan detail per-section untuk menu ${activeItem.label} (${activeItem.landingPath ?? '-'})`}
+              </p>
+            </div>
+          </div>
+          {activeItem.landingPath && (
+            <a href={activeItem.landingPath} target="_blank" rel="noopener noreferrer" class="adm-preview-btn">
+              Lihat Halaman Landing →
+            </a>
+          )}
+        </header>
+
+        {brand && (
+          <section class="adm-section-card">
+            <h2 class="adm-sec-title">Identitas Velora ID</h2>
+            <form id="brand-settings-form">
+              <div class="adm-brand-grid">
+                {Object.entries(brand).map(([key, value]) => (
+                  <div class="adm-field">
+                    <label for={`brand-${key}`}>{({ name: 'Nama Publik', logoUrl: 'Logo Website', email: 'Email Resmi', whatsappNumber: 'Nomor WhatsApp (62...)', canonicalOrigin: 'Domain Website (HTTPS)', address: 'Alamat Studio' } as Record<string, string>)[key] ?? key}</label>
+                    <input id={`brand-${key}`} name={key} value={value} required class="adm-input" maxlength="500" />
+                  </div>
+                ))}
+              </div>
+              <div class="adm-card-foot">
+                <span id="brand-status" class="adm-card-msg" role="status" aria-live="polite"></span>
+                <button type="submit" class="adm-save-btn">Simpan Identitas</button>
+              </div>
+            </form>
+          </section>
+        )}
+
+        {activeMenu === 'media' ? (
+          <section class="adm-panel">
+            <h2 class="adm-panel-title">Upload Gambar &amp; Video Baru</h2>
+            <form id="media-upload-form" class="adm-upload-form">
+              <input type="file" name="file" accept="image/*,video/*" required class="adm-file-input" />
+              <input type="text" name="alt_text" placeholder="Alt text / keterangan media" class="adm-input" />
+              <button type="submit" class="adm-save-btn">Upload ke Server &amp; PostgreSQL</button>
+            </form>
+            <p id="media-upload-status" class="adm-status" hidden></p>
+
+            <div class="adm-media-grid">
+              {mediaRes.rows.map((m) => (
+                <article class="adm-media-card">
+                  {m.media_kind === 'video' ? (
+                    <video src={m.public_url} controls class="adm-media-preview"></video>
+                  ) : (
+                    <img src={m.public_url} alt={m.original_name} class="adm-media-preview" />
+                  )}
+                  <div class="adm-media-meta">
+                    <strong>{m.original_name}</strong>
+                    <small>{m.media_kind.toUpperCase()} · {(m.size_bytes / 1024).toFixed(1)} KB</small>
+                    <code>{m.public_url}</code>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ) : (
+          <div class="adm-sections-list">
+            {sectionsRes.rows.map((sec, idx) => {
+              const editableFields = extractEditableFields(sec.content_json ?? {});
+              return (
+              <section class="adm-section-card" data-section-card data-section-id={sec.id}>
+                <div class="adm-section-head">
+                  <div>
+                    <span class="adm-sec-key">Bagian #{idx + 1}</span>
+                    <h2 class="adm-sec-title">{sec.section_title}</h2>
+                  </div>
+                  <label class="adm-toggle-label">
+                    <input type="checkbox" checked={sec.is_visible} data-sec-visible />
+                    <span>Tampilkan di Halaman</span>
+                  </label>
+                </div>
+
+                <div class="adm-fields-grid">
+                  <div class="adm-field">
+                    <label>Judul Bagian</label>
+                    <input type="text" value={sec.section_title} data-sec-title class="adm-input" />
+                  </div>
+                  <div class="adm-field">
+                    <label>Urutan Tampil</label>
+                    <input type="number" value={sec.sort_order} data-sec-order class="adm-input" />
+                  </div>
+                </div>
+
+                <div class="adm-field">
+                  <label>Gambar / Video Section</label>
+                  <div class="adm-media-row">
+                    <input type="hidden" value={sec.media_asset_id ?? ''} data-sec-media-id />
+                    <div class="adm-picker-preview-box" data-picker-preview-box>
+                      {sec.media_url ? (
+                        /\.(mp4|webm|mov)(\?|$)/i.test(sec.media_url) ? (
+                          <video src={sec.media_url} class="adm-picker-thumb" data-picker-thumb-video muted></video>
+                        ) : (
+                          <img src={sec.media_url} alt={sec.media_name ?? sec.section_title} class="adm-picker-thumb" data-picker-thumb-img />
+                        )
+                      ) : (
+                        <span class="adm-picker-empty" data-picker-empty>No Img</span>
+                      )}
+                    </div>
+                    <div class="adm-picker-display" data-picker-label>
+                      {sec.media_name ?? (sec.media_asset_id ? `Media #${sec.media_asset_id}` : 'Belum ada media dipilih')}
+                    </div>
+                    <button
+                      type="button"
+                      class="adm-picker-btn"
+                      data-media-picker-open
+                      data-picker-mode="id"
+                    >
+                      Pilih dari Galeri
+                    </button>
+                    <label class="adm-upload-inline">
+                      <span>+ Upload Baru</span>
+                      <input type="file" accept="image/*,video/*" data-sec-file-upload hidden />
+                    </label>
+                  </div>
+                </div>
+
+                <input type="hidden" data-sec-json-base value={JSON.stringify(sec.content_json ?? {})} />
+
+                {editableFields.length > 0 && (
+                  <div class="adm-kv-grid">
+                    {editableFields.map((field) => (
+                      <div class={`adm-field ${field.multiline ? 'adm-field-full' : ''}`}>
+                        <label>
+                          {field.group ? `${field.group} · ${field.label}` : field.label}
+                        </label>
+                        {field.multiline ? (
+                          <textarea
+                            rows={3}
+                            class="adm-input adm-input-multi"
+                            data-sec-kv={field.path}
+                            data-sec-kv-array={field.isArray ? '1' : undefined}
+                          >{field.value}</textarea>
+                        ) : (
+                          <input
+                            type="text"
+                            value={field.value}
+                            class="adm-input"
+                            data-sec-kv={field.path}
+                            data-sec-kv-array={field.isArray ? '1' : undefined}
+                          />
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                <div class="adm-card-foot">
+                  <span class="adm-card-msg" data-sec-msg></span>
+                  <button type="button" class="adm-save-btn" data-sec-save>
+                    Simpan Perubahan
+                  </button>
+                </div>
+              </section>
+              );
+            })}
+
+            {cmsModule && (
+              <section class="adm-section-card" data-cms-panel data-cms-module={cmsModule}>
+                <div class="adm-section-head">
+                  <div>
+                    <span class="adm-sec-key">Kelola Daftar Konten</span>
+                    <h2 class="adm-sec-title">Data {activeItem.label} ({cmsItems.length} item)</h2>
+                  </div>
+                </div>
+                <form class="adm-cms-form" data-cms-form>
+                  <div class="adm-brand-grid">
+                    <div class="adm-field">
+                      <label>Judul Baru</label>
+                      <input type="text" name="title" required placeholder="Masukkan judul..." class="adm-input" />
+                    </div>
+                    <div class="adm-field">
+                      <label>{cmsModule === 'services' ? 'Harga / Label' : 'Kategori'}</label>
+                      <input
+                        type="text"
+                        name={cmsModule === 'services' ? 'price_label' : 'category'}
+                        placeholder={cmsModule === 'services' ? 'Mulai Rp 1,5jt' : 'Pendidikan & Pesantren'}
+                        class="adm-input"
+                      />
+                    </div>
+                  </div>
+                  {cmsModule !== 'services' && (
+                    <div class="adm-field">
+                      <label>Pilih Gambar dari Galeri Media</label>
+                      <div class="adm-media-row" data-cms-picker-wrap>
+                        <input type="hidden" name="image_url" value={mediaRes.rows[0]?.public_url ?? ''} data-cms-image-input />
+                        <div class="adm-picker-preview-box" data-picker-preview-box>
+                          {mediaRes.rows[0]?.public_url ? (
+                            <img src={mediaRes.rows[0].public_url} alt={mediaRes.rows[0].original_name} class="adm-picker-thumb" data-picker-thumb-img />
+                          ) : (
+                            <span class="adm-picker-empty" data-picker-empty>No Img</span>
+                          )}
+                        </div>
+                        <div class="adm-picker-display" data-picker-label>
+                          {mediaRes.rows[0]?.original_name ?? 'Belum ada media dipilih'}
+                        </div>
+                        <button
+                          type="button"
+                          class="adm-picker-btn"
+                          data-media-picker-open
+                          data-picker-mode="url"
+                        >
+                          Pilih dari Galeri
+                        </button>
+                      </div>
+                    </div>
+                  )}
+                  <div class="adm-field">
+                    <label>Ringkasan / Deskripsi</label>
+                    <input type="text" name={cmsModule === 'blog' ? 'excerpt' : 'description'} placeholder="Deskripsi singkat..." class="adm-input" />
+                  </div>
+                  <div class="adm-card-foot">
+                    <span class="adm-card-msg" data-cms-msg></span>
+                    <button type="submit" class="adm-save-btn">Tambah Data</button>
+                  </div>
+                </form>
+                <div class="adm-cms-list">
+                  {cmsItems.map((it) => (
+                    <div class="adm-cms-item">
+                      <div class="adm-cms-item-text">
+                        <strong>{it.title}</strong>
+                        <small>{it.subtitle}</small>
+                      </div>
+                      <button type="button" data-cms-del={it.id} class="adm-del-btn">
+                        Hapus
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
+          </div>
+        )}
+      </main>
+    </div>
+
+    <div id="media-picker-modal" class="adm-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="media-picker-title">
+      <div class="adm-modal-dialog">
+        <div class="adm-modal-head">
+          <div>
+            <h3 id="media-picker-title" class="adm-modal-title">Pilih Media dari Galeri</h3>
+            <p class="adm-modal-sub">Klik salah satu media pada grid di bawah untuk memilih.</p>
+          </div>
+          <button type="button" class="adm-modal-close" data-media-picker-close aria-label="Tutup modal">×</button>
+        </div>
+        <div class="adm-modal-search-wrap">
+          <input type="search" id="media-picker-search" placeholder="Cari nama file media..." class="adm-input" />
+        </div>
+        <div class="adm-modal-grid" id="media-picker-grid">
+          {mediaRes.rows.map((m) => (
+            <button
+              type="button"
+              class="adm-modal-card"
+              data-media-choice
+              data-media-id={m.id}
+              data-media-url={m.public_url}
+              data-media-name={m.original_name}
+            >
+              <div class="adm-modal-thumb-wrap">
+                {m.media_kind === 'video' ? (
+                  <video src={m.public_url} class="adm-modal-thumb" muted></video>
+                ) : (
+                  <img src={m.public_url} alt={m.original_name} loading="lazy" class="adm-modal-thumb" />
+                )}
+                <span class="adm-modal-kind">{m.media_kind.toUpperCase()}</span>
+              </div>
+              <span class="adm-modal-name">{m.original_name}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      .adm-body {
+        margin: 0;
+        background: #f8fafc;
+        color: #0f172a;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+
+      .adm-shell {
+        min-height: 100vh;
+      }
+
+      .adm-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(2, 6, 23, 0.6);
+        z-index: 40;
+      }
+
+      .adm-sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        z-index: 50;
+        width: 264px;
+        display: flex;
+        flex-direction: column;
+        background: #111827;
+        border-right: 1px solid #1f2937;
+        color: #e2e8f0;
+        transform: translateX(-100%);
+        transition: transform 220ms ease;
+      }
+
+      .adm-sidebar.is-open {
+        transform: translateX(0);
+      }
+
+      @media (min-width: 1024px) {
+        .adm-sidebar {
+          transform: translateX(0);
+        }
+        .adm-main {
+          margin-left: 264px;
+        }
+      }
+
+      .adm-brand {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 1.25rem 1.15rem;
+        border-bottom: 1px solid #1f2937;
+        flex-shrink: 0;
+      }
+
+      .adm-brand-logo {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        object-fit: contain;
+        background: #0f172a;
+        padding: 3px;
+        border: 1px solid #1f2937;
+      }
+
+      .adm-brand strong {
+        display: block;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: #ffffff;
+        line-height: 1.2;
+      }
+
+      .adm-brand small {
+        display: block;
+        font-size: 0.72rem;
+        color: #9ca3af;
+      }
+
+      .adm-close-btn {
+        margin-left: auto;
+        border: 1px solid #374151;
+        background: transparent;
+        color: #9ca3af;
+        border-radius: 0.5rem;
+        width: 30px;
+        height: 30px;
+        font-size: 1.15rem;
+        line-height: 1;
+        cursor: pointer;
+      }
+
+      @media (min-width: 1024px) {
+        .adm-close-btn {
+          display: none;
+        }
+      }
+
+      .adm-nav {
+        flex: 1;
+        padding: 0.9rem 0.75rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+        overflow-y: auto;
+      }
+
+      .adm-divider {
+        padding: 0.25rem 0.75rem 0.45rem;
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #6b7280;
+      }
+
+      .adm-group {
+        margin: 0.25rem 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+
+      .adm-group-title {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        padding: 0.55rem 0.75rem;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #9ca3af;
+      }
+
+      .adm-sublist {
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
+        margin-left: 1.15rem;
+        padding-left: 0.65rem;
+        border-left: 1px solid #1f2937;
+      }
+
+      .adm-link {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        border-radius: 0.75rem;
+        padding: 0.65rem 0.85rem;
+        font-size: 0.86rem;
+        font-weight: 500;
+        color: #9ca3af;
+        text-decoration: none;
+        transition: background-color 160ms ease, color 160ms ease;
+      }
+
+      .adm-sublink {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.82rem;
+      }
+
+      .adm-link:hover {
+        background: #1f2937;
+        color: #ffffff;
+      }
+
+      .adm-link.is-active {
+        background: rgba(37, 99, 235, 0.16);
+        color: #60a5fa;
+        font-weight: 600;
+      }
+
+      .adm-chevron {
+        margin-left: auto;
+        flex-shrink: 0;
+      }
+
+      .adm-user-box {
+        padding: 0.9rem 1rem;
+        border-top: 1px solid #1f2937;
+        display: grid;
+        gap: 0.5rem;
+        flex-shrink: 0;
+      }
+
+      .adm-user-meta {
+        display: grid;
+        gap: 0.1rem;
+      }
+
+      .adm-user-name {
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      .adm-user-email {
+        font-size: 0.73rem;
+        color: #9ca3af;
+      }
+
+      .adm-site-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.55rem 0.75rem;
+        border-radius: 0.65rem;
+        background: #1f2937;
+        color: #e5e7eb;
+        font-size: 0.82rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 150ms ease;
+      }
+
+      .adm-site-link:hover {
+        background: #374151;
+      }
+
+      .adm-logout-btn {
+        height: 2.25rem;
+        border: 1px solid #374151;
+        border-radius: 0.65rem;
+        background: transparent;
+        color: #f8fafc;
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 150ms ease;
+      }
+
+      .adm-logout-btn:hover {
+        background: #1f2937;
+      }
+
+      .adm-main {
+        padding: 1.5rem 2rem;
+        display: grid;
+        align-content: start;
+        gap: 1.5rem;
+      }
+
+      .adm-topbar-left {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+      }
+
+      .adm-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 0.6rem;
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        color: #0f172a;
+        cursor: pointer;
+      }
+
+      @media (min-width: 1024px) {
+        .adm-menu-btn {
+          display: none;
+        }
+      }
+
+      .adm-topbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      .adm-title {
+        margin: 0;
+        font-size: 1.5rem;
+        font-weight: 800;
+      }
+
+      .adm-subtitle {
+        margin: 0.25rem 0 0;
+        font-size: 0.875rem;
+        color: #475569;
+      }
+
+      .adm-preview-btn {
+        border-radius: 0.5rem;
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        padding: 0.5rem 0.875rem;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #1d4ed8;
+        text-decoration: none;
+      }
+
+      .adm-sections-list {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .adm-section-card,
+      .adm-panel {
+        border-radius: 1rem;
+        border: 1px solid #e2e8f0;
+        background: #ffffff;
+        padding: 1.25rem;
+        display: grid;
+        gap: 1rem;
+      }
+
+      .adm-section-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      .adm-sec-key {
+        font-family: monospace;
+        font-size: 0.75rem;
+        color: #0284c7;
+        font-weight: 700;
+      }
+
+      .adm-sec-title,
+      .adm-panel-title {
+        margin: 0.15rem 0 0;
+        font-size: 1.125rem;
+        font-weight: 700;
+      }
+
+      .adm-toggle-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-size: 0.85rem;
+        font-weight: 600;
+      }
+
+      .adm-fields-grid,
+      .adm-brand-grid,
+      .adm-kv-grid {
+        display: grid;
+        gap: 0.85rem;
+      }
+
+      @media (min-width: 768px) {
+        .adm-fields-grid {
+          grid-template-columns: 2fr 1fr;
+        }
+        .adm-brand-grid,
+        .adm-kv-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .adm-field-full {
+        grid-column: 1 / -1;
+      }
+
+      .adm-input-multi {
+        resize: vertical;
+        min-height: 76px;
+        line-height: 1.5;
+      }
+
+      .adm-cms-form {
+        display: grid;
+        gap: 0.9rem;
+      }
+
+      .adm-cms-list {
+        display: grid;
+        gap: 0.55rem;
+        margin-top: 0.5rem;
+      }
+
+      .adm-cms-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding: 0.7rem 0.9rem;
+        border: 1px solid #e2e8f0;
+        border-radius: 0.65rem;
+        background: #f8fafc;
+      }
+
+      .adm-cms-item-text {
+        min-width: 0;
+      }
+
+      .adm-cms-item-text strong {
+        display: block;
+        font-size: 0.875rem;
+        color: #0f172a;
+      }
+
+      .adm-cms-item-text small {
+        color: #64748b;
+      }
+
+      .adm-del-btn {
+        border: 1px solid #fecaca;
+        background: #fef2f2;
+        color: #b91c1c;
+        border-radius: 0.5rem;
+        padding: 0.4rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+
+      .adm-field {
+        display: grid;
+        gap: 0.35rem;
+      }
+
+      .adm-field label {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #334155;
+      }
+
+      .adm-input,
+      .adm-textarea {
+        width: 100%;
+        border-radius: 0.5rem;
+        border: 1px solid #cbd5e1;
+        padding: 0.55rem 0.75rem;
+        font-size: 0.875rem;
+        font-family: inherit;
+      }
+
+      .adm-textarea {
+        font-family: monospace;
+        font-size: 0.8rem;
+      }
+
+      .adm-media-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .adm-media-row select {
+        flex: 1 1 240px;
+      }
+
+      .adm-upload-inline {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 0.5rem;
+        border: 1px solid #f97316;
+        background: #fff7ed;
+        color: #c2410c;
+        padding: 0.5rem 0.85rem;
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .adm-current-media {
+        margin: 0;
+        font-size: 0.8rem;
+        color: #475569;
+      }
+
+      .adm-card-foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      .adm-card-msg {
+        font-size: 0.825rem;
+        color: #047857;
+      }
+
+      .adm-save-btn {
+        border: 0;
+        border-radius: 0.5rem;
+        background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+        color: #ffffff;
+        padding: 0.55rem 1rem;
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .adm-upload-form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+      }
+
+      .adm-media-grid {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      }
+
+      .adm-media-card {
+        border: 1px solid #e2e8f0;
+        border-radius: 0.75rem;
+        overflow: hidden;
+        background: #f8fafc;
+      }
+
+      .adm-media-preview {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .adm-media-meta {
+        padding: 0.75rem;
+        display: grid;
+        gap: 0.25rem;
+        font-size: 0.75rem;
+      }
+
+      .adm-media-meta code {
+        word-break: break-all;
+        color: #1d4ed8;
+      }
+
+      .adm-picker-preview-box {
+        width: 58px;
+        height: 42px;
+        border-radius: 0.5rem;
+        border: 1px solid #cbd5e1;
+        background: #f1f5f9;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .adm-picker-thumb {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .adm-picker-empty {
+        font-size: 0.65rem;
+        font-weight: 700;
+        color: #94a3b8;
+      }
+
+      .adm-picker-display {
+        flex: 1 1 220px;
+        padding: 0.55rem 0.75rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 0.5rem;
+        background: #f8fafc;
+        color: #0f172a;
+        font-size: 0.85rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .adm-picker-btn {
+        border: 1px solid #2563eb;
+        border-radius: 0.5rem;
+        background: #eff6ff;
+        color: #1d4ed8;
+        padding: 0.5rem 0.85rem;
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .adm-picker-btn:hover {
+        background: #dbeafe;
+      }
+
+      .adm-modal-backdrop[hidden] {
+        display: none;
+      }
+
+      .adm-modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 80;
+        background: rgba(2, 6, 23, 0.65);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem;
+      }
+
+      .adm-modal-dialog {
+        width: 100%;
+        max-width: 820px;
+        max-height: 85vh;
+        background: #ffffff;
+        border-radius: 1rem;
+        border: 1px solid #e2e8f0;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+
+      .adm-modal-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1rem 1.25rem;
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      .adm-modal-title {
+        margin: 0;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: #0f172a;
+      }
+
+      .adm-modal-sub {
+        margin: 0.15rem 0 0;
+        font-size: 0.8rem;
+        color: #64748b;
+      }
+
+      .adm-modal-close {
+        width: 34px;
+        height: 34px;
+        border-radius: 0.5rem;
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        color: #334155;
+        font-size: 1.25rem;
+        line-height: 1;
+        cursor: pointer;
+      }
+
+      .adm-modal-search-wrap {
+        padding: 0.85rem 1.25rem;
+        border-bottom: 1px solid #e2e8f0;
+        background: #f8fafc;
+      }
+
+      .adm-modal-grid {
+        padding: 1.15rem 1.25rem;
+        overflow-y: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.85rem;
+      }
+
+      @media (min-width: 640px) {
+        .adm-modal-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      .adm-modal-card {
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+        padding: 0.5rem;
+        border-radius: 0.75rem;
+        border: 1px solid #e2e8f0;
+        background: #ffffff;
+        text-align: left;
+        cursor: pointer;
+        transition: border-color 150ms ease, background-color 150ms ease;
+      }
+
+      .adm-modal-card:hover {
+        border-color: #2563eb;
+        background: #eff6ff;
+      }
+
+      .adm-modal-thumb-wrap {
+        position: relative;
+        aspect-ratio: 16 / 10;
+        border-radius: 0.5rem;
+        overflow: hidden;
+        background: #f1f5f9;
+      }
+
+      .adm-modal-thumb {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .adm-modal-kind {
+        position: absolute;
+        top: 6px;
+        right: 6px;
+        padding: 0.15rem 0.4rem;
+        border-radius: 4px;
+        background: rgba(15, 23, 42, 0.78);
+        color: #ffffff;
+        font-size: 0.65rem;
+        font-weight: 700;
+      }
+
+      .adm-modal-name {
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: #0f172a;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    </style>
+
+    <script>
+      const brandForm = document.querySelector<HTMLFormElement>('#brand-settings-form');
+      brandForm?.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const status = document.querySelector<HTMLElement>('#brand-status');
+        const button = brandForm.querySelector<HTMLButtonElement>('button[type="submit"]');
+        if (!status || !button) return;
+        button.disabled = true;
+        status.textContent = 'Menyimpan…';
+        try {
+          const response = await fetch('/api/admin/brand', {
+            method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.fromEntries(new FormData(brandForm))),
+          });
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.error || 'Pengaturan gagal disimpan.');
+          status.textContent = 'Identitas tersimpan.';
+        } catch (error) {
+          status.textContent = error instanceof Error ? error.message : 'Jaringan bermasalah. Coba kembali.';
+        } finally { button.disabled = false; }
+      });
+      document.getElementById('admin-logout-btn')?.addEventListener('click', async () => {
+        await fetch('/api/admin/logout', { method: 'POST' });
+        window.location.href = '/nawawi-dev/login';
+      });
+
+      const admSidebar = document.querySelector<HTMLElement>('[data-adm-sidebar]');
+      const admBackdrop = document.querySelector<HTMLElement>('[data-adm-backdrop]');
+      const toggleAdmDrawer = (open: boolean) => {
+        admSidebar?.classList.toggle('is-open', open);
+        if (admBackdrop) admBackdrop.hidden = !open;
+      };
+      document.querySelector('[data-adm-open]')?.addEventListener('click', () => toggleAdmDrawer(true));
+      document.querySelector('[data-adm-close]')?.addEventListener('click', () => toggleAdmDrawer(false));
+      admBackdrop?.addEventListener('click', () => toggleAdmDrawer(false));
+
+      const uploadForm = document.getElementById('media-upload-form') as HTMLFormElement | null;
+      const uploadStatus = document.getElementById('media-upload-status') as HTMLElement | null;
+      uploadForm?.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const fd = new FormData(uploadForm);
+        const res = await fetch('/api/upload', { method: 'POST', body: fd });
+        const data = (await res.json()) as { error?: string };
+        if (!res.ok) {
+          if (uploadStatus) {
+            uploadStatus.textContent = data.error ?? 'Upload gagal.';
+            uploadStatus.hidden = false;
+          }
+          return;
+        }
+        window.location.reload();
+      });
+
+      document.querySelectorAll<HTMLElement>('[data-section-card]').forEach((card) => {
+        const id = Number(card.dataset.sectionId);
+        const titleEl = card.querySelector<HTMLInputElement>('[data-sec-title]');
+        const orderEl = card.querySelector<HTMLInputElement>('[data-sec-order]');
+        const visibleEl = card.querySelector<HTMLInputElement>('[data-sec-visible]');
+        const mediaInput = card.querySelector<HTMLInputElement>('[data-sec-media-id]');
+        const mediaLabel = card.querySelector<HTMLElement>('[data-picker-label]');
+        const fileUpload = card.querySelector<HTMLInputElement>('[data-sec-file-upload]');
+        const baseJsonEl = card.querySelector<HTMLInputElement>('[data-sec-json-base]');
+        const kvInputs = Array.from(card.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-sec-kv]'));
+        const saveBtn = card.querySelector<HTMLButtonElement>('[data-sec-save]');
+        const msgEl = card.querySelector<HTMLElement>('[data-sec-msg]');
+
+        fileUpload?.addEventListener('change', async () => {
+          const file = fileUpload.files?.[0];
+          if (!file) return;
+          const fd = new FormData();
+          fd.append('file', file);
+          fd.append('alt_text', titleEl?.value ?? '');
+          if (msgEl) msgEl.textContent = 'Mengunggah media...';
+          const res = await fetch('/api/upload', { method: 'POST', body: fd });
+          const payload = (await res.json()) as {
+            error?: string;
+            item?: { id: number; media_kind: string; original_name: string; public_url?: string };
+          };
+          if (!res.ok || !payload.item) {
+            if (msgEl) msgEl.textContent = payload.error ?? 'Upload gagal.';
+            return;
+          }
+          if (mediaInput) mediaInput.value = String(payload.item.id);
+          if (mediaLabel) mediaLabel.textContent = payload.item.original_name;
+          const previewBox = card.querySelector<HTMLElement>('[data-picker-preview-box]');
+          if (previewBox && payload.item.public_url) {
+            previewBox.innerHTML = payload.item.media_kind === 'video'
+              ? `<video src="${payload.item.public_url}" class="adm-picker-thumb" muted></video>`
+              : `<img src="${payload.item.public_url}" alt="${payload.item.original_name}" class="adm-picker-thumb" />`;
+          }
+          if (msgEl) msgEl.textContent = 'Media terupload. Klik Simpan Perubahan untuk menautkan ke section.';
+        });
+
+        saveBtn?.addEventListener('click', async () => {
+          let parsedJson: Record<string, unknown> = {};
+          try {
+            parsedJson = JSON.parse(baseJsonEl?.value ?? '{}');
+          } catch {
+            parsedJson = {};
+          }
+          for (const input of kvInputs) {
+            const path = input.dataset.secKv || '';
+            if (!path) continue;
+            const isArray = input.dataset.secKvArray === '1';
+            const nextVal = isArray
+              ? input.value.split(',').map((s) => s.trim()).filter(Boolean)
+              : input.value;
+            const parts = path.split('.');
+            if (parts.length === 2) {
+              const [groupKey, subKey] = parts;
+              const current = (parsedJson[groupKey] && typeof parsedJson[groupKey] === 'object' && !Array.isArray(parsedJson[groupKey]))
+                ? (parsedJson[groupKey] as Record<string, unknown>)
+                : {};
+              current[subKey] = nextVal;
+              parsedJson[groupKey] = current;
+            } else {
+              parsedJson[path] = nextVal;
+            }
+          }
+          const res = await fetch('/api/admin/sections', {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              id,
+              section_title: titleEl?.value ?? '',
+              sort_order: Number(orderEl?.value ?? '0'),
+              is_visible: visibleEl?.checked ?? true,
+              media_asset_id: mediaInput?.value ? Number(mediaInput.value) : null,
+              content_json: parsedJson,
+            }),
+          });
+          const payload = (await res.json()) as { error?: string };
+          if (msgEl) {
+            msgEl.textContent = res.ok ? 'Tersimpan ke PostgreSQL!' : (payload.error ?? 'Gagal menyimpan.');
+          }
+        });
+      });
+
+      const cmsPanel = document.querySelector<HTMLElement>('[data-cms-panel]');
+      if (cmsPanel) {
+        const mod = cmsPanel.dataset.cmsModule || '';
+        const form = cmsPanel.querySelector<HTMLFormElement>('[data-cms-form]');
+        const msg = cmsPanel.querySelector<HTMLElement>('[data-cms-msg]');
+
+        form?.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const fd = new FormData(form);
+          const payload: Record<string, unknown> = { module: mod };
+          fd.forEach((v, k) => { payload[k] = v; });
+          const res = await fetch('/api/admin/content', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          if (res.ok) window.location.reload();
+          else if (msg) msg.textContent = 'Gagal menambah data.';
+        });
+
+        cmsPanel.querySelectorAll<HTMLButtonElement>('[data-cms-del]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const id = Number(btn.dataset.cmsDel);
+            const res = await fetch('/api/admin/content', {
+              method: 'DELETE',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ module: mod, id }),
+            });
+            if (res.ok) window.location.reload();
+          });
+        });
+      }
+
+      // Media Picker Modal (Grid 3 Kolom)
+      const pickerModal = document.getElementById('media-picker-modal');
+      const pickerSearch = document.getElementById('media-picker-search') as HTMLInputElement | null;
+      const pickerCards = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-media-choice]'));
+      let activePickerTargetInput: HTMLInputElement | null = null;
+      let activePickerTargetLabel: HTMLElement | null = null;
+      let activePickerPreviewBox: HTMLElement | null = null;
+      let activePickerMode: 'id' | 'url' = 'id';
+
+      const closePickerModal = () => {
+        if (pickerModal) pickerModal.hidden = true;
+      };
+
+      document.querySelectorAll<HTMLButtonElement>('[data-media-picker-open]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const row = btn.closest('.adm-media-row');
+          activePickerMode = btn.dataset.pickerMode === 'url' ? 'url' : 'id';
+          activePickerTargetInput = row?.querySelector<HTMLInputElement>(activePickerMode === 'url' ? '[data-cms-image-input]' : '[data-sec-media-id]') ?? null;
+          activePickerTargetLabel = row?.querySelector<HTMLElement>('[data-picker-label]') ?? null;
+          activePickerPreviewBox = row?.querySelector<HTMLElement>('[data-picker-preview-box]') ?? null;
+          if (pickerSearch) pickerSearch.value = '';
+          pickerCards.forEach((c) => { c.style.display = 'flex'; });
+          if (pickerModal) pickerModal.hidden = false;
+          pickerSearch?.focus();
+        });
+      });
+
+      document.querySelector('[data-media-picker-close]')?.addEventListener('click', closePickerModal);
+      pickerModal?.addEventListener('click', (ev) => {
+        if (ev.target === pickerModal) closePickerModal();
+      });
+      document.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Escape' && pickerModal && !pickerModal.hidden) closePickerModal();
+      });
+
+      pickerSearch?.addEventListener('input', () => {
+        const q = pickerSearch.value.trim().toLowerCase();
+        pickerCards.forEach((card) => {
+          const name = (card.dataset.mediaName || '').toLowerCase();
+          card.style.display = !q || name.includes(q) ? 'flex' : 'none';
+        });
+      });
+
+      pickerCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          const url = card.dataset.mediaUrl || '';
+          const val = activePickerMode === 'url' ? url : (card.dataset.mediaId || '');
+          const name = card.dataset.mediaName || val;
+          if (activePickerTargetInput) activePickerTargetInput.value = val;
+          if (activePickerTargetLabel) activePickerTargetLabel.textContent = name;
+          if (activePickerPreviewBox && url) {
+            const isVideo = /\.(mp4|webm|mov)(\?|$)/i.test(url);
+            activePickerPreviewBox.innerHTML = isVideo
+              ? `<video src="${url}" class="adm-picker-thumb" muted></video>`
+              : `<img src="${url}" alt="${name}" class="adm-picker-thumb" />`;
+          }
+          closePickerModal();
+        });
+      });
+    </script>
+  </body>
+</html>
