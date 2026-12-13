@@ -1,4 +1,9 @@
 ---
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
 const confettiColors = ['#1A2CFF', '#00B8FF', '#7A00B8', '#00A8CC', '#FF6B6B', '#A5B4FC'];
 const particles = Array.from({ length: 46 }, (_, i) => {
   const hash = (seed: string) => {
@@ -25,7 +30,7 @@ const particles = Array.from({ length: 46 }, (_, i) => {
 <div class="hero-scene-f" data-hero-scene-f aria-hidden="true">
   <div class="hero-f-progress-card" data-f-progress-card>
     <div class="hero-f-progress-head">
-      <span>Strategi campaign kamu</span>
+      <span>{isEn ? 'Your campaign strategy' : 'Strategi campaign kamu'}</span>
       <span class="hero-f-score">
         <span class="hero-b-accent" data-f-score>0</span><span style="color: #64748b;">/100</span>
       </span>
@@ -72,7 +77,9 @@ const particles = Array.from({ length: 46 }, (_, i) => {
       data-f-logo
     />
     <div class="hero-f-title" data-f-title>
-      Siap <span class="hero-b-accent">scale-up</span> bisnis kamu?
+      {isEn ? 'Ready to ' : 'Siap '}
+      <span class="hero-b-accent">{isEn ? 'scale up' : 'scale-up'}</span>
+      {isEn ? ' your business?' : ' bisnis kamu?'}
     </div>
     <div class="hero-f-buttons" data-f-buttons>
       <a
@@ -81,10 +88,10 @@ const particles = Array.from({ length: 46 }, (_, i) => {
         rel="noopener noreferrer"
         class="btn btn-primary hero-f-btn"
       >
-        Konsultasi Gratis →
+        {isEn ? 'Free Consultation →' : 'Konsultasi Gratis →'}
       </a>
-      <a href="/ai-campaign-builder" class="btn btn-glass hero-f-btn">
-        Coba AI Campaign Builder
+      <a href={isEn ? '/en/ai-campaign-builder' : '/ai-campaign-builder'} class="btn btn-glass hero-f-btn">
+        {isEn ? 'Try AI Campaign Builder' : 'Coba AI Campaign Builder'}
       </a>
     </div>
   </div>
@@ -217,3 +224,4 @@ const particles = Array.from({ length: 46 }, (_, i) => {
     renderSceneF(0);
   }
 </script>
+

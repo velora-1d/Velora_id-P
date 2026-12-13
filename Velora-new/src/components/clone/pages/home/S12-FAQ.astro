@@ -1,5 +1,46 @@
 ---
-const faqs = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const faqs = isEn
+  ? [
+      {
+        q: 'How is Kaff Agency different from other digital marketing agencies?',
+        a: 'Our team are practitioners who handle clients every day, so the strategies we use are tested in the field. We also do everything in one team: content, ads, TikTok Shop, UGC campaigns and training for in-house teams.',
+      },
+      {
+        q: 'Do you work with small businesses, or only big brands?',
+        a: 'Both. Our clients range from small businesses to large companies, and packages can be adjusted to your budget and business stage.',
+      },
+      {
+        q: 'How long until we see results?',
+        a: 'For social media management, engagement usually rises within 1–2 months and growth settles in from month 3 to 6. Digital ads can show results within days. TikTok Shop usually picks up within 1–3 months.',
+      },
+      {
+        q: 'Can the service packages be customised?',
+        a: 'Yes. Our standard packages are the starting point, and we adjust them to your needs, goals and budget during the free consultation.',
+      },
+      {
+        q: 'Do you provide monthly reports?',
+        a: 'Yes. Every package includes a monthly performance report with recommendations. Digital Campaign clients can also get a real-time dashboard and weekly summaries, depending on the package.',
+      },
+      {
+        q: 'What if we need a website or an app?',
+        a: 'Campaign landing pages are included in the Digital Campaign service. For full websites or apps we work with our sister company, Kaff Labs, and still coordinate the project from the marketing side.',
+      },
+      {
+        q: 'What do the Corporate Training programs include?',
+        a: 'From half-day workshops (4 hours) to 2–3 day bootcamps. Every program includes hands-on practice, digital materials, a certificate and 30–60 days of support after the class. Topics can be tailored, for example social media, TikTok, digital ads or content production.',
+      },
+      {
+        q: 'Which industries have you worked in?',
+        a: 'Most of our experience is in beauty and skincare, healthcare (hospitals and clinics), F&B, fashion and e-commerce. We have also worked with state-owned companies, banks and government institutions.',
+      },
+    ]
+  : [
   {
     q: 'Apa bedanya Kaff Agency dengan agency digital marketing lain?',
     a: 'Tim kami adalah praktisi yang menangani klien setiap hari, jadi strategi yang kami pakai sudah teruji di lapangan. Kami juga mengerjakan semuanya dalam satu tim: konten, iklan, TikTok Shop, kampanye UGC, sampai training untuk tim internal.',
@@ -40,7 +81,7 @@ const faqs = [
     <div class="s02-header">
       <span class="eyebrow">FAQ</span>
       <h2 id="faq-title" class="font-heading s02-title">
-        Pertanyaan yang sering ditanyakan
+        {isEn ? 'Frequently asked questions' : 'Pertanyaan yang sering ditanyakan'}
       </h2>
     </div>
 

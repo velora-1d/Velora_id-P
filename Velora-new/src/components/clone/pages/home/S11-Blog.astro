@@ -1,5 +1,44 @@
 ---
-const posts = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const posts = isEn
+  ? [
+      {
+        img: '/uploads/media/home/en-tiktok-live-shopping-session-structure.webp',
+        category: 'TikTok Shop',
+        date: '27 November 2026',
+        readTime: '10 min read',
+        title: 'TikTok Live Shopping: How to Structure a Session That Sells',
+        excerpt:
+          'How to structure a TikTok live shopping session that sells: prep, opening, product demo, live-only promo, close, then review every session with data.',
+        href: '/en/blog/tiktok-live-shopping-session-structure',
+      },
+      {
+        img: '/uploads/media/home/en-what-is-a-creative-agency.webp',
+        category: 'Digital Marketing',
+        date: '20 November 2026',
+        readTime: '9 min read',
+        title: 'What Is a Creative Agency and When Does a Company Need One?',
+        excerpt:
+          'A creative agency turns business goals into ideas and finished communication. See what it covers, retainer vs project work, and when you need one.',
+        href: '/en/blog/what-is-a-creative-agency',
+      },
+      {
+        img: '/uploads/media/home/en-influencer-marketing-for-small-businesses.webp',
+        category: 'Influencer Marketing',
+        date: '17 November 2026',
+        readTime: '9 min read',
+        title: 'Influencer Marketing for Small Businesses on a Budget',
+        excerpt:
+          'Small businesses can start influencer marketing on a small budget: pick relevant nano creators, run a small test and track results with promo codes.',
+        href: '/en/blog/influencer-marketing-for-small-businesses',
+      },
+    ]
+  : [
   {
     img: '/uploads/media/home/id-struktur-live-shopping-tiktok.webp',
     category: 'TikTok Shop',
@@ -36,12 +75,14 @@ const posts = [
 <section class="s11-section" aria-labelledby="blog-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">Insight</span>
+      <span class="eyebrow">{isEn ? 'Insights' : 'Insight'}</span>
       <h2 id="blog-title" class="font-heading s02-title">
-        Terbaru dari Blog Kaff Agency
+        {isEn ? 'Latest from the Kaff Agency blog' : 'Terbaru dari Blog Kaff Agency'}
       </h2>
       <p class="s03-cases-sub">
-        Panduan praktis seputar sosial media, iklan, dan kreator marketing, dari kampanye yang kami jalankan setiap minggu.
+        {isEn
+          ? 'Practical playbooks on social media, ads and creator marketing, from the campaigns we run every week.'
+          : 'Panduan praktis seputar sosial media, iklan, dan kreator marketing, dari kampanye yang kami jalankan setiap minggu.'}
       </p>
     </div>
 
@@ -68,7 +109,7 @@ const posts = [
             </h3>
             <p class="s11-excerpt">{post.excerpt}</p>
             <a href={post.href} class="s03-case-link">
-              Baca artikel →
+              {isEn ? 'Read article →' : 'Baca artikel →'}
             </a>
           </div>
         </article>
@@ -76,8 +117,8 @@ const posts = [
     </div>
 
     <div class="s04-cta-wrap">
-      <a href="/blog" class="btn btn-glass">
-        Lihat semua artikel
+      <a href={isEn ? '/en/blog' : '/blog'} class="btn btn-glass">
+        {isEn ? 'See all articles' : 'Lihat semua artikel'}
       </a>
     </div>
   </div>

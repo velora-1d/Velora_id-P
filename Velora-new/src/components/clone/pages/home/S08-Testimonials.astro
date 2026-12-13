@@ -1,5 +1,32 @@
 ---
-const testimonials = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const testimonials = isEn
+  ? [
+      {
+        quote:
+          "Working with Kaff Agency has brought significant changes to RS YPK Mandiri's digital strategy. Their team not only understands the healthcare industry's needs but also translates them into engaging and educational social media content. Fikri and his team are very responsive, professional, and always provide creative ideas that align with our hospital's values.",
+        name: 'Pak Hari',
+        role: 'Director of RS YPK Mandiri',
+      },
+      {
+        quote:
+          'Kaff Agency is truly the right partner for developing our digital business. They understand the music and entertainment industry very well. Their content strategy is not only creative but also data-driven and produces real engagement.',
+        name: 'Pak Deden',
+        role: 'Owner Dagadigimusic',
+      },
+      {
+        quote:
+          "We are very satisfied with Kaff Agency's performance in managing RS Priscilla Medical Center's social media. Their team is professional, has deep understanding of healthcare marketing, and always delivers on time.",
+        name: 'Management',
+        role: 'RS Priscilla Medical Center',
+      },
+    ]
+  : [
   {
     quote:
       'Bekerja dengan Kaff Agency telah membawa perubahan signifikan bagi strategi digital RS YPK Mandiri. Tim mereka tidak hanya memahami kebutuhan industri kesehatan, tetapi juga mampu menerjemahkannya ke dalam konten media sosial yang engaging dan edukatif. Fikri dan timnya sangat responsif, profesional, dan selalu memberikan ide-ide kreatif yang sesuai dengan nilai-nilai rumah sakit kami.',
@@ -35,12 +62,14 @@ const videoTestimonials = [
 <section class="s08-section" aria-labelledby="testimonials-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">Testimoni</span>
+      <span class="eyebrow">{isEn ? 'Testimonials' : 'Testimoni'}</span>
       <h2 id="testimonials-title" class="font-heading s02-title">
-        Kata mereka yang sudah scale bareng kami
+        {isEn ? 'What our clients say' : 'Kata mereka yang sudah scale bareng kami'}
       </h2>
       <p class="s03-cases-sub">
-        Dari direktur rumah sakit sampai pemilik bisnis yang sudah bekerja bersama kami.
+        {isEn
+          ? 'From hospital directors to business owners who have worked with us.'
+          : 'Dari direktur rumah sakit sampai pemilik bisnis yang sudah bekerja bersama kami.'}
       </p>
     </div>
 

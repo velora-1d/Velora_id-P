@@ -1,5 +1,38 @@
 ---
-const steps = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const steps = isEn
+  ? [
+      {
+        num: '1',
+        img: '/uploads/media/home/step1-ByJpL5IY.webp',
+        title: 'Tell us about your business',
+        desc: 'Add your product, target and budget. You can also paste your Instagram or website link.',
+      },
+      {
+        num: '2',
+        img: '/uploads/media/home/step2-DblfsAtI.webp',
+        title: 'AI reads the market',
+        desc: 'Industry, competitor and audience research.',
+      },
+      {
+        num: '3',
+        img: '/uploads/media/home/step3-DIHQQfZy.webp',
+        title: 'Get a draft strategy',
+        desc: 'Recommended services, budget split and execution schedule.',
+      },
+      {
+        num: '4',
+        img: '/uploads/media/home/step4-o9hiNsDq.webp',
+        title: 'Continue with the Kaff team',
+        desc: 'If it fits, discuss it with us on WhatsApp.',
+      },
+    ]
+  : [
   {
     num: '1',
     img: '/uploads/media/home/step1-ByJpL5IY.webp',
@@ -31,12 +64,15 @@ const steps = [
   <div class="container-custom">
     <div class="glass s06-box">
       <div class="s02-header">
-        <span class="eyebrow">Gratis</span>
+        <span class="eyebrow">{isEn ? 'Free' : 'Gratis'}</span>
         <h2 id="ai-intro-title" class="font-heading s02-title">
-          Belum yakin butuh <span class="text-grad">layanan yang mana?</span>
+          {isEn ? 'Not sure which ' : 'Belum yakin butuh '}
+          <span class="text-grad">{isEn ? 'service you need?' : 'layanan yang mana?'}</span>
         </h2>
         <p class="s03-cases-sub">
-          Ceritakan bisnis kamu ke AI Campaign Builder. Dalam sekitar 3 menit kamu dapat rekomendasi layanan, pembagian budget, dan timeline.
+          {isEn
+            ? 'Tell the AI Campaign Builder about your business. In about 3 minutes you get recommended services, a budget split and a timeline.'
+            : 'Ceritakan bisnis kamu ke AI Campaign Builder. Dalam sekitar 3 menit kamu dapat rekomendasi layanan, pembagian budget, dan timeline.'}
         </p>
       </div>
 
@@ -44,7 +80,7 @@ const steps = [
         {steps.map((st) => (
           <article class="glass-lite s06-card">
             <div class="s06-step-top">
-              <span class="s06-step-badge">Langkah {st.num}</span>
+              <span class="s06-step-badge">{isEn ? 'Step' : 'Langkah'} {st.num}</span>
               <img
                 src={st.img}
                 alt=""
@@ -62,10 +98,14 @@ const steps = [
       </div>
 
       <div class="s06-cta">
-        <a href="/ai-campaign-builder" class="btn btn-primary btn-lg">
-          Coba AI Campaign Builder
+        <a href={isEn ? '/en/ai-campaign-builder' : '/ai-campaign-builder'} class="btn btn-primary btn-lg">
+          {isEn ? 'Try the AI Campaign Builder' : 'Coba AI Campaign Builder'}
         </a>
-        <p class="s06-note">Sudah dipakai 200+ brand untuk merencanakan campaign.</p>
+        <p class="s06-note">
+          {isEn
+            ? 'Already used by 200+ brands to plan their campaigns.'
+            : 'Sudah dipakai 200+ brand untuk merencanakan campaign.'}
+        </p>
       </div>
     </div>
   </div>

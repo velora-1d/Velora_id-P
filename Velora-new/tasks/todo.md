@@ -14,157 +14,157 @@ Aturan: WIP=1; satu halaman aktif; satu section/subblok/state aktif. Urutan stru
 
 - [x] [T0005](foundation.md#t0005) `app-shell` — Siapkan aplikasi minimum untuk route aktif pertama
 - [x] [T0006](foundation.md#t0006) `capture` — Siapkan pembanding visual deterministik
-- [x] [T0007](foundation.md#t0007) `header` — Header desktop, logo dan utilitas
-- [x] [T0008](foundation.md#t0008) `dropdown` — Dropdown Services desktop
-- [x] [T0009](foundation.md#t0009) `mobile-menu` — Header dan panel menu mobile
-- [x] [T0010](foundation.md#t0010) `footer-brand` — Footer: identitas dan sosial
-- [x] [T0011](foundation.md#t0011) `footer-links` — Footer: layanan dan perusahaan
-- [x] [T0012](foundation.md#t0012) `footer-contact` — Footer: kontak, ekosistem, copyright
-- [x] [T0013](foundation.md#t0013) `gate-shell` — Gate fondasi dan shell
+- [ ] [T0007](foundation.md#t0007) `header` — Header desktop, logo dan utilitas
+- [ ] [T0008](foundation.md#t0008) `dropdown` — Dropdown Services desktop
+- [ ] [T0009](foundation.md#t0009) `mobile-menu` — Header dan panel menu mobile
+- [ ] [T0010](foundation.md#t0010) `footer-brand` — Footer: identitas dan sosial
+- [ ] [T0011](foundation.md#t0011) `footer-links` — Footer: layanan dan perusahaan
+- [ ] [T0012](foundation.md#t0012) `footer-contact` — Footer: kontak, ekosistem, copyright
+- [ ] [T0013](foundation.md#t0013) `gate-shell` — Gate fondasi dan shell
 ## F02 — Home ID kemudian EN / P01 /
 
-- [x] [T0014](pages/P01-home.md#t0014) `prepare` — Persiapan halaman /
-- [x] [T0015](pages/P01-home.md#t0015) `S01-shell` — Kerangka scroll hero
-- [x] [T0016](pages/P01-home.md#t0016) `S01-A` — Hero scene A — Brand dan ikon platform
-- [x] [T0017](pages/P01-home.md#t0017) `S01-B` — Hero scene B — Tipografi bertahap
-- [x] [T0018](pages/P01-home.md#t0018) `S01-C` — Hero scene C — Tunnel konten 3D
-- [x] [T0019](pages/P01-home.md#t0019) `S01-D` — Hero scene D — Simulasi dashboard
-- [x] [T0020](pages/P01-home.md#t0020) `S01-E` — Hero scene E — Bukti hasil
-- [x] [T0021](pages/P01-home.md#t0021) `S01-F` — Hero scene F — Progress, confetti dan CTA
-- [x] [T0022](pages/P01-home.md#t0022) `S01-audio` — Hero audio dan tombol suara
-- [x] [T0023](pages/P01-home.md#t0023) `S01-reduce` — Hero reduced motion
-- [x] [T0024](pages/P01-home.md#t0024) `S01-gate` — Gate integrasi hero
-- [x] [T0025](pages/P01-home.md#t0025) `S02` — Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?
-- [x] [T0026](pages/P01-home.md#t0026) `S02-B01` — Posting naik turun
-- [x] [T0027](pages/P01-home.md#t0027) `S02-B02` — Konten tenggelam di feed
-- [x] [T0028](pages/P01-home.md#t0028) `S02-B03` — Tim internal mahal, freelancer tidak konsisten
-- [x] [T0029](pages/P01-home.md#t0029) `S02-B04` — Iklan jalan, hasilnya tidak jelas
-- [x] [T0030](pages/P01-home.md#t0030) `S02-B05` — Mau scale, belum ada arah
-- [x] [T0031](pages/P01-home.md#t0031) `S03-logos` — Logo klien dua arah
-- [x] [T0032](pages/P01-home.md#t0032) `S03-case-shell` — Kerangka studi kasus
-- [x] [T0033](pages/P01-home.md#t0033) `S03-case-01` — RS Priscilla Medical Center
-- [x] [T0034](pages/P01-home.md#t0034) `S03-case-02` — Parfumlaundry
-- [x] [T0035](pages/P01-home.md#t0035) `S03-case-03` — Wings Group
-- [x] [T0036](pages/P01-home.md#t0036) `S04` — Karya & dampak nyata
-- [x] [T0037](pages/P01-home.md#t0037) `S04-TRACK01` — Track gambar arah kanan90s
-- [x] [T0038](pages/P01-home.md#t0038) `S04-TRACK02` — Track gambar arah kiri90s
-- [x] [T0039](pages/P01-home.md#t0039) `S04-TRACK03` — Track video arah kanan110s, lazy/play/pause
-- [x] [T0040](pages/P01-home.md#t0040) `S05` — Layanan kami
-- [x] [T0041](pages/P01-home.md#t0041) `S05-B01` — Jasa Kelola Sosial Media
-- [x] [T0042](pages/P01-home.md#t0042) `S05-B02` — Digital Campaign: Meta & Google Ads
-- [x] [T0043](pages/P01-home.md#t0043) `S05-B03` — TikTok Shop & Live Shopping
-- [x] [T0044](pages/P01-home.md#t0044) `S05-B04` — Corporate Training Digital Marketing
-- [x] [T0045](pages/P01-home.md#t0045) `S06` — Belum yakin butuh layanan yang mana?
-- [x] [T0046](pages/P01-home.md#t0046) `S06-B01` — Ceritakan bisnis kamu
-- [x] [T0047](pages/P01-home.md#t0047) `S06-B02` — AI membaca pasar
-- [x] [T0048](pages/P01-home.md#t0048) `S06-B03` — Dapat draft strategi
-- [x] [T0049](pages/P01-home.md#t0049) `S06-B04` — Lanjut bareng tim Kaff
-- [x] [T0050](pages/P01-home.md#t0050) `S07` — Kaff Agency dalam angka
-- [x] [T0051](pages/P01-home.md#t0051) `S07-counter` — Count-up statistik
-- [x] [T0052](pages/P01-home.md#t0052) `S08` — Kata mereka yang sudah scale bareng kami
-- [x] [T0053](pages/P01-home.md#t0053) `S08-text` — Track testimoni tertulis
-- [x] [T0054](pages/P01-home.md#t0054) `S08-VIDEO1` — Video testimoni 1
-- [x] [T0055](pages/P01-home.md#t0055) `S08-VIDEO2` — Video testimoni 2
-- [x] [T0056](pages/P01-home.md#t0056) `S09` — Kenapa 300+ brand memilih Kaff Agency
-- [x] [T0057](pages/P01-home.md#t0057) `S09-B01` — Satu tim, semua peran
-- [x] [T0058](pages/P01-home.md#t0058) `S09-B02` — Diukur dari hasil
-- [x] [T0059](pages/P01-home.md#t0059) `S09-B03` — Gampang dihubungi
-- [x] [T0060](pages/P01-home.md#t0060) `S10` — Dari chat pertama sampai laporan bulanan
-- [x] [T0061](pages/P01-home.md#t0061) `S10-B01` — Discovery call
-- [x] [T0062](pages/P01-home.md#t0062) `S10-B02` — Proposal
-- [x] [T0063](pages/P01-home.md#t0063) `S10-B03` — Eksekusi
-- [x] [T0064](pages/P01-home.md#t0064) `S10-B04` — Review & perbaikan
-- [x] [T0065](pages/P01-home.md#t0065) `S11` — Terbaru dari Blog Kaff Agency
-- [x] [T0066](pages/P01-home.md#t0066) `S11-B01` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
-- [x] [T0067](pages/P01-home.md#t0067) `S11-B02` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
-- [x] [T0068](pages/P01-home.md#t0068) `S11-B03` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
-- [x] [T0069](pages/P01-home.md#t0069) `S12` — Pertanyaan yang sering ditanyakan
-- [x] [T0070](pages/P01-home.md#t0070) `S12-FAQ01` — Apa bedanya Kaff Agency dengan agency digital marketing lain?
-- [x] [T0071](pages/P01-home.md#t0071) `S12-FAQ02` — Apakah Kaff Agency menerima bisnis kecil, atau hanya brand besar?
-- [x] [T0072](pages/P01-home.md#t0072) `S12-FAQ03` — Berapa lama sampai hasilnya terlihat?
-- [x] [T0073](pages/P01-home.md#t0073) `S12-FAQ04` — Apakah paket layanannya bisa disesuaikan?
-- [x] [T0074](pages/P01-home.md#t0074) `S12-FAQ05` — Apakah ada laporan bulanan?
-- [x] [T0075](pages/P01-home.md#t0075) `S12-FAQ06` — Bagaimana kalau kami butuh website atau aplikasi?
-- [x] [T0076](pages/P01-home.md#t0076) `S12-FAQ07` — Apa saja isi program Corporate Training?
-- [x] [T0077](pages/P01-home.md#t0077) `S12-FAQ08` — Industri apa saja yang pernah ditangani?
-- [x] [T0078](pages/P01-home.md#t0078) `S13` — Ceritakan target bisnis kamu, kami bantu susun rencananya
-- [x] [T0079](pages/P01-home.md#t0079) `S13-B01` — Chat langsung via WhatsApp
-- [x] [T0080](pages/P01-home.md#t0080) `S13-B02` — Coba AI Campaign Builder dulu
-- [x] [T0081](pages/P01-home.md#t0081) `S13-B03` — Bonus untuk paket social media 6 bulan
-- [x] [T0082](pages/P01-home.md#t0082) `S13-promo` — Promo musiman dan countdown
-- [x] [T0083](pages/P01-home.md#t0083) `GATE` — Gate halaman /
+- [ ] [T0014](pages/P01-home.md#t0014) `prepare` — Persiapan halaman /
+- [ ] [T0015](pages/P01-home.md#t0015) `S01-shell` — Kerangka scroll hero
+- [ ] [T0016](pages/P01-home.md#t0016) `S01-A` — Hero scene A — Brand dan ikon platform
+- [ ] [T0017](pages/P01-home.md#t0017) `S01-B` — Hero scene B — Tipografi bertahap
+- [ ] [T0018](pages/P01-home.md#t0018) `S01-C` — Hero scene C — Tunnel konten 3D
+- [ ] [T0019](pages/P01-home.md#t0019) `S01-D` — Hero scene D — Simulasi dashboard
+- [ ] [T0020](pages/P01-home.md#t0020) `S01-E` — Hero scene E — Bukti hasil
+- [ ] [T0021](pages/P01-home.md#t0021) `S01-F` — Hero scene F — Progress, confetti dan CTA
+- [ ] [T0022](pages/P01-home.md#t0022) `S01-audio` — Hero audio dan tombol suara
+- [ ] [T0023](pages/P01-home.md#t0023) `S01-reduce` — Hero reduced motion
+- [ ] [T0024](pages/P01-home.md#t0024) `S01-gate` — Gate integrasi hero
+- [ ] [T0025](pages/P01-home.md#t0025) `S02` — Kenapa social media marketing bisnis kamu belum menghasilkan penjualan?
+- [ ] [T0026](pages/P01-home.md#t0026) `S02-B01` — Posting naik turun
+- [ ] [T0027](pages/P01-home.md#t0027) `S02-B02` — Konten tenggelam di feed
+- [ ] [T0028](pages/P01-home.md#t0028) `S02-B03` — Tim internal mahal, freelancer tidak konsisten
+- [ ] [T0029](pages/P01-home.md#t0029) `S02-B04` — Iklan jalan, hasilnya tidak jelas
+- [ ] [T0030](pages/P01-home.md#t0030) `S02-B05` — Mau scale, belum ada arah
+- [ ] [T0031](pages/P01-home.md#t0031) `S03-logos` — Logo klien dua arah
+- [ ] [T0032](pages/P01-home.md#t0032) `S03-case-shell` — Kerangka studi kasus
+- [ ] [T0033](pages/P01-home.md#t0033) `S03-case-01` — RS Priscilla Medical Center
+- [ ] [T0034](pages/P01-home.md#t0034) `S03-case-02` — Parfumlaundry
+- [ ] [T0035](pages/P01-home.md#t0035) `S03-case-03` — Wings Group
+- [ ] [T0036](pages/P01-home.md#t0036) `S04` — Karya & dampak nyata
+- [ ] [T0037](pages/P01-home.md#t0037) `S04-TRACK01` — Track gambar arah kanan90s
+- [ ] [T0038](pages/P01-home.md#t0038) `S04-TRACK02` — Track gambar arah kiri90s
+- [ ] [T0039](pages/P01-home.md#t0039) `S04-TRACK03` — Track video arah kanan110s, lazy/play/pause
+- [ ] [T0040](pages/P01-home.md#t0040) `S05` — Layanan kami
+- [ ] [T0041](pages/P01-home.md#t0041) `S05-B01` — Jasa Kelola Sosial Media
+- [ ] [T0042](pages/P01-home.md#t0042) `S05-B02` — Digital Campaign: Meta & Google Ads
+- [ ] [T0043](pages/P01-home.md#t0043) `S05-B03` — TikTok Shop & Live Shopping
+- [ ] [T0044](pages/P01-home.md#t0044) `S05-B04` — Corporate Training Digital Marketing
+- [ ] [T0045](pages/P01-home.md#t0045) `S06` — Belum yakin butuh layanan yang mana?
+- [ ] [T0046](pages/P01-home.md#t0046) `S06-B01` — Ceritakan bisnis kamu
+- [ ] [T0047](pages/P01-home.md#t0047) `S06-B02` — AI membaca pasar
+- [ ] [T0048](pages/P01-home.md#t0048) `S06-B03` — Dapat draft strategi
+- [ ] [T0049](pages/P01-home.md#t0049) `S06-B04` — Lanjut bareng tim Kaff
+- [ ] [T0050](pages/P01-home.md#t0050) `S07` — Kaff Agency dalam angka
+- [ ] [T0051](pages/P01-home.md#t0051) `S07-counter` — Count-up statistik
+- [ ] [T0052](pages/P01-home.md#t0052) `S08` — Kata mereka yang sudah scale bareng kami
+- [ ] [T0053](pages/P01-home.md#t0053) `S08-text` — Track testimoni tertulis
+- [ ] [T0054](pages/P01-home.md#t0054) `S08-VIDEO1` — Video testimoni 1
+- [ ] [T0055](pages/P01-home.md#t0055) `S08-VIDEO2` — Video testimoni 2
+- [ ] [T0056](pages/P01-home.md#t0056) `S09` — Kenapa 300+ brand memilih Kaff Agency
+- [ ] [T0057](pages/P01-home.md#t0057) `S09-B01` — Satu tim, semua peran
+- [ ] [T0058](pages/P01-home.md#t0058) `S09-B02` — Diukur dari hasil
+- [ ] [T0059](pages/P01-home.md#t0059) `S09-B03` — Gampang dihubungi
+- [ ] [T0060](pages/P01-home.md#t0060) `S10` — Dari chat pertama sampai laporan bulanan
+- [ ] [T0061](pages/P01-home.md#t0061) `S10-B01` — Discovery call
+- [ ] [T0062](pages/P01-home.md#t0062) `S10-B02` — Proposal
+- [ ] [T0063](pages/P01-home.md#t0063) `S10-B03` — Eksekusi
+- [ ] [T0064](pages/P01-home.md#t0064) `S10-B04` — Review & perbaikan
+- [ ] [T0065](pages/P01-home.md#t0065) `S11` — Terbaru dari Blog Kaff Agency
+- [ ] [T0066](pages/P01-home.md#t0066) `S11-B01` — Struktur Live Shopping TikTok: Susunan Sesi yang Menjual
+- [ ] [T0067](pages/P01-home.md#t0067) `S11-B02` — Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh
+- [ ] [T0068](pages/P01-home.md#t0068) `S11-B03` — Influencer Marketing untuk UKM: Mulai dengan Budget Kecil
+- [ ] [T0069](pages/P01-home.md#t0069) `S12` — Pertanyaan yang sering ditanyakan
+- [ ] [T0070](pages/P01-home.md#t0070) `S12-FAQ01` — Apa bedanya Kaff Agency dengan agency digital marketing lain?
+- [ ] [T0071](pages/P01-home.md#t0071) `S12-FAQ02` — Apakah Kaff Agency menerima bisnis kecil, atau hanya brand besar?
+- [ ] [T0072](pages/P01-home.md#t0072) `S12-FAQ03` — Berapa lama sampai hasilnya terlihat?
+- [ ] [T0073](pages/P01-home.md#t0073) `S12-FAQ04` — Apakah paket layanannya bisa disesuaikan?
+- [ ] [T0074](pages/P01-home.md#t0074) `S12-FAQ05` — Apakah ada laporan bulanan?
+- [ ] [T0075](pages/P01-home.md#t0075) `S12-FAQ06` — Bagaimana kalau kami butuh website atau aplikasi?
+- [ ] [T0076](pages/P01-home.md#t0076) `S12-FAQ07` — Apa saja isi program Corporate Training?
+- [ ] [T0077](pages/P01-home.md#t0077) `S12-FAQ08` — Industri apa saja yang pernah ditangani?
+- [ ] [T0078](pages/P01-home.md#t0078) `S13` — Ceritakan target bisnis kamu, kami bantu susun rencananya
+- [ ] [T0079](pages/P01-home.md#t0079) `S13-B01` — Chat langsung via WhatsApp
+- [ ] [T0080](pages/P01-home.md#t0080) `S13-B02` — Coba AI Campaign Builder dulu
+- [ ] [T0081](pages/P01-home.md#t0081) `S13-B03` — Bonus untuk paket social media 6 bulan
+- [ ] [T0082](pages/P01-home.md#t0082) `S13-promo` — Promo musiman dan countdown
+- [ ] [T0083](pages/P01-home.md#t0083) `GATE` — Gate halaman /
 ## F02 — Home ID kemudian EN / P02 /en
 
-- [ ] [T0084](pages/P02-en.md#t0084) `prepare` — Persiapan halaman /en
-- [ ] [T0085](pages/P02-en.md#t0085) `S01-shell` — Kerangka scroll hero
-- [ ] [T0086](pages/P02-en.md#t0086) `S01-A` — Hero scene A — Brand dan ikon platform
-- [ ] [T0087](pages/P02-en.md#t0087) `S01-B` — Hero scene B — Tipografi bertahap
-- [ ] [T0088](pages/P02-en.md#t0088) `S01-C` — Hero scene C — Tunnel konten 3D
-- [ ] [T0089](pages/P02-en.md#t0089) `S01-D` — Hero scene D — Simulasi dashboard
-- [ ] [T0090](pages/P02-en.md#t0090) `S01-E` — Hero scene E — Bukti hasil
-- [ ] [T0091](pages/P02-en.md#t0091) `S01-F` — Hero scene F — Progress, confetti dan CTA
-- [ ] [T0092](pages/P02-en.md#t0092) `S01-audio` — Hero audio dan tombol suara
-- [ ] [T0093](pages/P02-en.md#t0093) `S01-reduce` — Hero reduced motion
-- [ ] [T0094](pages/P02-en.md#t0094) `S01-gate` — Gate integrasi hero
-- [ ] [T0095](pages/P02-en.md#t0095) `S02` — Why isn’t your social media marketing turning into sales yet?
-- [ ] [T0096](pages/P02-en.md#t0096) `S02-B01` — Posting is on and off
-- [ ] [T0097](pages/P02-en.md#t0097) `S02-B02` — Content gets lost in the feed
-- [ ] [T0098](pages/P02-en.md#t0098) `S02-B03` — In-house is expensive, freelancers are inconsistent
-- [ ] [T0099](pages/P02-en.md#t0099) `S02-B04` — Ads are running, results are unclear
-- [ ] [T0100](pages/P02-en.md#t0100) `S02-B05` — Ready to scale, no clear direction
-- [ ] [T0101](pages/P02-en.md#t0101) `S03-logos` — Logo klien dua arah
-- [ ] [T0102](pages/P02-en.md#t0102) `S03-case-shell` — Kerangka studi kasus
-- [ ] [T0103](pages/P02-en.md#t0103) `S03-case-01` — RS Priscilla Medical Center
-- [ ] [T0104](pages/P02-en.md#t0104) `S03-case-02` — Parfumlaundry
-- [ ] [T0105](pages/P02-en.md#t0105) `S03-case-03` — Wings Group
-- [ ] [T0106](pages/P02-en.md#t0106) `S04` — Real work, real impact
-- [ ] [T0107](pages/P02-en.md#t0107) `S04-TRACK01` — Track gambar arah kanan90s
-- [ ] [T0108](pages/P02-en.md#t0108) `S04-TRACK02` — Track gambar arah kiri90s
-- [ ] [T0109](pages/P02-en.md#t0109) `S04-TRACK03` — Track video arah kanan110s, lazy/play/pause
-- [ ] [T0110](pages/P02-en.md#t0110) `S05` — Our services
-- [ ] [T0111](pages/P02-en.md#t0111) `S05-B01` — Social Media Management
-- [ ] [T0112](pages/P02-en.md#t0112) `S05-B02` — Digital Campaigns: Meta & Google Ads
-- [ ] [T0113](pages/P02-en.md#t0113) `S05-B03` — TikTok Shop & Live Shopping
-- [ ] [T0114](pages/P02-en.md#t0114) `S05-B04` — Corporate Digital Marketing Training
-- [ ] [T0115](pages/P02-en.md#t0115) `S06` — Not sure which service you need?
-- [ ] [T0116](pages/P02-en.md#t0116) `S06-B01` — Tell us about your business
-- [ ] [T0117](pages/P02-en.md#t0117) `S06-B02` — AI reads the market
-- [ ] [T0118](pages/P02-en.md#t0118) `S06-B03` — Get a draft strategy
-- [ ] [T0119](pages/P02-en.md#t0119) `S06-B04` — Continue with the Kaff team
-- [ ] [T0120](pages/P02-en.md#t0120) `S07` — Kaff Agency in numbers
-- [ ] [T0121](pages/P02-en.md#t0121) `S07-counter` — Count-up statistik
-- [ ] [T0122](pages/P02-en.md#t0122) `S08` — What our clients say
-- [ ] [T0123](pages/P02-en.md#t0123) `S08-text` — Track testimoni tertulis
-- [ ] [T0124](pages/P02-en.md#t0124) `S08-VIDEO1` — Video testimoni 1
-- [ ] [T0125](pages/P02-en.md#t0125) `S08-VIDEO2` — Video testimoni 2
-- [ ] [T0126](pages/P02-en.md#t0126) `S09` — Why 300+ brands choose Kaff Agency
-- [ ] [T0127](pages/P02-en.md#t0127) `S09-B01` — One team, every role
-- [ ] [T0128](pages/P02-en.md#t0128) `S09-B02` — Measured by results
-- [ ] [T0129](pages/P02-en.md#t0129) `S09-B03` — Easy to reach
-- [ ] [T0130](pages/P02-en.md#t0130) `S10` — From the first chat to the monthly report
-- [ ] [T0131](pages/P02-en.md#t0131) `S10-B01` — Discovery call
-- [ ] [T0132](pages/P02-en.md#t0132) `S10-B02` — Proposal
-- [ ] [T0133](pages/P02-en.md#t0133) `S10-B03` — Execution
-- [ ] [T0134](pages/P02-en.md#t0134) `S10-B04` — Review & improve
-- [ ] [T0135](pages/P02-en.md#t0135) `S11` — Latest from the Kaff Agency blog
-- [ ] [T0136](pages/P02-en.md#t0136) `S11-B01` — TikTok Live Shopping: How to Structure a Session That Sells
-- [ ] [T0137](pages/P02-en.md#t0137) `S11-B02` — What Is a Creative Agency and When Does a Company Need One?
-- [ ] [T0138](pages/P02-en.md#t0138) `S11-B03` — Influencer Marketing for Small Businesses on a Budget
-- [ ] [T0139](pages/P02-en.md#t0139) `S12` — Frequently asked questions
-- [ ] [T0140](pages/P02-en.md#t0140) `S12-FAQ01` — How is Kaff Agency different from other digital marketing agencies?
-- [ ] [T0141](pages/P02-en.md#t0141) `S12-FAQ02` — Do you work with small businesses, or only big brands?
-- [ ] [T0142](pages/P02-en.md#t0142) `S12-FAQ03` — How long until we see results?
-- [ ] [T0143](pages/P02-en.md#t0143) `S12-FAQ04` — Can the service packages be customised?
-- [ ] [T0144](pages/P02-en.md#t0144) `S12-FAQ05` — Do you provide monthly reports?
-- [ ] [T0145](pages/P02-en.md#t0145) `S12-FAQ06` — What if we need a website or an app?
-- [ ] [T0146](pages/P02-en.md#t0146) `S12-FAQ07` — What do the Corporate Training programs include?
-- [ ] [T0147](pages/P02-en.md#t0147) `S12-FAQ08` — Which industries have you worked in?
-- [ ] [T0148](pages/P02-en.md#t0148) `S13` — Tell us your business goals, we’ll help you plan
-- [ ] [T0149](pages/P02-en.md#t0149) `S13-B01` — Chat with us on WhatsApp
-- [ ] [T0150](pages/P02-en.md#t0150) `S13-B02` — Try the AI Campaign Builder first
-- [ ] [T0151](pages/P02-en.md#t0151) `S13-B03` — Bonuses for the 6-month social media package
-- [ ] [T0152](pages/P02-en.md#t0152) `S13-promo` — Promo musiman dan countdown
-- [ ] [T0153](pages/P02-en.md#t0153) `GATE` — Gate halaman /en
+- [x] [T0084](pages/P02-en.md#t0084) `prepare` — Persiapan halaman /en
+- [x] [T0085](pages/P02-en.md#t0085) `S01-shell` — Kerangka scroll hero
+- [x] [T0086](pages/P02-en.md#t0086) `S01-A` — Hero scene A — Brand dan ikon platform
+- [x] [T0087](pages/P02-en.md#t0087) `S01-B` — Hero scene B — Tipografi bertahap
+- [x] [T0088](pages/P02-en.md#t0088) `S01-C` — Hero scene C — Tunnel konten 3D
+- [x] [T0089](pages/P02-en.md#t0089) `S01-D` — Hero scene D — Simulasi dashboard
+- [x] [T0090](pages/P02-en.md#t0090) `S01-E` — Hero scene E — Bukti hasil
+- [x] [T0091](pages/P02-en.md#t0091) `S01-F` — Hero scene F — Progress, confetti dan CTA
+- [x] [T0092](pages/P02-en.md#t0092) `S01-audio` — Hero audio dan tombol suara
+- [x] [T0093](pages/P02-en.md#t0093) `S01-reduce` — Hero reduced motion
+- [x] [T0094](pages/P02-en.md#t0094) `S01-gate` — Gate integrasi hero
+- [x] [T0095](pages/P02-en.md#t0095) `S02` — Why isn’t your social media marketing turning into sales yet?
+- [x] [T0096](pages/P02-en.md#t0096) `S02-B01` — Posting is on and off
+- [x] [T0097](pages/P02-en.md#t0097) `S02-B02` — Content gets lost in the feed
+- [x] [T0098](pages/P02-en.md#t0098) `S02-B03` — In-house is expensive, freelancers are inconsistent
+- [x] [T0099](pages/P02-en.md#t0099) `S02-B04` — Ads are running, results are unclear
+- [x] [T0100](pages/P02-en.md#t0100) `S02-B05` — Ready to scale, no clear direction
+- [x] [T0101](pages/P02-en.md#t0101) `S03-logos` — Logo klien dua arah
+- [x] [T0102](pages/P02-en.md#t0102) `S03-case-shell` — Kerangka studi kasus
+- [x] [T0103](pages/P02-en.md#t0103) `S03-case-01` — RS Priscilla Medical Center
+- [x] [T0104](pages/P02-en.md#t0104) `S03-case-02` — Parfumlaundry
+- [x] [T0105](pages/P02-en.md#t0105) `S03-case-03` — Wings Group
+- [x] [T0106](pages/P02-en.md#t0106) `S04` — Real work, real impact
+- [x] [T0107](pages/P02-en.md#t0107) `S04-TRACK01` — Track gambar arah kanan90s
+- [x] [T0108](pages/P02-en.md#t0108) `S04-TRACK02` — Track gambar arah kiri90s
+- [x] [T0109](pages/P02-en.md#t0109) `S04-TRACK03` — Track video arah kanan110s, lazy/play/pause
+- [x] [T0110](pages/P02-en.md#t0110) `S05` — Our services
+- [x] [T0111](pages/P02-en.md#t0111) `S05-B01` — Social Media Management
+- [x] [T0112](pages/P02-en.md#t0112) `S05-B02` — Digital Campaigns: Meta & Google Ads
+- [x] [T0113](pages/P02-en.md#t0113) `S05-B03` — TikTok Shop & Live Shopping
+- [x] [T0114](pages/P02-en.md#t0114) `S05-B04` — Corporate Digital Marketing Training
+- [x] [T0115](pages/P02-en.md#t0115) `S06` — Not sure which service you need?
+- [x] [T0116](pages/P02-en.md#t0116) `S06-B01` — Tell us about your business
+- [x] [T0117](pages/P02-en.md#t0117) `S06-B02` — AI reads the market
+- [x] [T0118](pages/P02-en.md#t0118) `S06-B03` — Get a draft strategy
+- [x] [T0119](pages/P02-en.md#t0119) `S06-B04` — Continue with the Kaff team
+- [x] [T0120](pages/P02-en.md#t0120) `S07` — Kaff Agency in numbers
+- [x] [T0121](pages/P02-en.md#t0121) `S07-counter` — Count-up statistik
+- [x] [T0122](pages/P02-en.md#t0122) `S08` — What our clients say
+- [x] [T0123](pages/P02-en.md#t0123) `S08-text` — Track testimoni tertulis
+- [x] [T0124](pages/P02-en.md#t0124) `S08-VIDEO1` — Video testimoni 1
+- [x] [T0125](pages/P02-en.md#t0125) `S08-VIDEO2` — Video testimoni 2
+- [x] [T0126](pages/P02-en.md#t0126) `S09` — Why 300+ brands choose Kaff Agency
+- [x] [T0127](pages/P02-en.md#t0127) `S09-B01` — One team, every role
+- [x] [T0128](pages/P02-en.md#t0128) `S09-B02` — Measured by results
+- [x] [T0129](pages/P02-en.md#t0129) `S09-B03` — Easy to reach
+- [x] [T0130](pages/P02-en.md#t0130) `S10` — From the first chat to the monthly report
+- [x] [T0131](pages/P02-en.md#t0131) `S10-B01` — Discovery call
+- [x] [T0132](pages/P02-en.md#t0132) `S10-B02` — Proposal
+- [x] [T0133](pages/P02-en.md#t0133) `S10-B03` — Execution
+- [x] [T0134](pages/P02-en.md#t0134) `S10-B04` — Review & improve
+- [x] [T0135](pages/P02-en.md#t0135) `S11` — Latest from the Kaff Agency blog
+- [x] [T0136](pages/P02-en.md#t0136) `S11-B01` — TikTok Live Shopping: How to Structure a Session That Sells
+- [x] [T0137](pages/P02-en.md#t0137) `S11-B02` — What Is a Creative Agency and When Does a Company Need One?
+- [x] [T0138](pages/P02-en.md#t0138) `S11-B03` — Influencer Marketing for Small Businesses on a Budget
+- [x] [T0139](pages/P02-en.md#t0139) `S12` — Frequently asked questions
+- [x] [T0140](pages/P02-en.md#t0140) `S12-FAQ01` — How is Kaff Agency different from other digital marketing agencies?
+- [x] [T0141](pages/P02-en.md#t0141) `S12-FAQ02` — Do you work with small businesses, or only big brands?
+- [x] [T0142](pages/P02-en.md#t0142) `S12-FAQ03` — How long until we see results?
+- [x] [T0143](pages/P02-en.md#t0143) `S12-FAQ04` — Can the service packages be customised?
+- [x] [T0144](pages/P02-en.md#t0144) `S12-FAQ05` — Do you provide monthly reports?
+- [x] [T0145](pages/P02-en.md#t0145) `S12-FAQ06` — What if we need a website or an app?
+- [x] [T0146](pages/P02-en.md#t0146) `S12-FAQ07` — What do the Corporate Training programs include?
+- [x] [T0147](pages/P02-en.md#t0147) `S12-FAQ08` — Which industries have you worked in?
+- [x] [T0148](pages/P02-en.md#t0148) `S13` — Tell us your business goals, we’ll help you plan
+- [x] [T0149](pages/P02-en.md#t0149) `S13-B01` — Chat with us on WhatsApp
+- [x] [T0150](pages/P02-en.md#t0150) `S13-B02` — Try the AI Campaign Builder first
+- [x] [T0151](pages/P02-en.md#t0151) `S13-B03` — Bonuses for the 6-month social media package
+- [x] [T0152](pages/P02-en.md#t0152) `S13-promo` — Promo musiman dan countdown
+- [x] [T0153](pages/P02-en.md#t0153) `GATE` — Gate halaman /en
 ## F03 — Services: tujuh pasangan halaman satu per satu / P03 /jasa-kelola-sosial-media
 
 - [ ] [T0154](pages/P03-jasa-kelola-sosial-media.md#t0154) `prepare` — Persiapan halaman /jasa-kelola-sosial-media

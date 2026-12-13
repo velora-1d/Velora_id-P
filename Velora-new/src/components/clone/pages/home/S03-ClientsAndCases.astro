@@ -1,4 +1,10 @@
 ---
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
 const row1Logos = [
   '1(1)-DWy1B5Wf.webp',
   '1(2)-ec4DsMs6.webp',
@@ -43,7 +49,37 @@ const row2Logos = [
   'Asset-57-Dezm9rxn.webp',
 ];
 
-const cases = [
+const cases = isEn
+  ? [
+      {
+        img: '/uploads/media/home/case1-DaqLIVaD.webp',
+        alt: 'Healthcare educational video content for RS Priscilla Medical Center',
+        tag: 'Healthcare & medical',
+        title: 'RS Priscilla Medical Center',
+        metric: '10M+ views',
+        desc: 'A viral educational content strategy, with engagement up more than 500%.',
+        href: '/en/social-media-management',
+      },
+      {
+        img: '/uploads/media/home/case2-DvmoGtD8.webp',
+        alt: 'Parfumlaundry website traffic and conversion growth after ad optimisation',
+        tag: 'Retail & e-commerce',
+        title: 'Parfumlaundry',
+        metric: '800+ conversions',
+        desc: 'Website and ad optimisation brought in 8,000+ qualified visits.',
+        href: '/en/digital-campaign-agency',
+      },
+      {
+        img: '/uploads/media/home/case3-CaDLrMH2.webp',
+        alt: 'Wings Group TikTok Shop GMV dashboard',
+        tag: 'FMCG & enterprise',
+        title: 'Wings Group',
+        metric: 'IDR 892M+',
+        desc: 'TikTok Commerce revenue in one month, at 225% ROI.',
+        href: '/en/tiktok-shop-agency',
+      },
+    ]
+  : [
   {
     img: '/uploads/media/home/case1-DaqLIVaD.webp',
     alt: 'Konten video edukasi kesehatan untuk RS Priscilla Medical Center',
@@ -79,10 +115,12 @@ const cases = [
     <div class="glass s03-marquee-box">
       <div class="s03-marquee-head">
         <h2 id="clients-title" class="font-heading s03-marquee-title">
-          Dipercaya brand di berbagai industri
+          {isEn ? 'Trusted by brands across industries' : 'Dipercaya brand di berbagai industri'}
         </h2>
         <p class="s03-marquee-sub">
-          Dari layanan kesehatan, BUMN, perbankan, sampai FMCG.
+          {isEn
+            ? 'From healthcare and state-owned companies to banking and FMCG.'
+            : 'Dari layanan kesehatan, BUMN, perbankan, sampai FMCG.'}
         </p>
       </div>
 
@@ -127,9 +165,13 @@ const cases = [
 
     <div class="s03-cases-wrap">
       <div class="s03-cases-head">
-        <span class="eyebrow">Studi kasus singkat</span>
-        <h2 class="font-heading s02-title">Hasil yang bisa dihitung</h2>
-        <p class="s03-cases-sub">Tiga contoh dari klien di industri yang berbeda.</p>
+        <span class="eyebrow">{isEn ? 'Case studies' : 'Studi kasus singkat'}</span>
+        <h2 class="font-heading s02-title">{isEn ? 'Results you can measure' : 'Hasil yang bisa dihitung'}</h2>
+        <p class="s03-cases-sub">
+          {isEn
+            ? 'Three examples from clients in different industries.'
+            : 'Tiga contoh dari klien di industri yang berbeda.'}
+        </p>
       </div>
 
       <div class="s03-cases-grid">
@@ -152,7 +194,7 @@ const cases = [
               <p class="text-grad font-heading s03-case-metric">{c.metric}</p>
               <p class="s03-case-desc">{c.desc}</p>
               <a class="s03-case-link" href={c.href}>
-                Lihat layanan terkait
+                {isEn ? 'See the related service' : 'Lihat layanan terkait'}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="16"

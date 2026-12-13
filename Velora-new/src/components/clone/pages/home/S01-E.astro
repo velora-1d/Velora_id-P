@@ -1,4 +1,9 @@
 ---
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
 const logos = [
   'pertamina.png',
   'bri.png',
@@ -16,25 +21,26 @@ const logos = [
 const doubled = [...logos, ...logos];
 ---
 
-<div class="hero-scene-e" data-hero-scene-e aria-hidden="true">
+<div class="hero-scene-e" data-hero-scene-e data-lang={lang} aria-hidden="true">
   <div class="hero-e-headline" data-e-headline>
-    <span class="hero-b-accent">300+ Top Brand &amp; Institution</span> sudah scale-up bareng kami
+    <span class="hero-b-accent">{isEn ? '300+ top brands & institutions' : '300+ Top Brand & Institution'}</span>
+    {isEn ? ' have scaled up with us' : ' sudah scale-up bareng kami'}
   </div>
 
   <div class="hero-e-stats" data-e-stats>
     <div class="hero-e-card" data-e-card="0">
       <div class="hero-e-val" data-e-val="0">0M+</div>
-      <div class="hero-e-lbl">Views organik</div>
+      <div class="hero-e-lbl">{isEn ? 'Organic views' : 'Views organik'}</div>
       <div class="hero-e-client">RS Priscilla Medical Center</div>
     </div>
     <div class="hero-e-card" data-e-card="1">
-      <div class="hero-e-val" data-e-val="1">Rp 0 Jt+</div>
-      <div class="hero-e-lbl">Revenue TikTok Commerce</div>
+      <div class="hero-e-val" data-e-val="1">{isEn ? 'Rp 0M+' : 'Rp 0 Jt+'}</div>
+      <div class="hero-e-lbl">{isEn ? 'TikTok Commerce revenue' : 'Revenue TikTok Commerce'}</div>
       <div class="hero-e-client">Wings Group</div>
     </div>
     <div class="hero-e-card" data-e-card="2">
       <div class="hero-e-val" data-e-val="2">0%</div>
-      <div class="hero-e-lbl">ROI Google Ads</div>
+      <div class="hero-e-lbl">{isEn ? 'Google Ads ROI' : 'ROI Google Ads'}</div>
       <div class="hero-e-client">Racika Falah</div>
     </div>
   </div>
@@ -72,11 +78,18 @@ const doubled = [...logos, ...logos];
     const strip1 = sceneE.querySelector<HTMLElement>('[data-e-strip-1]');
     const strip2 = sceneE.querySelector<HTMLElement>('[data-e-strip-2]');
 
-    const statCfg = [
-      { to: 10, pre: '', suf: 'M+' },
-      { to: 892, pre: 'Rp ', suf: ' Jt+' },
-      { to: 1700, pre: '', suf: '%' },
-    ];
+    const isEn = sceneE.dataset.lang === 'en';
+    const statCfg = isEn
+      ? [
+          { to: 10, pre: '', suf: 'M+' },
+          { to: 892, pre: 'Rp ', suf: 'M+' },
+          { to: 1700, pre: '', suf: '%' },
+        ]
+      : [
+          { to: 10, pre: '', suf: 'M+' },
+          { to: 892, pre: 'Rp ', suf: ' Jt+' },
+          { to: 1700, pre: '', suf: '%' },
+        ];
 
     const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
     const lerpRange = (t: number, a: number, b: number) => clamp01((t - a) / (b - a));
@@ -165,3 +178,4 @@ const doubled = [...logos, ...logos];
     renderSceneE(0);
   }
 </script>
+

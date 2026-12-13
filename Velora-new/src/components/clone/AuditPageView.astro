@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Lang } from '../../data/clone/shell';
+import { loadAuditedPage } from '../../lib/clone/auditMain';
+import '../../styles/reference.css';
+
+interface Props {
+  staticFile: string;
+  lang: Lang;
+  canonicalPath: string;
+  alternateHref?: string;
+}
+
+const { staticFile, lang, canonicalPath, alternateHref } = Astro.props;
+const page = loadAuditedPage(staticFile);
+---
+
+<BaseLayout
+  lang={lang}
+  title={page.title}
+  description={page.description}
+  canonicalPath={canonicalPath}
+  alternateHref={alternateHref}
+>
+  <Fragment set:html={page.mainHtml} />
+</BaseLayout>

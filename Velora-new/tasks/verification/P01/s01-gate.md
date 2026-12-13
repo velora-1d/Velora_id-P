@@ -18,3 +18,4 @@ Tanggal: **13 Desember 2026**.
   - Mobile `390×844` (`no-preference`, `y=0`): `3.9182%` diff.
   - Scroll `y=1500` & `y=2500`: tercapture tanpa error; selisih piksel (`9.49%`–`30.2%`) dipengaruhi perbedaan frame smoothing mid-scroll dan belum adanya section bawah `S02`–`S13` di bawah hero.
   - Gap audio hero (`T0022`): UI/synth audio hero belum diimplementasikan (tercatat sesuai `GAP-AUDIO` di `reference-lock.md`).
+

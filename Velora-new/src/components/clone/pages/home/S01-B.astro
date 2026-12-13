@@ -1,22 +1,56 @@
 ---
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
 ---
 
 <div class="hero-scene-b" data-hero-scene-b aria-hidden="true">
   <div class="hero-b-line1" data-b-line1>
-    <span class="hero-b-word" data-b-w1="0">Dari&nbsp;</span>
-    <span class="hero-b-word hero-b-accent" data-b-w1="1">ide,&nbsp;</span>
-    <span class="hero-b-word hero-b-accent" data-b-w1="2">konten,&nbsp;</span>
-    <span class="hero-b-word hero-b-accent" data-b-w1="3">campaign,</span>
+    {
+      isEn ? (
+        <>
+          <span class="hero-b-word hero-b-accent" data-b-w1="0">Ideas,&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="1">content,&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="2">campaigns,</span>
+        </>
+      ) : (
+        <>
+          <span class="hero-b-word" data-b-w1="0">Dari&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="1">ide,&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="2">konten,&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w1="3">campaign,</span>
+        </>
+      )
+    }
   </div>
 
   <div class="hero-b-line2" data-b-line2>
-    <span class="hero-b-word" data-b-w2="0">sampai&nbsp;</span>
-    <span class="hero-b-word hero-b-accent" data-b-w2="1">closing.</span>
+    {
+      isEn ? (
+        <>
+          <span class="hero-b-word" data-b-w2="0">all the way to&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w2="1">closing.</span>
+        </>
+      ) : (
+        <>
+          <span class="hero-b-word" data-b-w2="0">sampai&nbsp;</span>
+          <span class="hero-b-word hero-b-accent" data-b-w2="1">closing.</span>
+        </>
+      )
+    }
   </div>
 
   <div class="hero-b-pill-wrap" data-b-pill-wrap>
     <div class="hero-b-pill" data-b-pill>
-      Semua kami <span style="color: #1A2CFF;">handle</span> ✓
+      {
+        isEn ? (
+          <>We <span style="color: #1A2CFF;">handle</span> it all ✓</>
+        ) : (
+          <>Semua kami <span style="color: #1A2CFF;">handle</span> ✓</>
+        )
+      }
     </div>
   </div>
 </div>
@@ -117,3 +151,4 @@
     renderSceneB(0);
   }
 </script>
+

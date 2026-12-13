@@ -1,5 +1,70 @@
 ---
-const services = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const services = isEn
+  ? [
+      {
+        badge: 'Most popular',
+        title: 'Social Media Management',
+        desc: 'Instagram, TikTok and LinkedIn accounts that stay active and consistent, without building your own team.',
+        bullets: [
+          'Monthly content plan and calendar',
+          'Feed designs, carousels and short videos',
+          'Daily replies to comments and DMs',
+          'Monthly performance report',
+        ],
+        fit: 'clinics, skincare, F&B, fashion',
+        href: '/en/social-media-management',
+        highlight: true,
+      },
+      {
+        badge: 'Built to convert',
+        title: 'Digital Campaigns: Meta & Google Ads',
+        desc: 'Ads monitored every day and reported all the way to leads or sales.',
+        bullets: [
+          'Meta, Google, TikTok and LinkedIn Ads',
+          'Dedicated campaign landing pages',
+          'A/B testing of ad creatives',
+          'Dashboard and weekly reports',
+        ],
+        fit: 'e-commerce, B2B, product launches',
+        href: '/en/digital-campaign-agency',
+        highlight: false,
+      },
+      {
+        badge: 'Sell faster',
+        title: 'TikTok Shop & Live Shopping',
+        desc: 'From shop setup and affiliate creator recruitment to a steady live schedule.',
+        bullets: [
+          'TikTok Shop setup and management',
+          'Affiliate and UGC creator network',
+          'Live shopping hosts and production',
+          'GMV and conversion tracking',
+        ],
+        fit: 'D2C and consumer product brands',
+        href: '/en/tiktok-shop-agency',
+        highlight: false,
+      },
+      {
+        badge: 'For in-house teams',
+        title: 'Corporate Digital Marketing Training',
+        desc: 'Hands-on workshops for marketing teams, run by practitioners who handle clients every day.',
+        bullets: [
+          '4 to 16-hour workshops',
+          'Up to 25 participants per class',
+          'Curriculum tailored to your company',
+          '30–60 days of support after class',
+        ],
+        fit: 'corporate & enterprise marketing teams',
+        href: '/en/corporate-digital-marketing-training',
+        highlight: false,
+      },
+    ]
+  : [
   {
     badge: 'Paling banyak dipilih',
     title: 'Jasa Kelola Sosial Media',
@@ -62,10 +127,12 @@ const services = [
 <section class="s05-section" aria-labelledby="services-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">Layanan</span>
-      <h2 id="services-title" class="font-heading s02-title">Layanan kami</h2>
+      <span class="eyebrow">{isEn ? 'Services' : 'Layanan'}</span>
+      <h2 id="services-title" class="font-heading s02-title">{isEn ? 'Our services' : 'Layanan kami'}</h2>
       <p class="s03-cases-sub">
-        Pilih satu, atau gabungkan sesuai target bisnis kamu.
+        {isEn
+          ? 'Pick one, or combine them to fit your business goals.'
+          : 'Pilih satu, atau gabungkan sesuai target bisnis kamu.'}
       </p>
     </div>
 
@@ -98,10 +165,10 @@ const services = [
             ))}
           </ul>
           <p class="s05-fit">
-            <strong>Cocok untuk:</strong> {s.fit}
+            <strong>{isEn ? 'Best for:' : 'Cocok untuk:'}</strong> {s.fit}
           </p>
           <a href={s.href} class="s03-case-link">
-            Lihat detail layanan →
+            {isEn ? 'See service details →' : 'Lihat detail layanan →'}
           </a>
         </article>
       ))}

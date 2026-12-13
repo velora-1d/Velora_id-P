@@ -1,5 +1,18 @@
 ---
-const stats = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const stats = isEn
+  ? [
+      { to: 300, suffix: '+', label: 'Clients served' },
+      { to: 599, suffix: '+', label: 'Campaigns run' },
+      { to: 95, suffix: '%', label: 'Clients who renew' },
+      { to: 7, suffix: '+', label: 'Years of experience' },
+    ]
+  : [
   { to: 300, suffix: '+', label: 'Klien yang sudah kami tangani' },
   { to: 599, suffix: '+', label: 'Campaign dijalankan' },
   { to: 95, suffix: '%', label: 'Klien memperpanjang kontrak' },
@@ -27,7 +40,7 @@ const badges = [
     <div class="glass s07-box">
       <div class="s07-head">
         <h2 id="stats-title" class="font-heading s02-title">
-          Kaff Agency dalam angka
+          {isEn ? 'Kaff Agency in numbers' : 'Kaff Agency dalam angka'}
         </h2>
       </div>
 

@@ -11,10 +11,13 @@
   },
   "dependencies": {
     "@astrojs/node": "^11.2.0",
-    "astro": "^7.5.0"
+    "astro": "^7.5.0",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
     "pixelmatch": "^8.0.0",
     "playwright-core": "^1.66.0",
     "pngjs": "^7.0.0",

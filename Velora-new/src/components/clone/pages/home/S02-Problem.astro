@@ -1,5 +1,49 @@
 ---
-const problems = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const problems = isEn
+  ? [
+      {
+        img: '/uploads/media/home/problem1-CexIj7yl.webp',
+        title: 'Posting is on and off',
+        desc: 'You want Instagram and TikTok active every week, but nobody owns it full time.',
+        spanClass: 's02-col-2',
+        bars: false,
+      },
+      {
+        img: '/uploads/media/home/problem2-DRetHPNL.webp',
+        title: 'Content gets lost in the feed',
+        desc: 'Basic design and weak hooks. People keep scrolling past your posts.',
+        spanClass: 's02-col-2',
+        bars: false,
+      },
+      {
+        img: '/uploads/media/home/problem3-BoZW35FR.webp',
+        title: 'In-house is expensive, freelancers are inconsistent',
+        desc: 'A full in-house team can cost around IDR 15 million a month. Freelancers cost less, but deadlines slip and quality varies.',
+        spanClass: 's02-col-2',
+        bars: false,
+      },
+      {
+        img: '/uploads/media/home/problem4-CeYnC4it.webp',
+        title: 'Ads are running, results are unclear',
+        desc: 'The ad budget is spent, but reports only show likes and reach. Nobody knows which ad actually brought in sales.',
+        spanClass: 's02-col-4',
+        bars: true,
+      },
+      {
+        img: '/uploads/media/home/problem5-CkHi7c7P.webp',
+        title: 'Ready to scale, no clear direction',
+        desc: 'No content pillars and no audience research, so every month starts from zero again.',
+        spanClass: 's02-col-2 s02-col-sm-2',
+        bars: false,
+      },
+    ]
+  : [
   {
     img: '/uploads/media/home/problem1-CexIj7yl.webp',
     title: 'Posting naik turun',
@@ -58,10 +102,11 @@ const problems = [
             <path d="m21 21-4.3-4.3" />
           </svg>
         </span>
-        Masalah yang sering kami temui
+        {isEn ? 'Problems we see every week' : 'Masalah yang sering kami temui'}
       </span>
       <h2 id="problem-title" class="font-heading s02-title">
-        Kenapa social media marketing bisnis kamu <span class="text-grad">belum menghasilkan penjualan?</span>
+        {isEn ? 'Why isn’t your social media marketing ' : 'Kenapa social media marketing bisnis kamu '}
+        <span class="text-grad">{isEn ? 'turning into sales yet?' : 'belum menghasilkan penjualan?'}</span>
       </h2>
     </div>
 
@@ -93,3 +138,4 @@ const problems = [
     </div>
   </div>
 </section>
+

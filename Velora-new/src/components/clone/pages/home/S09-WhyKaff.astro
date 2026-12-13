@@ -1,5 +1,26 @@
 ---
-const reasons = [
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
+const reasons = isEn
+  ? [
+      {
+        title: 'One team, every role',
+        desc: 'Copywriters, designers, videographers and ad specialists on the same team. No juggling several vendors.',
+      },
+      {
+        title: 'Measured by results',
+        desc: 'Great content matters, but we judge it by leads and sales. Every month we review and improve.',
+      },
+      {
+        title: 'Easy to reach',
+        desc: 'A WhatsApp group straight to the team. During office hours we usually reply within 2 hours.',
+      },
+    ]
+  : [
   {
     title: 'Satu tim, semua peran',
     desc: 'Copywriter, desainer, videografer, dan ads specialist ada di tim yang sama. Tidak perlu koordinasi ke banyak vendor.',
@@ -18,9 +39,9 @@ const reasons = [
 <section class="s09-section" aria-labelledby="why-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">Kenapa Kaff</span>
+      <span class="eyebrow">{isEn ? 'Why Kaff' : 'Kenapa Kaff'}</span>
       <h2 id="why-title" class="font-heading s02-title">
-        Kenapa 300+ brand memilih Kaff Agency
+        {isEn ? 'Why 300+ brands choose Kaff Agency' : 'Kenapa 300+ brand memilih Kaff Agency'}
       </h2>
     </div>
 
@@ -34,8 +55,12 @@ const reasons = [
     </div>
 
     <p class="s09-note">
-      Tim kami bekerja dari kantor di Ragunan, Jakarta Selatan, jadi rapat brief dan produksi di lokasi klien bisa diatur tanpa banyak jeda. Lihat layanan lengkap kami sebagai{' '}
-      <a href="/creative-agency-jakarta" class="s09-link">creative agency Jakarta</a>.
+      {isEn
+        ? 'Our team works from an office in Ragunan, South Jakarta, so briefing meetings and on-site shoots are easy to arrange. See everything we do as a '
+        : 'Tim kami bekerja dari kantor di Ragunan, Jakarta Selatan, jadi rapat brief dan produksi di lokasi klien bisa diatur tanpa banyak jeda. Lihat layanan lengkap kami sebagai '}
+      <a href={isEn ? '/en/creative-agency-jakarta' : '/creative-agency-jakarta'} class="s09-link">
+        {isEn ? 'creative agency in Jakarta' : 'creative agency Jakarta'}
+      </a>.
     </p>
   </div>
 </section>

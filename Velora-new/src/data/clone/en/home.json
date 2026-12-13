@@ -1,0 +1,17 @@
+{
+  "seo": {
+    "title": "Kaff Agency | Social Media & Creative Agency Indonesia",
+    "description": "Creative agency for mid-size and enterprise brands: social media management, Meta & Google Ads, TikTok Shop and KOL marketing in Indonesia and SEA.",
+    "canonicalPath": "/en"
+  },
+  "hero": {
+    "srTitle": "Creative Partner That Scales Your Business Through Quality Content & Social Media Campaigns",
+    "srDescription": "From content planning, creative production, ad campaigns, and sales closing—we handle everything so you can focus on growing your business.",
+    "posters": {
+      "desktop": "/uploads/media/hero/kaff-hero-desktop-poster-en.jpg",
+      "tabletLandscape": "/uploads/media/hero/kaff-hero-tablet-landscape-poster-en.jpg",
+      "tabletPortrait": "/uploads/media/hero/kaff-hero-tablet-portrait-poster-en.jpg",
+      "mobile": "/uploads/media/hero/kaff-hero-mobile-poster-en.jpg"
+    }
+  }
+}

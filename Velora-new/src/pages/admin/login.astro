@@ -1,0 +1,207 @@
+---
+import PasswordInput from '../../components/admin/PasswordInput.astro';
+import { getAdminFromCookies } from '../../lib/auth/session';
+
+const existingAdmin = await getAdminFromCookies(Astro.cookies);
+if (existingAdmin) {
+  return Astro.redirect('/admin');
+}
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Masuk Admin | Velora-new</title>
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+  <body class="login-body">
+    <main class="login-card">
+      <div class="login-head">
+        <span class="login-badge">Admin Dashboard</span>
+        <h1 class="login-title">Masuk ke Panel Pengaturan</h1>
+        <p class="login-sub">Kelola seluruh section menu landing &amp; media upload PostgreSQL lokal.</p>
+      </div>
+
+      <form id="admin-login-form" class="login-form">
+        <div class="login-field">
+          <label for="admin-email" class="login-label">Email Admin</label>
+          <input
+            id="admin-email"
+            name="email"
+            type="email"
+            placeholder="admin@velora.local"
+            required
+            autocomplete="username"
+            class="login-input"
+          />
+        </div>
+
+        <PasswordInput
+          id="admin-password"
+          name="password"
+          label="Password"
+          placeholder="Masukkan password admin"
+        />
+
+        <p id="login-error" class="login-error" hidden></p>
+
+        <button type="submit" class="login-submit" id="login-submit-btn">
+          Masuk ke Dashboard
+        </button>
+      </form>
+    </main>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      .login-body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+        background: linear-gradient(145deg, #f0f7ff 0%, #e0f2fe 100%);
+        font-family: system-ui, -apple-system, sans-serif;
+        color: #0f172a;
+      }
+
+      .login-card {
+        width: 100%;
+        max-width: 420px;
+        border-radius: 1.25rem;
+        border: 1px solid #dbeafe;
+        background: #ffffff;
+        padding: 2rem;
+        box-shadow: 0 20px 50px -24px rgba(15, 76, 92, 0.25);
+      }
+
+      .login-head {
+        margin-bottom: 1.5rem;
+      }
+
+      .login-badge {
+        display: inline-block;
+        border-radius: 9999px;
+        background: #dbeafe;
+        color: #1d4ed8;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+      }
+
+      .login-title {
+        margin: 0.75rem 0 0.25rem;
+        font-size: 1.5rem;
+        font-weight: 800;
+      }
+
+      .login-sub {
+        margin: 0;
+        font-size: 0.875rem;
+        color: #475569;
+        line-height: 1.5;
+      }
+
+      .login-form {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .login-field {
+        display: grid;
+        gap: 0.45rem;
+      }
+
+      .login-label {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: #0f172a;
+      }
+
+      .login-input {
+        width: 100%;
+        height: 2.75rem;
+        border-radius: 0.625rem;
+        border: 1px solid #cbd5e1;
+        padding: 0 0.875rem;
+        font-size: 0.9375rem;
+      }
+
+      .login-input:focus {
+        outline: none;
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+      }
+
+      .login-error {
+        margin: 0;
+        border-radius: 0.5rem;
+        background: #fef2f2;
+        border: 1px solid #fecaca;
+        color: #b91c1c;
+        padding: 0.625rem 0.75rem;
+        font-size: 0.85rem;
+      }
+
+      .login-submit {
+        height: 2.85rem;
+        border: 0;
+        border-radius: 0.625rem;
+        background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 65%, #f97316 100%);
+        color: #ffffff;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .login-submit:disabled {
+        opacity: 0.65;
+        cursor: wait;
+      }
+    </style>
+
+    <script>
+      const form = document.getElementById('admin-login-form') as HTMLFormElement | null;
+      const errEl = document.getElementById('login-error') as HTMLElement | null;
+      const submitBtn = document.getElementById('login-submit-btn') as HTMLButtonElement | null;
+
+      form?.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        if (errEl) errEl.hidden = true;
+        if (submitBtn) submitBtn.disabled = true;
+
+        const data = new FormData(form);
+        try {
+          const res = await fetch('/api/admin/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              email: data.get('email'),
+              password: data.get('password'),
+            }),
+          });
+          const payload = (await res.json()) as { error?: string };
+          if (!res.ok) {
+            if (errEl) {
+              errEl.textContent = payload.error ?? 'Login gagal.';
+              errEl.hidden = false;
+            }
+            return;
+          }
+          window.location.href = '/admin';
+        } catch {
+          if (errEl) {
+            errEl.textContent = 'Gagal terhubung ke server.';
+            errEl.hidden = false;
+          }
+        } finally {
+          if (submitBtn) submitBtn.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>

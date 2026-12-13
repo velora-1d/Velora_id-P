@@ -1,4 +1,12 @@
 ---
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const pillText =
+  lang === 'en'
+    ? '✦ Creative & Digital Agency · Since 2019'
+    : '✦ Creative & Digital Agency · Sejak 2019';
 ---
 
 <div class="hero-scene-a" data-hero-scene-a aria-hidden="true">
@@ -115,7 +123,7 @@
 
   <!-- Center Brand -->
   <div class="hero-brand-center" data-hero-brand>
-    <div class="hero-brand-pill" data-brand-pill>✦ Creative &amp; Digital Agency · Sejak 2019</div>
+    <div class="hero-brand-pill" data-brand-pill>{pillText}</div>
     <img
       src="/uploads/media/hero/kaff-logo.png"
       alt=""

@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import S01Shell from '../../components/clone/pages/home/S01-shell.astro';
+import S01A from '../../components/clone/pages/home/S01-A.astro';
+import S01B from '../../components/clone/pages/home/S01-B.astro';
+import S01C from '../../components/clone/pages/home/S01-C.astro';
+import S01D from '../../components/clone/pages/home/S01-D.astro';
+import S01E from '../../components/clone/pages/home/S01-E.astro';
+import S01F from '../../components/clone/pages/home/S01-F.astro';
+import S02Problem from '../../components/clone/pages/home/S02-Problem.astro';
+import S03ClientsAndCases from '../../components/clone/pages/home/S03-ClientsAndCases.astro';
+import S04Portfolio from '../../components/clone/pages/home/S04-Portfolio.astro';
+import S05Services from '../../components/clone/pages/home/S05-Services.astro';
+import S06AIBuilderIntro from '../../components/clone/pages/home/S06-AIBuilderIntro.astro';
+import S07Stats from '../../components/clone/pages/home/S07-Stats.astro';
+import S08Testimonials from '../../components/clone/pages/home/S08-Testimonials.astro';
+import S09WhyKaff from '../../components/clone/pages/home/S09-WhyKaff.astro';
+import S10Process from '../../components/clone/pages/home/S10-Process.astro';
+import S11Blog from '../../components/clone/pages/home/S11-Blog.astro';
+import S12FAQ from '../../components/clone/pages/home/S12-FAQ.astro';
+import S13FinalCTA from '../../components/clone/pages/home/S13-FinalCTA.astro';
+import homeData from '../../data/clone/en/home.json';
+---
+
+<BaseLayout
+  lang="en"
+  title={homeData.seo.title}
+  description={homeData.seo.description}
+  canonicalPath={homeData.seo.canonicalPath}
+  alternateHref="/"
+>
+  <S01Shell
+    srTitle={homeData.hero.srTitle}
+    srDescription={homeData.hero.srDescription}
+    posters={homeData.hero.posters}
+  >
+    <S01A lang="en" />
+    <S01B lang="en" />
+    <S01C lang="en" />
+    <S01D lang="en" />
+    <S01E lang="en" />
+    <S01F lang="en" />
+  </S01Shell>
+  <S02Problem lang="en" />
+  <S03ClientsAndCases lang="en" />
+  <S04Portfolio lang="en" />
+  <S05Services lang="en" />
+  <S06AIBuilderIntro lang="en" />
+  <S07Stats lang="en" />
+  <S08Testimonials lang="en" />
+  <S09WhyKaff lang="en" />
+  <S10Process lang="en" />
+  <S11Blog lang="en" />
+  <S12FAQ lang="en" />
+  <S13FinalCTA lang="en" />
+</BaseLayout>

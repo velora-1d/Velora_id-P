@@ -1,4 +1,10 @@
 ---
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
+
 const track1Imgs = [
   '10-5QJHZ525.webp',
   '11-B5iWTwnm.webp',
@@ -88,10 +94,12 @@ const videoPosters = [
         Portfolio
       </span>
       <h2 id="portfolio-title" class="font-heading s02-title">
-        Karya &amp; dampak nyata
+        {isEn ? 'Real work, real impact' : 'Karya & dampak nyata'}
       </h2>
       <p class="s03-cases-sub">
-        Konten yang kami produksi untuk klien, dari feed Instagram sampai video pendek.
+        {isEn
+          ? 'Content we produce for clients, from Instagram feeds to short-form video.'
+          : 'Konten yang kami produksi untuk klien, dari feed Instagram sampai video pendek.'}
       </p>
     </div>
   </div>
@@ -154,8 +162,8 @@ const videoPosters = [
   </div>
 
   <div class="s04-cta-wrap">
-    <a href="/portfolio" class="btn btn-glass">
-      Lihat 146 karya lainnya →
+    <a href={isEn ? '/en/portfolio' : '/portfolio'} class="btn btn-glass">
+      {isEn ? 'View the full portfolio →' : 'Lihat 146 karya lainnya →'}
     </a>
   </div>
 </section>

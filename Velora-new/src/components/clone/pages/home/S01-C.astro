@@ -1,4 +1,9 @@
 ---
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const isEn = lang === 'en';
 ---
 
 <div class="hero-scene-c" data-hero-scene-c aria-hidden="true">
@@ -70,10 +75,13 @@
   <div class="hero-c-overlay">
     <div class="hero-c-headline-box" data-c-headline>
       <div>
-        Konten yang <span class="hero-b-accent">menghasilkan.</span>
+        {isEn ? 'Content that ' : 'Konten yang '}
+        <span class="hero-b-accent">{isEn ? 'converts.' : 'menghasilkan.'}</span>
       </div>
       <div class="hero-c-subtitle" data-c-subtitle>
-        Planning, Listing KOL, Shooting, Design, Editing, Iklan, sampai Posting.
+        {isEn
+          ? 'Planning, KOL sourcing, shooting, design, editing, ads and posting.'
+          : 'Planning, Listing KOL, Shooting, Design, Editing, Iklan, sampai Posting.'}
       </div>
     </div>
   </div>
@@ -187,3 +195,4 @@
     renderSceneC(0);
   }
 </script>
+
