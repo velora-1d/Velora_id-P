@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-13T04:31:50.229Z",
+  "executablePath": "/usr/bin/chromium",
+  "clockFixture": "2026-12-12T10:00:00+07:00",
+  "freezeCss": true,
+  "maskSelectors": [],
+  "results": [
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/tentang-kami",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 4445,
+        "title": "Tentang Kaff Agency | PT Kreatif Agency Fikri Forward"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P50/P50.reference.desktop.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "reference",
+      "targetUrl": "https://kaffagency.com/tentang-kami",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 6204,
+        "title": "Tentang Kaff Agency | PT Kreatif Agency Fikri Forward"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://kaffagency.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.8684572654635234:1797132921:B6LwstCRVT5-c11yAYNqcfECh-ZyznpT6aNr2LyJ0Vw/a6923d555d72f902",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P50/P50.reference.mobile.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/tentang-kami",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 4445,
+        "title": "Tentang Kaff Agency | PT Kreatif Agency Fikri Forward"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P50/P50.local.desktop.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/tentang-kami",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 6204,
+        "title": "Tentang Kaff Agency | PT Kreatif Agency Fikri Forward"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P50/P50.local.mobile.full.png"
+        }
+      ]
+    }
+  ]
+}
