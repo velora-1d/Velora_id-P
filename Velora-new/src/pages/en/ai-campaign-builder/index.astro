@@ -1,10 +1,561 @@
 ---
-import AuditPageView from '../../../components/clone/AuditPageView.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import '../../../styles/reference.css';
+
+const moduleOptions = [
+  'Multi-Role Auth & RBAC',
+  'Automated QRIS / Payment Gateway',
+  'WhatsApp Gateway Notifications',
+  'Real-Time Analytics Dashboard',
+  'Flutter Mobile App',
+  'MikroTik / External API Integration',
+  'PDF / Excel Report Export',
+  'Multi-Branch / Multi-Tenant',
+];
 ---
 
-<AuditPageView
-  staticFile="en__ai-campaign-builder.html"
+<BaseLayout
   lang="en"
+  title="Project Brief & Scope Builder | Velora ID"
+  description="Structure your digital project requirements (Website, Flutter Mobile App, School/Pesantren System, or ISP Billing) before consulting with Velora ID engineers."
   canonicalPath="/en/ai-campaign-builder"
   alternateHref="/ai-campaign-builder"
-/>
+>
+  <section class="brief-shell">
+    <div class="container-custom">
+      <header class="brief-head">
+        <div class="brief-kicker">
+          <span class="brief-dot" aria-hidden="true"></span>
+          <span class="font-mono">VELORA · PROJECT BRIEF WORKBENCH</span>
+        </div>
+        <h1 class="font-heading brief-title">
+          Structure Your Digital Project Scope
+        </h1>
+        <p class="brief-lead">
+          Select your solution type, required modules, and target timeline to produce a clear technical summary ready to share with the Velora ID engineering team.
+        </p>
+      </header>
+
+      <div class="brief-grid">
+        <form data-brief-form class="brief-panel">
+          <div class="brief-panel-head">
+            <span class="font-mono brief-step">01 / SYSTEM PARAMETERS</span>
+            <h2 class="font-heading brief-panel-title">Core Requirements</h2>
+          </div>
+
+          <div class="brief-field">
+            <label for="brief-name" class="brief-label">Project or Organization Name <span class="text-[#F97316]">*</span></label>
+            <input
+              id="brief-name"
+              name="projectName"
+              type="text"
+              required
+              placeholder="Example: Velora School & Finance Portal"
+              class="brief-input"
+            />
+          </div>
+
+          <div class="brief-row-2">
+            <div class="brief-field">
+              <label for="brief-type" class="brief-label">Solution Type</label>
+              <select id="brief-type" name="solutionType" class="brief-input">
+                <option value="Website & Company Profile">Website &amp; Company Profile</option>
+                <option value="Flutter Mobile App (Android/iOS)">Flutter Mobile App (Android/iOS)</option>
+                <option value="School / Pesantren Management System">School / Pesantren Management System</option>
+                <option value="ISP Billing & Network Management">ISP Billing &amp; Network Management</option>
+                <option value="Custom Web App / SaaS">Custom Web App / SaaS</option>
+              </select>
+            </div>
+
+            <div class="brief-field">
+              <label for="brief-timeline" class="brief-label">Target Release</label>
+              <select id="brief-timeline" name="timeline" class="brief-input">
+                <option value="2 - 4 Weeks (Rapid MVP)">2 – 4 Weeks (Rapid MVP)</option>
+                <option value="1 - 2 Months (Standard)">1 – 2 Months (Standard)</option>
+                <option value="3+ Months (Enterprise Scale)">3+ Months (Enterprise Scale)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="brief-field">
+            <label for="brief-users" class="brief-label">Primary Target Users</label>
+            <input
+              id="brief-users"
+              name="targetUsers"
+              type="text"
+              placeholder="Example: Finance admins, parents, and executive leadership"
+              class="brief-input"
+            />
+          </div>
+
+          <div class="brief-field">
+            <span class="brief-label">Modules &amp; Integrations (Optional)</span>
+            <div class="brief-chips" role="group" aria-label="Select system modules">
+              {moduleOptions.map((mod) => (
+                <label class="brief-chip">
+                  <input type="checkbox" name="modules" value={mod} class="sr-only" />
+                  <span>{mod}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+
+          <div class="brief-field">
+            <label for="brief-features" class="brief-label">Workflow Notes &amp; Specific Requirements <span class="text-[#F97316]">*</span></label>
+            <textarea
+              id="brief-features"
+              name="features"
+              rows={4}
+              required
+              placeholder="Describe your current workflow, bottlenecks to solve, or specific integrations needed..."
+              class="brief-input brief-textarea"
+            ></textarea>
+          </div>
+
+          <div class="brief-actions">
+            <button type="submit" class="brief-btn-primary">
+              Build Project Brief
+            </button>
+          </div>
+        </form>
+
+        <aside class="brief-preview-col">
+          <div class="brief-panel brief-sheet">
+            <div class="brief-sheet-top">
+              <div>
+                <span class="font-mono brief-step">02 / SUMMARY SHEET</span>
+                <h2 class="font-heading brief-panel-title">Technical Brief Preview</h2>
+              </div>
+              <button type="button" data-copy-brief class="brief-btn-copy">
+                Copy Text
+              </button>
+            </div>
+
+            <div class="brief-spec-meta">
+              <div class="brief-meta-row">
+                <span class="brief-meta-key">Recommended Stack</span>
+                <span class="brief-meta-val font-mono" data-spec-stack>Astro / Next.js · PostgreSQL</span>
+              </div>
+              <div class="brief-meta-row">
+                <span class="brief-meta-key">Delivery Window</span>
+                <span class="brief-meta-val font-mono" data-spec-phase>Discovery → Build → UAT</span>
+              </div>
+            </div>
+
+            <div class="brief-output-box" data-brief-output aria-live="polite">
+              <p class="brief-placeholder">
+                Fill in the parameters on the left and click <strong>Build Project Brief</strong> to generate a structured technical summary ready for the Velora ID team.
+              </p>
+            </div>
+
+            <p data-copy-status class="brief-status font-mono" role="status"></p>
+
+            <div class="brief-sheet-footer">
+              <a href="/en/contact" class="brief-btn-secondary">
+                Open Contact Form
+              </a>
+              <a
+                data-wa-link
+                href="https://wa.me/6285117776596?text=Hello%20Velora%20ID%2C%20I%20would%20like%20to%20discuss%20a%20digital%20project%20brief."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="brief-btn-wa"
+              >
+                Send via WhatsApp
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .brief-shell {
+    padding: 7.5rem 0 5rem;
+    min-height: 100vh;
+    background: #f8fafc;
+    color: #0f172a;
+  }
+
+  .brief-head {
+    max-width: 46rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .brief-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: #475569;
+    margin-bottom: 0.85rem;
+  }
+
+  .brief-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: #f97316;
+  }
+
+  .brief-title {
+    font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    color: #0f172a;
+    margin: 0 0 0.85rem;
+  }
+
+  .brief-lead {
+    font-size: 1.025rem;
+    line-height: 1.65;
+    color: #475569;
+    margin: 0;
+  }
+
+  .brief-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  @media (min-width: 1024px) {
+    .brief-grid {
+      grid-template-columns: 7fr 5fr;
+      gap: 2rem;
+    }
+  }
+
+  .brief-panel {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .brief-panel {
+      padding: 2rem;
+    }
+  }
+
+  .brief-panel-head,
+  .brief-sheet-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .brief-panel-head {
+    display: block;
+  }
+
+  .brief-step {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: #2563eb;
+    margin-bottom: 0.25rem;
+  }
+
+  .brief-panel-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+  }
+
+  .brief-row-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .brief-row-2 {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .brief-field {
+    display: grid;
+    gap: 0.45rem;
+  }
+
+  .brief-label {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #334155;
+  }
+
+  .brief-input {
+    width: 100%;
+    padding: 0.68rem 0.85rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 0.92rem;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+  }
+
+  .brief-input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+
+  .brief-textarea {
+    resize: vertical;
+    min-height: 112px;
+  }
+
+  .brief-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .brief-chip span {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.42rem 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  }
+
+  .brief-chip input:checked + span {
+    background: #eff6ff;
+    border-color: #2563eb;
+    color: #1d4ed8;
+    font-weight: 600;
+  }
+
+  .brief-chip input:focus-visible + span {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  .brief-btn-primary {
+    width: 100%;
+    padding: 0.8rem 1.25rem;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 0.94rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 160ms ease;
+  }
+
+  .brief-btn-primary:hover {
+    background: #1d4ed8;
+  }
+
+  .brief-preview-col {
+    position: sticky;
+    top: 6rem;
+  }
+
+  .brief-btn-copy {
+    padding: 0.42rem 0.8rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+
+  .brief-btn-copy:hover {
+    border-color: #2563eb;
+    background: #f8fafc;
+  }
+
+  .brief-spec-meta {
+    display: grid;
+    gap: 0.5rem;
+    padding: 0.85rem 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+  }
+
+  .brief-meta-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.78rem;
+  }
+
+  .brief-meta-key {
+    color: #64748b;
+  }
+
+  .brief-meta-val {
+    color: #0f172a;
+    font-weight: 600;
+    text-align: right;
+  }
+
+  .brief-output-box {
+    min-height: 210px;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: #1e293b;
+    white-space: pre-wrap;
+  }
+
+  .brief-placeholder {
+    color: #64748b;
+    margin: 0;
+    white-space: normal;
+  }
+
+  .brief-status {
+    margin: 0;
+    min-height: 1.1rem;
+    font-size: 0.75rem;
+    color: #2563eb;
+  }
+
+  .brief-sheet-footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  @media (min-width: 640px) {
+    .brief-sheet-footer {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .brief-btn-secondary,
+  .brief-btn-wa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 150ms ease, border-color 150ms ease;
+  }
+
+  .brief-btn-secondary {
+    background: #0f172a;
+    color: #ffffff;
+  }
+
+  .brief-btn-secondary:hover {
+    background: #1e293b;
+  }
+
+  .brief-btn-wa {
+    background: #ffffff;
+    color: #c2410c;
+    border: 1px solid #fdba74;
+  }
+
+  .brief-btn-wa:hover {
+    background: #fff7ed;
+    border-color: #f97316;
+  }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-brief-form]');
+  const output = document.querySelector<HTMLElement>('[data-brief-output]');
+  const copyBtn = document.querySelector<HTMLButtonElement>('[data-copy-brief]');
+  const copyStatus = document.querySelector<HTMLElement>('[data-copy-status]');
+  const stackEl = document.querySelector<HTMLElement>('[data-spec-stack]');
+  const phaseEl = document.querySelector<HTMLElement>('[data-spec-phase]');
+  const waLink = document.querySelector<HTMLAnchorElement>('[data-wa-link]');
+
+  const stackMap: Record<string, string> = {
+    'Website & Company Profile': 'Astro / Next.js · PostgreSQL · Tailwind',
+    'Flutter Mobile App (Android/iOS)': 'Flutter · REST/Go API · PostgreSQL',
+    'School / Pesantren Management System': 'Web ERP · PostgreSQL · WA & QRIS',
+    'ISP Billing & Network Management': 'Golang · MikroTik API · Flutter · PostgreSQL',
+    'Custom Web App / SaaS': 'TypeScript · Node/Go · PostgreSQL',
+  };
+
+  let latestBriefText = '';
+
+  form?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const fd = new FormData(form);
+    const projectName = String(fd.get('projectName') || '').trim();
+    const solutionType = String(fd.get('solutionType') || '').trim();
+    const timeline = String(fd.get('timeline') || '').trim();
+    const targetUsers = String(fd.get('targetUsers') || 'General users & internal admins').trim();
+    const features = String(fd.get('features') || '').trim();
+    const selectedModules = fd.getAll('modules').map((v) => String(v));
+
+    if (stackEl) stackEl.textContent = stackMap[solutionType] || 'Web / Mobile · PostgreSQL';
+    if (phaseEl) phaseEl.textContent = timeline;
+
+    const lines = [
+      `PROJECT: ${projectName}`,
+      `SOLUTION: ${solutionType}`,
+      `TARGET RELEASE: ${timeline}`,
+      `PRIMARY USERS: ${targetUsers}`,
+    ];
+    if (selectedModules.length > 0) {
+      lines.push('', 'SELECTED MODULES:', ...selectedModules.map((m) => `- ${m}`));
+    }
+    lines.push('', 'REQUIREMENTS & NOTES:', features);
+
+    latestBriefText = lines.join('\n');
+    if (output) output.textContent = latestBriefText;
+    if (copyStatus) copyStatus.textContent = 'Brief ready to copy or send via WhatsApp.';
+    if (waLink) {
+      const encoded = encodeURIComponent(`Hello Velora ID, here is my project brief:\n\n${latestBriefText}`);
+      waLink.href = `https://wa.me/6285117776596?text=${encoded}`;
+    }
+  });
+
+  copyBtn?.addEventListener('click', async () => {
+    if (!latestBriefText.trim()) {
+      if (copyStatus) copyStatus.textContent = 'Build the project brief first before copying.';
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(latestBriefText);
+      if (copyStatus) copyStatus.textContent = 'Brief copied to clipboard.';
+    } catch {
+      if (copyStatus) copyStatus.textContent = 'Please copy the brief text manually from the preview box.';
+    }
+  });
+</script>
