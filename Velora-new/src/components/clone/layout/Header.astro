@@ -1,6 +1,8 @@
 ---
 import { SHELL_DATA, type Lang } from '../../../data/clone/shell';
 import ServiceIcon from './ServiceIcon.astro';
+import { getServiceNavigation } from '../../../data/velora/services';
+import { getBrandSettings, brandWhatsAppUrl } from '../../../lib/velora/brand';
 import './layout.css';
 
 interface Props {
@@ -9,24 +11,32 @@ interface Props {
 }
 
 const { lang = 'id', alternateHref } = Astro.props;
-const copy = SHELL_DATA[lang];
+const brand = await getBrandSettings();
+const copy = {
+  ...SHELL_DATA[lang],
+  navLinks: SHELL_DATA[lang].navLinks
+    .filter(item => !item.href.endsWith('/kol-join'))
+    .map(item => ({ ...item, label: item.href.includes('ai-campaign-builder') ? (lang === 'en' ? 'Project Brief' : 'Brief Proyek') : item.label })),
+  whatsapp: { ...SHELL_DATA[lang].whatsapp, href: brandWhatsAppUrl(brand) },
+};
+const desktopServices = getServiceNavigation(lang);
 const langSwitchHref = alternateHref ?? copy.langSwitch.href;
 ---
 
 <header class="site-header" data-clone-header>
   <nav aria-label={copy.navAriaLabel} class="glass site-nav">
     <div class="site-nav-row">
-      <a class="site-logo-link" aria-label="Velora ID" href={copy.homeHref} style="display:inline-flex;align-items:center;gap:0.5rem;text-decoration:none;">
+      <a class="site-logo-link" aria-label={brand.name} href={copy.homeHref} style="display:inline-flex;align-items:center;gap:0.5rem;text-decoration:none;">
         <img
-          src="/uploads/velora/logo.webp"
-          alt="Velora ID"
+          src={brand.logoUrl}
+          alt={brand.name}
           width="36"
           height="36"
           class="site-logo-img"
           style="height:34px;width:34px;border-radius:8px;object-fit:contain;"
         />
         <span style="font-weight:800;font-size:1.125rem;letter-spacing:-0.03em;color:#0F172A;">
-          velora<span style="color:#2563EB;">.</span><span style="color:#F97316;">id</span>
+          Velora<span style="color:#2563EB;">.</span><span style="color:#F97316;">id</span>
         </span>
       </a>
 
@@ -57,7 +67,7 @@ const langSwitchHref = alternateHref ?? copy.langSwitch.href;
           </button>
           <div class="site-dropdown-wrap">
             <div class="glass-strong site-dropdown-panel">
-              {copy.services.map((service) => (
+              {desktopServices.map((service) => (
                 <a class="site-dropdown-link" href={service.href}>
                   <ServiceIcon id={service.id} size={40} />
                   <span>
@@ -183,7 +193,7 @@ const langSwitchHref = alternateHref ?? copy.langSwitch.href;
         </a>
       </li>
       <li class="site-mobile-group-label">{copy.servicesLabel}</li>
-      {copy.services.map((service) => (
+      {desktopServices.map((service) => (
         <li>
           <a class="site-mobile-link" href={service.href}>
             <ServiceIcon id={service.id} size={32} />
