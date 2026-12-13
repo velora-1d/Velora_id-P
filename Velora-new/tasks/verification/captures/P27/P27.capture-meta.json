@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-13T04:28:38.816Z",
+  "executablePath": "/usr/bin/chromium",
+  "clockFixture": "2026-12-12T10:00:00+07:00",
+  "freezeCss": true,
+  "maskSelectors": [],
+  "results": [
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/en/blog/tiktok-live-shopping-session-structure",
+      "viewport": {
+        "label": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 9261,
+        "title": "TikTok Live Shopping: How to Structure a Session That Sells"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P27/P27.local.desktop.full.png"
+        }
+      ]
+    },
+    {
+      "targetLabel": "local",
+      "targetUrl": "http://127.0.0.1:4329/en/blog/tiktok-live-shopping-session-structure",
+      "viewport": {
+        "label": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reducedMotion": "no-preference",
+      "docMetrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 14893,
+        "title": "TikTok Live Shopping: How to Structure a Session That Sells"
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "captures": [
+        {
+          "kind": "fullPage",
+          "scrollY": 0,
+          "file": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P27/P27.local.mobile.full.png"
+        }
+      ]
+    }
+  ]
+}
