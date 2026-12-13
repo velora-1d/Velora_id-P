@@ -1,71 +1,27 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import bottomData from '../../../../data/velora/home-bottom.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S10-process', 'process', lang, bottomData.process[lang]);
 
-const steps = isEn
-  ? [
-      {
-        num: '1',
-        title: 'Discovery call',
-        desc: 'Tell us about your business, goals and budget on WhatsApp or a video call.',
-        duration: '1 day',
-      },
-      {
-        num: '2',
-        title: 'Proposal',
-        desc: 'We send the scope, timeline and fees. You review before signing.',
-        duration: '2–3 days',
-      },
-      {
-        num: '3',
-        title: 'Execution',
-        desc: 'Content goes live on schedule, ads are optimised and progress is reported regularly.',
-        duration: 'Monthly',
-      },
-      {
-        num: '4',
-        title: 'Review & improve',
-        desc: 'An evaluation meeting: what worked, and what changes next month.',
-        duration: 'End of month',
-      },
-    ]
-  : [
-  {
-    num: '1',
-    title: 'Discovery call',
-    desc: 'Ceritakan bisnis, target, dan budget lewat WhatsApp atau video call.',
-    duration: '1 hari',
-  },
-  {
-    num: '2',
-    title: 'Proposal',
-    desc: 'Kami kirim ruang lingkup, timeline, dan biaya. Kamu review sebelum tanda tangan.',
-    duration: '2–3 hari',
-  },
-  {
-    num: '3',
-    title: 'Eksekusi',
-    desc: 'Konten tayang sesuai kalender, iklan dioptimasi, dan progres dilaporkan rutin.',
-    duration: 'Setiap bulan',
-  },
-  {
-    num: '4',
-    title: 'Review & perbaikan',
-    desc: 'Meeting evaluasi: apa yang berhasil, dan apa yang diubah untuk bulan depan.',
-    duration: 'Akhir bulan',
-  },
-];
+const steps = [0, 1, 2, 3].map((i) => ({
+  num: copy[`num${i}` as keyof typeof copy],
+  title: copy[`title${i}` as keyof typeof copy],
+  desc: copy[`desc${i}` as keyof typeof copy],
+  duration: copy[`duration${i}` as keyof typeof copy],
+}));
 ---
 
 <section class="s10-section" aria-labelledby="process-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">{isEn ? 'How it works' : 'Alur kerja'}</span>
+      <span class="eyebrow">{copy.eyebrow}</span>
       <h2 id="process-title" class="font-heading s02-title">
-        {isEn ? 'From the first chat to the monthly report' : 'Dari chat pertama sampai laporan bulanan'}
+        {copy.title}
       </h2>
     </div>
 

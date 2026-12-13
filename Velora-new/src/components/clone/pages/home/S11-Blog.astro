@@ -1,88 +1,33 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import bottomData from '../../../../data/velora/home-bottom.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S11-blog', 'blog', lang, bottomData.blog[lang]);
 
-const posts = isEn
-  ? [
-      {
-        img: '/uploads/media/home/en-tiktok-live-shopping-session-structure.webp',
-        category: 'TikTok Shop',
-        date: '27 November 2026',
-        readTime: '10 min read',
-        title: 'TikTok Live Shopping: How to Structure a Session That Sells',
-        excerpt:
-          'How to structure a TikTok live shopping session that sells: prep, opening, product demo, live-only promo, close, then review every session with data.',
-        href: '/en/blog/tiktok-live-shopping-session-structure',
-      },
-      {
-        img: '/uploads/media/home/en-what-is-a-creative-agency.webp',
-        category: 'Digital Marketing',
-        date: '20 November 2026',
-        readTime: '9 min read',
-        title: 'What Is a Creative Agency and When Does a Company Need One?',
-        excerpt:
-          'A creative agency turns business goals into ideas and finished communication. See what it covers, retainer vs project work, and when you need one.',
-        href: '/en/blog/what-is-a-creative-agency',
-      },
-      {
-        img: '/uploads/media/home/en-influencer-marketing-for-small-businesses.webp',
-        category: 'Influencer Marketing',
-        date: '17 November 2026',
-        readTime: '9 min read',
-        title: 'Influencer Marketing for Small Businesses on a Budget',
-        excerpt:
-          'Small businesses can start influencer marketing on a small budget: pick relevant nano creators, run a small test and track results with promo codes.',
-        href: '/en/blog/influencer-marketing-for-small-businesses',
-      },
-    ]
-  : [
-  {
-    img: '/uploads/media/home/id-struktur-live-shopping-tiktok.webp',
-    category: 'TikTok Shop',
-    date: '27 November 2026',
-    readTime: '9 menit baca',
-    title: 'Struktur Live Shopping TikTok: Susunan Sesi yang Menjual',
-    excerpt:
-      'Struktur live shopping TikTok yang menjual: persiapan, pembuka, demo produk, promo khusus live, penutupan, lalu evaluasi tiap sesi dengan data.',
-    href: '/blog/struktur-live-shopping-tiktok',
-  },
-  {
-    img: '/uploads/media/home/id-apa-itu-creative-agency.webp',
-    category: 'Digital Marketing',
-    date: '20 November 2026',
-    readTime: '8 menit baca',
-    title: 'Creative Agency Adalah: Fungsi dan Kapan Perusahaan Butuh',
-    excerpt:
-      'Creative agency adalah tim luar yang mengubah tujuan bisnis jadi ide dan materi komunikasi. Pahami lingkupnya, model retainer vs proyek, dan kapan butuh.',
-    href: '/blog/apa-itu-creative-agency',
-  },
-  {
-    img: '/uploads/media/home/id-influencer-marketing-untuk-ukm.webp',
-    category: 'Influencer Marketing',
-    date: '17 November 2026',
-    readTime: '8 menit baca',
-    title: 'Influencer Marketing untuk UKM: Mulai dengan Budget Kecil',
-    excerpt:
-      'Influencer marketing untuk UKM bisa dimulai dengan budget kecil: pilih nano influencer yang relevan, mulai dari uji kecil, dan ukur dengan kode promo.',
-    href: '/blog/influencer-marketing-untuk-ukm',
-  },
-];
+const posts = [0, 1, 2].map((i) => ({
+  img: copy[`image${i}` as keyof typeof copy],
+  category: copy[`category${i}` as keyof typeof copy],
+  date: copy[`date${i}` as keyof typeof copy],
+  readTime: copy[`readTime${i}` as keyof typeof copy],
+  title: copy[`title${i}` as keyof typeof copy],
+  excerpt: copy[`excerpt${i}` as keyof typeof copy],
+  href: copy[`href${i}` as keyof typeof copy],
+}));
 ---
 
 <section class="s11-section" aria-labelledby="blog-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">{isEn ? 'Insights' : 'Insight'}</span>
+      <span class="eyebrow">{copy.eyebrow}</span>
       <h2 id="blog-title" class="font-heading s02-title">
-        {isEn ? 'Latest from the Kaff Agency blog' : 'Terbaru dari Blog Kaff Agency'}
+        {copy.title}
       </h2>
       <p class="s03-cases-sub">
-        {isEn
-          ? 'Practical playbooks on social media, ads and creator marketing, from the campaigns we run every week.'
-          : 'Panduan praktis seputar sosial media, iklan, dan kreator marketing, dari kampanye yang kami jalankan setiap minggu.'}
+        {copy.subtitle}
       </p>
     </div>
 
@@ -109,7 +54,7 @@ const posts = isEn
             </h3>
             <p class="s11-excerpt">{post.excerpt}</p>
             <a href={post.href} class="s03-case-link">
-              {isEn ? 'Read article →' : 'Baca artikel →'}
+              {copy.readMore}
             </a>
           </div>
         </article>
@@ -117,8 +62,8 @@ const posts = isEn
     </div>
 
     <div class="s04-cta-wrap">
-      <a href={isEn ? '/en/blog' : '/blog'} class="btn btn-glass">
-        {isEn ? 'See all articles' : 'Lihat semua artikel'}
+      <a href={copy.allHref} class="btn btn-glass">
+        {copy.allCta}
       </a>
     </div>
   </div>

@@ -1,9 +1,12 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import bottomData from '../../../../data/velora/home-bottom.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S13-final-cta', 'finalCta', lang, bottomData.finalCta[lang]);
 ---
 
 <section class="s13-section" aria-labelledby="final-cta-title" data-s13-cta>
@@ -11,136 +14,66 @@ const isEn = lang === 'en';
     <div class="glass s13-box">
       <div class="s13-main">
         <h2 id="final-cta-title" class="font-heading s02-title" style="text-align: left;">
-          {isEn
-            ? 'Tell us your business goals, we’ll help you plan'
-            : 'Ceritakan target bisnis kamu, kami bantu susun rencananya'}
+          {copy.title}
         </h2>
         <p class="s13-sub">
-          {isEn
-            ? 'The first consultation is free with no commitment. During office hours we usually reply within 2 hours.'
-            : 'Konsultasi pertama gratis dan tanpa ikatan. Di jam kerja, biasanya kami balas dalam 2 jam.'}
+          {copy.subtitle}
         </p>
 
         <div class="s13-actions">
           <a
-            href="https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi"
+            href={copy.waHref}
             target="_blank"
             rel="noopener noreferrer"
             class="glass-lite s13-action-card"
           >
             <strong class="font-heading s13-action-title">
-              {isEn ? 'Chat with us on WhatsApp' : 'Chat langsung via WhatsApp'}
+              {copy.waTitle}
             </strong>
             <span class="s13-action-desc">
-              {isEn
-                ? 'Talk to our team about your needs and budget.'
-                : 'Ngobrol dengan tim kami soal kebutuhan dan budget kamu.'}
+              {copy.waDesc}
             </span>
             <span class="btn btn-primary btn-sm" style="margin-top: 0.75rem; width: fit-content;">
-              {isEn ? 'Chat on WhatsApp' : 'Chat WhatsApp sekarang'}
+              {copy.waCta}
             </span>
           </a>
 
-          <a href={isEn ? '/en/ai-campaign-builder' : '/ai-campaign-builder'} class="glass-lite s13-action-card">
+          <a href={copy.contactHref} class="glass-lite s13-action-card">
             <strong class="font-heading s13-action-title">
-              {isEn ? 'Try the AI Campaign Builder first' : 'Coba AI Campaign Builder dulu'}
+              {copy.contactTitle}
             </strong>
             <span class="s13-action-desc">
-              {isEn
-                ? 'Get a draft strategy in about 3 minutes, before talking to the team.'
-                : 'Dapat draft strategi dalam sekitar 3 menit, sebelum ngobrol dengan tim.'}
+              {copy.contactDesc}
             </span>
             <span class="btn btn-glass btn-sm" style="margin-top: 0.75rem; width: fit-content;">
-              {isEn ? 'Try the AI Builder' : 'Coba AI Builder'}
+              {copy.contactCta}
             </span>
           </a>
         </div>
       </div>
 
       <aside class="s13-promo">
-        <span class="s13-promo-badge">{isEn ? 'YEAR-END PROMO 2026' : 'PROMO AKHIR TAHUN 2026'}</span>
+        <span class="s13-promo-badge">{copy.asideBadge}</span>
         <h3 class="font-heading s13-promo-title">
-          {isEn ? 'Bonuses for the 6-month social media package' : 'Bonus untuk paket social media 6 bulan'}
+          {copy.asideTitle}
         </h3>
         <ul class="s13-promo-list">
-          {
-            isEn ? (
-              <>
-                <li>Free KOL management worth <strong>IDR 1.5M</strong></li>
-                <li>15% off when you pay 6 months upfront</li>
-                <li>Free 60-minute strategy call worth <strong>IDR 500K</strong> for the first 10 clients</li>
-              </>
-            ) : (
-              <>
-                <li>Gratis KOL management senilai <strong>Rp 1,5 juta</strong></li>
-                <li>Diskon 15% untuk pembayaran 6 bulan di muka</li>
-                <li>Gratis strategy call 60 menit senilai <strong>Rp 500 ribu</strong> untuk 10 klien pertama</li>
-              </>
-            )
-          }
+          <li>{copy.asideItem0}</li>
+          <li>{copy.asideItem1}</li>
+          <li>{copy.asideItem2}</li>
+          <li>{copy.asideItem3}</li>
         </ul>
-        <p class="s13-promo-deadline">
-          {isEn ? 'Ends 31 December 2026, 23:59 WIB' : 'Promo berakhir 31 Desember 2026, 23.59 WIB'}
-        </p>
-
-        <div class="s13-countdown" data-countdown-target="2026-12-31T23:59:00+07:00">
-          <div class="s13-cd-box">
-            <strong data-cd-days>--</strong>
-            <span>{isEn ? 'Days' : 'Hari'}</span>
-          </div>
-          <div class="s13-cd-box">
-            <strong data-cd-hours>--</strong>
-            <span>{isEn ? 'Hours' : 'Jam'}</span>
-          </div>
-          <div class="s13-cd-box">
-            <strong data-cd-mins>--</strong>
-            <span>{isEn ? 'Minutes' : 'Menit'}</span>
-          </div>
-          <div class="s13-cd-box">
-            <strong data-cd-secs>--</strong>
-            <span>{isEn ? 'Seconds' : 'Detik'}</span>
-          </div>
-        </div>
 
         <div class="s13-promo-foot">
-          <span class="s13-slots">{isEn ? 'Slots left' : 'Slot tersisa'} <strong>4 / 10</strong></span>
+          <span class="s13-slots">{copy.asideStatus}</span>
           <a
-            href="https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20ambil%20promo%20akhir%20tahun"
-            target="_blank"
-            rel="noopener noreferrer"
+            href={copy.emailHref}
             class="btn btn-primary btn-sm"
           >
-            {isEn ? 'Claim the promo on WhatsApp' : 'Ambil promo via WhatsApp'}
+            {copy.asideCta}
           </a>
         </div>
       </aside>
     </div>
   </div>
 </section>
-
-<script>
-  const cdWrap = document.querySelector<HTMLElement>('[data-countdown-target]');
-  if (cdWrap && cdWrap.dataset.bound !== 'true') {
-    cdWrap.dataset.bound = 'true';
-    const targetMs = new Date(cdWrap.dataset.countdownTarget ?? '').getTime();
-    const dEl = cdWrap.querySelector<HTMLElement>('[data-cd-days]');
-    const hEl = cdWrap.querySelector<HTMLElement>('[data-cd-hours]');
-    const mEl = cdWrap.querySelector<HTMLElement>('[data-cd-mins]');
-    const sEl = cdWrap.querySelector<HTMLElement>('[data-cd-secs]');
-
-    const update = () => {
-      const diff = Math.max(0, targetMs - Date.now());
-      const days = Math.floor(diff / 86400000);
-      const hours = Math.floor((diff % 86400000) / 3600000);
-      const mins = Math.floor((diff % 3600000) / 60000);
-      const secs = Math.floor((diff % 60000) / 1000);
-      if (dEl) dEl.textContent = String(days).padStart(2, '0');
-      if (hEl) hEl.textContent = String(hours).padStart(2, '0');
-      if (mEl) mEl.textContent = String(mins).padStart(2, '0');
-      if (sEl) sEl.textContent = String(secs).padStart(2, '0');
-    };
-
-    update();
-    window.setInterval(update, 1000);
-  }
-</script>
