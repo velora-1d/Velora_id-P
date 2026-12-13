@@ -1,0 +1,7 @@
+---
+import ServiceDetailView from '../../../components/velora/ServiceDetailView.astro';
+import { SERVICE_GROUPS } from '../../../data/velora/services';
+const group = SERVICE_GROUPS.find(item => item.enSlug === Astro.params.slug);
+if (!group) return new Response('Page not found.', { status: 404 });
+---
+<ServiceDetailView lang="en" group={group} />

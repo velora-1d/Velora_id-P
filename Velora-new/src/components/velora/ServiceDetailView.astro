@@ -1,0 +1,1319 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SERVICE_GROUPS, serviceHref } from '../../data/velora/services';
+import type { Lang } from '../../data/clone/shell';
+
+type ServiceGroup = (typeof SERVICE_GROUPS)[number];
+
+interface Props {
+  lang: Lang;
+  group: ServiceGroup;
+}
+
+interface BilingualText {
+  id: string;
+  en: string;
+}
+
+interface ServiceItemDetail {
+  id: string;
+  title: BilingualText;
+  tag: string;
+  description: BilingualText;
+  deliverables: { id: string[]; en: string[] };
+}
+
+interface GroupDetailContent {
+  badge: string;
+  tagline: BilingualText;
+  heroSummary: BilingualText;
+  highlights: { id: string[]; en: string[] };
+  services: ServiceItemDetail[];
+  faqs: { q: BilingualText; a: BilingualText }[];
+}
+
+const { lang, group } = Astro.props;
+const isEn = lang === 'en';
+const contactHref = isEn ? '/en/contact' : '/kontak';
+const portfolioHref = isEn ? '/en/portfolio' : '/portfolio';
+const homeHref = isEn ? '/en' : '/';
+const groupTitle = isEn ? group.enTitle : group.title;
+
+const GROUP_CONTENT: Record<string, GroupDetailContent> = {
+  'deploy-domain-server': {
+    badge: 'FAST_TRACK',
+    tagline: {
+      id: 'Online Dalam Hitungan Jam, Stabil untuk Produksi',
+      en: 'Live Within Hours, Hardened for Production',
+    },
+    heroSummary: {
+      id: 'Solusi cepat dan terstruktur untuk peluncuran website mendesak, setup VPS, konfigurasi domain & SSL Cloudflare, hingga troubleshooting server tanpa downtime.',
+      en: 'Fast, structured engineering for urgent launches, VPS provisioning, custom domain & Cloudflare SSL setup, and zero-downtime server troubleshooting.',
+    },
+    highlights: {
+      id: ['Setup Nginx / Caddy / PM2 / Docker', 'Cloudflare DNS & SSL Grade A+', 'Firewall UFW & Hardening SSH', 'Backup & Monitoring Log'],
+      en: ['Nginx / Caddy / PM2 / Docker Setup', 'Cloudflare DNS & Grade A+ SSL', 'UFW Firewall & SSH Hardening', 'Automated Backup & Log Monitoring'],
+    },
+    services: [
+      {
+        id: 'deploy-setup-vps',
+        title: { id: 'Deploy & Setup VPS', en: 'Deploy & VPS Setup' },
+        tag: 'Instant Launch',
+        description: {
+          id: 'Laravel, Next.js, Node.js, maupun Go langsung online di VPS atau Cloud pilihan Anda dengan konfigurasi produksi yang rapi.',
+          en: 'Deploy Laravel, Next.js, Node.js, or Go directly to your VPS or cloud provider with clean production configuration.',
+        },
+        deliverables: {
+          id: ['Provisioning runtime, reverse proxy & process manager', 'Konfigurasi environment variable & database', 'Pipeline build & verifikasi endpoint live'],
+          en: ['Runtime, reverse proxy & process manager setup', 'Environment variables & database configuration', 'Build pipeline & live endpoint verification'],
+        },
+      },
+      {
+        id: 'website-demo-presentasi',
+        title: { id: 'Website Demo & Presentasi', en: 'Demo & Presentation Websites' },
+        tag: 'Public Link',
+        description: {
+          id: 'Domain custom atau subdomain aktif dan siap diakses publik untuk kebutuhan pitching klien, sidang, atau demo stakeholder.',
+          en: 'Active custom domain or subdomain ready for public access—ideal for client pitching, academic defense, or stakeholder demos.',
+        },
+        deliverables: {
+          id: ['Link HTTPS publik siap presentasi', 'Seeding data contoh agar tampilan realistis', 'Uptime stabil selama masa presentasi'],
+          en: ['Public HTTPS link ready to present', 'Sample data seeding for realistic previews', 'Stable uptime throughout presentation window'],
+        },
+      },
+      {
+        id: 'domain-custom-ssl',
+        title: { id: 'Domain Custom & SSL', en: 'Custom Domain & SSL' },
+        tag: 'Security A+',
+        description: {
+          id: 'Konfigurasi DNS Cloudflare, sertifikat SSL HTTPS Grade A+, redirect www/non-www, dan enkripsi end-to-end.',
+          en: 'Cloudflare DNS configuration, Grade A+ HTTPS SSL certificates, canonical redirects, and end-to-end encryption.',
+        },
+        deliverables: {
+          id: ['Record DNS A, CNAME, MX & TXT terverifikasi', 'SSL otomatis & HSTS security headers', 'Proteksi DDoS dasar & caching edge Cloudflare'],
+          en: ['Verified A, CNAME, MX & TXT DNS records', 'Automated SSL renewal & HSTS headers', 'Basic DDoS protection & Cloudflare edge caching'],
+        },
+      },
+      {
+        id: 'maintenance-troubleshooting',
+        title: { id: 'Maintenance & Troubleshooting', en: 'Maintenance & Troubleshooting' },
+        tag: 'Zero Downtime',
+        description: {
+          id: 'Audit error log, perbaikan bug mendesak, optimasi penggunaan CPU/RAM server, serta jadwal backup berkala.',
+          en: 'Error log audits, urgent bug fixes, server CPU/RAM optimization, and scheduled automated backups.',
+        },
+        deliverables: {
+          id: ['Root-cause analysis log server & aplikasi', 'Patching error 502/500 & memory leak', 'Jadwal backup database & snapshot rutin'],
+          en: ['Server & application log root-cause analysis', '502/500 error & memory leak patching', 'Scheduled database & snapshot backups'],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { id: 'Berapa lama proses deploy hingga website bisa diakses?', en: 'How fast can a website be deployed and live?' },
+        a: {
+          id: 'Untuk codebase yang sudah siap build, proses setup VPS, domain, dan SSL umumnya selesai dalam 2–6 jam kerja.',
+          en: 'For build-ready codebases, VPS provisioning, domain routing, and SSL setup typically complete within 2–6 business hours.',
+        },
+      },
+      {
+        q: { id: 'Apakah saya mendapatkan akses penuh ke VPS dan domain?', en: 'Do I retain full ownership of the VPS and domain?' },
+        a: {
+          id: 'Ya. Seluruh akun cloud, VPS, domain, dan source code tetap 100% atas nama dan kendali Anda.',
+          en: 'Yes. All cloud, VPS, domain, and source code assets remain 100% under your ownership and control.',
+        },
+      },
+      {
+        q: { id: 'Bisa bantu migrasi dari shared hosting ke VPS tanpa downtime?', en: 'Can you migrate from shared hosting to a VPS with zero downtime?' },
+        a: {
+          id: 'Bisa. Kami menyiapkan server baru hingga lolos uji staging terlebih dahulu sebelum DNS dialihkan.',
+          en: 'Yes. We provision and verify the new server in staging before switching DNS records.',
+        },
+      },
+    ],
+  },
+  'website-company-profile': {
+    badge: 'HIGH_CONVERSION',
+    tagline: {
+      id: 'Kredibilitas Bisnis & UMKM Berkecepatan Tinggi',
+      en: 'High-Speed Credibility for Growing Businesses',
+    },
+    heroSummary: {
+      id: 'Website representasi resmi dan landing page dengan desain bespoke, performa Core Web Vitals tinggi, struktur SEO rapi, dan alur konversi langsung ke WhatsApp.',
+      en: 'Official company profile websites and conversion-focused landing pages built with bespoke UI, strong Core Web Vitals, clean SEO structure, and direct WhatsApp flows.',
+    },
+    highlights: {
+      id: ['Desain Responsif Mobile-First', 'Skor Performa & SEO Optimal', 'Integrasi WhatsApp Direct CTA', '100% Hak Milik Source Code'],
+      en: ['Mobile-First Responsive UI', 'Optimized Speed & SEO Structure', 'Direct WhatsApp Conversion CTA', '100% Source Code Ownership'],
+    },
+    services: [
+      {
+        id: 'company-profile-premium',
+        title: { id: 'Company Profile Premium', en: 'Premium Company Profile' },
+        tag: 'SEO Optimized',
+        description: {
+          id: 'Desain bespoke modern, copywriting persuasif, halaman layanan & portofolio terstruktur, serta terintegrasi WhatsApp direct.',
+          en: 'Modern bespoke design, persuasive copy, structured service & portfolio pages, and direct WhatsApp lead capture.',
+        },
+        deliverables: {
+          id: ['Halaman Beranda, Tentang, Layanan, Portofolio & Kontak', 'Struktur heading, meta tag & OpenGraph siap indeks', 'Desain adaptif desktop, tablet, dan mobile'],
+          en: ['Home, About, Services, Portfolio & Contact pages', 'Index-ready headings, meta tags & OpenGraph', 'Adaptive desktop, tablet, and mobile layouts'],
+        },
+      },
+      {
+        id: 'high-converting-landing-page',
+        title: { id: 'High-Converting Landing Page', en: 'High-Converting Landing Page' },
+        tag: 'Fast Load',
+        description: {
+          id: 'Struktur halaman yang dirancang khusus untuk kampanye iklan atau produk unggulan guna mengubah pengunjung menjadi prospek.',
+          en: 'Purpose-built campaign and product pages engineered to turn ad traffic and organic visitors into qualified leads.',
+        },
+        deliverables: {
+          id: ['Hierarki visual fokus CTA & social proof', 'Waktu muat ringan untuk traffic iklan mobile', 'Tracking event klik tombol & formulir'],
+          en: ['CTA-focused visual hierarchy & social proof', 'Lightweight load times for mobile ad traffic', 'Button click & form conversion event tracking'],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { id: 'Apakah desainnya memakai template pasaran?', en: 'Do you use generic off-the-shelf templates?' },
+        a: {
+          id: 'Tidak. Setiap layout disesuaikan dengan identitas brand, target audiens, dan alur konversi bisnis Anda.',
+          en: 'No. Every layout is tailored to your brand identity, target audience, and business conversion goals.',
+        },
+      },
+      {
+        q: { id: 'Apakah tersedia versi bilingual Indonesia & Inggris?', en: 'Can the website support both Indonesian and English?' },
+        a: {
+          id: 'Ya, kami dapat membangun struktur rute bilingual (/ dan /en) yang rapi untuk SEO lokal maupun internasional.',
+          en: 'Yes, we can build clean bilingual routing (/ and /en) optimized for both local and international search.',
+        },
+      },
+      {
+        q: { id: 'Bagaimana jika nanti ingin update konten sendiri?', en: 'What if we want to update content ourselves later?' },
+        a: {
+          id: 'Anda bisa menambah modul Dashboard CMS atau meminta dokumentasi pengelolaan konten yang mudah diikuti tim internal.',
+          en: 'You can pair it with our Admin CMS module or receive clear handover docs for your internal team.',
+        },
+      },
+    ],
+  },
+  'dashboard-cms-integrasi': {
+    badge: 'INTEGRATION',
+    tagline: {
+      id: 'Kendali Penuh Konten, Formulir & Alur Data',
+      en: 'Full Control Over Content, Forms & Data Pipelines',
+    },
+    heroSummary: {
+      id: 'Bangun panel admin yang mudah dipakai tim operasional serta hubungkan formulir publik langsung ke database, Google Sheets, WhatsApp, dan email secara otomatis.',
+      en: 'Build intuitive admin panels for your operations team and connect public forms directly to databases, Google Sheets, WhatsApp, and email automatically.',
+    },
+    highlights: {
+      id: ['Role-Based Access Control (RBAC)', 'CRUD Konten & Media Terpusat', 'Sinkronisasi Form ke Sheets/WA', 'Validasi Input & Keamanan API'],
+      en: ['Role-Based Access Control (RBAC)', 'Centralized Content & Media CRUD', 'Form Sync to Sheets & WhatsApp', 'Input Validation & API Security'],
+    },
+    services: [
+      {
+        id: 'dashboard-admin-cms',
+        title: { id: 'Dashboard Admin & CMS', en: 'Admin Dashboard & CMS' },
+        tag: 'Easy Control',
+        description: {
+          id: 'Kelola banner, portofolio, layanan, harga, dan artikel blog secara mandiri melalui panel admin yang bersih dan aman.',
+          en: 'Manage banners, portfolios, services, pricing, and blog articles independently through a clean, secure admin panel.',
+        },
+        deliverables: {
+          id: ['Autentikasi admin & pembatasan hak akses', 'Editor konten, upload media & status publish', 'Audit log perubahan data penting'],
+          en: ['Admin authentication & role permissions', 'Content editor, media upload & publish workflow', 'Change history & activity visibility'],
+        },
+      },
+      {
+        id: 'integrasi-formulir-data',
+        title: { id: 'Integrasi Formulir & Data', en: 'Form & Data Integration' },
+        tag: 'Instant Sync',
+        description: {
+          id: 'Hubungkan form pendaftaran atau kontak ke Google Sheets, WhatsApp, database, dan notifikasi email seketika.',
+          en: 'Connect registration and inquiry forms to Google Sheets, WhatsApp, databases, and email notifications in real time.',
+        },
+        deliverables: {
+          id: ['Validasi input sisi server & proteksi spam', 'Webhook real-time ke spreadsheet atau CRM', 'Notifikasi instan ke tim sales/admin'],
+          en: ['Server-side validation & spam protection', 'Real-time webhooks to spreadsheets or CRM', 'Instant alerts for sales and admin teams'],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { id: 'Apakah dashboard bisa dibatasi per peran staf?', en: 'Can dashboard access be restricted by staff role?' },
+        a: {
+          id: 'Bisa. Kami menerapkan otorisasi berbasis role di backend sehingga setiap staf hanya mengakses modul sesuai tugasnya.',
+          en: 'Yes. We enforce backend role-based authorization so each staff member only accesses their assigned modules.',
+        },
+      },
+      {
+        q: { id: 'Data formulir bisa diekspor ke Excel atau Google Sheets?', en: 'Can form submissions be exported to Excel or Google Sheets?' },
+        a: {
+          id: 'Ya, data bisa tersinkron otomatis ke Google Sheets secara real-time maupun diekspor dalam format CSV/XLSX.',
+          en: 'Yes, submissions can sync automatically to Google Sheets in real time and export cleanly to CSV/XLSX.',
+        },
+      },
+    ],
+  },
+  'bendahara-payment': {
+    badge: 'FINTECH_SPP',
+    tagline: {
+      id: 'Tagihan Otomatis, Rekonsiliasi Real-Time & Akuntabel',
+      en: 'Automated Billing, Real-Time Reconciliation & Auditability',
+    },
+    heroSummary: {
+      id: 'Sistem keuangan pendidikan dan integrasi payment gateway (QRIS, Virtual Account, e-wallet) untuk memangkas pencatatan manual bendahara dan mempercepat verifikasi pembayaran.',
+      en: 'School financial management and payment gateway integration (QRIS, Virtual Account, e-wallets) to eliminate manual bookkeeping and automate payment verification.',
+    },
+    highlights: {
+      id: ['Tagihan SPP & Non-SPP Terjadwal', 'QRIS, Virtual Account & E-Wallet', 'Webhook Terverifikasi Signature', 'Notifikasi Lunas via WhatsApp'],
+      en: ['Scheduled Tuition & Fee Billing', 'QRIS, Virtual Account & E-Wallets', 'Signature-Verified Webhooks', 'Automated WhatsApp Receipts'],
+    },
+    services: [
+      {
+        id: 'sistem-bendahara-spp',
+        title: { id: 'Sistem Bendahara & SPP', en: 'School Fees & Treasury System' },
+        tag: 'Multi-Channel VA',
+        description: {
+          id: 'Generate tagihan bulanan otomatis, pengingat WhatsApp ke wali santri/siswa, dan laporan tunggakan serta kas secara real-time.',
+          en: 'Automated monthly invoices, WhatsApp reminders for parents/guardians, and real-time arrears and cashflow reports.',
+        },
+        deliverables: {
+          id: ['Master komponen biaya, diskon & beasiswa', 'Invoice per santri/siswa & histori pembayaran', 'Rekap kas harian, bulanan & ekspor laporan'],
+          en: ['Fee components, discounts & scholarship rules', 'Per-student invoices & payment history', 'Daily/monthly cash reports & exports'],
+        },
+      },
+      {
+        id: 'integrasi-payment-gateway',
+        title: { id: 'Integrasi Payment Gateway', en: 'Payment Gateway Integration' },
+        tag: 'Auto Verify',
+        description: {
+          id: 'Terima QRIS, Virtual Account bank nasional, & e-wallet otomatis via Midtrans atau Xendit dengan validasi webhook aman.',
+          en: 'Accept QRIS, national Virtual Accounts, and e-wallets automatically via Midtrans or Xendit with secure webhook validation.',
+        },
+        deliverables: {
+          id: ['Integrasi Midtrans / Xendit sandbox hingga production', 'Verifikasi signature webhook & pencegahan replay', 'Status transaksi sinkron otomatis tanpa cek mutasi manual'],
+          en: ['Midtrans / Xendit integration from sandbox to live', 'Webhook signature verification & replay protection', 'Automatic status sync without manual bank checks'],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { id: 'Apakah pembayaran tetap bisa dicatat manual jika wali bayar tunai?', en: 'Can cash payments still be recorded manually by the treasurer?' },
+        a: {
+          id: 'Tentu. Bendahara dapat mencatat pembayaran tunai maupun transfer manual di loket, dan sistem tetap menerbitkan kuitansi resmi.',
+          en: 'Yes. Treasurers can record cash or manual counter transfers while issuing the exact same official receipt.',
+        },
+      },
+      {
+        q: { id: 'Bagaimana keamanan integrasi webhook payment gateway?', en: 'How is payment gateway webhook security handled?' },
+        a: {
+          id: 'Setiap callback diverifikasi signature key-nya di backend, dicek idempotency-nya, dan nominalnya dicocokkan dengan tagihan database.',
+          en: 'Every callback undergoes backend signature verification, idempotency checks, and server-side amount validation.',
+        },
+      },
+    ],
+  },
+  'sekretariat-santri': {
+    badge: 'ADMIN_CORE',
+    tagline: {
+      id: 'Database Induk Santri, Kartu & Arsip Digital Rapi',
+      en: 'Unified Student Registry, ID Cards & Digital Archives',
+    },
+    heroSummary: {
+      id: 'Sentralisasi data induk santri/siswa, pencatatan mutasi, perizinan, dan pengelolaan berkas digital agar sekretariat lembaga bekerja cepat tanpa tumpukan map fisik.',
+      en: 'Centralize student master records, transfers, permissions, and digital documents so school and pesantren secretariats operate without paper bottlenecks.',
+    },
+    highlights: {
+      id: ['Buku Induk Santri Terpusat', 'Cetak Kartu Santri & QR Code', 'Riwayat Mutasi, Kamar & Kelas', 'Arsip Berkas Digital Aman'],
+      en: ['Centralized Student Master Registry', 'Printable Student ID & QR Cards', 'Class, Dorm & Transfer History', 'Secure Digital Document Archive'],
+    },
+    services: [
+      {
+        id: 'sistem-sekretariat-santri',
+        title: { id: 'Sistem Sekretariat & Santri', en: 'Secretariat & Student Administration' },
+        tag: 'Master Database',
+        description: {
+          id: 'Database master santri/siswa lengkap dengan fitur import data, cetak kartu ber-QR, pencatatan mutasi, dan rekam berkas digital.',
+          en: 'Comprehensive student master database with bulk import, QR ID card printing, transfer tracking, and digital document records.',
+        },
+        deliverables: {
+          id: ['Profil lengkap santri, wali, kelas & asrama', 'Generator kartu identitas & surat keterangan', 'Upload & pencarian berkas KK, akta, serta ijazah'],
+          en: ['Complete student, guardian, class & dorm profiles', 'ID card & official letter generator', 'Searchable digital uploads for certificates & records'],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { id: 'Apakah data santri lama dari Excel bisa langsung diimpor?', en: 'Can existing student records in Excel be imported directly?' },
+        a: {
+          id: 'Ya, kami menyediakan fitur impor massal berbasis template Excel/CSV lengkap dengan validasi sebelum data disimpan.',
+          en: 'Yes, we provide bulk Excel/CSV import with pre-save validation so existing records migrate cleanly.',
+        },
+      },
+      {
+        q: { id: 'Apakah modul sekretariat bisa dihubungkan ke bendahara nanti?', en: 'Can the secretariat module connect to billing later?' },
+        a: {
+          id: 'Bisa. Data induk santri dirancang modular sehingga langsung terhubung ke sistem bendahara SPP maupun akademik.',
+          en: 'Yes. The student registry is modular and connects seamlessly with our tuition billing and academic systems.',
+        },
+      },
+    ],
+  },
+  'akademik-terpadu': {
+    badge: 'FLAGSHIP_SYSTEM',
+    tagline: {
+      id: 'Tata Kelola Akademik & Ekosistem Lembaga All-in-One',
+      en: 'Academic Governance & All-in-One Institutional Suite',
+    },
+    heroSummary: {
+      id: 'Solusi enterprise untuk pengelolaan nilai, absensi, E-Rapor Kurikulum Merdeka, hingga integrasi penuh seluruh unit lembaga dalam satu ekosistem RBAC.',
+      en: 'Enterprise-grade systems for grading, attendance, Merdeka Curriculum digital report cards, and full multi-department institutional integration with strict RBAC.',
+    },
+    highlights: {
+      id: ['Penilaian & E-Rapor Kurikulum Merdeka', 'Multi-Role RBAC Antar Departemen', 'Portal Guru, Wali & Pimpinan', 'Arsip Nilai & Audit Trail Aman'],
+      en: ['Merdeka Curriculum Grading & E-Report', 'Cross-Department Multi-Role RBAC', 'Teacher, Parent & Leadership Portals', 'Tamper-Safe Grade Archives'],
+    },
+    services: [
+      {
+        id: 'sistem-pendidikan-erapor',
+        title: { id: 'Sistem Pendidikan & E-Rapor', en: 'Education & Digital Report System' },
+        tag: 'Digital Report',
+        description: {
+          id: 'Pengelolaan jadwal, absensi, penilaian Kurikulum Merdeka, cetak rapor instan format PDF, dan arsip nilai yang aman.',
+          en: 'Manage schedules, attendance, Merdeka Curriculum assessments, instant PDF report cards, and secure grade archives.',
+        },
+        deliverables: {
+          id: ['Input nilai guru per mapel & capaian kompetensi', 'Cetak E-Rapor PDF siap tanda tangan', 'Rekap absensi & ledger nilai per semester'],
+          en: ['Per-subject teacher grading & competency tracking', 'Print-ready PDF report cards', 'Semester attendance summaries & grade ledgers'],
+        },
+      },
+      {
+        id: 'sistem-terpadu-all-in-one',
+        title: { id: 'Sistem Terpadu (All-in-One)', en: 'Integrated All-in-One Suite' },
+        tag: 'Full Suite',
+        description: {
+          id: 'Integrasi penuh sekretariat, bendahara SPP, akademik, asrama, hingga dashboard pimpinan dengan hak akses multi-role (RBAC).',
+          en: 'Full integration across secretariat, tuition treasury, academics, dorms, and executive dashboards with multi-role RBAC.',
+        },
+        deliverables: {
+          id: ['Satu sumber kebenaran data antar departemen', 'Hak akses terpisah: Admin, Guru, Bendahara, Wali', 'Dashboard eksekutif untuk monitoring yayasan'],
+          en: ['Single source of truth across departments', 'Separated access: Admin, Teacher, Treasurer, Guardian', 'Executive dashboard for foundation leadership'],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { id: 'Apakah format E-Rapor bisa mengikuti format khas sekolah/pesantren?', en: 'Can the E-Report layout match our school or pesantren format?' },
+        a: {
+          id: 'Bisa. Template cetak rapor PDF disesuaikan dengan kop surat, struktur penilaian, dan tanda tangan lembaga Anda.',
+          en: 'Yes. PDF report card templates are customized to your institution letterhead, grading structure, and signature blocks.',
+        },
+      },
+      {
+        q: { id: 'Apakah tersedia pelatihan penggunaan untuk guru dan staf?', en: 'Do you provide onboarding training for teachers and staff?' },
+        a: {
+          id: 'Ya, setiap implementasi sistem terpadu disertai panduan penggunaan dan sesi onboarding bagi operator serta guru.',
+          en: 'Yes, every integrated deployment includes user guides and onboarding sessions for operators and teachers.',
+        },
+      },
+    ],
+  },
+  'otomasi-seo-audit': {
+    badge: 'AUTOMATION_HUB',
+    tagline: {
+      id: 'Otomasi Operasional, Visibilitas Google & Kode Teruji',
+      en: 'Operational Automation, Search Visibility & Hardened Code',
+    },
+    heroSummary: {
+      id: 'Tingkatkan efisiensi komunikasi dengan bot WhatsApp, perkuat peringkat pencarian Google melalui Schema.org, dan pastikan aplikasi Anda bebas celah keamanan.',
+      en: 'Automate customer and billing notifications via WhatsApp, boost Google visibility with technical Schema.org, and harden your codebase against security vulnerabilities.',
+    },
+    highlights: {
+      id: ['WhatsApp API & Notifikasi 24/7', 'Structured Data JSON-LD & Sitemap', 'Audit OWASP & Query Sanitization', 'Optimasi Core Web Vitals'],
+      en: ['24/7 WhatsApp API & Alerts', 'JSON-LD Structured Data & Sitemaps', 'OWASP Audit & Query Sanitization', 'Core Web Vitals Optimization'],
+    },
+    services: [
+      {
+        id: 'whatsapp-bot-notifikasi',
+        title: { id: 'WhatsApp Bot & Notifikasi', en: 'WhatsApp Bot & Notifications' },
+        tag: 'API Gateway',
+        description: {
+          id: 'Kirim notifikasi transaksi, pengingat jatuh tempo, OTP, dan auto-reply layanan informasi secara otomatis 24/7.',
+          en: 'Send transaction receipts, due-date reminders, OTPs, and 24/7 automated information replies via WhatsApp gateway.',
+        },
+        deliverables: {
+          id: ['Integrasi gateway WhatsApp dengan retry queue', 'Template pesan dinamis & webhook status kirim', 'Auto-responder berbasis menu/kata kunci'],
+          en: ['WhatsApp gateway integration with retry queues', 'Dynamic message templates & delivery webhooks', 'Menu and keyword-based auto-responders'],
+        },
+      },
+      {
+        id: 'teknis-seo-schema',
+        title: { id: 'Teknis SEO & Schema.org', en: 'Technical SEO & Schema.org' },
+        tag: 'Top Ranking',
+        description: {
+          id: 'Optimasi struktur HTML semantik, sitemap XML, canonical, dan structured data JSON-LD untuk visibilitas pencarian Google.',
+          en: 'Semantic HTML structure, XML sitemaps, canonical tags, and JSON-LD structured data for stronger Google search visibility.',
+        },
+        deliverables: {
+          id: ['Implementasi JSON-LD Organization, Service & FAQ', 'Perbaikan meta tag, canonical & robots.txt', 'Audit kecepatan muat & struktur heading'],
+          en: ['JSON-LD Organization, Service & FAQ markup', 'Meta tags, canonical & robots.txt fixes', 'Load-speed & heading-hierarchy audit'],
+        },
+      },
+      {
+        id: 'audit-performa-keamanan',
+        title: { id: 'Audit Performa & Keamanan', en: 'Performance & Security Audit' },
+        tag: 'Hardened Code',
+        description: {
+          id: 'Analisis celah keamanan (IDOR, XSS, SQLi), sanitasi query database, pengetatan header HTTP, dan kompresi aset web.',
+          en: 'Vulnerability assessment (IDOR, XSS, SQLi), database query sanitization, HTTP security headers, and asset compression.',
+        },
+        deliverables: {
+          id: ['Laporan temuan keamanan dengan tingkat severity', 'Perbaikan celah auth, RBAC & validasi input', 'Optimasi bundle, gambar & query lambat'],
+          en: ['Severity-ranked security findings report', 'Auth, RBAC & input validation remediation', 'Bundle, image & slow-query optimization'],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { id: 'Apakah bot WhatsApp membutuhkan server khusus?', en: 'Does the WhatsApp bot require a dedicated server?' },
+        a: {
+          id: 'Bisa dijalankan di VPS existing Anda atau menggunakan layanan WhatsApp API resmi/gateway terkelola sesuai kebutuhan volume pesan.',
+          en: 'It can run on your existing VPS or connect to an official/managed WhatsApp API gateway depending on your message volume.',
+        },
+      },
+      {
+        q: { id: 'Apa output dari layanan Audit Performa & Keamanan?', en: 'What is delivered in a Performance & Security Audit?' },
+        a: {
+          id: 'Anda menerima daftar temuan terprioritas beserta rekomendasi teknis atau langsung patching kode pada area kritis.',
+          en: 'You receive a prioritized findings report with actionable fixes—or direct code remediation on critical issues.',
+        },
+      },
+    ],
+  },
+};
+
+const content = GROUP_CONTENT[group.key];
+const otherGroups = SERVICE_GROUPS.filter((item) => item.key !== group.key);
+const pageTitle = isEn
+  ? `${group.enTitle} | Services | Velora ID`
+  : `${group.title} | Layanan | Velora ID`;
+const pageDescription = content.heroSummary[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title={pageTitle}
+  description={pageDescription}
+  canonicalPath={serviceHref(group, lang)}
+  alternateHref={serviceHref(group, isEn ? 'id' : 'en')}
+>
+  <div class="svc-page">
+    <div class="container-custom">
+      <!-- Breadcrumb -->
+      <nav class="svc-breadcrumb" aria-label={isEn ? 'Breadcrumb' : 'Navigasi halaman'}>
+        <a href={homeHref}>{isEn ? 'Home' : 'Beranda'}</a>
+        <span aria-hidden="true">/</span>
+        <span>{isEn ? 'Services' : 'Layanan'}</span>
+        <span aria-hidden="true">/</span>
+        <span class="svc-breadcrumb-current">{groupTitle}</span>
+      </nav>
+
+      <!-- Hero Section -->
+      <section class="svc-hero">
+        <div class="svc-hero-main">
+          <div class="svc-badge-row">
+            <span class="svc-pill-blue">{isEn ? 'Velora ID · Engineering Service' : 'Velora ID · Layanan Rekayasa'}</span>
+            <span class="svc-pill-code">{content.badge}</span>
+          </div>
+
+          <h1 class="svc-h1">
+            {groupTitle}
+          </h1>
+          <p class="svc-tagline">{content.tagline[lang]}</p>
+          <p class="svc-lead">{content.heroSummary[lang]}</p>
+
+          <div class="svc-hero-actions">
+            <a href={contactHref} class="svc-btn-primary">
+              <span>{isEn ? 'Consult Your Project' : 'Konsultasikan Kebutuhan'}</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href={portfolioHref} class="svc-btn-secondary">
+              {isEn ? 'View Case Studies' : 'Lihat Studi Kasus'}
+            </a>
+          </div>
+        </div>
+
+        <aside class="svc-hero-aside" aria-label={isEn ? 'Execution standards' : 'Standar eksekusi'}>
+          <div class="svc-aside-header">
+            <span class="svc-aside-dot" aria-hidden="true"></span>
+            <span>{isEn ? 'Velora Execution Standard' : 'Standar Eksekusi Velora'}</span>
+          </div>
+          <dl class="svc-standards">
+            <div class="svc-standard-row">
+              <dt>{isEn ? 'Warranty & Bugfix' : 'Garansi & Bugfix'}</dt>
+              <dd class="svc-text-blue">{isEn ? '30–90 Days Active' : 'Aktif 30–90 Hari'}</dd>
+            </div>
+            <div class="svc-standard-row">
+              <dt>{isEn ? 'Architecture' : 'Standar Arsitektur'}</dt>
+              <dd>{isEn ? 'Clean & Modular' : 'Clean Architecture'}</dd>
+            </div>
+            <div class="svc-standard-row">
+              <dt>{isEn ? 'Source Ownership' : 'Hak Milik Source Code'}</dt>
+              <dd class="svc-text-orange">{isEn ? '100% Client Owned' : '100% Milik Klien'}</dd>
+            </div>
+            <div class="svc-standard-row">
+              <dt>{isEn ? 'Modules in Group' : 'Modul dalam Grup'}</dt>
+              <dd>{content.services.length} {isEn ? (content.services.length === 1 ? 'Service' : 'Services') : 'Layanan'}</dd>
+            </div>
+          </dl>
+
+          <div class="svc-highlights">
+            <p class="svc-highlights-label">{isEn ? 'Key Deliverables' : 'Cakupan Utama'}</p>
+            <ul class="svc-highlights-list">
+              {content.highlights[lang].map((item) => (
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Service Cards Matrix -->
+      <section id="service-catalog" class="svc-section">
+        <div class="svc-section-head">
+          <span class="svc-section-kicker">{isEn ? 'SERVICE_CATALOG' : 'KATALOG_MODUL'}</span>
+          <h2 class="svc-h2">
+            {isEn ? 'Included Services & Deliverables' : 'Rincian Layanan & Hasil Kerja'}
+          </h2>
+          <p class="svc-section-desc">
+            {isEn
+              ? 'Each module can be ordered standalone or combined into a unified production roadmap.'
+              : 'Setiap modul dapat dikerjakan secara terpisah maupun digabungkan ke dalam satu peta jalan sistem terpadu.'}
+          </p>
+        </div>
+
+        <div class={`svc-cards-grid ${content.services.length === 1 ? 'svc-cards-single' : ''}`}>
+          {content.services.map((svc, idx) => (
+            <article class="svc-card">
+              <div>
+                <div class="svc-card-top">
+                  <span class="svc-card-index">0{idx + 1}</span>
+                  <span class="svc-card-tag">{svc.tag}</span>
+                </div>
+                <h3 class="svc-card-title">{svc.title[lang]}</h3>
+                <p class="svc-card-desc">{svc.description[lang]}</p>
+
+                <ul class="svc-deliverables">
+                  {svc.deliverables[lang].map((deliv) => (
+                    <li>
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F97316" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                      <span>{deliv}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div class="svc-card-footer">
+                <span class="svc-ready-badge">
+                  <span class="svc-ready-dot" aria-hidden="true"></span>
+                  {isEn ? 'Production Ready' : 'Siap Produksi'}
+                </span>
+                <a href={contactHref} class="svc-card-link">
+                  {isEn ? 'Request Scope →' : 'Minta Estimasi →'}
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="svc-section">
+        <div class="svc-section-head">
+          <span class="svc-section-kicker">FAQ</span>
+          <h2 class="svc-h2">
+            {isEn ? 'Frequently Asked Questions' : 'Pertanyaan yang Sering Diajukan'}
+          </h2>
+        </div>
+
+        <div class="svc-faq-list">
+          {content.faqs.map((faq, idx) => (
+            <details class="svc-faq-item" open={idx === 0}>
+              <summary class="svc-faq-q">
+                <span>{faq.q[lang]}</span>
+                <span class="svc-faq-icon" aria-hidden="true">+</span>
+              </summary>
+              <p class="svc-faq-a">{faq.a[lang]}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- Related Service Groups -->
+      <section class="svc-section">
+        <div class="svc-section-head">
+          <span class="svc-section-kicker">{isEn ? 'EXPLORE_MORE' : 'LAYANAN_LAINNYA'}</span>
+          <h2 class="svc-h2">
+            {isEn ? 'Other Velora Engineering Groups' : 'Grup Layanan Velora Lainnya'}
+          </h2>
+        </div>
+
+        <div class="svc-related-grid">
+          {otherGroups.map((other) => (
+            <a href={serviceHref(other, lang)} class="svc-related-card">
+              <div class="svc-related-top">
+                <span class="svc-related-count">
+                  {other.members.length} {isEn ? (other.members.length === 1 ? 'Service' : 'Services') : 'Modul'}
+                </span>
+                <span class="svc-related-arrow" aria-hidden="true">→</span>
+              </div>
+              <h3 class="svc-related-title">{isEn ? other.enTitle : other.title}</h3>
+              <p class="svc-related-sub">{isEn ? other.enSubtitle : other.subtitle}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <section class="svc-cta-box">
+        <div class="svc-cta-content">
+          <span class="svc-cta-kicker">{isEn ? 'READY TO BUILD' : 'SIAP DIEKSEKUSI'}</span>
+          <h2 class="svc-cta-title">
+            {isEn
+              ? `Need ${group.enTitle} for your organization?`
+              : `Butuh ${group.title} untuk bisnis atau lembaga Anda?`}
+          </h2>
+          <p class="svc-cta-desc">
+            {isEn
+              ? 'Discuss your scope, timeline, and architecture directly with our engineering team—no obligation.'
+              : 'Diskusikan kebutuhan teknis, target waktu, dan estimasi biaya langsung bersama tim engineer Velora ID.'}
+          </p>
+        </div>
+        <div class="svc-cta-actions">
+          <a href={contactHref} class="svc-btn-orange">
+            <span>{isEn ? 'Start Free Consultation' : 'Mulai Konsultasi Gratis'}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .svc-page {
+    padding: 6.75rem 0 4.5rem;
+    color: #0f172a;
+  }
+
+  .svc-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.84rem;
+    color: #475569;
+    margin-bottom: 1.5rem;
+  }
+
+  .svc-breadcrumb a {
+    color: #2563eb;
+    font-weight: 600;
+  }
+
+  .svc-breadcrumb a:hover {
+    text-decoration: underline;
+  }
+
+  .svc-breadcrumb-current {
+    color: #0f172a;
+    font-weight: 600;
+  }
+
+  .svc-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+    gap: 2rem;
+    align-items: start;
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 24px;
+    padding: 2.25rem;
+  }
+
+  .svc-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .svc-pill-blue {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.85rem;
+    border-radius: 9999px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .svc-pill-code {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border-radius: 9999px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #ea580c;
+    font-size: 0.72rem;
+    font-weight: 700;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    letter-spacing: 0.05em;
+  }
+
+  .svc-h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+    font-weight: 800;
+    line-height: 1.15;
+    color: #0f172a;
+    margin: 0 0 0.65rem;
+  }
+
+  .svc-tagline {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #2563eb;
+    margin: 0 0 0.85rem;
+  }
+
+  .svc-lead {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #475569;
+    margin: 0 0 1.75rem;
+    max-width: 62ch;
+  }
+
+  .svc-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .svc-btn-primary,
+  .svc-btn-secondary,
+  .svc-btn-orange {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 46px;
+    padding: 0.75rem 1.35rem;
+    border-radius: 12px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    transition: transform 180ms cubic-bezier(0.4, 0, 0.2, 1), background-color 180ms ease, border-color 180ms ease;
+  }
+
+  .svc-btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+    border: 1px solid #2563eb;
+  }
+
+  .svc-btn-primary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    transform: translateY(-1px);
+  }
+
+  .svc-btn-secondary {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+  }
+
+  .svc-btn-secondary:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+    transform: translateY(-1px);
+  }
+
+  .svc-btn-orange {
+    background: #f97316;
+    color: #ffffff;
+    border: 1px solid #f97316;
+  }
+
+  .svc-btn-orange:hover {
+    background: #ea580c;
+    border-color: #ea580c;
+    transform: translateY(-1px);
+  }
+
+  .svc-btn-primary:focus-visible,
+  .svc-btn-secondary:focus-visible,
+  .svc-btn-orange:focus-visible,
+  .svc-card-link:focus-visible,
+  .svc-related-card:focus-visible,
+  .svc-faq-q:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  .svc-hero-aside {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 1.35rem;
+  }
+
+  .svc-aside-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #1e293b;
+    margin-bottom: 1rem;
+  }
+
+  .svc-aside-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: #f97316;
+  }
+
+  .svc-standards {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .svc-standard-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 0.85rem;
+  }
+
+  .svc-standard-row dt {
+    color: #64748b;
+  }
+
+  .svc-standard-row dd {
+    margin: 0;
+    font-weight: 700;
+    color: #0f172a;
+    text-align: right;
+  }
+
+  .svc-text-blue {
+    color: #2563eb !important;
+  }
+
+  .svc-text-orange {
+    color: #ea580c !important;
+  }
+
+  .svc-highlights {
+    margin-top: 1rem;
+  }
+
+  .svc-highlights-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #475569;
+    margin: 0 0 0.6rem;
+  }
+
+  .svc-highlights-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .svc-highlights-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.86rem;
+    color: #334155;
+    font-weight: 500;
+  }
+
+  .svc-section {
+    margin-top: 3.5rem;
+  }
+
+  .svc-section-head {
+    margin-bottom: 1.5rem;
+  }
+
+  .svc-section-kicker {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #2563eb;
+    margin-bottom: 0.4rem;
+  }
+
+  .svc-h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.45rem, 2.5vw, 2rem);
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 0.45rem;
+  }
+
+  .svc-section-desc {
+    color: #475569;
+    font-size: 0.96rem;
+    margin: 0;
+    max-width: 64ch;
+  }
+
+  .svc-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .svc-cards-single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .svc-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+    transition: border-color 180ms ease, transform 180ms ease;
+  }
+
+  .svc-card:hover {
+    border-color: #93c5fd;
+    transform: translateY(-2px);
+  }
+
+  .svc-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .svc-card-index {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .svc-card-tag {
+    padding: 0.25rem 0.65rem;
+    border-radius: 9999px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    font-size: 0.74rem;
+    font-weight: 700;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  .svc-card-title {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 0.5rem;
+  }
+
+  .svc-card-desc {
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: #475569;
+    margin: 0 0 1rem;
+  }
+
+  .svc-deliverables {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .svc-deliverables li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 0.86rem;
+    color: #334155;
+    line-height: 1.5;
+  }
+
+  .svc-deliverables svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .svc-card-footer {
+    padding-top: 0.9rem;
+    border-top: 1px solid #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.84rem;
+  }
+
+  .svc-ready-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #047857;
+    font-weight: 600;
+  }
+
+  .svc-ready-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 9999px;
+    background: #10b981;
+  }
+
+  .svc-card-link {
+    color: #2563eb;
+    font-weight: 700;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .svc-card-link:hover {
+    color: #1d4ed8;
+  }
+
+  .svc-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .svc-faq-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+  }
+
+  .svc-faq-q {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    font-weight: 700;
+    font-size: 0.98rem;
+    color: #0f172a;
+    cursor: pointer;
+    list-style: none;
+    min-height: 36px;
+  }
+
+  .svc-faq-q::-webkit-details-marker {
+    display: none;
+  }
+
+  .svc-faq-icon {
+    color: #2563eb;
+    font-size: 1.2rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .svc-faq-a {
+    margin: 0.75rem 0 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid #f1f5f9;
+    color: #475569;
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+
+  .svc-related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .svc-related-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    transition: border-color 180ms ease, transform 180ms ease;
+  }
+
+  .svc-related-card:hover {
+    border-color: #2563eb;
+    transform: translateY(-2px);
+  }
+
+  .svc-related-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.25rem;
+  }
+
+  .svc-related-count {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #2563eb;
+    background: #eff6ff;
+    padding: 0.2rem 0.55rem;
+    border-radius: 9999px;
+  }
+
+  .svc-related-arrow {
+    color: #f97316;
+    font-weight: 700;
+  }
+
+  .svc-related-title {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+  }
+
+  .svc-related-sub {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin: 0;
+  }
+
+  .svc-cta-box {
+    margin-top: 3.5rem;
+    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
+    color: #ffffff;
+    border-radius: 24px;
+    padding: 2.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .svc-cta-content {
+    max-width: 60ch;
+  }
+
+  .svc-cta-kicker {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #fed7aa;
+    margin-bottom: 0.4rem;
+  }
+
+  .svc-cta-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 0.5rem;
+  }
+
+  .svc-cta-desc {
+    color: #dbeafe;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  @media (max-width: 960px) {
+    .svc-hero {
+      grid-template-columns: minmax(0, 1fr);
+      padding: 1.5rem;
+    }
+
+    .svc-related-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 680px) {
+    .svc-page {
+      padding: 5.75rem 0 3.5rem;
+    }
+
+    .svc-cards-grid,
+    .svc-related-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .svc-cta-box {
+      padding: 1.6rem;
+    }
+  }
+</style>
