@@ -1,0 +1,608 @@
+---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-founder-legal.json';
+
+interface Props {
+  lang?: 'id' | 'en';
+}
+const { lang = 'id' } = Astro.props;
+const copy = await getSectionText('home', 'S09B-founder-legal', 'founderLegal', lang, sectionData[lang]);
+
+const journey = [0, 1, 2, 3].map((idx) => ({
+  year: copy[`journeyYear${idx}` as keyof typeof copy],
+  text: copy[`journeyText${idx}` as keyof typeof copy],
+}));
+
+const expertise = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(
+  (idx) => copy[`expertise${idx}` as keyof typeof copy],
+);
+
+const socialLinks = [0, 1, 2, 3].map((idx) => ({
+  label: copy[`socialLabel${idx}` as keyof typeof copy],
+  href: copy[`socialUrl${idx}` as keyof typeof copy],
+}));
+
+const legalDetails = [0, 1, 2, 3].map((idx) => ({
+  label: copy[`detailLabel${idx}` as keyof typeof copy],
+  value: copy[`detailValue${idx}` as keyof typeof copy],
+  sub: copy[`detailSub${idx}` as keyof typeof copy],
+}));
+---
+
+<section class="s09b-section" aria-labelledby="founder-title">
+  <div class="container-custom">
+    <!-- Founder Profile -->
+    <div class="s02-header">
+      <span class="eyebrow">{copy.founderEyebrow}</span>
+      <h2 id="founder-title" class="font-heading s02-title">
+        {copy.founderHeading}
+      </h2>
+      <p class="s03-cases-sub">{copy.founderSubtitle}</p>
+    </div>
+
+    <div class="s09b-founder-grid">
+      <div class="glass s09b-photo-card">
+        <img
+          src={copy.founderPhoto}
+          alt={copy.founderName}
+          width="480"
+          height="560"
+          loading="lazy"
+          decoding="async"
+          class="s09b-photo"
+        />
+        <div class="s09b-photo-overlay">
+          <span class="s09b-live-badge">{copy.founderBadge}</span>
+          <h3 class="font-heading s09b-photo-name">{copy.founderName}</h3>
+          <p class="s09b-photo-role">{copy.founderTitle}</p>
+        </div>
+      </div>
+
+      <div class="s09b-bento">
+        <article class="glass s09b-card">
+          <div class="s09b-bio-head">
+            <div>
+              <span class="s09b-mono-kicker">{copy.founderTitle}</span>
+              <h3 class="font-heading s09b-card-h3">{copy.founderName}</h3>
+            </div>
+            <span class="s09b-loc-pill">{copy.founderLocation}</span>
+          </div>
+          <div class="s09b-bio-paragraphs">
+            <p class="s09b-body">{copy.bio0}</p>
+            <p class="s09b-body">{copy.bio1}</p>
+          </div>
+        </article>
+
+        <div class="s09b-subgrid">
+          <article class="glass s09b-card">
+            <div class="s09b-subhead">
+              <h4 class="font-heading s09b-card-h4">{copy.journeyTitle}</h4>
+              <span class="s09b-mono-sub">{copy.journeySub}</span>
+            </div>
+            <ul class="s09b-journey-list">
+              {journey.map((item) => (
+                <li class="s09b-journey-item">
+                  <span class="s09b-year-badge">{item.year}</span>
+                  <span class="s09b-journey-text">{item.text}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+
+          <article class="glass s09b-card s09b-card-between">
+            <div>
+              <div class="s09b-subhead">
+                <h4 class="font-heading s09b-card-h4">{copy.expertiseTitle}</h4>
+                <span class="s09b-mono-sub">{copy.expertiseSub}</span>
+              </div>
+              <div class="s09b-tags">
+                {expertise.map((skill) => (
+                  <span class="s09b-tag">{skill}</span>
+                ))}
+              </div>
+            </div>
+
+            <div class="s09b-social-wrap">
+              <div class="s09b-social-title">{copy.socialTitle}</div>
+              <div class="s09b-social-row">
+                {socialLinks.map((link) => (
+                  <a
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="s09b-social-link"
+                  >
+                    {link.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- Legalitas Resmi -->
+    <div class="s09b-legal-wrap" id="legalitas" aria-labelledby="legalitas-title">
+      <div class="s02-header">
+        <span class="eyebrow">{copy.legalEyebrow}</span>
+        <h2 id="legalitas-title" class="font-heading s02-title">
+          {copy.legalHeading}
+        </h2>
+        <p class="s03-cases-sub">{copy.legalSubtitle}</p>
+      </div>
+
+      <div class="glass s09b-legal-card">
+        <div class="s09b-legal-accent" aria-hidden="true"></div>
+
+        <div class="s09b-nib-header">
+          <span class="s09b-nib-label">{copy.nibLabel}</span>
+          <div class="font-heading s09b-nib-code">{copy.nib}</div>
+          <span class="s09b-status-pill">{copy.legalStatus}</span>
+        </div>
+
+        <div class="s09b-legal-details">
+          {legalDetails.map((item) => (
+            <div class="glass-lite s09b-detail-box">
+              <span class="s09b-detail-label">{item.label}</span>
+              <strong class="font-heading s09b-detail-value">{item.value}</strong>
+              <span class="s09b-detail-sub">{item.sub}</span>
+            </div>
+          ))}
+        </div>
+
+        <div class="s09b-legal-badges">
+          <div class="glass-lite s09b-badge-box">
+            <strong class="font-heading s09b-badge-title">{copy.perizinanTitle}</strong>
+            <span class="s09b-badge-sub">{copy.perizinanSub}</span>
+          </div>
+          <div class="glass-lite s09b-badge-box">
+            <strong class="font-heading s09b-badge-title">{copy.skalaTitle}</strong>
+            <span class="s09b-badge-sub">{copy.skalaSub}</span>
+          </div>
+        </div>
+
+        <div class="s09b-legal-meta">
+          <div class="glass-lite s09b-meta-box">
+            <h4 class="font-heading s09b-meta-title">{copy.wilayahTitle}</h4>
+            <p class="s09b-meta-desc">{copy.wilayahDesc}</p>
+          </div>
+          <div class="glass-lite s09b-meta-box">
+            <h4 class="font-heading s09b-meta-title">{copy.kbliTitle}</h4>
+            <p class="s09b-meta-desc">{copy.kbliDesc}</p>
+          </div>
+        </div>
+
+        <div class="s09b-legal-footer">
+          <span class="s09b-stamp">{copy.stampLabel}</span>
+          <p class="s09b-disclaimer">{copy.disclaimer}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .s09b-section {
+    padding: 4.5rem 0;
+  }
+
+  @media (min-width: 768px) {
+    .s09b-section {
+      padding: 6rem 0;
+    }
+  }
+
+  .s09b-founder-grid {
+    display: grid;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  @media (min-width: 1024px) {
+    .s09b-founder-grid {
+      grid-template-columns: 5fr 7fr;
+      gap: 2rem;
+    }
+  }
+
+  .s09b-photo-card {
+    position: relative;
+    border-radius: 1.75rem;
+    overflow: hidden;
+    min-height: 400px;
+  }
+
+  .s09b-photo {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    max-height: 560px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+  }
+
+  .s09b-photo-overlay {
+    position: absolute;
+    inset-x: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem;
+    background: linear-gradient(180deg, rgba(7, 12, 24, 0) 0%, rgba(7, 12, 24, 0.9) 65%);
+    color: #ffffff;
+  }
+
+  .s09b-live-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #34d399;
+    margin-bottom: 0.35rem;
+  }
+
+  .s09b-photo-name {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #ffffff;
+  }
+
+  .s09b-photo-role {
+    margin: 0.2rem 0 0;
+    font-size: 0.875rem;
+    color: #93c5fd;
+  }
+
+  .s09b-bento {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .s09b-card {
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .s09b-card-between {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  .s09b-bio-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(11, 37, 48, 0.08);
+  }
+
+  .s09b-mono-kicker {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #2563eb;
+    margin-bottom: 0.2rem;
+  }
+
+  .s09b-card-h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--ink);
+  }
+
+  .s09b-loc-pill {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 0.35rem 0.75rem;
+    border-radius: 9999px;
+    background: rgba(37, 99, 235, 0.08);
+    color: #1d4ed8;
+    border: 1px solid rgba(37, 99, 235, 0.2);
+  }
+
+  .s09b-bio-paragraphs {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .s09b-body {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  .s09b-subgrid {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .s09b-subgrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .s09b-subhead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(11, 37, 48, 0.08);
+  }
+
+  .s09b-card-h4 {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+  }
+
+  .s09b-mono-sub {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+
+  .s09b-journey-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.85rem;
+  }
+
+  .s09b-journey-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .s09b-year-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 0.2rem 0.55rem;
+    border-radius: 0.5rem;
+    background: rgba(37, 99, 235, 0.1);
+    color: #1d4ed8;
+    border: 1px solid rgba(37, 99, 235, 0.2);
+    flex-shrink: 0;
+  }
+
+  .s09b-journey-text {
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .s09b-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .s09b-tag {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 0.3rem 0.65rem;
+    border-radius: 0.5rem;
+    background: rgba(11, 37, 48, 0.05);
+    border: 1px solid rgba(11, 37, 48, 0.1);
+    color: var(--ink);
+  }
+
+  .s09b-social-wrap {
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(11, 37, 48, 0.08);
+  }
+
+  .s09b-social-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+
+  .s09b-social-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .s09b-social-link {
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 0.45rem 0.85rem;
+    border-radius: 0.65rem;
+    background: rgba(37, 99, 235, 0.08);
+    color: #1d4ed8;
+    border: 1px solid rgba(37, 99, 235, 0.2);
+    text-decoration: none;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  .s09b-social-link:hover {
+    background: #2563eb;
+    color: #ffffff;
+  }
+
+  .s09b-legal-wrap {
+    margin-top: 4.5rem;
+  }
+
+  .s09b-legal-card {
+    border-radius: 1.75rem;
+    overflow: hidden;
+    padding: 2rem 1.5rem;
+    position: relative;
+  }
+
+  @media (min-width: 768px) {
+    .s09b-legal-card {
+      padding: 2.75rem 2.5rem;
+    }
+  }
+
+  .s09b-legal-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2563eb, #0ea5e9, #f97316);
+  }
+
+  .s09b-nib-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .s09b-nib-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #ea580c;
+    margin-bottom: 0.5rem;
+  }
+
+  .s09b-nib-code {
+    font-size: clamp(1.75rem, 4vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: var(--ink);
+    margin-bottom: 0.75rem;
+  }
+
+  .s09b-status-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 1rem;
+    border-radius: 9999px;
+    background: rgba(16, 185, 129, 0.12);
+    color: #047857;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .s09b-legal-details {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 1.25rem;
+  }
+
+  @media (min-width: 1024px) {
+    .s09b-legal-details {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .s09b-detail-box {
+    border-radius: 1rem;
+    padding: 1rem;
+    text-align: center;
+    display: grid;
+    gap: 0.25rem;
+  }
+
+  .s09b-detail-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+  }
+
+  .s09b-detail-value {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .s09b-detail-sub {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .s09b-legal-badges,
+  .s09b-legal-meta {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .s09b-legal-badges,
+    .s09b-legal-meta {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .s09b-badge-box,
+  .s09b-meta-box {
+    border-radius: 1rem;
+    padding: 1.15rem 1.25rem;
+    display: grid;
+    gap: 0.25rem;
+  }
+
+  .s09b-badge-title,
+  .s09b-meta-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .s09b-badge-sub,
+  .s09b-meta-desc {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  .s09b-legal-footer {
+    text-align: center;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(11, 37, 48, 0.08);
+  }
+
+  .s09b-stamp {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #ea580c;
+    margin-bottom: 0.4rem;
+  }
+
+  .s09b-disclaimer {
+    margin: 0 auto;
+    max-width: 40rem;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+</style>

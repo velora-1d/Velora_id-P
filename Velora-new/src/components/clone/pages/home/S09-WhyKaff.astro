@@ -1,51 +1,33 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-ai-stats-why.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S09-why-velora', 'whyVelora', lang, sectionData.s09[lang]);
 
-const reasons = isEn
-  ? [
-      {
-        title: 'One team, every role',
-        desc: 'Copywriters, designers, videographers and ad specialists on the same team. No juggling several vendors.',
-      },
-      {
-        title: 'Measured by results',
-        desc: 'Great content matters, but we judge it by leads and sales. Every month we review and improve.',
-      },
-      {
-        title: 'Easy to reach',
-        desc: 'A WhatsApp group straight to the team. During office hours we usually reply within 2 hours.',
-      },
-    ]
-  : [
-  {
-    title: 'Satu tim, semua peran',
-    desc: 'Copywriter, desainer, videografer, dan ads specialist ada di tim yang sama. Tidak perlu koordinasi ke banyak vendor.',
-  },
-  {
-    title: 'Diukur dari hasil',
-    desc: 'Konten bagus itu penting, tapi kami menilainya dari leads dan penjualan. Tiap bulan ada evaluasi dan perbaikan.',
-  },
-  {
-    title: 'Gampang dihubungi',
-    desc: 'Ada grup WhatsApp langsung dengan tim. Di jam kerja, biasanya kami balas dalam 2 jam.',
-  },
-];
+const reasons = [0, 1, 2, 3].map((idx) => ({
+  title: copy[`title${idx}` as keyof typeof copy],
+  desc: copy[`desc${idx}` as keyof typeof copy],
+}));
 ---
 
 <section class="s09-section" aria-labelledby="why-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">{isEn ? 'Why Kaff' : 'Kenapa Kaff'}</span>
+      <span class="eyebrow">{copy.eyebrow}</span>
       <h2 id="why-title" class="font-heading s02-title">
-        {isEn ? 'Why 300+ brands choose Kaff Agency' : 'Kenapa 300+ brand memilih Kaff Agency'}
+        {copy.heading}
       </h2>
+      <div style="max-width:48rem;margin:1rem auto 0;display:grid;gap:0.75rem;">
+        <p class="s03-cases-sub" style="margin:0;">{copy.storyP1}</p>
+        <p class="s03-cases-sub" style="margin:0;">{copy.storyP2}</p>
+      </div>
     </div>
 
-    <div class="s09-grid">
+    <div class="s09-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
       {reasons.map((r) => (
         <article class="glass s09-card">
           <h3 class="font-heading s09-card-title">{r.title}</h3>
@@ -55,11 +37,9 @@ const reasons = isEn
     </div>
 
     <p class="s09-note">
-      {isEn
-        ? 'Our team works from an office in Ragunan, South Jakarta, so briefing meetings and on-site shoots are easy to arrange. See everything we do as a '
-        : 'Tim kami bekerja dari kantor di Ragunan, Jakarta Selatan, jadi rapat brief dan produksi di lokasi klien bisa diatur tanpa banyak jeda. Lihat layanan lengkap kami sebagai '}
-      <a href={isEn ? '/en/creative-agency-jakarta' : '/creative-agency-jakarta'} class="s09-link">
-        {isEn ? 'creative agency in Jakarta' : 'creative agency Jakarta'}
+      {copy.notePrefix}
+      <a href={copy.href} class="s09-link">
+        {copy.linkLabel}
       </a>.
     </p>
   </div>

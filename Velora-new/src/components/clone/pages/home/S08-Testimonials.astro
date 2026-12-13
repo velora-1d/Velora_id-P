@@ -1,106 +1,64 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-ai-stats-why.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S08-testimonials', 'testimonials', lang, sectionData.s08[lang]);
 
-const testimonials = isEn
-  ? [
-      {
-        quote:
-          "Working with Kaff Agency has brought significant changes to RS YPK Mandiri's digital strategy. Their team not only understands the healthcare industry's needs but also translates them into engaging and educational social media content. Fikri and his team are very responsive, professional, and always provide creative ideas that align with our hospital's values.",
-        name: 'Pak Hari',
-        role: 'Director of RS YPK Mandiri',
-      },
-      {
-        quote:
-          'Kaff Agency is truly the right partner for developing our digital business. They understand the music and entertainment industry very well. Their content strategy is not only creative but also data-driven and produces real engagement.',
-        name: 'Pak Deden',
-        role: 'Owner Dagadigimusic',
-      },
-      {
-        quote:
-          "We are very satisfied with Kaff Agency's performance in managing RS Priscilla Medical Center's social media. Their team is professional, has deep understanding of healthcare marketing, and always delivers on time.",
-        name: 'Management',
-        role: 'RS Priscilla Medical Center',
-      },
-    ]
-  : [
-  {
-    quote:
-      'Bekerja dengan Kaff Agency telah membawa perubahan signifikan bagi strategi digital RS YPK Mandiri. Tim mereka tidak hanya memahami kebutuhan industri kesehatan, tetapi juga mampu menerjemahkannya ke dalam konten media sosial yang engaging dan edukatif. Fikri dan timnya sangat responsif, profesional, dan selalu memberikan ide-ide kreatif yang sesuai dengan nilai-nilai rumah sakit kami.',
-    name: 'Pak Hari',
-    role: 'Direktur RS YPK Mandiri',
-  },
-  {
-    quote:
-      'Kaff Agency benar-benar partner yang tepat untuk mengembangkan bisnis digital kami. Mereka memahami industri musik dan entertainment dengan sangat baik. Strategi konten mereka tidak hanya kreatif, tapi juga data-driven dan menghasilkan engagement yang nyata.',
-    name: 'Pak Deden',
-    role: 'Owner Dagadigimusic',
-  },
-  {
-    quote:
-      'Kami sangat puas dengan kinerja Kaff Agency dalam mengelola media sosial RS Priscilla Medical Center. Tim mereka profesional, memiliki pemahaman mendalam tentang strategi konten kesehatan, dan berhasil mencapai 10M+ views organik.',
-    name: 'Manajemen',
-    role: 'RS Priscilla Medical Center',
-  },
-];
-
-const videoTestimonials = [
-  {
-    poster: '/uploads/media/home/testimoni klinik dr popy-DRJD8rd7.jpg',
-    label: 'Testimoni Klinik Dr. Popy',
-  },
-  {
-    poster: '/uploads/media/home/testimoni rs ypk-o3k78yp1.jpg',
-    label: 'Testimoni RS YPK Mandiri',
-  },
-];
+const testimonials = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  quote: copy[`quote${idx}` as keyof typeof copy],
+  name: copy[`name${idx}` as keyof typeof copy],
+  role: copy[`role${idx}` as keyof typeof copy],
+  avatar: copy[`avatar${idx}` as keyof typeof copy],
+}));
 ---
 
 <section class="s08-section" aria-labelledby="testimonials-title">
   <div class="container-custom">
     <div class="s02-header">
-      <span class="eyebrow">{isEn ? 'Testimonials' : 'Testimoni'}</span>
+      <span class="eyebrow">{copy.eyebrow}</span>
       <h2 id="testimonials-title" class="font-heading s02-title">
-        {isEn ? 'What our clients say' : 'Kata mereka yang sudah scale bareng kami'}
+        {copy.heading}
       </h2>
       <p class="s03-cases-sub">
-        {isEn
-          ? 'From hospital directors to business owners who have worked with us.'
-          : 'Dari direktur rumah sakit sampai pemilik bisnis yang sudah bekerja bersama kami.'}
+        {copy.subtitle}
       </p>
     </div>
 
-    <div class="s08-layout">
+    <div class="s08-layout" style="grid-template-columns:1fr;">
       <div class="s08-text-col">
-        <div class="s08-cards">
+        <div class="s08-cards" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
           {testimonials.map((t) => (
             <article class="glass s08-card">
               <p class="s08-quote">“{t.quote}”</p>
-              <div class="s08-author">
-                <strong class="font-heading s08-name">{t.name}</strong>
-                <span class="s08-role">{t.role}</span>
+              <div class="s08-author" style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+                <div style="display:flex;align-items:center;gap:0.75rem;min-width:0;">
+                  <img
+                    src={t.avatar}
+                    alt={t.name}
+                    width="40"
+                    height="40"
+                    loading="lazy"
+                    decoding="async"
+                    style="width:40px;height:40px;border-radius:0.75rem;object-fit:cover;flex-shrink:0;"
+                  />
+                  <div style="min-width:0;">
+                    <strong class="font-heading s08-name" style="display:block;">{t.name}</strong>
+                    <span class="s08-role" style="display:block;">{t.role}</span>
+                  </div>
+                </div>
+                <span
+                  style="font-size:11px;font-weight:700;padding:0.2rem 0.55rem;border-radius:9999px;background:rgba(16,185,129,0.12);color:#047857;border:1px solid rgba(16,185,129,0.28);flex-shrink:0;"
+                >
+                  {copy.verifiedLabel}
+                </span>
               </div>
             </article>
           ))}
         </div>
-      </div>
-
-      <div class="s08-video-col">
-        {videoTestimonials.map((v) => (
-          <div class="glass s08-video-card">
-            <img
-              src={v.poster}
-              alt={v.label}
-              loading="lazy"
-              decoding="async"
-              class="s08-video-poster"
-            />
-            <span class="s08-video-caption">{v.label}</span>
-          </div>
-        ))}
       </div>
     </div>
   </div>

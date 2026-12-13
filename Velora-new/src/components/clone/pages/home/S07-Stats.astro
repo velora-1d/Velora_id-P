@@ -1,38 +1,20 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-ai-stats-why.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S07-stats', 'stats', lang, sectionData.s07[lang]);
 
-const stats = isEn
-  ? [
-      { to: 300, suffix: '+', label: 'Clients served' },
-      { to: 599, suffix: '+', label: 'Campaigns run' },
-      { to: 95, suffix: '%', label: 'Clients who renew' },
-      { to: 7, suffix: '+', label: 'Years of experience' },
-    ]
-  : [
-  { to: 300, suffix: '+', label: 'Klien yang sudah kami tangani' },
-  { to: 599, suffix: '+', label: 'Campaign dijalankan' },
-  { to: 95, suffix: '%', label: 'Klien memperpanjang kontrak' },
-  { to: 7, suffix: '+', label: 'Tahun pengalaman' },
-];
+const stats = [0, 1, 2, 3].map((idx) => ({
+  to: Number(copy[`value${idx}` as keyof typeof copy]),
+  suffix: copy[`suffix${idx}` as keyof typeof copy],
+  label: copy[`label${idx}` as keyof typeof copy],
+}));
 
-const badges = [
-  {
-    src: '/uploads/media/home/google-partner-RGB-search-1-e1586437375508-2OIFOLs6.jpg',
-    alt: 'Google Partner',
-  },
-  {
-    src: '/uploads/media/home/Meta-Badge-1-DrhuVkXA.webp',
-    alt: 'Meta Business Partner',
-  },
-  {
-    src: '/uploads/media/home/LOGO-BNSP-1067x800-1-e1691513523852-300x143-CBt8-rP4.png',
-    alt: 'BNSP Certified',
-  },
-];
+const badges = [copy.badge0, copy.badge1, copy.badge2];
 ---
 
 <section class="s07-section" aria-labelledby="stats-title" data-s07-stats>
@@ -40,7 +22,7 @@ const badges = [
     <div class="glass s07-box">
       <div class="s07-head">
         <h2 id="stats-title" class="font-heading s02-title">
-          {isEn ? 'Kaff Agency in numbers' : 'Kaff Agency dalam angka'}
+          {copy.heading}
         </h2>
       </div>
 
@@ -56,9 +38,9 @@ const badges = [
       </div>
 
       <div class="s07-badges">
-        {badges.map((b) => (
+        {badges.map((label) => (
           <div class="s07-badge-slot">
-            <img src={b.src} alt={b.alt} loading="lazy" decoding="async" class="s07-badge-img" />
+            <span class="eyebrow" style="margin:0;">{label}</span>
           </div>
         ))}
       </div>

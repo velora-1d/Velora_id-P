@@ -1,78 +1,32 @@
 ---
+import { getSectionText } from '../../../../lib/velora/section-copy';
+import sectionData from '../../../../data/velora/home-ai-stats-why.json';
+
 interface Props {
   lang?: 'id' | 'en';
 }
 const { lang = 'id' } = Astro.props;
-const isEn = lang === 'en';
+const copy = await getSectionText('home', 'S06-ai-builder-intro', 'aiBuilderIntro', lang, sectionData.s06[lang]);
 
-const steps = isEn
-  ? [
-      {
-        num: '1',
-        img: '/uploads/media/home/step1-ByJpL5IY.webp',
-        title: 'Tell us about your business',
-        desc: 'Add your product, target and budget. You can also paste your Instagram or website link.',
-      },
-      {
-        num: '2',
-        img: '/uploads/media/home/step2-DblfsAtI.webp',
-        title: 'AI reads the market',
-        desc: 'Industry, competitor and audience research.',
-      },
-      {
-        num: '3',
-        img: '/uploads/media/home/step3-DIHQQfZy.webp',
-        title: 'Get a draft strategy',
-        desc: 'Recommended services, budget split and execution schedule.',
-      },
-      {
-        num: '4',
-        img: '/uploads/media/home/step4-o9hiNsDq.webp',
-        title: 'Continue with the Kaff team',
-        desc: 'If it fits, discuss it with us on WhatsApp.',
-      },
-    ]
-  : [
-  {
-    num: '1',
-    img: '/uploads/media/home/step1-ByJpL5IY.webp',
-    title: 'Ceritakan bisnis kamu',
-    desc: 'Isi produk, target, dan budget. Bisa juga tempel link Instagram atau website.',
-  },
-  {
-    num: '2',
-    img: '/uploads/media/home/step2-DblfsAtI.webp',
-    title: 'AI membaca pasar',
-    desc: 'Riset industri, kompetitor, dan profil audiens kamu.',
-  },
-  {
-    num: '3',
-    img: '/uploads/media/home/step3-DIHQQfZy.webp',
-    title: 'Dapat draft strategi',
-    desc: 'Rekomendasi layanan, pembagian budget, dan jadwal eksekusi.',
-  },
-  {
-    num: '4',
-    img: '/uploads/media/home/step4-o9hiNsDq.webp',
-    title: 'Lanjut bareng tim Kaff',
-    desc: 'Kalau cocok, langsung diskusikan via WhatsApp.',
-  },
-];
+const steps = [0, 1, 2, 3].map((idx) => ({
+  num: String(idx + 1),
+  img: copy[`image${idx}` as keyof typeof copy],
+  title: copy[`title${idx}` as keyof typeof copy],
+  desc: copy[`desc${idx}` as keyof typeof copy],
+}));
 ---
 
 <section class="s06-section" aria-labelledby="ai-intro-title">
   <div class="container-custom">
     <div class="glass s06-box">
       <div class="s02-header">
-        <span class="eyebrow">{isEn ? 'Free' : 'Gratis'}</span>
+        <span class="eyebrow">{copy.eyebrow}</span>
         <h2 id="ai-intro-title" class="font-heading s02-title">
-          {isEn ? 'Not sure which ' : 'Belum yakin butuh '}
-          <span class="text-grad">{isEn ? 'service you need?' : 'layanan yang mana?'}</span>
+          {copy.heading}
+          <span class="text-grad">{copy.accent}</span>
         </h2>
         <p class="s03-cases-sub">
-          {isEn
-            ? 'Tell the AI Campaign Builder about your business. In about 3 minutes you get recommended services, a budget split and a timeline.'
-            : 'Ceritakan bisnis kamu ke AI Campaign Builder. Dalam sekitar 3 menit kamu dapat rekomendasi layanan, pembagian budget, dan timeline.'}
+          {copy.subtitle}
         </p>
       </div>
 
@@ -80,7 +34,7 @@ const steps = isEn
         {steps.map((st) => (
           <article class="glass-lite s06-card">
             <div class="s06-step-top">
-              <span class="s06-step-badge">{isEn ? 'Step' : 'Langkah'} {st.num}</span>
+              <span class="s06-step-badge">{copy.stepBadge} {st.num}</span>
               <img
                 src={st.img}
                 alt=""
@@ -98,13 +52,11 @@ const steps = isEn
       </div>
 
       <div class="s06-cta">
-        <a href={isEn ? '/en/ai-campaign-builder' : '/ai-campaign-builder'} class="btn btn-primary btn-lg">
-          {isEn ? 'Try the AI Campaign Builder' : 'Coba AI Campaign Builder'}
+        <a href={copy.href} class="btn btn-primary btn-lg">
+          {copy.ctaLabel}
         </a>
         <p class="s06-note">
-          {isEn
-            ? 'Already used by 200+ brands to plan their campaigns.'
-            : 'Sudah dipakai 200+ brand untuk merencanakan campaign.'}
+          {copy.note}
         </p>
       </div>
     </div>
