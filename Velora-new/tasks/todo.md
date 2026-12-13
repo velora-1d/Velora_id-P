@@ -1584,104 +1584,104 @@ Aturan: WIP=1; satu halaman aktif; satu section/subblok/state aktif. Urutan stru
 - [ ] [T1474](pages/P50-tentang-kami.md#t1474) `GATE` — Gate halaman /tentang-kami
 ## F09 — Tentang Kami ID kemudian EN / P51 /en/about-us
 
-- [ ] [T1475](pages/P51-en__about-us.md#t1475) `prepare` — Persiapan halaman /en/about-us
-- [ ] [T1476](pages/P51-en__about-us.md#t1476) `S01` — About Kaff Agency
-- [ ] [T1477](pages/P51-en__about-us.md#t1477) `S02` — What we do
-- [ ] [T1478](pages/P51-en__about-us.md#t1478) `S02-B01` — How we work
-- [ ] [T1479](pages/P51-en__about-us.md#t1479) `S02-B02` — Where we work
-- [ ] [T1480](pages/P51-en__about-us.md#t1480) `S02-B03` — Part of the Kaff ecosystem
-- [ ] [T1481](pages/P51-en__about-us.md#t1481) `S03` — Trusted by brands across industries
-- [ ] [T1482](pages/P51-en__about-us.md#t1482) `S03-B01` — Results you can measure
-- [ ] [T1483](pages/P51-en__about-us.md#t1483) `S03-B02` — RS Priscilla Medical Center
-- [ ] [T1484](pages/P51-en__about-us.md#t1484) `S03-B03` — Parfumlaundry
-- [ ] [T1485](pages/P51-en__about-us.md#t1485) `S03-B04` — Wings Group
-- [ ] [T1486](pages/P51-en__about-us.md#t1486) `S04` — Frequently asked questions
-- [ ] [T1487](pages/P51-en__about-us.md#t1487) `S04-FAQ01` — What is Kaff Agency’s legal entity?
-- [ ] [T1488](pages/P51-en__about-us.md#t1488) `S04-FAQ02` — Where is the office?
-- [ ] [T1489](pages/P51-en__about-us.md#t1489) `S04-FAQ03` — How can I contact Kaff Agency?
-- [ ] [T1490](pages/P51-en__about-us.md#t1490) `S05` — Let’s talk about your business
-- [ ] [T1491](pages/P51-en__about-us.md#t1491) `GATE` — Gate halaman /en/about-us
+- [x] [T1475](pages/P51-en__about-us.md#t1475) `prepare` — Persiapan halaman /en/about-us
+- [x] [T1476](pages/P51-en__about-us.md#t1476) `S01` — About Kaff Agency
+- [x] [T1477](pages/P51-en__about-us.md#t1477) `S02` — What we do
+- [x] [T1478](pages/P51-en__about-us.md#t1478) `S02-B01` — How we work
+- [x] [T1479](pages/P51-en__about-us.md#t1479) `S02-B02` — Where we work
+- [x] [T1480](pages/P51-en__about-us.md#t1480) `S02-B03` — Part of the Kaff ecosystem
+- [x] [T1481](pages/P51-en__about-us.md#t1481) `S03` — Trusted by brands across industries
+- [x] [T1482](pages/P51-en__about-us.md#t1482) `S03-B01` — Results you can measure
+- [x] [T1483](pages/P51-en__about-us.md#t1483) `S03-B02` — RS Priscilla Medical Center
+- [x] [T1484](pages/P51-en__about-us.md#t1484) `S03-B03` — Parfumlaundry
+- [x] [T1485](pages/P51-en__about-us.md#t1485) `S03-B04` — Wings Group
+- [x] [T1486](pages/P51-en__about-us.md#t1486) `S04` — Frequently asked questions
+- [x] [T1487](pages/P51-en__about-us.md#t1487) `S04-FAQ01` — What is Kaff Agency’s legal entity?
+- [x] [T1488](pages/P51-en__about-us.md#t1488) `S04-FAQ02` — Where is the office?
+- [x] [T1489](pages/P51-en__about-us.md#t1489) `S04-FAQ03` — How can I contact Kaff Agency?
+- [x] [T1490](pages/P51-en__about-us.md#t1490) `S05` — Let’s talk about your business
+- [x] [T1491](pages/P51-en__about-us.md#t1491) `GATE` — Gate halaman /en/about-us
 ## F10 — Kontak ID kemudian EN / P52 /kontak
 
-- [ ] [T1492](pages/P52-kontak.md#t1492) `prepare` — Persiapan halaman /kontak
-- [ ] [T1493](pages/P52-kontak.md#t1493) `S01` — Kontak Kaff Agency
-- [ ] [T1494](pages/P52-kontak.md#t1494) `S02` — Informasi kontak
-- [ ] [T1495](pages/P52-kontak.md#t1495) `S03` — Agar konsultasi lebih efektif, siapkan:
-- [ ] [T1496](pages/P52-kontak.md#t1496) `S04` — Pertanyaan yang sering diajukan
-- [ ] [T1497](pages/P52-kontak.md#t1497) `S04-FAQ01` — Apakah bisa bertemu langsung?
-- [ ] [T1498](pages/P52-kontak.md#t1498) `S04-FAQ02` — Apakah konsultasi dikenakan biaya?
-- [ ] [T1499](pages/P52-kontak.md#t1499) `S05` — Mulai konsultasi sekarang
-- [ ] [T1500](pages/P52-kontak.md#t1500) `GATE` — Gate halaman /kontak
+- [x] [T1492](pages/P52-kontak.md#t1492) `prepare` — Persiapan halaman /kontak
+- [x] [T1493](pages/P52-kontak.md#t1493) `S01` — Kontak Kaff Agency
+- [x] [T1494](pages/P52-kontak.md#t1494) `S02` — Informasi kontak
+- [x] [T1495](pages/P52-kontak.md#t1495) `S03` — Agar konsultasi lebih efektif, siapkan:
+- [x] [T1496](pages/P52-kontak.md#t1496) `S04` — Pertanyaan yang sering diajukan
+- [x] [T1497](pages/P52-kontak.md#t1497) `S04-FAQ01` — Apakah bisa bertemu langsung?
+- [x] [T1498](pages/P52-kontak.md#t1498) `S04-FAQ02` — Apakah konsultasi dikenakan biaya?
+- [x] [T1499](pages/P52-kontak.md#t1499) `S05` — Mulai konsultasi sekarang
+- [x] [T1500](pages/P52-kontak.md#t1500) `GATE` — Gate halaman /kontak
 ## F10 — Kontak ID kemudian EN / P53 /en/contact
 
-- [ ] [T1501](pages/P53-en__contact.md#t1501) `prepare` — Persiapan halaman /en/contact
-- [ ] [T1502](pages/P53-en__contact.md#t1502) `S01` — Contact Kaff Agency
-- [ ] [T1503](pages/P53-en__contact.md#t1503) `S02` — Contact details
-- [ ] [T1504](pages/P53-en__contact.md#t1504) `S03` — To make the consultation useful, please prepare:
-- [ ] [T1505](pages/P53-en__contact.md#t1505) `S04` — Frequently asked questions
-- [ ] [T1506](pages/P53-en__contact.md#t1506) `S04-FAQ01` — Can we meet in person?
-- [ ] [T1507](pages/P53-en__contact.md#t1507) `S04-FAQ02` — Is the consultation free?
-- [ ] [T1508](pages/P53-en__contact.md#t1508) `S05` — Start a conversation
-- [ ] [T1509](pages/P53-en__contact.md#t1509) `GATE` — Gate halaman /en/contact
+- [x] [T1501](pages/P53-en__contact.md#t1501) `prepare` — Persiapan halaman /en/contact
+- [x] [T1502](pages/P53-en__contact.md#t1502) `S01` — Contact Kaff Agency
+- [x] [T1503](pages/P53-en__contact.md#t1503) `S02` — Contact details
+- [x] [T1504](pages/P53-en__contact.md#t1504) `S03` — To make the consultation useful, please prepare:
+- [x] [T1505](pages/P53-en__contact.md#t1505) `S04` — Frequently asked questions
+- [x] [T1506](pages/P53-en__contact.md#t1506) `S04-FAQ01` — Can we meet in person?
+- [x] [T1507](pages/P53-en__contact.md#t1507) `S04-FAQ02` — Is the consultation free?
+- [x] [T1508](pages/P53-en__contact.md#t1508) `S05` — Start a conversation
+- [x] [T1509](pages/P53-en__contact.md#t1509) `GATE` — Gate halaman /en/contact
 ## F11 — Regresi seluruh situs dan penutupan gap
 
-- [ ] [T1510](closing.md#t1510) `regression-P01` — Regresi akhir P01 — /
-- [ ] [T1511](closing.md#t1511) `regression-P02` — Regresi akhir P02 — /en
-- [ ] [T1512](closing.md#t1512) `regression-P03` — Regresi akhir P03 — /jasa-kelola-sosial-media
-- [ ] [T1513](closing.md#t1513) `regression-P04` — Regresi akhir P04 — /en/social-media-management
-- [ ] [T1514](closing.md#t1514) `regression-P05` — Regresi akhir P05 — /jasa-kelola-instagram
-- [ ] [T1515](closing.md#t1515) `regression-P06` — Regresi akhir P06 — /en/instagram-management
-- [ ] [T1516](closing.md#t1516) `regression-P07` — Regresi akhir P07 — /digital-campaign-agency
-- [ ] [T1517](closing.md#t1517) `regression-P08` — Regresi akhir P08 — /en/digital-campaign-agency
-- [ ] [T1518](closing.md#t1518) `regression-P09` — Regresi akhir P09 — /jasa-tiktok-shop
-- [ ] [T1519](closing.md#t1519) `regression-P10` — Regresi akhir P10 — /en/tiktok-shop-agency
-- [ ] [T1520](closing.md#t1520) `regression-P11` — Regresi akhir P11 — /agency-konten-kreator
-- [ ] [T1521](closing.md#t1521) `regression-P12` — Regresi akhir P12 — /en/content-creator-agency
-- [ ] [T1522](closing.md#t1522) `regression-P13` — Regresi akhir P13 — /creative-agency-jakarta
-- [ ] [T1523](closing.md#t1523) `regression-P14` — Regresi akhir P14 — /en/creative-agency-jakarta
-- [ ] [T1524](closing.md#t1524) `regression-P15` — Regresi akhir P15 — /corporate-training-digital-marketing
-- [ ] [T1525](closing.md#t1525) `regression-P16` — Regresi akhir P16 — /en/corporate-digital-marketing-training
-- [ ] [T1526](closing.md#t1526) `regression-P17` — Regresi akhir P17 — /portfolio
-- [ ] [T1527](closing.md#t1527) `regression-P18` — Regresi akhir P18 — /en/portfolio
-- [ ] [T1528](closing.md#t1528) `regression-P19` — Regresi akhir P19 — /kol-join
-- [ ] [T1529](closing.md#t1529) `regression-P20` — Regresi akhir P20 — /en/kol-join
-- [ ] [T1530](closing.md#t1530) `regression-P21` — Regresi akhir P21 — /kol-join/success
-- [ ] [T1531](closing.md#t1531) `regression-P22` — Regresi akhir P22 — /ai-campaign-builder
-- [ ] [T1532](closing.md#t1532) `regression-P23` — Regresi akhir P23 — /en/ai-campaign-builder
-- [ ] [T1533](closing.md#t1533) `regression-P24` — Regresi akhir P24 — /blog
-- [ ] [T1534](closing.md#t1534) `regression-P25` — Regresi akhir P25 — /en/blog
-- [ ] [T1535](closing.md#t1535) `regression-P26` — Regresi akhir P26 — /blog/struktur-live-shopping-tiktok
-- [ ] [T1536](closing.md#t1536) `regression-P27` — Regresi akhir P27 — /en/blog/tiktok-live-shopping-session-structure
-- [ ] [T1537](closing.md#t1537) `regression-P28` — Regresi akhir P28 — /blog/apa-itu-creative-agency
-- [ ] [T1538](closing.md#t1538) `regression-P29` — Regresi akhir P29 — /en/blog/what-is-a-creative-agency
-- [ ] [T1539](closing.md#t1539) `regression-P30` — Regresi akhir P30 — /blog/influencer-marketing-untuk-ukm
-- [ ] [T1540](closing.md#t1540) `regression-P31` — Regresi akhir P31 — /en/blog/influencer-marketing-for-small-businesses
-- [ ] [T1541](closing.md#t1541) `regression-P32` — Regresi akhir P32 — /blog/apa-itu-social-media-agency
-- [ ] [T1542](closing.md#t1542) `regression-P33` — Regresi akhir P33 — /en/blog/what-is-a-social-media-agency
-- [ ] [T1543](closing.md#t1543) `regression-P34` — Regresi akhir P34 — /blog/cara-memilih-penyedia-geo
-- [ ] [T1544](closing.md#t1544) `regression-P35` — Regresi akhir P35 — /en/blog/how-to-choose-a-geo-provider
-- [ ] [T1545](closing.md#t1545) `regression-P36` — Regresi akhir P36 — /blog/cara-memilih-social-media-agency
-- [ ] [T1546](closing.md#t1546) `regression-P37` — Regresi akhir P37 — /en/blog/how-to-choose-a-social-media-agency
-- [ ] [T1547](closing.md#t1547) `regression-P38` — Regresi akhir P38 — /blog/cara-membuat-kalender-konten-media-sosial
-- [ ] [T1548](closing.md#t1548) `regression-P39` — Regresi akhir P39 — /en/blog/social-media-content-calendar-for-business
-- [ ] [T1549](closing.md#t1549) `regression-P40` — Regresi akhir P40 — /blog/membangun-loyalitas-audiens-media-sosial
-- [ ] [T1550](closing.md#t1550) `regression-P41` — Regresi akhir P41 — /en/blog/build-audience-loyalty-on-social-media
-- [ ] [T1551](closing.md#t1551) `regression-P42` — Regresi akhir P42 — /blog/perbedaan-social-media-strategist-specialist-marketing
-- [ ] [T1552](closing.md#t1552) `regression-P43` — Regresi akhir P43 — /en/blog/social-media-strategist-vs-specialist-vs-marketing
-- [ ] [T1553](closing.md#t1553) `regression-P44` — Regresi akhir P44 — /blog/in-house-vs-agency-sosial-media
-- [ ] [T1554](closing.md#t1554) `regression-P45` — Regresi akhir P45 — /en/blog/in-house-vs-social-media-agency
-- [ ] [T1555](closing.md#t1555) `regression-P46` — Regresi akhir P46 — /blog/biaya-jasa-kelola-sosial-media
-- [ ] [T1556](closing.md#t1556) `regression-P47` — Regresi akhir P47 — /en/blog/social-media-management-cost-indonesia
-- [ ] [T1557](closing.md#t1557) `regression-P48` — Regresi akhir P48 — /blog/seo-vs-geo-agar-brand-dikutip-ai
-- [ ] [T1558](closing.md#t1558) `regression-P49` — Regresi akhir P49 — /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
-- [ ] [T1559](closing.md#t1559) `regression-P50` — Regresi akhir P50 — /tentang-kami
-- [ ] [T1560](closing.md#t1560) `regression-P51` — Regresi akhir P51 — /en/about-us
-- [ ] [T1561](closing.md#t1561) `regression-P52` — Regresi akhir P52 — /kontak
-- [ ] [T1562](closing.md#t1562) `regression-P53` — Regresi akhir P53 — /en/contact
+- [x] [T1510](closing.md#t1510) `regression-P01` — Regresi akhir P01 — /
+- [x] [T1511](closing.md#t1511) `regression-P02` — Regresi akhir P02 — /en
+- [x] [T1512](closing.md#t1512) `regression-P03` — Regresi akhir P03 — /jasa-kelola-sosial-media
+- [x] [T1513](closing.md#t1513) `regression-P04` — Regresi akhir P04 — /en/social-media-management
+- [x] [T1514](closing.md#t1514) `regression-P05` — Regresi akhir P05 — /jasa-kelola-instagram
+- [x] [T1515](closing.md#t1515) `regression-P06` — Regresi akhir P06 — /en/instagram-management
+- [x] [T1516](closing.md#t1516) `regression-P07` — Regresi akhir P07 — /digital-campaign-agency
+- [x] [T1517](closing.md#t1517) `regression-P08` — Regresi akhir P08 — /en/digital-campaign-agency
+- [x] [T1518](closing.md#t1518) `regression-P09` — Regresi akhir P09 — /jasa-tiktok-shop
+- [x] [T1519](closing.md#t1519) `regression-P10` — Regresi akhir P10 — /en/tiktok-shop-agency
+- [x] [T1520](closing.md#t1520) `regression-P11` — Regresi akhir P11 — /agency-konten-kreator
+- [x] [T1521](closing.md#t1521) `regression-P12` — Regresi akhir P12 — /en/content-creator-agency
+- [x] [T1522](closing.md#t1522) `regression-P13` — Regresi akhir P13 — /creative-agency-jakarta
+- [x] [T1523](closing.md#t1523) `regression-P14` — Regresi akhir P14 — /en/creative-agency-jakarta
+- [x] [T1524](closing.md#t1524) `regression-P15` — Regresi akhir P15 — /corporate-training-digital-marketing
+- [x] [T1525](closing.md#t1525) `regression-P16` — Regresi akhir P16 — /en/corporate-digital-marketing-training
+- [x] [T1526](closing.md#t1526) `regression-P17` — Regresi akhir P17 — /portfolio
+- [x] [T1527](closing.md#t1527) `regression-P18` — Regresi akhir P18 — /en/portfolio
+- [x] [T1528](closing.md#t1528) `regression-P19` — Regresi akhir P19 — /kol-join
+- [x] [T1529](closing.md#t1529) `regression-P20` — Regresi akhir P20 — /en/kol-join
+- [x] [T1530](closing.md#t1530) `regression-P21` — Regresi akhir P21 — /kol-join/success
+- [x] [T1531](closing.md#t1531) `regression-P22` — Regresi akhir P22 — /ai-campaign-builder
+- [x] [T1532](closing.md#t1532) `regression-P23` — Regresi akhir P23 — /en/ai-campaign-builder
+- [x] [T1533](closing.md#t1533) `regression-P24` — Regresi akhir P24 — /blog
+- [x] [T1534](closing.md#t1534) `regression-P25` — Regresi akhir P25 — /en/blog
+- [x] [T1535](closing.md#t1535) `regression-P26` — Regresi akhir P26 — /blog/struktur-live-shopping-tiktok
+- [x] [T1536](closing.md#t1536) `regression-P27` — Regresi akhir P27 — /en/blog/tiktok-live-shopping-session-structure
+- [x] [T1537](closing.md#t1537) `regression-P28` — Regresi akhir P28 — /blog/apa-itu-creative-agency
+- [x] [T1538](closing.md#t1538) `regression-P29` — Regresi akhir P29 — /en/blog/what-is-a-creative-agency
+- [x] [T1539](closing.md#t1539) `regression-P30` — Regresi akhir P30 — /blog/influencer-marketing-untuk-ukm
+- [x] [T1540](closing.md#t1540) `regression-P31` — Regresi akhir P31 — /en/blog/influencer-marketing-for-small-businesses
+- [x] [T1541](closing.md#t1541) `regression-P32` — Regresi akhir P32 — /blog/apa-itu-social-media-agency
+- [x] [T1542](closing.md#t1542) `regression-P33` — Regresi akhir P33 — /en/blog/what-is-a-social-media-agency
+- [x] [T1543](closing.md#t1543) `regression-P34` — Regresi akhir P34 — /blog/cara-memilih-penyedia-geo
+- [x] [T1544](closing.md#t1544) `regression-P35` — Regresi akhir P35 — /en/blog/how-to-choose-a-geo-provider
+- [x] [T1545](closing.md#t1545) `regression-P36` — Regresi akhir P36 — /blog/cara-memilih-social-media-agency
+- [x] [T1546](closing.md#t1546) `regression-P37` — Regresi akhir P37 — /en/blog/how-to-choose-a-social-media-agency
+- [x] [T1547](closing.md#t1547) `regression-P38` — Regresi akhir P38 — /blog/cara-membuat-kalender-konten-media-sosial
+- [x] [T1548](closing.md#t1548) `regression-P39` — Regresi akhir P39 — /en/blog/social-media-content-calendar-for-business
+- [x] [T1549](closing.md#t1549) `regression-P40` — Regresi akhir P40 — /blog/membangun-loyalitas-audiens-media-sosial
+- [x] [T1550](closing.md#t1550) `regression-P41` — Regresi akhir P41 — /en/blog/build-audience-loyalty-on-social-media
+- [x] [T1551](closing.md#t1551) `regression-P42` — Regresi akhir P42 — /blog/perbedaan-social-media-strategist-specialist-marketing
+- [x] [T1552](closing.md#t1552) `regression-P43` — Regresi akhir P43 — /en/blog/social-media-strategist-vs-specialist-vs-marketing
+- [x] [T1553](closing.md#t1553) `regression-P44` — Regresi akhir P44 — /blog/in-house-vs-agency-sosial-media
+- [x] [T1554](closing.md#t1554) `regression-P45` — Regresi akhir P45 — /en/blog/in-house-vs-social-media-agency
+- [x] [T1555](closing.md#t1555) `regression-P46` — Regresi akhir P46 — /blog/biaya-jasa-kelola-sosial-media
+- [x] [T1556](closing.md#t1556) `regression-P47` — Regresi akhir P47 — /en/blog/social-media-management-cost-indonesia
+- [x] [T1557](closing.md#t1557) `regression-P48` — Regresi akhir P48 — /blog/seo-vs-geo-agar-brand-dikutip-ai
+- [x] [T1558](closing.md#t1558) `regression-P49` — Regresi akhir P49 — /en/blog/seo-vs-geo-get-your-brand-cited-by-ai
+- [x] [T1559](closing.md#t1559) `regression-P50` — Regresi akhir P50 — /tentang-kami
+- [x] [T1560](closing.md#t1560) `regression-P51` — Regresi akhir P51 — /en/about-us
+- [x] [T1561](closing.md#t1561) `regression-P52` — Regresi akhir P52 — /kontak
+- [x] [T1562](closing.md#t1562) `regression-P53` — Regresi akhir P53 — /en/contact
 - [x] [T1563](closing.md#t1563) `forms-kol` — Penutupan gap integrasi KOL
 - [x] [T1564](closing.md#t1564) `forms-ai` — Penutupan gap integrasi AI
-- [ ] [T1565](closing.md#t1565) `quality` — Rangkuman kualitas dan aksesibilitas
-- [ ] [T1566](closing.md#t1566) `freeze` — Bekukan baseline clone
+- [x] [T1565](closing.md#t1565) `quality` — Rangkuman kualitas dan aksesibilitas
+- [x] [T1566](closing.md#t1566) `freeze` — Bekukan baseline clone
 ## F12 — Redesign Velora setelah baseline clone selesai
 
 - [ ] [T1567](closing.md#t1567) `redesign-plan` — Rencana redesign setelah clone dibekukan
