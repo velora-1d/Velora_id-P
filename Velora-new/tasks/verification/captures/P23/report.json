@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-13T04:29:05.883Z",
+  "threshold": 0.1,
+  "maxMismatch": 3,
+  "totalCount": 2,
+  "passedCount": 2,
+  "failedCount": 0,
+  "results": [
+    {
+      "refPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P23/P23.reference.desktop.full.png",
+      "localPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P23/P23.local.desktop.full.png",
+      "diffPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P23/diff/P23.diff.desktop.full.png",
+      "overlayPath": null,
+      "refSize": {
+        "width": 1440,
+        "height": 2838
+      },
+      "localSize": {
+        "width": 1440,
+        "height": 2838
+      },
+      "dimensionMismatch": false,
+      "diffPixels": 9603,
+      "totalPixels": 4086720,
+      "mismatchPercent": 0.235,
+      "passed": true
+    },
+    {
+      "refPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P23/P23.reference.mobile.full.png",
+      "localPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P23/P23.local.mobile.full.png",
+      "diffPath": "/home/pak-hakim/Pak-Hakim/Project/Velora_id-P/Velora-new/tasks/verification/captures/P23/diff/P23.diff.mobile.full.png",
+      "overlayPath": null,
+      "refSize": {
+        "width": 390,
+        "height": 4461
+      },
+      "localSize": {
+        "width": 390,
+        "height": 4461
+      },
+      "dimensionMismatch": false,
+      "diffPixels": 11560,
+      "totalPixels": 1739790,
+      "mismatchPercent": 0.6644,
+      "passed": true
+    }
+  ]
+}
