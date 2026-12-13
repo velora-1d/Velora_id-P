@@ -5,132 +5,127 @@ interface Props {
 const { lang = 'id' } = Astro.props;
 const pillText =
   lang === 'en'
-    ? '✦ Creative & Digital Agency · Since 2019'
-    : '✦ Creative & Digital Agency · Sejak 2019';
+    ? '✦ Bespoke IT & Digital Studio · Since 2023'
+    : '✦ Bespoke IT & Digital Studio · Sejak 2023';
+const taglineText =
+  lang === 'en'
+    ? 'Precision Software Engineering & Enterprise Systems'
+    : 'Solusi Rekayasa Web & Sistem Enterprise Presisi';
 ---
 
 <div class="hero-scene-a" data-hero-scene-a aria-hidden="true">
-  <!-- 7 Platform Tiles -->
-  <div class="hero-tile" data-tile="0" data-kind="instagram">
-    <svg viewBox="0 0 24 24" class="hero-tile-svg">
-      <defs>
-        <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="#FEDA75" />
-          <stop offset="30%" stop-color="#FA7E1E" />
-          <stop offset="60%" stop-color="#D62976" />
-          <stop offset="100%" stop-color="#4F5BD5" />
-        </linearGradient>
-      </defs>
-      <rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#ig-grad)" />
-      <circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="2" />
-      <circle cx="17.2" cy="6.8" r="1.3" fill="#fff" />
+  <!-- 7 IT Tech Stack Tiles (Next.js, Astro, Golang, Flutter, PostgreSQL, Docker, TypeScript) -->
+  <div class="hero-tile" data-tile="0" data-kind="nextjs" title="Next.js & React">
+    <svg viewBox="0 0 24 24" class="hero-tile-svg" fill="none">
+      <circle cx="12" cy="12" r="9.5" fill="#0F172A" />
+      <path d="M8.5 16V8l8.2 10.2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M15.5 8v5.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" />
     </svg>
   </div>
 
-  <div class="hero-tile" data-tile="1" data-kind="threads">
-    <span class="hero-threads-glyph">@</span>
-  </div>
-
-  <div class="hero-tile" data-tile="2" data-kind="youtube">
-    <svg viewBox="0 0 24 24" class="hero-tile-svg">
-      <rect x="1.5" y="5" width="21" height="14.5" rx="4.5" fill="#FF0000" />
-      <path d="M10 9v6.5l5.6-3.25L10 9Z" fill="white" />
+  <div class="hero-tile" data-tile="1" data-kind="astro" title="Astro Fullstack">
+    <svg viewBox="0 0 24 24" class="hero-tile-svg" fill="none">
+      <path d="M9.2 4.5h5.6l3.7 10.5-3.4-1.3-.8-2.4H9.7l-.8 2.4-3.4 1.3L9.2 4.5Z" fill="#0F172A" />
+      <path d="M9.6 15.8c.8 1.5 1.7 2.8 2.4 3.7.7-.9 1.6-2.2 2.4-3.7-.8-.4-1.6-.6-2.4-.6s-1.6.2-2.4.6Z" fill="#F97316" />
     </svg>
   </div>
 
-  <div class="hero-tile" data-tile="3" data-kind="tiktok">
-    <svg viewBox="0 0 24 24" class="hero-tile-svg">
-      <path
-        transform="translate(-0.7 -0.5)"
-        d="M14.5 3v9.3c0 2.5-1.8 4.4-4.2 4.4s-4.2-1.8-4.2-4.2c0-2.6 2.1-4.5 4.8-4.2v2.9c-1.2-.3-2.3.5-2.3 1.7 0 1 .8 1.8 1.8 1.8 1.1 0 1.9-.8 1.9-2.1V3h2.2Z"
-        fill="#25F4EE"
-      />
-      <path
-        transform="translate(0.7 0.5)"
-        d="M14.5 3v9.3c0 2.5-1.8 4.4-4.2 4.4s-4.2-1.8-4.2-4.2c0-2.6 2.1-4.5 4.8-4.2v2.9c-1.2-.3-2.3.5-2.3 1.7 0 1 .8 1.8 1.8 1.8 1.1 0 1.9-.8 1.9-2.1V3h2.2Z"
-        fill="#FE2C55"
-      />
-      <path
-        d="M14.5 3v9.3c0 2.5-1.8 4.4-4.2 4.4s-4.2-1.8-4.2-4.2c0-2.6 2.1-4.5 4.8-4.2v2.9c-1.2-.3-2.3.5-2.3 1.7 0 1 .8 1.8 1.8 1.8 1.1 0 1.9-.8 1.9-2.1V3h2.2Z"
-        fill="#111111"
-      />
+  <div class="hero-tile" data-tile="2" data-kind="golang" title="Golang">
+    <svg viewBox="0 0 24 24" class="hero-tile-svg" fill="none">
+      <rect x="2" y="5" width="20" height="14" rx="4" fill="#00ADD8" />
+      <text x="12" y="15" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800" font-family="system-ui, sans-serif">GO</text>
     </svg>
   </div>
 
-  <div class="hero-tile" data-tile="4" data-kind="facebook">
-    <div class="hero-social-badge hero-social-fb">f</div>
-  </div>
-
-  <div class="hero-tile" data-tile="5" data-kind="whatsapp">
-    <svg viewBox="0 0 24 24" class="hero-tile-svg">
-      <path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.3 21.7l4.8-1.3A9.8 9.8 0 1 0 12 2.2Z" fill="#25D366" />
-      <path
-        d="M8.6 7.1c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.4 0 .6l-.4.6c-.1.2-.2.3 0 .6.5.9 1.6 2 2.6 2.5.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.4.4 0 .5-.2 1.4-.8 1.8-.6.5-1.6.7-2.8.3-2.4-.8-4.6-2.9-5.4-5.2-.4-1.2-.1-2.2.2-2.7Z"
-        fill="white"
-      />
+  <div class="hero-tile" data-tile="3" data-kind="flutter" title="Flutter">
+    <svg viewBox="0 0 24 24" class="hero-tile-svg" fill="none">
+      <path d="M13.5 3 4.5 12l2.8 2.8L19 3h-5.5Z" fill="#54C5F8" />
+      <path d="M13.5 11.5 8.8 16.2l2.8 2.8L19 11.5h-5.5Z" fill="#29B6F6" />
+      <path d="M11.6 19 14.4 21.8H19l-4.6-4.6-2.8 1.8Z" fill="#01579B" />
     </svg>
   </div>
 
-  <div class="hero-tile" data-tile="6" data-kind="linkedin">
-    <div class="hero-social-badge hero-social-li">in</div>
+  <div class="hero-tile" data-tile="4" data-kind="postgresql" title="PostgreSQL">
+    <svg viewBox="0 0 24 24" class="hero-tile-svg" fill="none">
+      <ellipse cx="12" cy="6.5" rx="7" ry="3" fill="#2563EB" />
+      <path d="M5 6.5v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5" stroke="#2563EB" stroke-width="2" fill="#DBEAFE" />
+      <path d="M5 11.5v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5" stroke="#1D4ED8" stroke-width="2" fill="#EFF6FF" />
+    </svg>
   </div>
 
-  <!-- 3 Metric Chips -->
+  <div class="hero-tile" data-tile="5" data-kind="docker" title="Docker & Cloud">
+    <svg viewBox="0 0 24 24" class="hero-tile-svg" fill="none">
+      <rect x="4" y="10" width="3" height="2.6" rx="0.4" fill="#0EA5E9" />
+      <rect x="7.8" y="10" width="3" height="2.6" rx="0.4" fill="#0EA5E9" />
+      <rect x="11.6" y="10" width="3" height="2.6" rx="0.4" fill="#0EA5E9" />
+      <rect x="7.8" y="6.8" width="3" height="2.6" rx="0.4" fill="#2563EB" />
+      <rect x="11.6" y="6.8" width="3" height="2.6" rx="0.4" fill="#2563EB" />
+      <path d="M2.5 13.5h15.2c1.8 0 3.3-1 3.8-2.4-.9-.4-2-.2-2.6.5-.2-1-.9-1.8-1.6-2.1-.6.9-.6 2.1-.2 3H2.5c-.2 3.2 2.2 6.2 6.8 6.2 4.9 0 8.8-2.3 10.1-5.2" fill="#0284C7" />
+    </svg>
+  </div>
+
+  <div class="hero-tile" data-tile="6" data-kind="typescript" title="TypeScript">
+    <svg viewBox="0 0 24 24" class="hero-tile-svg" fill="none">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="3.5" fill="#2563EB" />
+      <text x="13" y="17.5" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800" font-family="system-ui, sans-serif">TS</text>
+    </svg>
+  </div>
+
+  <!-- 3 IT Engineering Metric Chips -->
   <div class="hero-chip" data-chip="0">
-    <div class="hero-chip-icon" style="background-color: rgba(26, 44, 255, 0.133);">
+    <div class="hero-chip-icon" style="background-color: rgba(37, 99, 235, 0.14);">
       <svg viewBox="0 0 24 24" fill="none" class="hero-chip-svg">
-        <path
-          d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"
-          stroke="#1A2CFF"
-          stroke-width="2.4"
-          stroke-linejoin="round"
-        />
-        <circle cx="12" cy="12" r="3" fill="#1A2CFF" />
+        <path d="M12 3 4 7v5c0 5 3.4 9.4 8 10.5 4.6-1.1 8-5.5 8-10.5V7l-8-4Z" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round" />
+        <path d="m9 12 2 2 4-4" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
     </div>
     <div>
-      <div class="hero-chip-val">+5B</div>
-      <div class="hero-chip-lbl">Views</div>
+      <div class="hero-chip-val">99.9%</div>
+      <div class="hero-chip-lbl">Uptime SLA</div>
     </div>
   </div>
 
   <div class="hero-chip" data-chip="1">
-    <div class="hero-chip-icon" style="background-color: rgba(255, 107, 107, 0.133);">
+    <div class="hero-chip-icon" style="background-color: rgba(249, 115, 22, 0.15);">
       <svg viewBox="0 0 24 24" fill="none" class="hero-chip-svg">
-        <rect x="3.5" y="13" width="4" height="7" rx="1.2" fill="#FF6B6B" />
-        <rect x="10" y="9" width="4" height="11" rx="1.2" fill="#FF6B6B" />
-        <rect x="16.5" y="4" width="4" height="16" rx="1.2" fill="#FF6B6B" />
+        <rect x="3.5" y="13" width="4" height="7" rx="1.2" fill="#F97316" />
+        <rect x="10" y="9" width="4" height="11" rx="1.2" fill="#F97316" />
+        <rect x="16.5" y="4" width="4" height="16" rx="1.2" fill="#F97316" />
       </svg>
     </div>
     <div>
-      <div class="hero-chip-val">+5x</div>
-      <div class="hero-chip-lbl">ROAS</div>
+      <div class="hero-chip-val">50+</div>
+      <div class="hero-chip-lbl">Sistem Live</div>
     </div>
   </div>
 
   <div class="hero-chip" data-chip="2">
-    <div class="hero-chip-icon" style="background-color: rgba(16, 185, 129, 0.133);">
+    <div class="hero-chip-icon" style="background-color: rgba(16, 185, 129, 0.14);">
       <svg viewBox="0 0 24 24" fill="none" class="hero-chip-svg">
         <path d="M3 17l6-6 4 4 8-8" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
         <path d="M15 7h6v6" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
     </div>
     <div>
-      <div class="hero-chip-val">+500%</div>
-      <div class="hero-chip-lbl">Engagement</div>
+      <div class="hero-chip-val">98%</div>
+      <div class="hero-chip-lbl">Klien Puas</div>
     </div>
   </div>
 
   <!-- Center Brand -->
   <div class="hero-brand-center" data-hero-brand>
     <div class="hero-brand-pill" data-brand-pill>{pillText}</div>
-    <img
-      src="/uploads/media/hero/kaff-logo.png"
-      alt=""
-      class="hero-brand-logo"
-      data-brand-logo
-    />
-    <div class="hero-brand-tagline" data-brand-tagline>Your Creative &amp; Digital Partner</div>
+    <div class="hero-brand-logo" data-brand-logo style="display:flex;align-items:center;justify-content:center;gap:0.9rem;">
+      <img
+        src="/uploads/velora/logo.webp"
+        alt="Velora ID"
+        style="height:4.2rem;width:auto;border-radius:16px;object-fit:contain;"
+      />
+      <span style="font-family:var(--font-heading);font-size:clamp(2.6rem,6vw,4.5rem);font-weight:800;letter-spacing:-0.04em;color:#0F172A;line-height:1;">
+        velora<span style="color:#2563EB;">.</span><span style="color:#F97316;">id</span>
+      </span>
+    </div>
+    <div class="hero-brand-tagline" data-brand-tagline>{taglineText}</div>
   </div>
 
   <!-- Scroll indicator -->

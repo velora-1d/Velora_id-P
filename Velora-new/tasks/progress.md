@@ -1,15 +1,15 @@
 # Checkpoint eksekusi clone
 
-- Status: CLONE_VERIFIED (Seluruh 53/53 halaman P01–P53 terverifikasi oleh 4 subagent paralel + re-verifikasi P07, P08, P24, P25; siap masuk F12 Redesign Velora `T1567`).
+- Status: VELORA_MIGRATED (1567/1567 task selesai: data & 39 aset Velora-old dimigrasi ke PostgreSQL velora_new + media_assets; Hero 7 IT tech stack logos, shell, Admin CMS CRUD, /portfolio, /portfolio/[slug], /blog, /blog/[slug], /tentang-kami, /kontak aktif & terverifikasi).
 - Framework dipilih pengguna: Fullstack Astro + PostgreSQL lokal; Astro v7.5.0 + `pg@8.23.1` terpasang.
-- Keputusan: tasks/implementation-decisions.md.
-- Route rencana: src/pages/**/index.astro; API src/pages/api/**/*.ts; komponen .astro; data src/data/clone/.
-- Active page: none (Baseline Clone F00–F11 selesai & terverifikasi).
+- Keputusan: tasks/implementation-decisions.md & plan-migrasi.md.
+- Route rencana: src/pages/**/index.astro; API src/pages/api/**/*.ts; komponen .astro; data src/lib/velora/content.ts & velora_new PostgreSQL.
+- Active page: none (Seluruh fase F00–F12 & migrasi M1–M5 selesai).
 - Active task: none.
-- Next task: T1567 — Rencana redesign Velora (F12).
-- Completed tasks: 1566/1567 (`F00`–`F11` seluruh 53/53 halaman terverifikasi; tersisa `T1567` F12 Redesign Velora).
-- Last verified: `pnpm check` (`100 files`: `0 errors`), `pnpm build` Complete, 53/53 routes HTTP `200`, `P03`–`P12` & `P14`–`P16` PASS `clone-compare`, `P07`/`P08`/`P24`/`P25` PASS pasca-refresh snapshot (`0.10%`–`2.66%`, `errors=0`), `P19`/`P23` PASS, `P17`/`P18`/`P20`/`P21`/`P22` REA + local `errors=0`, `P26`–`P49` semua `errors=0` + sampel `P26`/`P48`m/`P49` PASS, `P50`–`P53` semua PASS (`0.32%`–`1.60%`). Catatan kecil: `P13` desktop selisih tinggi 2px (`7398` vs `7396`, `2.2683%`).
-- Changed files: `audit/kaffagency/static/{digital-campaign-agency,en__digital-campaign-agency,blog,en__blog}.html`, `public/blog/images/*`, `public/uploads/media/home/*`, `tasks/todo.md`, `tasks/progress.md`.
+- Next task: none.
+- Completed tasks: 1567/1567 (`F00`–`F12` + `plan-migrasi.md` M1–M5).
+- Last verified: `pnpm check` (`105 files: 0 errors`), `pnpm build` Complete, `migrate-velora-old.mjs` (`media_assets: 39`, `categories: 14`, `services: 16`, `featured_products: 3`, `portfolio_projects: 17`, `testimonials: 6`, `blog_posts: 6`, `faqs: 6`, `workflow_steps: 4`), HTTP 200 semua rute baru, REA `capture_browser_scenario` (`/portfolio` filter, `/kontak` submit).
+- Changed files: `src/lib/db/schema.sql`, `scripts/migrate-velora-old.mjs`, `src/lib/velora/content.ts`, `src/pages/api/admin/content.ts`, `src/pages/admin/index.astro`, `src/components/clone/pages/home/S01-A.astro`, `src/components/clone/layout/{Header,Footer}.astro`, `src/data/clone/{shell.ts,id/home.json,en/home.json}`, `src/pages/{portfolio/index,portfolio/[slug],blog/index,blog/[slug],tentang-kami/index,kontak/index}.astro`, `public/uploads/velora/*`, `public/llms*.txt`, `tasks/todo.md`, `tasks/progress.md`.
 - Source of truth checkbox: tasks/todo.md.
 - Ketika mulai satu tugas, ubah status menjadi IN_PROGRESS dan isi tepat satu active_task.
 - Jika blocked, tulis penyebab+bukti+remediasi; jangan memilih task lain untuk menghindari blocker.

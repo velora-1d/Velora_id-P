@@ -14,14 +14,20 @@ const f = SHELL_DATA[lang].footer;
   <div class="site-footer-box">
     <div class="site-footer-grid">
       <div>
-        <img
-          src="/uploads/media/kaff-logo-white.png"
-          alt="Kaff Agency"
-          width="480"
-          height="223"
-          loading="lazy"
-          class="site-footer-logo"
-        />
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.75rem;">
+          <img
+            src="/uploads/velora/logo.webp"
+            alt="Velora ID"
+            width="40"
+            height="40"
+            loading="lazy"
+            class="site-footer-logo"
+            style="height:40px;width:40px;border-radius:10px;object-fit:contain;margin-bottom:0;"
+          />
+          <span style="font-weight:800;font-size:1.25rem;letter-spacing:-0.03em;color:#FFFFFF;">
+            velora<span style="color:#60A5FA;">.</span><span style="color:#FB923C;">id</span>
+          </span>
+        </div>
         <p class="site-footer-desc">{f.brandDescription}</p>
         <div class="site-footer-socials">
           <a

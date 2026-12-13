@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { dbQuery } from '../../lib/db/pool';
+import type { VeloraBlogPost } from '../../lib/velora/content';
+
+const { slug } = Astro.params;
+const res = await dbQuery<VeloraBlogPost>(
+  'SELECT * FROM blog_posts WHERE slug = $1 AND published = TRUE LIMIT 1',
+  [slug ?? ''],
+);
+const post = res.rows[0];
+if (!post) {
+  return Astro.redirect('/blog');
+}
+---
+
+<BaseLayout
+  lang="id"
+  title={`${post.title} | Blog Velora ID`}
+  description={post.excerpt.slice(0, 155)}
+  canonicalPath={`/blog/${post.slug}`}
+  alternateHref="/en/blog"
+>
+  <article style="max-width:860px;margin:0 auto;padding:7rem 1.25rem 4rem;">
+    <a href="/blog" style="display:inline-flex;align-items:center;gap:0.4rem;color:#2563EB;font-weight:600;text-decoration:none;margin-bottom:1.25rem;">
+      ← Kembali ke Blog
+    </a>
+    <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;margin-bottom:0.85rem;">
+      <span style="padding:0.25rem 0.75rem;border-radius:9999px;background:#FFF7ED;color:#EA580C;font-size:0.75rem;font-weight:700;">
+        {post.category}
+      </span>
+      <span style="color:#64748B;font-size:0.85rem;">{post.author} · {post.read_time}</span>
+    </div>
+    <h1 style="font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:800;color:#0F172A;line-height:1.2;margin:0 0 1rem;">
+      {post.title}
+    </h1>
+    <p style="font-size:1.05rem;color:#475569;line-height:1.65;margin:0 0 1.75rem;">{post.excerpt}</p>
+    {post.image_url && (
+      <img
+        src={post.image_url}
+        alt={post.title}
+        style="width:100%;max-height:420px;object-fit:cover;border-radius:20px;border:1px solid #E2E8F0;margin-bottom:2rem;"
+      />
+    )}
+    <div style="color:#1E293B;line-height:1.8;font-size:1.02rem;" set:html={post.content} />
+  </article>
+</BaseLayout>

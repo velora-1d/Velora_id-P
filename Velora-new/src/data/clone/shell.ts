@@ -117,12 +117,12 @@ export const SHELL_DATA: Record<Lang, ShellCopy> = {
     },
     whatsapp: {
       label: 'WhatsApp',
-      href: 'https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi',
-      ariaLabel: 'WhatsApp',
+      href: 'https://wa.me/6285117776596?text=Halo%20Velora%20ID%2C%20saya%20mau%20konsultasi',
+      ariaLabel: 'WhatsApp Velora ID',
     },
     login: {
       label: 'Masuk',
-      href: 'https://os.kaffagency.com',
+      href: '/admin/login',
     },
     mobileMenu: {
       openLabel: 'Buka menu',
@@ -130,7 +130,7 @@ export const SHELL_DATA: Record<Lang, ShellCopy> = {
     },
     footer: {
       brandDescription:
-        'Creative agency di Jakarta Selatan untuk social media, digital campaign, TikTok Shop, dan KOL. Sejak 2019.',
+        'Bespoke Software Engineering & Digital Studio di Bandung untuk Web App, Mobile Flutter, Sistem Pesantren, & Billing ISP. Sejak 2023.',
       servicesHeading: 'Layanan',
       servicesLinks: [
         { label: 'Jasa Kelola Sosial Media', href: '/jasa-kelola-sosial-media' },
@@ -151,17 +151,17 @@ export const SHELL_DATA: Record<Lang, ShellCopy> = {
         { label: 'Kontak', href: '/kontak' },
       ],
       contactHeading: 'Kontak',
-      address: 'Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540',
+      address: 'Pasirjambu, Kabupaten Bandung, Jawa Barat',
       addressHref:
-        'https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540',
-      phone: '+62 877-3892-0368',
-      phoneHref: 'tel:+6287738920368',
-      email: 'business@kaffagency.com',
-      emailHref: 'mailto:business@kaffagency.com',
-      ecosystemPrompt: 'Butuh solusi teknologi dan inovasi untuk bisnis Anda?',
-      ecosystemCta: 'Kunjungi Kaff Labs →',
-      ecosystemHref: 'https://kafflabs.com',
-      copyright: '© 2026 Kaff Agency (PT Kreatif Agency Fikri Forward). All rights reserved.',
+        'https://www.google.com/maps/search/?api=1&query=Pasirjambu%2C%20Kabupaten%20Bandung%2C%20Jawa%20Barat',
+      phone: '+62 851-1777-6596',
+      phoneHref: 'tel:+6285117776596',
+      email: 'halo@velora.id',
+      emailHref: 'mailto:halo@velora.id',
+      ecosystemPrompt: 'Butuh solusi sistem informasi & rekayasa web presisi untuk lembaga atau bisnis Anda?',
+      ecosystemCta: 'Konsultasi via WhatsApp →',
+      ecosystemHref: 'https://wa.me/6285117776596',
+      copyright: '© 2026 Velora ID (PT Velora Teknologi Digital). All rights reserved.',
     },
   },
   en: {
@@ -227,12 +227,12 @@ export const SHELL_DATA: Record<Lang, ShellCopy> = {
     },
     whatsapp: {
       label: 'WhatsApp',
-      href: 'https://wa.me/6287738920368?text=Halo%20Kaff%20Agency%2C%20saya%20mau%20konsultasi',
-      ariaLabel: 'WhatsApp',
+      href: 'https://wa.me/6285117776596?text=Hello%20Velora%20ID%2C%20I%20would%20like%20to%20consult',
+      ariaLabel: 'WhatsApp Velora ID',
     },
     login: {
       label: 'Login',
-      href: 'https://os.kaffagency.com',
+      href: '/admin/login',
     },
     mobileMenu: {
       openLabel: 'Open menu',
@@ -240,7 +240,7 @@ export const SHELL_DATA: Record<Lang, ShellCopy> = {
     },
     footer: {
       brandDescription:
-        'Creative agency in South Jakarta for social media, digital campaigns, TikTok Shop and KOL. Since 2019.',
+        'Bespoke Software Engineering & Digital Studio in Bandung for Web Apps, Flutter Mobile, School/Pesantren ERP, and ISP Billing. Since 2023.',
       servicesHeading: 'Services',
       servicesLinks: [
         { label: 'Social Media Management', href: '/en/social-media-management' },
@@ -261,17 +261,17 @@ export const SHELL_DATA: Record<Lang, ShellCopy> = {
         { label: 'Contact', href: '/en/contact' },
       ],
       contactHeading: 'Contact',
-      address: 'Jl. Kp. Utan No.37-38, Ragunan, Pasar Minggu, Jakarta Selatan 12540',
+      address: 'Pasirjambu, Bandung Regency, West Java, Indonesia',
       addressHref:
-        'https://www.google.com/maps/search/?api=1&query=Jl.%20Kp.%20Utan%20No.37-38%2C%20Ragunan%2C%20Ps.%20Minggu%2C%20Jakarta%20Selatan%2012540',
-      phone: '+62 877-3892-0368',
-      phoneHref: 'tel:+6287738920368',
-      email: 'business@kaffagency.com',
-      emailHref: 'mailto:business@kaffagency.com',
-      ecosystemPrompt: 'Need technology solutions and innovation for your business?',
-      ecosystemCta: 'Visit Kaff Labs →',
-      ecosystemHref: 'https://kafflabs.com',
-      copyright: '© 2026 Kaff Agency (PT Kreatif Agency Fikri Forward). All rights reserved.',
+        'https://www.google.com/maps/search/?api=1&query=Pasirjambu%2C%20Kabupaten%20Bandung%2C%20Jawa%20Barat',
+      phone: '+62 851-1777-6596',
+      phoneHref: 'tel:+6285117776596',
+      email: 'halo@velora.id',
+      emailHref: 'mailto:halo@velora.id',
+      ecosystemPrompt: 'Need precision software engineering for your enterprise or institution?',
+      ecosystemCta: 'Chat via WhatsApp →',
+      ecosystemHref: 'https://wa.me/6285117776596',
+      copyright: '© 2026 Velora ID (PT Velora Teknologi Digital). All rights reserved.',
     },
   },
 };

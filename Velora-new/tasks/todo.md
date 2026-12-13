@@ -1684,4 +1684,4 @@ Aturan: WIP=1; satu halaman aktif; satu section/subblok/state aktif. Urutan stru
 - [x] [T1566](closing.md#t1566) `freeze` — Bekukan baseline clone
 ## F12 — Redesign Velora setelah baseline clone selesai
 
-- [ ] [T1567](closing.md#t1567) `redesign-plan` — Rencana redesign setelah clone dibekukan
+- [x] [T1567](closing.md#t1567) `redesign-plan` — Rencana redesign setelah clone dibekukan

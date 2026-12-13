@@ -74,5 +74,173 @@ CREATE TABLE IF NOT EXISTS contact_messages (
   company VARCHAR(255) NOT NULL DEFAULT '',
   service_interest VARCHAR(128) NOT NULL DEFAULT '',
   message TEXT NOT NULL,
+  is_read BOOLEAN NOT NULL DEFAULT FALSE,
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS categories (
+  id SERIAL PRIMARY KEY,
+  type VARCHAR(32) NOT NULL CHECK (type IN ('services', 'blog', 'portfolio')),
+  name VARCHAR(255) NOT NULL,
+  slug VARCHAR(128) NOT NULL,
+  description TEXT NOT NULL DEFAULT '',
+  icon_name VARCHAR(64) NOT NULL DEFAULT 'Globe',
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (type, slug)
+);
+
+CREATE TABLE IF NOT EXISTS services (
+  id SERIAL PRIMARY KEY,
+  category_id VARCHAR(64) NOT NULL,
+  category_name VARCHAR(255) NOT NULL,
+  category_description TEXT NOT NULL DEFAULT '',
+  category_gradient VARCHAR(128) NOT NULL DEFAULT 'from-blue-600 to-cyan-500',
+  icon_name VARCHAR(64) NOT NULL DEFAULT 'Globe',
+  title VARCHAR(255) NOT NULL,
+  description TEXT NOT NULL DEFAULT '',
+  price_label VARCHAR(128) NOT NULL DEFAULT '',
+  features_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (category_id, title)
+);
+
+CREATE TABLE IF NOT EXISTS featured_products (
+  id SERIAL PRIMARY KEY,
+  slug VARCHAR(128) NOT NULL UNIQUE,
+  title VARCHAR(255) NOT NULL,
+  subtitle VARCHAR(255) NOT NULL DEFAULT '',
+  description TEXT NOT NULL DEFAULT '',
+  image_url TEXT NOT NULL DEFAULT '',
+  highlights_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS product_benefits (
+  id SERIAL PRIMARY KEY,
+  title VARCHAR(255) NOT NULL UNIQUE,
+  description TEXT NOT NULL DEFAULT '',
+  icon_name VARCHAR(64) NOT NULL DEFAULT 'CheckCircle2',
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE
+);
+
+CREATE TABLE IF NOT EXISTS portfolio_projects (
+  id SERIAL PRIMARY KEY,
+  slug VARCHAR(160) NOT NULL UNIQUE,
+  title VARCHAR(255) NOT NULL,
+  category VARCHAR(128) NOT NULL DEFAULT '',
+  client VARCHAR(255) NOT NULL DEFAULT '',
+  description TEXT NOT NULL DEFAULT '',
+  challenge TEXT NOT NULL DEFAULT '',
+  solution TEXT NOT NULL DEFAULT '',
+  tech TEXT NOT NULL DEFAULT '',
+  image_url TEXT NOT NULL DEFAULT '',
+  icon VARCHAR(64) NOT NULL DEFAULT 'Globe',
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS testimonials (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  role VARCHAR(255) NOT NULL DEFAULT '',
+  company VARCHAR(255) NOT NULL DEFAULT '',
+  content TEXT NOT NULL DEFAULT '',
+  rating INTEGER NOT NULL DEFAULT 5,
+  avatar_url TEXT NOT NULL DEFAULT '',
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (name, company)
+);
+
+CREATE TABLE IF NOT EXISTS blog_posts (
+  id SERIAL PRIMARY KEY,
+  title VARCHAR(255) NOT NULL,
+  slug VARCHAR(191) NOT NULL UNIQUE,
+  content TEXT NOT NULL DEFAULT '',
+  excerpt TEXT NOT NULL DEFAULT '',
+  image_url TEXT NOT NULL DEFAULT '',
+  category VARCHAR(128) NOT NULL DEFAULT 'Teknologi & Coding',
+  author VARCHAR(128) NOT NULL DEFAULT 'Tim Velora',
+  read_time VARCHAR(64) NOT NULL DEFAULT '5 menit',
+  published BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS faqs (
+  id SERIAL PRIMARY KEY,
+  question TEXT NOT NULL UNIQUE,
+  answer TEXT NOT NULL DEFAULT '',
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS about_content (
+  id SERIAL PRIMARY KEY,
+  key VARCHAR(64) NOT NULL UNIQUE,
+  badge VARCHAR(128) NOT NULL DEFAULT '',
+  title VARCHAR(255) NOT NULL DEFAULT '',
+  subtitle TEXT NOT NULL DEFAULT '',
+  description TEXT NOT NULL DEFAULT '',
+  image_url TEXT NOT NULL DEFAULT '',
+  stats_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  pillars_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS founder (
+  id SERIAL PRIMARY KEY,
+  key VARCHAR(64) NOT NULL UNIQUE,
+  name VARCHAR(255) NOT NULL,
+  title VARCHAR(255) NOT NULL DEFAULT '',
+  quote TEXT NOT NULL DEFAULT '',
+  photo_url TEXT NOT NULL DEFAULT '',
+  bio_paragraphs_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  social_links_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+  stats_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS workflow_steps (
+  id SERIAL PRIMARY KEY,
+  step_number VARCHAR(16) NOT NULL UNIQUE,
+  title VARCHAR(255) NOT NULL,
+  description TEXT NOT NULL DEFAULT '',
+  icon_name VARCHAR(64) NOT NULL DEFAULT 'Layers',
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  published BOOLEAN NOT NULL DEFAULT TRUE
+);
+
+CREATE TABLE IF NOT EXISTS legalitas (
+  id SERIAL PRIMARY KEY,
+  key VARCHAR(64) NOT NULL UNIQUE,
+  company_name VARCHAR(255) NOT NULL,
+  legal_form VARCHAR(128) NOT NULL DEFAULT '',
+  nib VARCHAR(128) NOT NULL DEFAULT '',
+  npwp VARCHAR(128) NOT NULL DEFAULT '',
+  ahu_number VARCHAR(128) NOT NULL DEFAULT '',
+  address TEXT NOT NULL DEFAULT '',
+  city VARCHAR(128) NOT NULL DEFAULT '',
+  details_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS site_settings (
+  id SERIAL PRIMARY KEY,
+  setting_key VARCHAR(128) NOT NULL UNIQUE,
+  setting_value JSONB NOT NULL DEFAULT '{}'::jsonb,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );

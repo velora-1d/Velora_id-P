@@ -1,10 +1,109 @@
 ---
-import AuditPageView from '../../components/clone/AuditPageView.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getVeloraPublicBundle } from '../../lib/velora/content';
+
+const { about, founder, legalitas, workflow, faqs } = await getVeloraPublicBundle();
 ---
 
-<AuditPageView
-  staticFile="tentang-kami.html"
+<BaseLayout
   lang="id"
+  title="Tentang Kami, Founder & Legalitas | Velora ID"
+  description="Profil PT Velora Teknologi Digital (Velora ID) di Bandung, Founder Mahin Utsman Nawawi, S.H., dan legalitas resmi OSS."
   canonicalPath="/tentang-kami"
   alternateHref="/en/about-us"
-/>
+>
+  <section style="max-width:1100px;margin:0 auto;padding:7rem 1.25rem 4rem;display:grid;gap:3rem;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:center;">
+      <div>
+        <span style="display:inline-block;padding:0.35rem 0.9rem;border-radius:9999px;background:#EFF6FF;color:#1D4ED8;font-size:0.75rem;font-weight:700;">
+          {about?.badge ?? 'TENTANG KAMI'}
+        </span>
+        <h1 style="font-size:clamp(2rem,4vw,2.75rem);font-weight:800;color:#0F172A;margin:0.75rem 0;">
+          {about?.title ?? 'Mengenal Velora ID'}
+        </h1>
+        <p style="color:#475569;font-size:1.05rem;line-height:1.7;margin:0 0 1.25rem;">
+          {about?.description}
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+          {(about?.stats_json ?? []).map((st) => (
+            <div style="padding:0.75rem 1.1rem;border-radius:14px;border:1px solid #E2E8F0;background:#FFFFFF;">
+              <strong style="display:block;font-size:1.35rem;color:#2563EB;">{st.value}</strong>
+              <span style="font-size:0.8rem;color:#64748B;">{st.label}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+      {about?.image_url && (
+        <img
+          src={about.image_url}
+          alt="Studio Velora ID Bandung"
+          style="width:100%;border-radius:20px;border:1px solid #E2E8F0;object-fit:cover;max-height:380px;"
+        />
+      )}
+    </div>
+
+    {founder && (
+      <div style="border-radius:24px;background:#0F172A;color:#F8FAFC;padding:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;align-items:center;">
+        <img
+          src={founder.photo_url}
+          alt={founder.name}
+          style="width:100%;max-width:300px;border-radius:18px;object-fit:cover;border:2px solid rgba(255,255,255,0.16);"
+        />
+        <div>
+          <span style="display:inline-block;padding:0.25rem 0.75rem;border-radius:9999px;background:rgba(37,99,235,0.22);color:#93C5FD;font-size:0.75rem;font-weight:700;">
+            FOUNDER &amp; LEAD ARCHITECT
+          </span>
+          <h2 style="font-size:1.75rem;font-weight:800;margin:0.65rem 0 0.25rem;color:#FFFFFF;">{founder.name}</h2>
+          <p style="color:#FB923C;font-weight:600;margin:0 0 1rem;">{founder.title}</p>
+          {(founder.bio_paragraphs_json ?? []).map((p) => (
+            <p style="color:#CBD5E1;line-height:1.7;margin:0 0 0.75rem;font-size:0.95rem;">{p}</p>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {legalitas && (
+      <div style="border:1px solid #E2E8F0;border-radius:20px;background:#FFFFFF;padding:1.75rem;">
+        <span style="display:inline-block;padding:0.25rem 0.75rem;border-radius:9999px;background:#ECFDF5;color:#059669;font-size:0.75rem;font-weight:700;">
+          LEGALITAS RESMI OSS
+        </span>
+        <h2 style="font-size:1.4rem;font-weight:800;color:#0F172A;margin:0.65rem 0 1rem;">{legalitas.company_name}</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;">
+          <div><small style="color:#64748B;">NIB</small><strong style="display:block;color:#0F172A;">{legalitas.nib}</strong></div>
+          <div><small style="color:#64748B;">Skema</small><strong style="display:block;color:#0F172A;">{legalitas.legal_form}</strong></div>
+          <div><small style="color:#64748B;">Domisili</small><strong style="display:block;color:#0F172A;">{legalitas.city}</strong></div>
+          <div><small style="color:#64748B;">KBLI</small><strong style="display:block;color:#0F172A;">{legalitas.details_json?.kbli ?? ''}</strong></div>
+        </div>
+      </div>
+    )}
+
+    {workflow.length > 0 && (
+      <div>
+        <h2 style="font-size:1.5rem;font-weight:800;color:#0F172A;margin:0 0 1rem;">Alur Kerja Engineering</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;">
+          {workflow.map((w) => (
+            <div style="border:1px solid #E2E8F0;border-radius:16px;background:#FFFFFF;padding:1.25rem;">
+              <span style="color:#F97316;font-weight:800;font-size:0.8rem;">TAHAP {w.step_number}</span>
+              <h3 style="font-size:1.05rem;font-weight:700;color:#0F172A;margin:0.35rem 0;">{w.title}</h3>
+              <p style="font-size:0.88rem;color:#475569;line-height:1.6;margin:0;">{w.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {faqs.length > 0 && (
+      <div>
+        <h2 style="font-size:1.5rem;font-weight:800;color:#0F172A;margin:0 0 1rem;">Pertanyaan Umum</h2>
+        <div style="display:grid;gap:0.75rem;">
+          {faqs.map((faq) => (
+            <details style="border:1px solid #E2E8F0;border-radius:14px;background:#FFFFFF;padding:1rem 1.25rem;">
+              <summary style="font-weight:700;color:#0F172A;cursor:pointer;">{faq.question}</summary>
+              <p style="color:#475569;line-height:1.65;margin:0.75rem 0 0;">{faq.answer}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    )}
+  </section>
+</BaseLayout>
