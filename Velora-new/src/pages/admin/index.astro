@@ -2,6 +2,8 @@
 import { ADMIN_SIDEBAR_MENU, findSidebarItem } from '../../data/admin/sidebar';
 import { getAdminFromCookies } from '../../lib/auth/session';
 import { dbQuery } from '../../lib/db/pool';
+import { getBrandSettings } from '../../lib/velora/brand';
+import { SERVICE_GROUPS } from '../../data/velora/services';
 
 const admin = await getAdminFromCookies(Astro.cookies);
 if (!admin) {
@@ -9,7 +11,9 @@ if (!admin) {
 }
 
 const activeMenu = Astro.url.searchParams.get('menu') || 'home';
+const brand = activeMenu === 'home' ? await getBrandSettings() : null;
 const activeItem = findSidebarItem(activeMenu) ?? ADMIN_SIDEBAR_MENU[0];
+const activeServiceGroup = SERVICE_GROUPS.find(group => `service-${group.legacyKey}` === activeMenu);
 
 interface SectionRow {
   id: number;
@@ -83,7 +87,8 @@ if (cmsModule === 'portfolio') {
   cmsItems = r.rows.map((x) => ({ id: x.id, title: x.title, subtitle: `${x.category} · /blog/${x.slug}`, meta: x.image_url, image_url: x.image_url }));
 } else if (cmsModule === 'services') {
   const r = await dbQuery<{ id: number; title: string; category_name: string; price_label: string }>(
-    'SELECT id, title, category_name, price_label FROM services ORDER BY sort_order ASC, id ASC',
+    'SELECT id, title, category_name, price_label FROM services WHERE title = ANY($1::text[]) ORDER BY sort_order ASC, id ASC',
+    [activeServiceGroup?.members ?? []],
   );
   cmsItems = r.rows.map((x) => ({ id: x.id, title: x.title, subtitle: x.category_name, meta: x.price_label }));
 }
@@ -155,6 +160,26 @@ if (cmsModule === 'portfolio') {
             </a>
           )}
         </header>
+
+        {brand && (
+          <section class="adm-section-card">
+            <h2 class="adm-sec-title">Identitas Velora ID</h2>
+            <form id="brand-settings-form">
+              <div class="adm-fields-grid">
+                {Object.entries(brand).map(([key, value]) => (
+                  <div class="adm-field">
+                    <label for={`brand-${key}`}>{({ name: 'Nama publik', logoUrl: 'Logo', email: 'Email', whatsappNumber: 'WhatsApp (62)', canonicalOrigin: 'Domain HTTPS', address: 'Alamat' } as Record<string, string>)[key]}</label>
+                    <input id={`brand-${key}`} name={key} value={value} required class="adm-input" maxlength="500" />
+                  </div>
+                ))}
+              </div>
+              <div class="adm-card-foot">
+                <span id="brand-status" class="adm-card-msg" role="status" aria-live="polite"></span>
+                <button type="submit" class="adm-save-btn">Simpan Identitas</button>
+              </div>
+            </form>
+          </section>
+        )}
 
         {activeMenu === 'media' ? (
           <section class="adm-panel">
@@ -235,6 +260,8 @@ if (cmsModule === 'portfolio') {
                 <div class="adm-field">
                   <label>Detail Parameter &amp; Konten Section (JSON)</label>
                   <textarea rows={5} data-sec-json class="adm-textarea">{JSON.stringify(sec.content_json, null, 2)}</textarea>
+                  {(sec.content_json.id || sec.content_json.en) && <p class="adm-current-media">Ubah konten tiap bahasa melalui blok id/en pada JSON.</p>}
+                  {sec.section_key === 'S01-hero' && <p class="adm-current-media">Perbarui poster statis lewat uploader jika teks atau logo hero berubah.</p>}
                 </div>
 
                 <div class="adm-card-foot">
@@ -648,6 +675,26 @@ if (cmsModule === 'portfolio') {
     </style>
 
     <script>
+      const brandForm = document.querySelector<HTMLFormElement>('#brand-settings-form');
+      brandForm?.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const status = document.querySelector<HTMLElement>('#brand-status');
+        const button = brandForm.querySelector<HTMLButtonElement>('button[type="submit"]');
+        if (!status || !button) return;
+        button.disabled = true;
+        status.textContent = 'Menyimpan…';
+        try {
+          const response = await fetch('/api/admin/brand', {
+            method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.fromEntries(new FormData(brandForm))),
+          });
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.error || 'Pengaturan gagal disimpan.');
+          status.textContent = 'Identitas tersimpan.';
+        } catch (error) {
+          status.textContent = error instanceof Error ? error.message : 'Jaringan bermasalah. Coba kembali.';
+        } finally { button.disabled = false; }
+      });
       document.getElementById('admin-logout-btn')?.addEventListener('click', async () => {
         await fetch('/api/admin/logout', { method: 'POST' });
         window.location.href = '/admin/login';

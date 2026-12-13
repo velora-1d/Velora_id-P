@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { dbQuery } from '../../../lib/db/pool';
 import { getAdminFromCookies } from '../../../lib/auth/session';
+import { validateHeroContent } from '../../../lib/velora/hero-validation';
 
 export const GET: APIRoute = async ({ url, cookies }) => {
   const admin = await getAdminFromCookies(cookies);
@@ -64,8 +65,13 @@ export const PATCH: APIRoute = async ({ request, cookies }) => {
     const sectionTitle = typeof body.section_title === 'string' ? body.section_title.trim() : '';
     const sortOrder = Number.isFinite(Number(body.sort_order)) ? Number(body.sort_order) : 0;
     const isVisible = Boolean(body.is_visible);
-    const contentJson =
-      body.content_json && typeof body.content_json === 'object' ? body.content_json : {};
+    if (body.content_json !== undefined && (!body.content_json || typeof body.content_json !== 'object' || Array.isArray(body.content_json))) {
+      return new Response(JSON.stringify({ error: 'Konten section harus berupa objek JSON.' }), { status: 400, headers: { 'Content-Type': 'application/json' } });
+    }
+    const contentJson = (body.content_json ?? {}) as Record<string, unknown>;
+    try { validateHeroContent(contentJson); } catch (error) {
+      return new Response(JSON.stringify({ error: error instanceof Error ? error.message : 'Konten hero tidak valid.' }), { status: 400, headers: { 'Content-Type': 'application/json' } });
+    }
     const mediaAssetId =
       body.media_asset_id === null || body.media_asset_id === '' || body.media_asset_id === undefined
         ? null

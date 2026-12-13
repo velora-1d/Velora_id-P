@@ -1,3 +1,5 @@
+import { SERVICE_GROUPS, serviceHref } from '../velora/services';
+
 export interface AdminSidebarItem {
   key: string;
   label: string;
@@ -10,47 +12,14 @@ export const ADMIN_SIDEBAR_MENU: AdminSidebarItem[] = [
   {
     key: 'services-group',
     label: 'Services',
-    children: [
-      {
-        key: 'service-social-media',
-        label: 'Jasa Kelola Sosial Media',
-        landingPath: '/jasa-kelola-sosial-media',
-      },
-      {
-        key: 'service-instagram',
-        label: 'Jasa Kelola Instagram',
-        landingPath: '/jasa-kelola-instagram',
-      },
-      {
-        key: 'service-digital-campaign',
-        label: 'Digital Campaign',
-        landingPath: '/digital-campaign-agency',
-      },
-      {
-        key: 'service-tiktok-shop',
-        label: 'TikTok Shop & Live Shopping',
-        landingPath: '/jasa-tiktok-shop',
-      },
-      {
-        key: 'service-kol',
-        label: 'Agency Konten Kreator & KOL',
-        landingPath: '/agency-konten-kreator',
-      },
-      {
-        key: 'service-creative-agency',
-        label: 'Creative Agency Jakarta',
-        landingPath: '/creative-agency-jakarta',
-      },
-      {
-        key: 'service-corporate-training',
-        label: 'Corporate Training',
-        landingPath: '/corporate-training-digital-marketing',
-      },
-    ],
+    children: SERVICE_GROUPS.map(group => ({
+      key: `service-${group.legacyKey}`,
+      label: group.title,
+      landingPath: serviceHref(group, 'id'),
+    })),
   },
   { key: 'portfolio', label: 'Portfolio', landingPath: '/portfolio' },
-  { key: 'kol-join', label: 'KOL Join', landingPath: '/kol-join' },
-  { key: 'ai-builder', label: 'AI Builder', landingPath: '/ai-campaign-builder' },
+  { key: 'ai-builder', label: 'Brief Proyek', landingPath: '/ai-campaign-builder' },
   { key: 'blog', label: 'Blog', landingPath: '/blog' },
   { key: 'about', label: 'Tentang Kami', landingPath: '/tentang-kami' },
   { key: 'contact', label: 'Kontak', landingPath: '/kontak' },
